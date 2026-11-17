@@ -22,7 +22,19 @@
 4. 使用个人分支开发，不直接向 `main` 推送未验证的大型资产。
 5. 打开 Unreal 前确认版本为 5.8.4。
 
-克隆命令将在共享远端建立后补充。
+## 共享远端
+
+仓库地址：`https://github.com/JKzjw/VehicleSim`
+
+仓库为私有仓库，需要先由 A 邀请 GitHub 账号。
+
+```powershell
+git lfs install
+git clone https://github.com/JKzjw/VehicleSim.git
+cd VehicleSim
+git lfs pull
+git lfs status
+```
 
 ## 分支约定
 
