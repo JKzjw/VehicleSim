@@ -1,0 +1,30 @@
+# Unreal generated directories
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Logs/
+
+# IDE and user-local files
+.vs/
+.vscode/
+.idea/
+*.opensdf
+*.sdf
+*.sln.DotSettings.user
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+# OS files
+Desktop.ini
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
