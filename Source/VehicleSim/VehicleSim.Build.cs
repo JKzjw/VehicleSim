@@ -7,6 +7,7 @@ public class VehicleSim : ModuleRules
 	public VehicleSim(ReadOnlyTargetRules Target) : base(Target)
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
+		PublicIncludePaths.Add("VehicleSim");
 
 		PublicDependencyModuleNames.AddRange(new string[]
 		{
@@ -25,4 +26,3 @@ public class VehicleSim : ModuleRules
 		PrivateDependencyModuleNames.AddRange(new string[] { });
 	}
 }
-
