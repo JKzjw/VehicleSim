@@ -1,0 +1,382 @@
+#include "Vehicles/VehicleActor.h"
+
+#include "Components/SceneComponent.h"
+#include "Components/StaticMeshComponent.h"
+#include "Data/VehicleProfileDataAsset.h"
+#include "Vehicles/VehiclePartController.h"
+
+DEFINE_LOG_CATEGORY_STATIC(LogVehicleActor, Log, All);
+
+namespace
+{
+	USceneComponent* AddSceneChild(
+		AActor* Actor,
+		FName ComponentName,
+		USceneComponent* Parent)
+	{
+		USceneComponent* Component =
+			Actor->CreateDefaultSubobject<USceneComponent>(ComponentName);
+		Component->SetupAttachment(Parent);
+		Component->SetMobility(EComponentMobility::Movable);
+		return Component;
+	}
+
+	UStaticMeshComponent* AddMeshChild(
+		AActor* Actor,
+		FName ComponentName,
+		USceneComponent* Parent)
+	{
+		UStaticMeshComponent* Component =
+			Actor->CreateDefaultSubobject<UStaticMeshComponent>(ComponentName);
+		Component->SetupAttachment(Parent);
+		Component->SetMobility(EComponentMobility::Movable);
+		Component->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+		Component->SetGenerateOverlapEvents(false);
+		return Component;
+	}
+
+	FVehiclePartDefinition MakePartDefinition(
+		EVehiclePartId PartId,
+		FName ComponentName,
+		EVehiclePartMotionType MotionType,
+		EVehicleMotionAxis MotionAxis,
+		float MaxAngleDegrees)
+	{
+		FVehiclePartDefinition Definition;
+		Definition.PartId = PartId;
+		Definition.ComponentName = ComponentName;
+		Definition.MotionType = MotionType;
+		Definition.MotionAxis = MotionAxis;
+		Definition.DefaultTarget = 0.0f;
+		Definition.MaxAngleDegrees = MaxAngleDegrees;
+		Definition.bEnabled = true;
+		return Definition;
+	}
+}
+
+AVehicleActor::AVehicleActor()
+{
+	PrimaryActorTick.bCanEverTick = false;
+
+	VehicleRoot = CreateDefaultSubobject<USceneComponent>(TEXT("VehicleRoot"));
+	VehicleRoot->SetMobility(EComponentMobility::Movable);
+	SetRootComponent(VehicleRoot);
+
+	VisualRoot = AddSceneChild(this, TEXT("VisualRoot"), VehicleRoot);
+	PhysicsRoot = AddSceneChild(this, TEXT("PhysicsRoot"), VehicleRoot);
+	CameraRoot = AddSceneChild(this, TEXT("CameraRoot"), VehicleRoot);
+	AudioRoot = AddSceneChild(this, TEXT("AudioRoot"), VehicleRoot);
+
+	Body = AddMeshChild(this, TEXT("Body"), VisualRoot);
+
+	Hinge_Door_FL = AddSceneChild(this, TEXT("Hinge_Door_FL"), VisualRoot);
+	Door_FL = AddMeshChild(this, TEXT("Door_FL"), Hinge_Door_FL);
+	Hinge_Door_FR = AddSceneChild(this, TEXT("Hinge_Door_FR"), VisualRoot);
+	Door_FR = AddMeshChild(this, TEXT("Door_FR"), Hinge_Door_FR);
+	Hinge_Door_RL = AddSceneChild(this, TEXT("Hinge_Door_RL"), VisualRoot);
+	Door_RL = AddMeshChild(this, TEXT("Door_RL"), Hinge_Door_RL);
+	Hinge_Door_RR = AddSceneChild(this, TEXT("Hinge_Door_RR"), VisualRoot);
+	Door_RR = AddMeshChild(this, TEXT("Door_RR"), Hinge_Door_RR);
+
+	Hinge_Hood = AddSceneChild(this, TEXT("Hinge_Hood"), VisualRoot);
+	Hood = AddMeshChild(this, TEXT("Hood"), Hinge_Hood);
+	Hinge_Trunk = AddSceneChild(this, TEXT("Hinge_Trunk"), VisualRoot);
+	Trunk = AddMeshChild(this, TEXT("Trunk"), Hinge_Trunk);
+
+	SteeringWheelPivot =
+		AddSceneChild(this, TEXT("SteeringWheelPivot"), VisualRoot);
+	SteeringWheel =
+		AddMeshChild(this, TEXT("SteeringWheel"), SteeringWheelPivot);
+
+	WheelFL_Steer = AddSceneChild(this, TEXT("WheelFL_Steer"), VisualRoot);
+	WheelFL_Spin = AddSceneChild(this, TEXT("WheelFL_Spin"), WheelFL_Steer);
+	Wheel_FL = AddMeshChild(this, TEXT("Wheel_FL"), WheelFL_Spin);
+
+	WheelFR_Steer = AddSceneChild(this, TEXT("WheelFR_Steer"), VisualRoot);
+	WheelFR_Spin = AddSceneChild(this, TEXT("WheelFR_Spin"), WheelFR_Steer);
+	Wheel_FR = AddMeshChild(this, TEXT("Wheel_FR"), WheelFR_Spin);
+
+	WheelRL_Spin = AddSceneChild(this, TEXT("WheelRL_Spin"), VisualRoot);
+	Wheel_RL = AddMeshChild(this, TEXT("Wheel_RL"), WheelRL_Spin);
+	WheelRR_Spin = AddSceneChild(this, TEXT("WheelRR_Spin"), VisualRoot);
+	Wheel_RR = AddMeshChild(this, TEXT("Wheel_RR"), WheelRR_Spin);
+
+	VehiclePartController =
+		CreateDefaultSubobject<UVehiclePartController>(
+			TEXT("VehiclePartController"));
+}
+
+void AVehicleActor::PostInitializeComponents()
+{
+	Super::PostInitializeComponents();
+
+	VehiclePartController->OnPartChanged.AddDynamic(
+		this,
+		&AVehicleActor::HandlePartChanged);
+	RefreshPartBindings();
+
+	TArray<FString> HierarchyErrors;
+	if (!ValidateFixedHierarchy(HierarchyErrors))
+	{
+		for (const FString& Error : HierarchyErrors)
+		{
+			UE_LOG(LogVehicleActor, Error, TEXT("%s"), *Error);
+		}
+	}
+}
+
+void AVehicleActor::RefreshPartBindings()
+{
+	TArray<FVehiclePartDefinition> Definitions;
+	if (VehicleProfile && VehicleProfile->Parts.Num() > 0)
+	{
+		Definitions = VehicleProfile->Parts;
+	}
+	else
+	{
+		Definitions = BuildDefaultPartDefinitions();
+	}
+
+	VehiclePartController->InitializeParts(Definitions);
+}
+
+bool AVehicleActor::ValidateFixedHierarchy(TArray<FString>& OutErrors) const
+{
+	OutErrors.Reset();
+
+	auto RequireComponent =
+		[this, &OutErrors](const USceneComponent* Component, const TCHAR* Name)
+		{
+			if (!Component)
+			{
+				OutErrors.Add(FString::Printf(
+					TEXT("Missing fixed hierarchy component: %s"),
+					Name));
+			}
+		};
+
+	auto RequireParent =
+		[&OutErrors](
+			const USceneComponent* Component,
+			const USceneComponent* ExpectedParent,
+			const TCHAR* ComponentName,
+			const TCHAR* ParentName)
+		{
+			if (Component && Component->GetAttachParent() != ExpectedParent)
+			{
+				OutErrors.Add(FString::Printf(
+					TEXT("%s must be attached to %s."),
+					ComponentName,
+					ParentName));
+			}
+		};
+
+	RequireComponent(VehicleRoot, TEXT("VehicleRoot"));
+	RequireComponent(VisualRoot, TEXT("VisualRoot"));
+	RequireComponent(PhysicsRoot, TEXT("PhysicsRoot"));
+	RequireComponent(CameraRoot, TEXT("CameraRoot"));
+	RequireComponent(AudioRoot, TEXT("AudioRoot"));
+	if (!VehiclePartController)
+	{
+		OutErrors.Add(TEXT("Missing component: VehiclePartController"));
+	}
+	RequireComponent(Body, TEXT("Body"));
+	RequireComponent(Hinge_Door_FL, TEXT("Hinge_Door_FL"));
+	RequireComponent(Hinge_Door_FR, TEXT("Hinge_Door_FR"));
+	RequireComponent(Hinge_Door_RL, TEXT("Hinge_Door_RL"));
+	RequireComponent(Hinge_Door_RR, TEXT("Hinge_Door_RR"));
+	RequireComponent(Hinge_Hood, TEXT("Hinge_Hood"));
+	RequireComponent(Hinge_Trunk, TEXT("Hinge_Trunk"));
+	RequireComponent(SteeringWheelPivot, TEXT("SteeringWheelPivot"));
+	RequireComponent(WheelFL_Steer, TEXT("WheelFL_Steer"));
+	RequireComponent(WheelFL_Spin, TEXT("WheelFL_Spin"));
+	RequireComponent(WheelFR_Steer, TEXT("WheelFR_Steer"));
+	RequireComponent(WheelFR_Spin, TEXT("WheelFR_Spin"));
+	RequireComponent(WheelRL_Spin, TEXT("WheelRL_Spin"));
+	RequireComponent(WheelRR_Spin, TEXT("WheelRR_Spin"));
+
+	RequireParent(VisualRoot, VehicleRoot, TEXT("VisualRoot"), TEXT("VehicleRoot"));
+	RequireParent(PhysicsRoot, VehicleRoot, TEXT("PhysicsRoot"), TEXT("VehicleRoot"));
+	RequireParent(CameraRoot, VehicleRoot, TEXT("CameraRoot"), TEXT("VehicleRoot"));
+	RequireParent(AudioRoot, VehicleRoot, TEXT("AudioRoot"), TEXT("VehicleRoot"));
+
+	RequireParent(Body, VisualRoot, TEXT("Body"), TEXT("VisualRoot"));
+	RequireParent(Hinge_Door_FL, VisualRoot, TEXT("Hinge_Door_FL"), TEXT("VisualRoot"));
+	RequireParent(Hinge_Door_FR, VisualRoot, TEXT("Hinge_Door_FR"), TEXT("VisualRoot"));
+	RequireParent(Hinge_Door_RL, VisualRoot, TEXT("Hinge_Door_RL"), TEXT("VisualRoot"));
+	RequireParent(Hinge_Door_RR, VisualRoot, TEXT("Hinge_Door_RR"), TEXT("VisualRoot"));
+	RequireParent(Door_FL, Hinge_Door_FL, TEXT("Door_FL"), TEXT("Hinge_Door_FL"));
+	RequireParent(Door_FR, Hinge_Door_FR, TEXT("Door_FR"), TEXT("Hinge_Door_FR"));
+	RequireParent(Door_RL, Hinge_Door_RL, TEXT("Door_RL"), TEXT("Hinge_Door_RL"));
+	RequireParent(Door_RR, Hinge_Door_RR, TEXT("Door_RR"), TEXT("Hinge_Door_RR"));
+	RequireParent(Hinge_Hood, VisualRoot, TEXT("Hinge_Hood"), TEXT("VisualRoot"));
+	RequireParent(Hood, Hinge_Hood, TEXT("Hood"), TEXT("Hinge_Hood"));
+	RequireParent(Hinge_Trunk, VisualRoot, TEXT("Hinge_Trunk"), TEXT("VisualRoot"));
+	RequireParent(Trunk, Hinge_Trunk, TEXT("Trunk"), TEXT("Hinge_Trunk"));
+	RequireParent(
+		SteeringWheelPivot,
+		VisualRoot,
+		TEXT("SteeringWheelPivot"),
+		TEXT("VisualRoot"));
+	RequireParent(
+		SteeringWheel,
+		SteeringWheelPivot,
+		TEXT("SteeringWheel"),
+		TEXT("SteeringWheelPivot"));
+	RequireParent(WheelFL_Steer, VisualRoot, TEXT("WheelFL_Steer"), TEXT("VisualRoot"));
+	RequireParent(WheelFL_Spin, WheelFL_Steer, TEXT("WheelFL_Spin"), TEXT("WheelFL_Steer"));
+	RequireParent(Wheel_FL, WheelFL_Spin, TEXT("Wheel_FL"), TEXT("WheelFL_Spin"));
+	RequireParent(WheelFR_Steer, VisualRoot, TEXT("WheelFR_Steer"), TEXT("VisualRoot"));
+	RequireParent(WheelFR_Spin, WheelFR_Steer, TEXT("WheelFR_Spin"), TEXT("WheelFR_Steer"));
+	RequireParent(Wheel_FR, WheelFR_Spin, TEXT("Wheel_FR"), TEXT("WheelFR_Spin"));
+	RequireParent(WheelRL_Spin, VisualRoot, TEXT("WheelRL_Spin"), TEXT("VisualRoot"));
+	RequireParent(Wheel_RL, WheelRL_Spin, TEXT("Wheel_RL"), TEXT("WheelRL_Spin"));
+	RequireParent(WheelRR_Spin, VisualRoot, TEXT("WheelRR_Spin"), TEXT("VisualRoot"));
+	RequireParent(Wheel_RR, WheelRR_Spin, TEXT("Wheel_RR"), TEXT("WheelRR_Spin"));
+
+	return OutErrors.IsEmpty();
+}
+
+TArray<FVehiclePartDefinition> AVehicleActor::BuildDefaultPartDefinitions() const
+{
+	return {
+		MakePartDefinition(
+			EVehiclePartId::Body,
+			TEXT("Body"),
+			EVehiclePartMotionType::Static,
+			EVehicleMotionAxis::Z,
+			0.0f),
+		MakePartDefinition(
+			EVehiclePartId::DoorFl,
+			TEXT("Door_FL"),
+			EVehiclePartMotionType::Hinge,
+			EVehicleMotionAxis::Z,
+			-75.0f),
+		MakePartDefinition(
+			EVehiclePartId::DoorFr,
+			TEXT("Door_FR"),
+			EVehiclePartMotionType::Hinge,
+			EVehicleMotionAxis::Z,
+			75.0f),
+		MakePartDefinition(
+			EVehiclePartId::DoorRl,
+			TEXT("Door_RL"),
+			EVehiclePartMotionType::Hinge,
+			EVehicleMotionAxis::Z,
+			-75.0f),
+		MakePartDefinition(
+			EVehiclePartId::DoorRr,
+			TEXT("Door_RR"),
+			EVehiclePartMotionType::Hinge,
+			EVehicleMotionAxis::Z,
+			75.0f),
+		MakePartDefinition(
+			EVehiclePartId::Hood,
+			TEXT("Hood"),
+			EVehiclePartMotionType::Hinge,
+			EVehicleMotionAxis::Y,
+			65.0f),
+		MakePartDefinition(
+			EVehiclePartId::Trunk,
+			TEXT("Trunk"),
+			EVehiclePartMotionType::Hinge,
+			EVehicleMotionAxis::Y,
+			-70.0f),
+		MakePartDefinition(
+			EVehiclePartId::WheelFl,
+			TEXT("Wheel_FL"),
+			EVehiclePartMotionType::SteerSpin,
+			EVehicleMotionAxis::Y,
+			0.0f),
+		MakePartDefinition(
+			EVehiclePartId::WheelFr,
+			TEXT("Wheel_FR"),
+			EVehiclePartMotionType::SteerSpin,
+			EVehicleMotionAxis::Y,
+			0.0f),
+		MakePartDefinition(
+			EVehiclePartId::WheelRl,
+			TEXT("Wheel_RL"),
+			EVehiclePartMotionType::Spin,
+			EVehicleMotionAxis::Y,
+			0.0f),
+		MakePartDefinition(
+			EVehiclePartId::WheelRr,
+			TEXT("Wheel_RR"),
+			EVehiclePartMotionType::Spin,
+			EVehicleMotionAxis::Y,
+			0.0f),
+		MakePartDefinition(
+			EVehiclePartId::SteeringWheel,
+			TEXT("SteeringWheel"),
+			EVehiclePartMotionType::Rotate,
+			EVehicleMotionAxis::X,
+			180.0f)
+	};
+}
+
+void AVehicleActor::SetDriveInput_Implementation(
+	float Throttle,
+	float Brake,
+	float Steering,
+	bool bHandbrake)
+{
+	ThrottleInput = FMath::Clamp(Throttle, 0.0f, 1.0f);
+	BrakeInput = FMath::Clamp(Brake, 0.0f, 1.0f);
+	SteeringInput = FMath::Clamp(Steering, -1.0f, 1.0f);
+	bHandbrakeInput = bHandbrake;
+}
+
+void AVehicleActor::SetPartTarget_Implementation(
+	EVehiclePartId PartId,
+	float Target,
+	bool bSnap)
+{
+	VehiclePartController->SetPartTarget(PartId, Target, bSnap);
+}
+
+void AVehicleActor::SetPartLocked_Implementation(
+	EVehiclePartId PartId,
+	bool bLocked)
+{
+	VehiclePartController->SetPartLocked(PartId, bLocked);
+}
+
+void AVehicleActor::ResetVehicle_Implementation(
+	const FTransform& WorldTransform)
+{
+	SetActorTransform(WorldTransform, false, nullptr, ETeleportType::TeleportPhysics);
+	VehiclePartController->ResetAllParts();
+	SetDriveInput_Implementation(0.0f, 0.0f, 0.0f, false);
+	IVehicleControlInterface::Execute_OnVehicleReset(this);
+}
+
+void AVehicleActor::SetPhysicsParameter_Implementation(
+	FName ParameterId,
+	float Value)
+{
+	IVehicleControlInterface::Execute_OnPhysicsParameterChanged(
+		this,
+		ParameterId,
+		Value);
+}
+
+FVehicleTelemetry AVehicleActor::GetVehicleTelemetry_Implementation()
+{
+	FVehicleTelemetry Telemetry;
+	Telemetry.SpeedKmh = GetVelocity().Size() * 0.036f;
+	Telemetry.Throttle = ThrottleInput;
+	Telemetry.Brake = BrakeInput;
+	Telemetry.Steering = SteeringInput;
+	return Telemetry;
+}
+
+void AVehicleActor::HandlePartChanged(
+	EVehiclePartId PartId,
+	float CurrentValue)
+{
+	IVehicleControlInterface::Execute_OnPartChanged(
+		this,
+		PartId,
+		CurrentValue);
+}
