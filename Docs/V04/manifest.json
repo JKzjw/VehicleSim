@@ -1,0 +1,297 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "V04",
+  "assetType": "vehicle",
+  "displayName": "Ford F-150 Raptor Pickup",
+  "owner": "B",
+  "engine": {
+    "name": "Unreal Engine",
+    "version": "5.8.4"
+  },
+  "dcc": {
+    "name": "Blender",
+    "version": "4.2.23 LTS"
+  },
+  "source": {
+    "title": "Ford F-150 Raptor Civilian",
+    "author": "cyruxies / Vehsource",
+    "license": "CC BY 4.0",
+    "licenseEvidence": "08_资源许可/资源来源与许可证台账.csv#CAND-V04-01",
+    "sourceUrl": "https://sketchfab.com/3d-models/ford-f-150-raptor-1a7eae85629f4749b494fb1709682f0e",
+    "acquiredDate": "2026-11-19",
+    "attributionRequired": true,
+    "changeNoticeRequired": true
+  },
+  "units": "m",
+  "axes": {
+    "blender": {
+      "forward": "+Y",
+      "right": "+X",
+      "up": "+Z"
+    },
+    "unrealTarget": {
+      "forward": "+X",
+      "right": "+Y",
+      "up": "+Z"
+    },
+    "fbxExport": {
+      "axisForward": "-Z",
+      "axisUp": "Y",
+      "blenderRoundtripPassed": true,
+      "unrealImportVerified": false
+    }
+  },
+  "dimensionsM": {
+    "length": 6.11477,
+    "width": 2.460827,
+    "height": 2.258192
+  },
+  "root": {
+    "objectName": "V04_Root",
+    "origin": "ground_center_between_front_wheels",
+    "blenderLocation": [
+      0.0,
+      1.824,
+      0.0
+    ],
+    "rotationDegrees": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "files": {
+    "blend": {
+      "path": "02_Blender工程/V04_Pickup.blend",
+      "bytes": 77036999,
+      "sha256": "329608D7744AC86983CEDC59B76E66D9BC64D225AEA7674697E54D30B93C9853"
+    },
+    "fbx": {
+      "path": "04_导出/V04_Pickup.fbx",
+      "bytes": 63613852,
+      "sha256": "81D67EF6E4201A1106CAB7A0EBD90A61A8BD8EA5043A9AB3DAA72724B7395DA0"
+    },
+    "lod1Fbx": {
+      "path": "04_导出/V04_Pickup_LOD1.fbx",
+      "bytes": 33633532,
+      "sha256": "40EA075617A16B2CCDE310DAED1D652CB64BBF4008DC8EFB76DBAAF89C5B289F"
+    },
+    "lod2Fbx": {
+      "path": "04_导出/V04_Pickup_LOD2.fbx",
+      "bytes": 11455132,
+      "sha256": "478908BC67AA9E047BF84D39A9AA1FFCA36AF9F4CDBE88808F1E41D3AE696DB5"
+    },
+    "validationGlb": {
+      "path": "04_导出/V04_Pickup_Validation.glb",
+      "bytes": 73549964,
+      "sha256": "E8522FF7B5E4E32E4A43148BFB77E980406A1FA1DF2EB212AC1C6DC147573625"
+    },
+    "collisionFbx": {
+      "path": "04_导出/V04_Collision.fbx",
+      "bytes": 24124,
+      "sha256": "79FEA9ECC7E209E01E38E3EE51C50EBBED142859A10D94B1A24CF335CF843992"
+    },
+    "textureDirectory": "03_贴图/源贴图"
+  },
+  "statistics": {
+    "meshObjects": 141,
+    "materialSlotsImportedToFbx": 79,
+    "sourceTextureFiles": 62,
+    "lod0Triangles": 538174,
+    "lod1Triangles": 188352,
+    "lod2Triangles": 49903
+  },
+  "parts": [
+    {
+      "partId": "body",
+      "objectName": "V04_Body",
+      "motion": "static"
+    },
+    {
+      "partId": "door_fl",
+      "objectName": "V04_Door_FL",
+      "motion": "hinge",
+      "blenderAxis": "Z",
+      "unrealAxis": "Z",
+      "minValue": 0.0,
+      "maxValue": 75.0,
+      "openDirectionBlender": -1.0,
+      "unit": "deg"
+    },
+    {
+      "partId": "door_fr",
+      "objectName": "V04_Door_FR",
+      "motion": "hinge",
+      "blenderAxis": "Z",
+      "unrealAxis": "Z",
+      "minValue": 0.0,
+      "maxValue": 75.0,
+      "openDirectionBlender": 1.0,
+      "unit": "deg"
+    },
+    {
+      "partId": "door_rl",
+      "objectName": "V04_Door_RL",
+      "motion": "hinge",
+      "blenderAxis": "Z",
+      "unrealAxis": "Z",
+      "minValue": 0.0,
+      "maxValue": 70.0,
+      "openDirectionBlender": -1.0,
+      "unit": "deg"
+    },
+    {
+      "partId": "door_rr",
+      "objectName": "V04_Door_RR",
+      "motion": "hinge",
+      "blenderAxis": "Z",
+      "unrealAxis": "Z",
+      "minValue": 0.0,
+      "maxValue": 70.0,
+      "openDirectionBlender": 1.0,
+      "unit": "deg"
+    },
+    {
+      "partId": "hood",
+      "objectName": "V04_Hood",
+      "motion": "hinge",
+      "blenderAxis": "X",
+      "unrealAxis": "Y",
+      "minValue": 0.0,
+      "maxValue": 55.0,
+      "openDirectionBlender": 1.0,
+      "unit": "deg"
+    },
+    {
+      "partId": "trunk",
+      "objectName": "V04_Trunk",
+      "motion": "hinge",
+      "blenderAxis": "X",
+      "unrealAxis": "Y",
+      "minValue": 0.0,
+      "maxValue": 80.0,
+      "openDirectionBlender": 1.0,
+      "unit": "deg"
+    },
+    {
+      "partId": "wheel_fl",
+      "objectName": "V04_Wheel_FL",
+      "motion": "steer_spin",
+      "spinAxisBlender": "X",
+      "steerRangeDeg": [
+        -35.0,
+        35.0
+      ]
+    },
+    {
+      "partId": "wheel_fr",
+      "objectName": "V04_Wheel_FR",
+      "motion": "steer_spin",
+      "spinAxisBlender": "X",
+      "steerRangeDeg": [
+        -35.0,
+        35.0
+      ]
+    },
+    {
+      "partId": "wheel_rl",
+      "objectName": "V04_Wheel_RL",
+      "motion": "spin",
+      "spinAxisBlender": "X"
+    },
+    {
+      "partId": "wheel_rr",
+      "objectName": "V04_Wheel_RR",
+      "motion": "spin",
+      "spinAxisBlender": "X"
+    },
+    {
+      "partId": "steering_wheel",
+      "objectName": "V04_SteeringWheel",
+      "motion": "rotate",
+      "axisBlender": "Y",
+      "rangeDeg": [
+        -450.0,
+        450.0
+      ]
+    }
+  ],
+  "lods": [
+    {
+      "level": 0,
+      "file": "04_导出/V04_Pickup.fbx",
+      "triangleCount": 538174
+    },
+    {
+      "level": 1,
+      "file": "04_导出/V04_Pickup_LOD1.fbx",
+      "triangleCount": 188352,
+      "percentOfLod0": 35.0
+    },
+    {
+      "level": 2,
+      "file": "04_导出/V04_Pickup_LOD2.fbx",
+      "triangleCount": 49903,
+      "percentOfLod0": 9.27
+    }
+  ],
+  "collision": {
+    "proxyRoot": "V04_Collision",
+    "file": "04_导出/V04_Collision.fbx",
+    "compoundParts": [
+      "V04_Collision_Body",
+      "V04_Collision_Cab",
+      "V04_Collision_Front",
+      "V04_Collision_Rear"
+    ],
+    "triangleCount": 48
+  },
+  "renders": {
+    "closed": "05_渲染/V04_检查_关闭状态.png",
+    "doorsOpen": "05_渲染/V04_检查_车门打开.png",
+    "hoodTrunkOpen": "05_渲染/V04_检查_引擎盖尾门打开.png",
+    "leftSide": "05_渲染/V04_检查_左侧.png"
+  },
+  "checks": {
+    "sourcePreserved": true,
+    "scalePassed": true,
+    "groundContactPassed": true,
+    "rootOriginPassed": true,
+    "pivotsPassed": true,
+    "sourceTexturesComplete": true,
+    "fbxRoundtripPassed": true,
+    "glbRoundtripPassed": true,
+    "lodsPassed": true,
+    "collisionProxyPassed": true,
+    "licensePassed": true,
+    "unrealAxisImportPassed": true,
+    "unrealMaterialConversionPassed": true,
+    "unrealLodImportPassed": true,
+    "unrealCollisionImportPassed": true,
+    "unrealRenderCheckPassed": true,
+    "vehicleBlueprintIntegrationPassed": false
+  },
+  "unrealImport": {
+    "branch": "feat/b-assets",
+    "baseCommit": "1675abe",
+    "engineVersion": "5.8.4",
+    "assetRoot": "/Game/VehicleSim/Art/Vehicles/V04_Pickup",
+    "meshCount": 12,
+    "lodCountPerPart": 3,
+    "materialCount": 79,
+    "textureCount": 90,
+    "collisionMeshCount": 1,
+    "assembledDimensionsCm": [
+      611.335,
+      245.784,
+      225.819
+    ],
+    "render": "05_渲染/V04_UE_检查渲染.png"
+  },
+  "status": "UNREAL_IMPORT_PASSED_PENDING_BLUEPRINT_INTEGRATION"
+}
