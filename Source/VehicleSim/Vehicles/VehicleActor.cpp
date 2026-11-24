@@ -56,7 +56,7 @@ namespace
 
 AVehicleActor::AVehicleActor()
 {
-	PrimaryActorTick.bCanEverTick = false;
+	PrimaryActorTick.bCanEverTick = true;
 
 	VehicleRoot = CreateDefaultSubobject<USceneComponent>(TEXT("VehicleRoot"));
 	VehicleRoot->SetMobility(EComponentMobility::Movable);
@@ -113,6 +113,8 @@ void AVehicleActor::PostInitializeComponents()
 	VehiclePartController->OnPartChanged.AddDynamic(
 		this,
 		&AVehicleActor::HandlePartChanged);
+	CacheDriveRestTransforms();
+	ResetDriveVisuals();
 	RefreshPartBindings();
 
 	TArray<FString> HierarchyErrors;
@@ -327,6 +329,132 @@ void AVehicleActor::SetDriveInput_Implementation(
 	bHandbrakeInput = bHandbrake;
 }
 
+void AVehicleActor::Tick(float DeltaSeconds)
+{
+	Super::Tick(DeltaSeconds);
+
+	ApplyDriveVisuals(DeltaSeconds);
+}
+
+void AVehicleActor::CacheDriveRestTransforms()
+{
+	auto CaptureRestTransform =
+		[](const USceneComponent* Pivot, FTransform& OutTransform)
+		{
+			if (Pivot)
+			{
+				OutTransform = Pivot->GetRelativeTransform();
+			}
+		};
+
+	CaptureRestTransform(WheelFL_Steer, WheelFLSteerRestTransform);
+	CaptureRestTransform(WheelFR_Steer, WheelFRSteerRestTransform);
+	CaptureRestTransform(WheelFL_Spin, WheelFLSpinRestTransform);
+	CaptureRestTransform(WheelFR_Spin, WheelFRSpinRestTransform);
+	CaptureRestTransform(WheelRL_Spin, WheelRLSpinRestTransform);
+	CaptureRestTransform(WheelRR_Spin, WheelRRSpinRestTransform);
+	CaptureRestTransform(SteeringWheelPivot, SteeringWheelRestTransform);
+}
+
+void AVehicleActor::ApplyDriveVisuals(float DeltaSeconds)
+{
+	if (!VehiclePartController || DeltaSeconds <= 0.0f)
+	{
+		return;
+	}
+
+	SmoothedSteeringInput = FMath::FInterpTo(
+		SmoothedSteeringInput,
+		SteeringInput,
+		DeltaSeconds,
+		SteeringVisualInterpolationSpeed);
+	CurrentFrontWheelAngleDegrees =
+		SmoothedSteeringInput * MaxFrontWheelSteerAngleDegrees;
+
+	ApplyRotationFromRest(
+		WheelFL_Steer,
+		WheelFLSteerRestTransform,
+		FVector::UpVector,
+		CurrentFrontWheelAngleDegrees);
+	ApplyRotationFromRest(
+		WheelFR_Steer,
+		WheelFRSteerRestTransform,
+		FVector::UpVector,
+		CurrentFrontWheelAngleDegrees);
+
+	const float ForwardSpeedMetersPerSecond =
+		FVector::DotProduct(GetVelocity(), GetActorForwardVector());
+	const float SafeWheelRadius = FMath::Max(WheelRadiusMeters, 0.05f);
+	const float TravelDistanceMeters = ForwardSpeedMetersPerSecond * DeltaSeconds;
+	const float SpinDeltaDegrees =
+		FMath::RadiansToDegrees(TravelDistanceMeters / SafeWheelRadius) *
+		FMath::Clamp(WheelSpinDirection, -1.0f, 1.0f);
+	AccumulatedWheelSpinDegrees = FMath::UnwindDegrees(
+		AccumulatedWheelSpinDegrees + SpinDeltaDegrees);
+
+	ApplyRotationFromRest(
+		WheelFL_Spin,
+		WheelFLSpinRestTransform,
+		FVector::RightVector,
+		AccumulatedWheelSpinDegrees);
+	ApplyRotationFromRest(
+		WheelFR_Spin,
+		WheelFRSpinRestTransform,
+		FVector::RightVector,
+		AccumulatedWheelSpinDegrees);
+	ApplyRotationFromRest(
+		WheelRL_Spin,
+		WheelRLSpinRestTransform,
+		FVector::RightVector,
+		AccumulatedWheelSpinDegrees);
+	ApplyRotationFromRest(
+		WheelRR_Spin,
+		WheelRRSpinRestTransform,
+		FVector::RightVector,
+		AccumulatedWheelSpinDegrees);
+
+	ApplyRotationFromRest(
+		SteeringWheelPivot,
+		SteeringWheelRestTransform,
+		FVector::ForwardVector,
+		CurrentFrontWheelAngleDegrees * SteeringWheelRotationMultiplier);
+}
+
+void AVehicleActor::ResetDriveVisuals()
+{
+	SmoothedSteeringInput = 0.0f;
+	AccumulatedWheelSpinDegrees = 0.0f;
+	CurrentFrontWheelAngleDegrees = 0.0f;
+
+	WheelFL_Steer->SetRelativeTransform(WheelFLSteerRestTransform);
+	WheelFR_Steer->SetRelativeTransform(WheelFRSteerRestTransform);
+	WheelFL_Spin->SetRelativeTransform(WheelFLSpinRestTransform);
+	WheelFR_Spin->SetRelativeTransform(WheelFRSpinRestTransform);
+	WheelRL_Spin->SetRelativeTransform(WheelRLSpinRestTransform);
+	WheelRR_Spin->SetRelativeTransform(WheelRRSpinRestTransform);
+	SteeringWheelPivot->SetRelativeTransform(SteeringWheelRestTransform);
+}
+
+void AVehicleActor::ApplyRotationFromRest(
+	USceneComponent* Pivot,
+	const FTransform& RestTransform,
+	const FVector& Axis,
+	float AngleDegrees)
+{
+	if (!Pivot)
+	{
+		return;
+	}
+
+	FTransform Result = RestTransform;
+	const FQuat DeltaRotation(
+		Axis,
+		FMath::DegreesToRadians(AngleDegrees));
+	Result.SetRotation(
+		(DeltaRotation * RestTransform.GetRotation()).GetNormalized());
+	Pivot->SetRelativeTransform(Result);
+}
+
 void AVehicleActor::SetPartTarget_Implementation(
 	EVehiclePartId PartId,
 	float Target,
@@ -348,6 +476,7 @@ void AVehicleActor::ResetVehicle_Implementation(
 	SetActorTransform(WorldTransform, false, nullptr, ETeleportType::TeleportPhysics);
 	VehiclePartController->ResetAllParts();
 	SetDriveInput_Implementation(0.0f, 0.0f, 0.0f, false);
+	ResetDriveVisuals();
 	IVehicleControlInterface::Execute_OnVehicleReset(this);
 }
 

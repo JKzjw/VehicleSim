@@ -35,6 +35,31 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Vehicle|Config")
 	TObjectPtr<UVehicleProfileDataAsset> VehicleProfile;
 
+	/** Maximum visual steering angle of each front wheel, in degrees. */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Vehicle|Drive",
+		meta = (ClampMin = "0.0", ClampMax = "90.0"))
+	float MaxFrontWheelSteerAngleDegrees = 35.0f;
+
+	/** Physical wheel radius used to convert travel distance into spin angle. */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Vehicle|Drive",
+		meta = (ClampMin = "0.05"))
+	float WheelRadiusMeters = 0.35f;
+
+	/** Steering wheel visual rotation per degree of front-wheel rotation. */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Vehicle|Drive",
+		meta = (ClampMin = "0.0"))
+	float SteeringWheelRotationMultiplier = 10.0f;
+
+	/** Set to -1 when a model's wheel mesh requires the opposite visual direction. */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Vehicle|Drive",
+		meta = (ClampMin = "-1.0", ClampMax = "1.0"))
+	float WheelSpinDirection = 1.0f;
+
+	/** How quickly the visual steering value follows the requested input. */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Vehicle|Drive",
+		meta = (ClampMin = "0.0"))
+	float SteeringVisualInterpolationSpeed = 8.0f;
+
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Vehicle|Hierarchy")
 	TObjectPtr<USceneComponent> VehicleRoot;
 
@@ -130,6 +155,7 @@ public:
 
 protected:
 	virtual void PostInitializeComponents() override;
+	virtual void Tick(float DeltaSeconds) override;
 
 	virtual void SetDriveInput_Implementation(
 		float Throttle,
@@ -155,9 +181,28 @@ protected:
 
 private:
 	TArray<FVehiclePartDefinition> BuildDefaultPartDefinitions() const;
+	void CacheDriveRestTransforms();
+	void ApplyDriveVisuals(float DeltaSeconds);
+	void ResetDriveVisuals();
+	void ApplyRotationFromRest(
+		USceneComponent* Pivot,
+		const FTransform& RestTransform,
+		const FVector& Axis,
+		float AngleDegrees);
 
 	float ThrottleInput = 0.0f;
 	float BrakeInput = 0.0f;
 	float SteeringInput = 0.0f;
 	bool bHandbrakeInput = false;
+	float SmoothedSteeringInput = 0.0f;
+	float AccumulatedWheelSpinDegrees = 0.0f;
+	float CurrentFrontWheelAngleDegrees = 0.0f;
+
+	FTransform WheelFLSteerRestTransform = FTransform::Identity;
+	FTransform WheelFRSteerRestTransform = FTransform::Identity;
+	FTransform WheelFLSpinRestTransform = FTransform::Identity;
+	FTransform WheelFRSpinRestTransform = FTransform::Identity;
+	FTransform WheelRLSpinRestTransform = FTransform::Identity;
+	FTransform WheelRRSpinRestTransform = FTransform::Identity;
+	FTransform SteeringWheelRestTransform = FTransform::Identity;
 };
