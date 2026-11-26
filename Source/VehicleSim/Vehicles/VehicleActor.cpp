@@ -1,7 +1,9 @@
 #include "Vehicles/VehicleActor.h"
 
+#include "Components/ActorComponent.h"
 #include "Components/SceneComponent.h"
 #include "Components/StaticMeshComponent.h"
+#include "Core/Interfaces/VehiclePhysicsProviderInterface.h"
 #include "Data/VehicleProfileDataAsset.h"
 #include "Engine/World.h"
 #include "Vehicles/VehiclePartController.h"
@@ -111,6 +113,7 @@ void AVehicleActor::PostInitializeComponents()
 {
 	Super::PostInitializeComponents();
 
+	RefreshVehiclePhysicsComponent();
 	VehiclePartController->OnPartChanged.AddDynamic(
 		this,
 		&AVehicleActor::HandlePartChanged);
@@ -126,6 +129,47 @@ void AVehicleActor::PostInitializeComponents()
 			UE_LOG(LogVehicleActor, Error, TEXT("%s"), *Error);
 		}
 	}
+}
+
+void AVehicleActor::RefreshVehiclePhysicsComponent()
+{
+	if (VehiclePhysicsComponent &&
+		VehiclePhysicsComponent->Implements<UVehiclePhysicsProviderInterface>())
+	{
+		return;
+	}
+
+	VehiclePhysicsComponent = nullptr;
+	TInlineComponentArray<UActorComponent*> Components(this);
+	for (UActorComponent* Component : Components)
+	{
+		if (Component &&
+			Component->Implements<UVehiclePhysicsProviderInterface>())
+		{
+			VehiclePhysicsComponent = Component;
+			break;
+		}
+	}
+}
+
+void AVehicleActor::SetVehiclePhysicsComponent(
+	UActorComponent* InPhysicsComponent)
+{
+	if (InPhysicsComponent &&
+		!InPhysicsComponent->Implements<UVehiclePhysicsProviderInterface>())
+	{
+		UE_LOG(LogVehicleActor, Warning,
+			TEXT("%s does not implement VehiclePhysicsProviderInterface."),
+			*InPhysicsComponent->GetName());
+		return;
+	}
+
+	VehiclePhysicsComponent = InPhysicsComponent;
+}
+
+UActorComponent* AVehicleActor::GetVehiclePhysicsComponent() const
+{
+	return VehiclePhysicsComponent;
 }
 
 void AVehicleActor::RefreshPartBindings()
@@ -435,10 +479,13 @@ void AVehicleActor::ApplyDriveVisuals(float DeltaSeconds)
 		return;
 	}
 
+	const float VisualDeltaSeconds = FMath::Min(
+		DeltaSeconds,
+		FMath::Max(MaxDriveVisualDeltaSeconds, 0.001f));
 	SmoothedSteeringInput = FMath::FInterpTo(
 		SmoothedSteeringInput,
 		SteeringInput,
-		DeltaSeconds,
+		VisualDeltaSeconds,
 		SteeringVisualInterpolationSpeed);
 	CurrentFrontWheelAngleDegrees =
 		SmoothedSteeringInput * MaxFrontWheelSteerAngleDegrees;
@@ -457,7 +504,8 @@ void AVehicleActor::ApplyDriveVisuals(float DeltaSeconds)
 	const float ForwardSpeedMetersPerSecond =
 		FVector::DotProduct(GetVelocity(), GetActorForwardVector());
 	const float SafeWheelRadius = FMath::Max(WheelRadiusMeters, 0.05f);
-	const float TravelDistanceMeters = ForwardSpeedMetersPerSecond * DeltaSeconds;
+	const float TravelDistanceMeters =
+		ForwardSpeedMetersPerSecond * VisualDeltaSeconds;
 	const float SpinDeltaDegrees =
 		FMath::RadiansToDegrees(TravelDistanceMeters / SafeWheelRadius) *
 		FMath::Clamp(WheelSpinDirection, -1.0f, 1.0f);
@@ -561,6 +609,40 @@ void AVehicleActor::SetPhysicsParameter_Implementation(
 	FName ParameterId,
 	float Value)
 {
+	if (ParameterId.IsNone())
+	{
+		UE_LOG(LogVehicleActor, Warning,
+			TEXT("SetPhysicsParameter rejected an empty parameter id."));
+		return;
+	}
+
+	if (!VehiclePhysicsComponent)
+	{
+		RefreshVehiclePhysicsComponent();
+	}
+	if (!VehiclePhysicsComponent)
+	{
+		UE_LOG(LogVehicleActor, Warning,
+			TEXT("SetPhysicsParameter(%s) failed: no physics provider is available."),
+			*ParameterId.ToString());
+		return;
+	}
+
+	const bool bApplied =
+		IVehiclePhysicsProviderInterface::Execute_SetPhysicsParameter(
+			VehiclePhysicsComponent,
+			ParameterId,
+			Value);
+	if (!bApplied)
+	{
+		UE_LOG(LogVehicleActor, Warning,
+			TEXT("SetPhysicsParameter(%s, %.3f) was rejected by %s."),
+			*ParameterId.ToString(),
+			Value,
+			*VehiclePhysicsComponent->GetName());
+		return;
+	}
+
 	IVehicleControlInterface::Execute_OnPhysicsParameterChanged(
 		this,
 		ParameterId,
@@ -574,6 +656,34 @@ FVehicleTelemetry AVehicleActor::GetVehicleTelemetry_Implementation()
 	Telemetry.Throttle = ThrottleInput;
 	Telemetry.Brake = BrakeInput;
 	Telemetry.Steering = SteeringInput;
+
+	bool bPhysicsTelemetryAvailable = false;
+	if (VehiclePhysicsComponent &&
+		VehiclePhysicsComponent->Implements<UVehiclePhysicsProviderInterface>())
+	{
+		const FVehiclePhysicsTelemetry PhysicsTelemetry =
+			IVehiclePhysicsProviderInterface::Execute_GetPhysicsTelemetry(
+				VehiclePhysicsComponent);
+		bPhysicsTelemetryAvailable = PhysicsTelemetry.bAvailable;
+		if (bPhysicsTelemetryAvailable)
+		{
+			Telemetry.EngineRpm = FMath::Max(PhysicsTelemetry.EngineRpm, 0.0f);
+			Telemetry.Gear = PhysicsTelemetry.Gear;
+			Telemetry.MassKg = FMath::Max(PhysicsTelemetry.MassKg, 0.0f);
+			Telemetry.CurrentFriction =
+				FMath::Max(PhysicsTelemetry.CurrentFriction, 0.0f);
+		}
+	}
+
+	// Safe fallback while C's physics component is absent.
+	if (!bPhysicsTelemetryAvailable)
+	{
+		Telemetry.EngineRpm = 0.0f;
+		Telemetry.Gear = 0;
+		Telemetry.MassKg = Body ? FMath::Max(Body->GetMass(), 0.0f) : 0.0f;
+		Telemetry.CurrentFriction = 0.0f;
+	}
+
 	Telemetry.LastImpactSpeedKmh = LastImpactSpeedKmh;
 	Telemetry.LastImpactImpulse = LastImpactImpulseNewtonSeconds;
 	Telemetry.LastImpactObject = LastImpactActor;

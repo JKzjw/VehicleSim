@@ -5,6 +5,7 @@
 #include "GameFramework/Actor.h"
 #include "VehicleActor.generated.h"
 
+class UActorComponent;
 class UStaticMeshComponent;
 class USceneComponent;
 class UVehiclePartController;
@@ -32,8 +33,21 @@ public:
 	UFUNCTION(BlueprintCallable, Category = "Vehicle|Parts")
 	void RefreshPartBindings();
 
+	UFUNCTION(BlueprintCallable, Category = "Vehicle|Physics")
+	void RefreshVehiclePhysicsComponent();
+
+	UFUNCTION(BlueprintCallable, Category = "Vehicle|Physics")
+	void SetVehiclePhysicsComponent(UActorComponent* InPhysicsComponent);
+
+	UFUNCTION(BlueprintPure, Category = "Vehicle|Physics")
+	UActorComponent* GetVehiclePhysicsComponent() const;
+
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Vehicle|Config")
 	TObjectPtr<UVehicleProfileDataAsset> VehicleProfile;
+
+	/** Optional C-owned component implementing VehiclePhysicsProviderInterface. */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Vehicle|Physics")
+	TObjectPtr<UActorComponent> VehiclePhysicsComponent;
 
 	/** Maximum visual steering angle of each front wheel, in degrees. */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Vehicle|Drive",
@@ -50,15 +64,20 @@ public:
 		meta = (ClampMin = "0.0"))
 	float SteeringWheelRotationMultiplier = 10.0f;
 
-	/** Set to -1 when a model's wheel mesh requires the opposite visual direction. */
+	/** Default matches Unreal X-forward/Z-up rolling; set to 1 to invert an asset. */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Vehicle|Drive",
 		meta = (ClampMin = "-1.0", ClampMax = "1.0"))
-	float WheelSpinDirection = 1.0f;
+	float WheelSpinDirection = -1.0f;
 
 	/** How quickly the visual steering value follows the requested input. */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Vehicle|Drive",
 		meta = (ClampMin = "0.0"))
 	float SteeringVisualInterpolationSpeed = 8.0f;
+
+	/** Prevent editor hitches from producing large, visually meaningless wheel jumps. */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Vehicle|Drive",
+		meta = (ClampMin = "0.001", ClampMax = "0.25", Units = "s"))
+	float MaxDriveVisualDeltaSeconds = 0.1f;
 
 	/** Same actor contacts inside this window are reported only once. */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Vehicle|Collision",
