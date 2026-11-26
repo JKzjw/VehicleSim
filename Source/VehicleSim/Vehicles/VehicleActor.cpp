@@ -3,6 +3,7 @@
 #include "Components/SceneComponent.h"
 #include "Components/StaticMeshComponent.h"
 #include "Data/VehicleProfileDataAsset.h"
+#include "Engine/World.h"
 #include "Vehicles/VehiclePartController.h"
 
 DEFINE_LOG_CATEGORY_STATIC(LogVehicleActor, Log, All);
@@ -336,6 +337,77 @@ void AVehicleActor::Tick(float DeltaSeconds)
 	ApplyDriveVisuals(DeltaSeconds);
 }
 
+void AVehicleActor::NotifyHit(
+	UPrimitiveComponent* MyComp,
+	AActor* Other,
+	UPrimitiveComponent* OtherComp,
+	bool bSelfMoved,
+	FVector HitLocation,
+	FVector HitNormal,
+	FVector NormalImpulse,
+	const FHitResult& Hit)
+{
+	Super::NotifyHit(
+		MyComp,
+		Other,
+		OtherComp,
+		bSelfMoved,
+		HitLocation,
+		HitNormal,
+		NormalImpulse,
+		Hit);
+
+	if (!MyComp || !Other || Other == this)
+	{
+		return;
+	}
+
+	if (Other->IsAttachedTo(this) ||
+		IsAttachedTo(Other) ||
+		Other->GetOwner() == this ||
+		GetOwner() == Other ||
+		(OtherComp && OtherComp->GetOwner() == this))
+	{
+		return;
+	}
+
+	const double CurrentTime = GetWorld() ? GetWorld()->GetTimeSeconds() : 0.0;
+	if (LastImpactActor == Other &&
+		CurrentTime - LastImpactEventTime < ImpactEventCooldownSeconds)
+	{
+		return;
+	}
+
+	const FVector RelativeVelocity = GetVelocity() - Other->GetVelocity();
+	FVector EffectiveNormal = HitNormal;
+	if (!Hit.ImpactNormal.IsNearlyZero())
+	{
+		EffectiveNormal = Hit.ImpactNormal;
+	}
+	float ImpactSpeedKmh =
+		FMath::Abs(FVector::DotProduct(RelativeVelocity, EffectiveNormal)) * 0.036f;
+	if (ImpactSpeedKmh <= KINDA_SMALL_NUMBER)
+	{
+		ImpactSpeedKmh = RelativeVelocity.Size() * 0.036f;
+	}
+
+	// Unreal reports collision impulses in kg*cm/s; the public contract uses N*s.
+	const float ImpactImpulseNewtonSeconds = NormalImpulse.Size() * 0.01f;
+
+	LastImpactActor = Other;
+	LastImpactEventTime = CurrentTime;
+	LastImpactSpeedKmh = ImpactSpeedKmh;
+	LastImpactImpulseNewtonSeconds = ImpactImpulseNewtonSeconds;
+	LastImpactObjectName = Other->GetName();
+
+	IVehicleControlInterface::Execute_OnVehicleImpact(
+		this,
+		Other,
+		ImpactSpeedKmh,
+		ImpactImpulseNewtonSeconds,
+		HitLocation);
+}
+
 void AVehicleActor::CacheDriveRestTransforms()
 {
 	auto CaptureRestTransform =
@@ -477,6 +549,11 @@ void AVehicleActor::ResetVehicle_Implementation(
 	VehiclePartController->ResetAllParts();
 	SetDriveInput_Implementation(0.0f, 0.0f, 0.0f, false);
 	ResetDriveVisuals();
+	LastImpactActor = nullptr;
+	LastImpactSpeedKmh = 0.0f;
+	LastImpactImpulseNewtonSeconds = 0.0f;
+	LastImpactObjectName.Reset();
+	LastImpactEventTime = -1.0e9;
 	IVehicleControlInterface::Execute_OnVehicleReset(this);
 }
 
@@ -497,6 +574,10 @@ FVehicleTelemetry AVehicleActor::GetVehicleTelemetry_Implementation()
 	Telemetry.Throttle = ThrottleInput;
 	Telemetry.Brake = BrakeInput;
 	Telemetry.Steering = SteeringInput;
+	Telemetry.LastImpactSpeedKmh = LastImpactSpeedKmh;
+	Telemetry.LastImpactImpulse = LastImpactImpulseNewtonSeconds;
+	Telemetry.LastImpactObject = LastImpactActor;
+	Telemetry.LastImpactObjectName = LastImpactObjectName;
 	return Telemetry;
 }
 

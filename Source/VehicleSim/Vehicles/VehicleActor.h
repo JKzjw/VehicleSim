@@ -60,6 +60,11 @@ public:
 		meta = (ClampMin = "0.0"))
 	float SteeringVisualInterpolationSpeed = 8.0f;
 
+	/** Same actor contacts inside this window are reported only once. */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Vehicle|Collision",
+		meta = (ClampMin = "0.0", Units = "s"))
+	float ImpactEventCooldownSeconds = 0.15f;
+
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Vehicle|Hierarchy")
 	TObjectPtr<USceneComponent> VehicleRoot;
 
@@ -156,6 +161,15 @@ public:
 protected:
 	virtual void PostInitializeComponents() override;
 	virtual void Tick(float DeltaSeconds) override;
+	virtual void NotifyHit(
+		UPrimitiveComponent* MyComp,
+		AActor* Other,
+		UPrimitiveComponent* OtherComp,
+		bool bSelfMoved,
+		FVector HitLocation,
+		FVector HitNormal,
+		FVector NormalImpulse,
+		const FHitResult& Hit) override;
 
 	virtual void SetDriveInput_Implementation(
 		float Throttle,
@@ -205,4 +219,12 @@ private:
 	FTransform WheelRLSpinRestTransform = FTransform::Identity;
 	FTransform WheelRRSpinRestTransform = FTransform::Identity;
 	FTransform SteeringWheelRestTransform = FTransform::Identity;
+
+	UPROPERTY(Transient)
+	TObjectPtr<AActor> LastImpactActor;
+
+	float LastImpactSpeedKmh = 0.0f;
+	float LastImpactImpulseNewtonSeconds = 0.0f;
+	FString LastImpactObjectName;
+	double LastImpactEventTime = -1.0e9;
 };
