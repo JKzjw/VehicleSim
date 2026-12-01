@@ -2,6 +2,7 @@
 
 #include "Components/BoxComponent.h"
 #include "Camera/CameraActor.h"
+#include "Camera/CameraComponent.h"
 #include "Engine/EngineTypes.h"
 #include "EngineUtils.h"
 #include "Engine/World.h"
@@ -70,12 +71,28 @@ void AVehicleSimS03CollisionRunner::BeginPlay()
 
 		if (APlayerController* PlayerController = World->GetFirstPlayerController())
 		{
-			for (TActorIterator<ACameraActor> It(World); It; ++It)
+			const FVector CameraLocation(100.0f, 240.0f, 300.0f);
+			const FRotator CameraRotation = (
+				FVector(690.0f, 240.0f, 120.0f) - CameraLocation).Rotation();
+			ACameraActor* VisualCamera = World->SpawnActor<ACameraActor>(
+				ACameraActor::StaticClass(),
+				CameraLocation,
+				CameraRotation,
+				SpawnParameters);
+			if (VisualCamera)
 			{
-				if (It->GetActorNameOrLabel() == TEXT("S03_Camera_CollisionTest"))
+				VisualCamera->GetCameraComponent()->SetFieldOfView(95.0f);
+				PlayerController->SetViewTargetWithBlend(VisualCamera, 0.0f);
+			}
+			else
+			{
+				for (TActorIterator<ACameraActor> It(World); It; ++It)
 				{
-					PlayerController->SetViewTargetWithBlend(*It, 0.0f);
-					break;
+					if (It->GetActorNameOrLabel() == TEXT("S03_Camera_CollisionTest"))
+					{
+						PlayerController->SetViewTargetWithBlend(*It, 0.0f);
+						break;
+					}
 				}
 			}
 		}

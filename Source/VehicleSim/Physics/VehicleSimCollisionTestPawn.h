@@ -48,6 +48,8 @@ protected:
 	virtual void Tick(float DeltaSeconds) override;
 
 private:
+	void BuildVehicleVisuals();
+
 	UFUNCTION()
 	void HandleHit(
 		UPrimitiveComponent* HitComponent,
@@ -62,6 +64,9 @@ private:
 	UPROPERTY(VisibleAnywhere, Category = "Visual")
 	TObjectPtr<UStaticMeshComponent> CollisionPreview;
 
+	UPROPERTY()
+	TArray<TObjectPtr<UStaticMeshComponent>> VehicleVisualParts;
+
 	FTransform InitialTransform;
 	float ThrottleInput = 0.0f;
 	float BrakeInput = 0.0f;
@@ -71,4 +76,5 @@ private:
 	TObjectPtr<AActor> LastImpactObject = nullptr;
 	FColor DebugColor = FColor::White;
 	bool bVisualizationEnabled = false;
+	bool bVehicleVisualsBuilt = false;
 };

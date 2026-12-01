@@ -192,6 +192,72 @@ void AVehicleSimCollisionTestPawn::SetVisualizationEnabled(
 {
 	DebugColor = InDebugColor;
 	bVisualizationEnabled = true;
+	BuildVehicleVisuals();
+}
+
+void AVehicleSimCollisionTestPawn::BuildVehicleVisuals()
+{
+	if (bVehicleVisualsBuilt)
+	{
+		return;
+	}
+	bVehicleVisualsBuilt = true;
+
+	struct FVehiclePartSpec
+	{
+		const TCHAR* PartName;
+		FVector RelativeLocation;
+	};
+
+	// The source pivot is the front-wheel midpoint. Shift it into the
+	// centered collision proxy and lower the ground pivot to the box bottom.
+	const FVector RootOffset(195.0f, 0.0f, -112.5f);
+	const FVehiclePartSpec Parts[] = {
+		{TEXT("Body"), FVector(0.0f, 0.0f, 0.0f)},
+		{TEXT("Door_FL"), FVector(-68.953f, -122.687f, 123.117f)},
+		{TEXT("Door_FR"), FVector(-69.418f, 123.396f, 123.117f)},
+		{TEXT("Door_RL"), FVector(-191.658f, -104.034f, 123.287f)},
+		{TEXT("Door_RR"), FVector(-192.075f, 103.754f, 123.287f)},
+		{TEXT("Hood"), FVector(-42.8f, 0.489f, 149.399f)},
+		{TEXT("Trunk"), FVector(-503.067f, -2.406f, 77.656f)},
+		{TEXT("Wheel_FL"), FVector(-0.246f, -90.609f, 47.686f)},
+		{TEXT("Wheel_FR"), FVector(-0.246f, 90.609f, 47.686f)},
+		{TEXT("Wheel_RL"), FVector(-374.867f, -90.633f, 47.686f)},
+		{TEXT("Wheel_RR"), FVector(-375.315f, 89.711f, 47.686f)},
+		{TEXT("SteeringWheel"), FVector(-114.685f, -45.23f, 141.177f)},
+	};
+
+	for (const FVehiclePartSpec& Spec : Parts)
+	{
+		const FString AssetName = FString::Printf(TEXT("SM_V04_%s"), Spec.PartName);
+		const FString AssetPath = FString::Printf(
+			TEXT("/Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/%s.%s"),
+			*AssetName,
+			*AssetName);
+		UStaticMesh* Mesh = LoadObject<UStaticMesh>(nullptr, *AssetPath);
+		if (!Mesh)
+		{
+			continue;
+		}
+
+		UStaticMeshComponent* VisualPart = NewObject<UStaticMeshComponent>(
+			this,
+			FName(*FString::Printf(TEXT("Visual_%s"), Spec.PartName)));
+		VisualPart->SetupAttachment(PhysicsBody);
+		VisualPart->SetStaticMesh(Mesh);
+		VisualPart->SetRelativeLocation(RootOffset + Spec.RelativeLocation);
+		VisualPart->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+		VisualPart->SetGenerateOverlapEvents(false);
+		VisualPart->SetCastShadow(true);
+		VisualPart->RegisterComponent();
+		AddInstanceComponent(VisualPart);
+		VehicleVisualParts.Add(VisualPart);
+	}
+
+	if (!VehicleVisualParts.IsEmpty())
+	{
+		CollisionPreview->SetVisibility(false);
+	}
 }
 
 FVector AVehicleSimCollisionTestPawn::GetPhysicsVelocity() const
