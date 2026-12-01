@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1.0,
+  "assetId": "V07",
+  "assetType": "vehicle",
+  "displayName": "2020 Volvo V60 T8 Polestar Engineered",
+  "owner": "B",
+  "status": "UE_STATIC_IMPORT_AND_VISUAL_PREVIEW_PASSED_STEERING_AND_BLUEPRINT_PENDING",
+  "engine": {
+    "name": "Unreal Engine",
+    "version": "5.8.4"
+  },
+  "dcc": {
+    "name": "Blender",
+    "version": "4.2.23 LTS"
+  },
+  "source": {
+    "title": "2020 Volvo V60 T8 Polestar Engineered",
+    "author": "Ddiaz Design",
+    "authorUrl": "https://sketchfab.com/ddiaz-design",
+    "sourceUrl": "https://sketchfab.com/3d-models/2020-volvo-v60-t8-polestar-engineered-119e90f078a84ed7a19855a66c45200b",
+    "license": "CC BY-NC-SA 4.0",
+    "licenseEvidence": "02_车辆资产/V07_旅行车/01_源模型/V07_Volvo_V60_Original/source/extracted/license.txt",
+    "acquiredDate": "2026-11-19",
+    "courseUse": "允许；不得用于商业用途",
+    "attributionRequired": true,
+    "changeNoticeRequired": true,
+    "shareAlikeRequired": true
+  },
+  "units": "m",
+  "targetUnits": "cm",
+  "axes": {
+    "blender": {
+      "forward": "+Y",
+      "right": "+X",
+      "up": "+Z"
+    },
+    "unrealTarget": {
+      "forward": "+X",
+      "right": "+Y",
+      "up": "+Z"
+    }
+  },
+  "dimensionsM": {
+    "width": 2.06625,
+    "length": 4.761113,
+    "height": 1.44325
+  },
+  "root": {
+    "objectName": "V07_Root",
+    "origin": "ground_center_between_front_wheels",
+    "blenderLocation": [0.0, 1.529811, 0.0],
+    "rotationDegrees": [0.0, 0.0, 0.0],
+    "scale": [1.0, 1.0, 1.0],
+    "sourceScaleCorrection": 100.0,
+    "sourceRotationZDegrees": 180.0
+  },
+  "files": {
+    "blend": {
+      "path": "02_Blender工程/V07_Wagon.blend",
+      "bytes": 38467196,
+      "sha256": "585C7673E689577A4386ECD31172E4B4BD57EA109BBC992D1D8EFB935EB12931"
+    },
+    "unrealPartsDirectory": "04_导出/UnrealParts",
+    "unrealPartFbxCount": 34,
+    "collisionFbx": "04_导出/UnrealParts/SM_V07_Collision.fbx",
+    "textureDirectory": "01_源模型/V07_Volvo_V60_Original/textures"
+  },
+  "statistics": {
+    "sourceTextureFiles": 23,
+    "lod0Triangles": 397059,
+    "lod1Triangles": 138962,
+    "lod1Percent": 35.0,
+    "lod2Triangles": 31758,
+    "lod2Percent": 8.0,
+    "collisionTriangles": 48,
+    "partFbxFiles": 34,
+    "unrealBodyTriangles": 264347,
+    "unrealTriangleDeltaFromSource": -2
+  },
+  "parts": [
+    {"partId": "body", "objectName": "V07_Body", "triangles": 264349},
+    {"partId": "door_fl", "objectName": "V07_Door_FL", "triangles": 12138, "motion": "hinge"},
+    {"partId": "door_fr", "objectName": "V07_Door_FR", "triangles": 10851, "motion": "hinge"},
+    {"partId": "door_rl", "objectName": "V07_Door_RL", "triangles": 9322, "motion": "hinge"},
+    {"partId": "door_rr", "objectName": "V07_Door_RR", "triangles": 9322, "motion": "hinge"},
+    {"partId": "hood", "objectName": "V07_Hood", "triangles": 8656, "motion": "hinge"},
+    {"partId": "trunk", "objectName": "V07_Trunk", "triangles": 18405, "motion": "hinge"},
+    {"partId": "wheel_fl", "objectName": "V07_Wheel_FL", "triangles": 16204, "motion": "steer_spin"},
+    {"partId": "wheel_fr", "objectName": "V07_Wheel_FR", "triangles": 16204, "motion": "steer_spin"},
+    {"partId": "wheel_rl", "objectName": "V07_Wheel_RL", "triangles": 15804, "motion": "spin"},
+    {"partId": "wheel_rr", "objectName": "V07_Wheel_RR", "triangles": 15804, "motion": "spin"},
+    {"partId": "steering_wheel", "objectName": "V07_SteeringWheel", "motion": "rotate", "status": "PLACEHOLDER_SOURCE_GEOMETRY_MISSING"}
+  ],
+  "lods": [
+    {"level": 0, "triangles": 397059},
+    {"level": 1, "triangles": 138962, "percentOfLod0": 35.0},
+    {"level": 2, "triangles": 31758, "percentOfLod0": 8.0}
+  ],
+  "collision": {
+    "proxyRoot": "V07_Collision",
+    "compoundParts": [
+      "V07_COL_Chassis",
+      "V07_COL_Cabin",
+      "V07_COL_Front",
+      "V07_COL_Rear"
+    ],
+    "triangleCount": 48
+  },
+  "renders": {
+    "hero": "05_渲染/最终检查/V07_Wagon_Hero.png",
+    "front": "05_渲染/最终检查/V07_Wagon_Front.png",
+    "side": "05_渲染/最终检查/V07_Wagon_Side.png",
+    "rearThreeQuarter": "05_渲染/最终检查/V07_Wagon_RearThreeQuarter.png",
+    "unrealPreview": "05_渲染/V07_UE_静态预览_2026-12-01.png",
+    "unrealPreviewSha256": "6E06B964517E00B517520E6919ECD8B26CDE9689802F02E41F0BFEB9276CF3B1",
+    "resolution": [1600, 900]
+  },
+  "checks": {
+    "sourcePreserved": true,
+    "scalePassed": true,
+    "groundContactPassed": true,
+    "rootOriginPassed": true,
+    "doorsSeparated": true,
+    "hoodSeparated": true,
+    "trunkSeparated": true,
+    "wheelsSeparated": true,
+    "steeringWheelSeparated": false,
+    "lodBudgetPassed": true,
+    "collisionProxyExported": true,
+    "fourRendersPassed": true,
+    "licenseEvidenceCorrected": true,
+    "fbxRoundtripPassed": true,
+    "unrealImportPassed": true,
+    "unrealPartMeshesImported": true,
+    "unrealLodImportPassed": true,
+    "unrealCollisionImportPassed": true,
+    "unrealMaterialSlotsAssigned": true,
+    "unrealVisualCapturePassed": true,
+    "unrealDimensionsCmPassed": true,
+    "unrealUnitScaleWorkaroundRequired": false,
+    "vehicleBlueprintIntegrationPassed": false
+  },
+  "knownIssues": [
+    "The source has no independently named steering-wheel mesh; V07_SteeringWheel is currently an empty control pivot.",
+    "UE reports near-zero normals and degenerate tangent bases on imported V07 meshes. The static preview is visible and accepted, but tangent cleanup is still recommended before final shader polish.",
+    "The vehicle Blueprint, driving integration, component controls, collision events, and G1 end-to-end acceptance remain owned by A/C integration.",
+    "The license is CC BY-NC-SA 4.0 and restricts this asset to non-commercial course use; attribution and ShareAlike obligations must be retained."
+  ],
+  "validationEvidence": {
+    "fbxReadback": "outputs/V07_FBX回读验收_2026-12-01.json",
+    "fbxReadbackStatus": "PASS",
+    "fbxReadbackFiles": 34,
+    "ueImportReport": "06_交接资料/UE静态导入.json",
+    "ueStructureVerification": "06_交接资料/UE结构验证.json",
+    "ueMaterialBuild": "06_交接资料/UE共享材质分配.json",
+    "ueVisualCheck": "06_交接资料/UE视觉检查.json",
+    "ueMaterialDiagnostic": "06_交接资料/UE视觉对照实验.json"
+  }
+}
+

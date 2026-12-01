@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "engineVersion": "5.8.4-58902052+++UE5+Release-5.8",
+  "rootCause": "The preview previously enabled reverse_culling on every V07 component. Lit materials therefore produced an almost black vehicle or an apparently empty capture.",
+  "comparison": [
+    {
+      "test": "lit red material with reverse_culling=true",
+      "result": "FAIL",
+      "observation": "Only a dark red silhouette and edge highlights were visible."
+    },
+    {
+      "test": "lit red material with reverse_culling=false",
+      "result": "PASS",
+      "observation": "The full vehicle surface received light normally."
+    },
+    {
+      "test": "source PBR material with reverse_culling=false",
+      "result": "PASS",
+      "observation": "The source paint texture and vehicle form were visible."
+    },
+    {
+      "test": "shared MM_VehiclePaint material with reverse_culling=false",
+      "result": "PASS",
+      "observation": "The shared master material and default parameters rendered correctly."
+    }
+  ],
+  "materialCompileErrors": 0,
+  "fix": "Disable reverse_culling, bake 100x metre-to-centimetre conversion into Blender mesh geometry, and use 1x component scale in Unreal.",
+  "evidenceDirectory": "06_交接资料/UE材质对照",
+  "preview": "05_渲染/V07_UE_静态预览_2026-12-01.png"
+}
