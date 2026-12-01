@@ -39,6 +39,7 @@ public:
 
 	void SetInitialTransform(const FTransform& InTransform);
 	void SetPhysicsVelocity(const FVector& Velocity);
+	void SetVisualizationEnabled(const FColor& InDebugColor);
 	FVector GetPhysicsVelocity() const;
 	class UBoxComponent* GetPhysicsBody() const { return PhysicsBody; }
 
@@ -68,4 +69,6 @@ private:
 	float LastImpactSpeedKmh = 0.0f;
 	float LastImpactImpulse = 0.0f;
 	TObjectPtr<AActor> LastImpactObject = nullptr;
+	FColor DebugColor = FColor::White;
+	bool bVisualizationEnabled = false;
 };

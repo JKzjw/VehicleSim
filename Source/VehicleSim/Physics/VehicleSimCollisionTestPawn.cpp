@@ -2,6 +2,7 @@
 
 #include "Components/BoxComponent.h"
 #include "Components/StaticMeshComponent.h"
+#include "DrawDebugHelpers.h"
 #include "Engine/StaticMesh.h"
 #include "UObject/ConstructorHelpers.h"
 
@@ -53,6 +54,20 @@ void AVehicleSimCollisionTestPawn::Tick(float DeltaSeconds)
 	if (!PhysicsBody->IsSimulatingPhysics())
 	{
 		return;
+	}
+
+	if (bVisualizationEnabled)
+	{
+		DrawDebugBox(
+			GetWorld(),
+			PhysicsBody->GetComponentLocation(),
+			PhysicsBody->GetScaledBoxExtent(),
+			PhysicsBody->GetComponentQuat(),
+			DebugColor,
+			false,
+			0.0f,
+			0,
+			8.0f);
 	}
 
 	const float ThrottleForce = ThrottleInput * 24000.0f;
@@ -170,6 +185,13 @@ void AVehicleSimCollisionTestPawn::SetInitialTransform(
 void AVehicleSimCollisionTestPawn::SetPhysicsVelocity(const FVector& Velocity)
 {
 	PhysicsBody->SetPhysicsLinearVelocity(Velocity);
+}
+
+void AVehicleSimCollisionTestPawn::SetVisualizationEnabled(
+	const FColor& InDebugColor)
+{
+	DebugColor = InDebugColor;
+	bVisualizationEnabled = true;
 }
 
 FVector AVehicleSimCollisionTestPawn::GetPhysicsVelocity() const

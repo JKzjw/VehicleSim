@@ -1,11 +1,16 @@
 #include "Verification/VehicleSimS03CollisionRunner.h"
 
 #include "Components/BoxComponent.h"
+#include "Camera/CameraActor.h"
 #include "Engine/EngineTypes.h"
+#include "EngineUtils.h"
 #include "Engine/World.h"
+#include "GameFramework/PlayerController.h"
 #include "HAL/FileManager.h"
 #include "HAL/PlatformMisc.h"
+#include "Misc/CommandLine.h"
 #include "Misc/FileHelper.h"
+#include "Misc/Parse.h"
 #include "Misc/Paths.h"
 #include "Physics/VehicleSimCollisionTestPawn.h"
 #include "TimerManager.h"
@@ -25,6 +30,10 @@ void AVehicleSimS03CollisionRunner::BeginPlay()
 		FPlatformMisc::RequestExitWithStatus(false, 2);
 		return;
 	}
+
+	bVisualizationMode = FParse::Param(
+		FCommandLine::Get(),
+		TEXT("VisualizeS03CollisionAcceptance"));
 
 	FActorSpawnParameters SpawnParameters;
 	SpawnParameters.SpawnCollisionHandlingOverride =
@@ -54,6 +63,23 @@ void AVehicleSimS03CollisionRunner::BeginPlay()
 
 	VehicleA->SetInitialTransform(InitialA);
 	VehicleB->SetInitialTransform(InitialB);
+	if (bVisualizationMode)
+	{
+		VehicleA->SetVisualizationEnabled(FColor::Green);
+		VehicleB->SetVisualizationEnabled(FColor::Red);
+
+		if (APlayerController* PlayerController = World->GetFirstPlayerController())
+		{
+			for (TActorIterator<ACameraActor> It(World); It; ++It)
+			{
+				if (It->GetActorNameOrLabel() == TEXT("S03_Camera_CollisionTest"))
+				{
+					PlayerController->SetViewTargetWithBlend(*It, 0.0f);
+					break;
+				}
+			}
+		}
+	}
 	VehicleA->GetPhysicsBody()->OnComponentHit.AddDynamic(
 		this, &AVehicleSimS03CollisionRunner::HandleVehicleAHit);
 	VehicleB->GetPhysicsBody()->OnComponentHit.AddDynamic(
@@ -174,5 +200,20 @@ void AVehicleSimS03CollisionRunner::FinishAcceptance()
 
 	FFileHelper::SaveStringToFile(Report, *ReportPath);
 	UE_LOG(LogTemp, Display, TEXT("S03_DUAL_VEHICLE_ACCEPTANCE=%s"), *ReportPath);
+
+	if (bVisualizationMode)
+	{
+		CollisionEvents = 0;
+		VehicleA->SetPhysicsVelocity(FVector(0.0f, 200.0f, 0.0f));
+		VehicleB->SetPhysicsVelocity(FVector(0.0f, -200.0f, 0.0f));
+		GetWorld()->GetTimerManager().SetTimer(
+			AcceptanceTimer,
+			this,
+			&AVehicleSimS03CollisionRunner::FinishAcceptance,
+			3.0f,
+			false);
+		return;
+	}
+
 	FPlatformMisc::RequestExitWithStatus(false, bPassed ? 0 : 5);
 }

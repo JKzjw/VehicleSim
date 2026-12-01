@@ -10,9 +10,9 @@ void AVehicleSimGameModeBase::BeginPlay()
 {
 	Super::BeginPlay();
 
-	if (FParse::Param(
-			FCommandLine::Get(),
-			TEXT("RunS03CollisionAcceptance")))
+	const TCHAR* CommandLine = FCommandLine::Get();
+	if (FParse::Param(CommandLine, TEXT("RunS03CollisionAcceptance"))
+		|| FParse::Param(CommandLine, TEXT("VisualizeS03CollisionAcceptance")))
 	{
 		GetWorld()->SpawnActor<AVehicleSimS03CollisionRunner>();
 	}
