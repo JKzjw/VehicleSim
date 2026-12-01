@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1.0,
+  "assetId": "S03",
+  "assetType": "scene",
+  "displayName": "VehicleSim Showroom",
+  "owner": "B",
+  "status": "UE_IMPORT_PASSED_UE_VISUAL_CAPTURE_PENDING",
+  "engine": {
+    "name": "Unreal Engine",
+    "version": "5.8.4"
+  },
+  "dcc": {
+    "name": "Blender",
+    "version": "4.2.23 LTS"
+  },
+  "source": {
+    "model": "Underground Parking Garage",
+    "author": "spleen.vision",
+    "url": "https://sketchfab.com/3d-models/parking-garage-98f7bc75350f4fb7ad36830f58fc99be",
+    "license": "CC BY",
+    "originalZip": "03_场景资产/S03_车辆展厅/01_源场景/S03_Underground_Garage_Source.zip",
+    "sourceReferenceHiddenInFinalScene": true
+  },
+  "units": "m",
+  "axes": {
+    "blenderFront": "+Y",
+    "blenderUp": "+Z",
+    "unrealFront": "+X",
+    "unrealRight": "+Y",
+    "unrealUp": "+Z"
+  },
+  "dimensionsM": {
+    "blenderWidthX": 23.0,
+    "blenderDepthY": 19.0,
+    "heightZ": 4.5,
+    "ueImportedBoundsXCm": 1900.0,
+    "ueImportedBoundsYCm": 2315.0,
+    "ueImportedBoundsZCm": 463.0
+  },
+  "root": {
+    "objectName": "S03_Root",
+    "blenderLocation": [0.0, 0.0, 0.0],
+    "rotationDegrees": [0.0, 0.0, 0.0],
+    "scale": [1.0, 1.0, 1.0]
+  },
+  "statistics": {
+    "blenderExportMeshes": 65,
+    "ueRoomTriangles": 29068,
+    "ueCollisionTriangles": 108,
+    "materialSlots": 10,
+    "collisionProxyCount": 9,
+    "ueLevelActorCount": 15
+  },
+  "ueContent": {
+    "root": "/Game/VehicleSim/Art/Scenes/S03_Showroom",
+    "level": "/Game/VehicleSim/Art/Scenes/S03_Showroom/L_S03_Showroom",
+    "roomMesh": "/Game/VehicleSim/Art/Scenes/S03_Showroom/Meshes/SM_S03_Showroom",
+    "collisionMesh": "/Game/VehicleSim/Art/Scenes/S03_Showroom/Collision/SM_S03_Collision",
+    "collisionPreviewMaterial": "/Game/VehicleSim/Art/Scenes/S03_Showroom/Collision/MI_S03_CollisionPreview",
+    "materials": "/Game/VehicleSim/Art/Scenes/S03_Showroom/Materials"
+  },
+  "spawnPoints": {
+    "S03_Spawn_Vehicle_A": {
+      "role": "primary",
+      "unrealLocationCm": [680.0, 0.0, 10.0],
+      "yawDegrees": 180.0
+    },
+    "S03_Spawn_Vehicle_B": {
+      "role": "secondary_collision_test",
+      "unrealLocationCm": [700.0, 480.0, 10.0],
+      "yawDegrees": 180.0
+    }
+  },
+  "cameraMarkers": {
+    "S03_Camera_Preview": [740.0, 720.0, 255.0],
+    "S03_Camera_Front": [830.0, 0.0, 172.0],
+    "S03_Camera_Side": [-220.0, 865.0, 182.0],
+    "S03_Camera_Overview": [780.0, -760.0, 355.0],
+    "S03_Camera_CollisionTest": [870.0, 580.0, 235.0],
+    "S03_Camera_OrbitCenter": [0.0, 0.0, 110.0]
+  },
+  "collision": {
+    "ueActor": "S03_COL_Proxy",
+    "ueProfile": "BlockAll",
+    "traceComplexAsSimple": true,
+    "objects": [
+      "S03_COL_Floor",
+      "S03_COL_Wall_Back",
+      "S03_COL_Wall_Left",
+      "S03_COL_Wall_Right",
+      "S03_COL_Wall_Front_Left",
+      "S03_COL_Wall_Front_Right",
+      "S03_COL_EntranceColumn_01",
+      "S03_COL_EntranceColumn_02",
+      "S03_COL_Podium"
+    ]
+  },
+  "checks": {
+    "signTextOrientationPassed": true,
+    "sideRenderNotNull": true,
+    "spawnAActualLocationPassed": true,
+    "spawnBActualLocationPassed": true,
+    "collisionProxyExported": true,
+    "ueRoomMeshImported": true,
+    "ueCollisionImported": true,
+    "ueLevelCreated": true,
+    "ueMaterialAssignmentPassed": true,
+    "ueCollisionPreviewMaterialPresent": true,
+    "ueDimensionsPassed": true,
+    "ueVisualCapturePassed": false,
+    "aSceneSwitchIntegrationPassed": false,
+    "cCollisionAcceptancePassed": false
+  },
+  "repairEvidence": {
+    "collisionMaterial": "Docs/S03/UE_CollisionMaterialRepair.json",
+    "loadVerification": "Docs/S03/UE_S03LoadRepairVerification.json",
+    "verifiedEngineVersion": "5.8.4-58902052+++UE5+Release-5.8"
+  },
+  "knownIssues": [
+    "UE scene capture remained black after the last capture attempt; Blender renders are the current visual evidence.",
+    "A must validate level loading, switching and reset.",
+    "C must validate collision channels and two-vehicle collision."
+  ]
+}
