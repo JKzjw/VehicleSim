@@ -56,6 +56,7 @@
     "level": "/Game/VehicleSim/Art/Scenes/S03_Showroom/L_S03_Showroom",
     "roomMesh": "/Game/VehicleSim/Art/Scenes/S03_Showroom/Meshes/SM_S03_Showroom",
     "collisionMesh": "/Game/VehicleSim/Art/Scenes/S03_Showroom/Collision/SM_S03_Collision",
+    "collisionPreviewMaterial": "/Game/VehicleSim/Art/Scenes/S03_Showroom/Collision/MI_S03_CollisionPreview",
     "materials": "/Game/VehicleSim/Art/Scenes/S03_Showroom/Materials"
   },
   "spawnPoints": {
@@ -104,10 +105,16 @@
     "ueCollisionImported": true,
     "ueLevelCreated": true,
     "ueMaterialAssignmentPassed": true,
+    "ueCollisionPreviewMaterialPresent": true,
     "ueDimensionsPassed": true,
     "ueVisualCapturePassed": false,
     "aSceneSwitchIntegrationPassed": false,
     "cCollisionAcceptancePassed": false
+  },
+  "repairEvidence": {
+    "collisionMaterial": "Docs/S03/UE_CollisionMaterialRepair.json",
+    "loadVerification": "Docs/S03/UE_S03LoadRepairVerification.json",
+    "verifiedEngineVersion": "5.8.4-58902052+++UE5+Release-5.8"
   },
   "knownIssues": [
     "UE scene capture remained black after the last capture attempt; Blender renders are the current visual evidence.",

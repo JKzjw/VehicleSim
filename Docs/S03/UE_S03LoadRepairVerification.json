@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "engineVersion": "5.8.4-58902052+++UE5+Release-5.8",
+  "levelPresent": true,
+  "collisionMeshPresent": true,
+  "collisionMaterialPresent": true,
+  "levelLoaded": true,
+  "levelActorCount": 15,
+  "missingDependencies": []
+}
