@@ -1,0 +1,97 @@
+{
+  "materials": [
+    {
+      "name": "MM_VehiclePaint",
+      "path": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "translucent": false,
+      "unlit": false,
+      "defaultRoughnessScale": 0.28,
+      "defaultMetallicScale": 0.35,
+      "parameters": [
+        "BaseColorTexture",
+        "BaseColorTint",
+        "NormalTexture",
+        "ORMTexture",
+        "RoughnessScale",
+        "MetallicScale"
+      ]
+    },
+    {
+      "name": "MM_VehicleGlass",
+      "path": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "translucent": true,
+      "unlit": false,
+      "defaultRoughnessScale": 0.08,
+      "defaultMetallicScale": 0.0,
+      "parameters": [
+        "BaseColorTexture",
+        "BaseColorTint",
+        "NormalTexture",
+        "RoughnessScale",
+        "Opacity"
+      ]
+    },
+    {
+      "name": "MM_VehicleMetal",
+      "path": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "translucent": false,
+      "unlit": false,
+      "defaultRoughnessScale": 0.24,
+      "defaultMetallicScale": 0.9,
+      "parameters": [
+        "BaseColorTexture",
+        "BaseColorTint",
+        "NormalTexture",
+        "ORMTexture",
+        "RoughnessScale",
+        "MetallicScale"
+      ]
+    },
+    {
+      "name": "MM_VehicleRubber",
+      "path": "/Game/VehicleSim/Art/Materials/MM_VehicleRubber.MM_VehicleRubber",
+      "translucent": false,
+      "unlit": false,
+      "defaultRoughnessScale": 0.88,
+      "defaultMetallicScale": 0.0,
+      "parameters": [
+        "BaseColorTexture",
+        "BaseColorTint",
+        "NormalTexture",
+        "ORMTexture",
+        "RoughnessScale",
+        "MetallicScale"
+      ]
+    },
+    {
+      "name": "MM_VehicleInterior",
+      "path": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "translucent": false,
+      "unlit": false,
+      "defaultRoughnessScale": 0.62,
+      "defaultMetallicScale": 0.0,
+      "parameters": [
+        "BaseColorTexture",
+        "BaseColorTint",
+        "NormalTexture",
+        "ORMTexture",
+        "RoughnessScale",
+        "MetallicScale"
+      ]
+    },
+    {
+      "name": "MM_VehicleLights",
+      "path": "/Game/VehicleSim/Art/Materials/MM_VehicleLights.MM_VehicleLights",
+      "translucent": false,
+      "unlit": true,
+      "defaultRoughnessScale": 0.25,
+      "defaultMetallicScale": 0.0,
+      "parameters": [
+        "EmissiveColor",
+        "EmissiveStrength"
+      ]
+    }
+  ],
+  "count": 6,
+  "status": "PASS"
+}
