@@ -47,4 +47,5 @@ private:
 	FTimerHandle AcceptanceTimer;
 	int32 CollisionEvents = 0;
 	bool bVisualizationMode = false;
+	bool bImpactScreenshotRequested = false;
 };

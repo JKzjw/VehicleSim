@@ -4,6 +4,7 @@
 #include "Components/StaticMeshComponent.h"
 #include "DrawDebugHelpers.h"
 #include "Engine/StaticMesh.h"
+#include "PhysicalMaterials/PhysicalMaterial.h"
 #include "UObject/ConstructorHelpers.h"
 
 AVehicleSimCollisionTestPawn::AVehicleSimCollisionTestPawn()
@@ -15,12 +16,18 @@ AVehicleSimCollisionTestPawn::AVehicleSimCollisionTestPawn()
 	PhysicsBody->SetBoxExtent(FVector(305.0f, 123.0f, 112.5f));
 	PhysicsBody->SetCollisionEnabled(ECollisionEnabled::QueryAndPhysics);
 	PhysicsBody->SetCollisionProfileName(TEXT("BlockAllDynamic"));
+	// Keep this acceptance pawn isolated from showroom geometry. It only
+	// needs the vehicle-to-vehicle channel for a repeatable frontal test.
+	PhysicsBody->SetCollisionObjectType(ECC_Vehicle);
+	PhysicsBody->SetCollisionResponseToAllChannels(ECR_Ignore);
+	PhysicsBody->SetCollisionResponseToChannel(ECC_Vehicle, ECR_Block);
 	PhysicsBody->SetSimulatePhysics(true);
 	PhysicsBody->SetEnableGravity(false);
+	PhysicsBody->SetUseCCD(true);
 	PhysicsBody->SetNotifyRigidBodyCollision(true);
-	PhysicsBody->SetLinearDamping(0.25f);
-	PhysicsBody->SetAngularDamping(6.0f);
-	PhysicsBody->SetMassOverrideInKg(NAME_None, 2400.0f, true);
+	PhysicsBody->SetLinearDamping(0.08f);
+	PhysicsBody->SetAngularDamping(2.0f);
+	PhysicsBody->SetMassOverrideInKg(NAME_None, 2700.0f, true);
 
 	CollisionPreview = CreateDefaultSubobject<UStaticMeshComponent>(
 		TEXT("CollisionPreview"));
@@ -43,6 +50,13 @@ void AVehicleSimCollisionTestPawn::BeginPlay()
 {
 	Super::BeginPlay();
 	InitialTransform = GetActorTransform();
+	CollisionPhysicalMaterial = NewObject<UPhysicalMaterial>(
+		this,
+		TEXT("S03CrashPhysicalMaterial"));
+	CollisionPhysicalMaterial->StaticFriction = 0.9f;
+	CollisionPhysicalMaterial->Friction = 0.8f;
+	CollisionPhysicalMaterial->Restitution = 0.05f;
+	PhysicsBody->SetPhysMaterialOverride(CollisionPhysicalMaterial);
 	PhysicsBody->OnComponentHit.AddDynamic(
 		this, &AVehicleSimCollisionTestPawn::HandleHit);
 }
@@ -68,6 +82,20 @@ void AVehicleSimCollisionTestPawn::Tick(float DeltaSeconds)
 			0.0f,
 			0,
 			8.0f);
+
+		if (bVehicleImpactRecorded)
+		{
+			DrawDebugSphere(
+				GetWorld(),
+				FirstFrontCenterPoint,
+				18.0f,
+				16,
+				FColor::Yellow,
+				false,
+				0.0f,
+				0,
+				5.0f);
+		}
 	}
 
 	const float ThrottleForce = ThrottleInput * 24000.0f;
@@ -137,6 +165,15 @@ void AVehicleSimCollisionTestPawn::ResetVehicle_Implementation(
 		ETeleportType::TeleportPhysics);
 	PhysicsBody->SetPhysicsLinearVelocity(FVector::ZeroVector);
 	PhysicsBody->SetPhysicsAngularVelocityInDegrees(FVector::ZeroVector);
+	RestoreVisualTransforms();
+	bVehicleImpactRecorded = false;
+	bCosmeticDeformationApplied = false;
+	FirstImpactPoint = FVector::ZeroVector;
+	FirstImpactNormal = FVector::ZeroVector;
+	FirstFrontCenterPoint = FVector::ZeroVector;
+	FirstImpactLocalX = 0.0f;
+	FirstImpactImpulse = 0.0f;
+	CrashDeformationAlpha = 0.0f;
 	IVehicleControlInterface::Execute_OnVehicleReset(this);
 }
 
@@ -251,12 +288,96 @@ void AVehicleSimCollisionTestPawn::BuildVehicleVisuals()
 		VisualPart->SetCastShadow(true);
 		VisualPart->RegisterComponent();
 		AddInstanceComponent(VisualPart);
+		InitialVehiclePartTransforms.Add(
+			VisualPart->GetFName(),
+			VisualPart->GetRelativeTransform());
 		VehicleVisualParts.Add(VisualPart);
 	}
 
 	if (!VehicleVisualParts.IsEmpty())
 	{
 		CollisionPreview->SetVisibility(false);
+	}
+}
+
+void AVehicleSimCollisionTestPawn::ApplyCosmeticCrashDeformation()
+{
+	if (bCosmeticDeformationApplied)
+	{
+		return;
+	}
+
+	CrashDeformationAlpha = FMath::Clamp(
+		FirstImpactImpulse / 2200000.0f,
+		0.15f,
+		1.0f);
+
+	if (!bVehicleVisualsBuilt)
+	{
+		return;
+	}
+
+	bCosmeticDeformationApplied = true;
+	const float DeformationAlpha = CrashDeformationAlpha;
+
+	for (UStaticMeshComponent* VisualPart : VehicleVisualParts)
+	{
+		if (!VisualPart)
+		{
+			continue;
+		}
+
+		const FString PartName = VisualPart->GetName();
+		FTransform PartTransform = VisualPart->GetRelativeTransform();
+		FVector Location = PartTransform.GetLocation();
+		FVector Scale = PartTransform.GetScale3D();
+
+		if (PartName == TEXT("Visual_Hood"))
+		{
+			Location += FVector(
+				-34.0f * DeformationAlpha,
+				0.0f,
+				12.0f * DeformationAlpha);
+			Scale.X *= FMath::Lerp(1.0f, 0.72f, DeformationAlpha);
+			PartTransform.SetRotation(
+				PartTransform.GetRotation()
+				* FQuat(FRotator(8.0f * DeformationAlpha, 0.0f, 0.0f)));
+		}
+		else if (PartName == TEXT("Visual_Body"))
+		{
+			Location += FVector(-7.0f * DeformationAlpha, 0.0f, 0.0f);
+			Scale.X *= FMath::Lerp(1.0f, 0.975f, DeformationAlpha);
+		}
+		else if (PartName == TEXT("Visual_Wheel_FL")
+			|| PartName == TEXT("Visual_Wheel_FR"))
+		{
+			Location += FVector(-12.0f * DeformationAlpha, 0.0f, 0.0f);
+		}
+		else
+		{
+			continue;
+		}
+
+		PartTransform.SetLocation(Location);
+		PartTransform.SetScale3D(Scale);
+		VisualPart->SetRelativeTransform(PartTransform);
+	}
+}
+
+void AVehicleSimCollisionTestPawn::RestoreVisualTransforms()
+{
+	for (UStaticMeshComponent* VisualPart : VehicleVisualParts)
+	{
+		if (!VisualPart)
+		{
+			continue;
+		}
+
+		if (const FTransform* InitialTransformForPart =
+			InitialVehiclePartTransforms.Find(VisualPart->GetFName()))
+		{
+			VisualPart->SetRelativeTransform(*InitialTransformForPart);
+		}
 	}
 }
 
@@ -275,6 +396,20 @@ void AVehicleSimCollisionTestPawn::HandleHit(
 	LastImpactObject = OtherActor;
 	LastImpactImpulse = NormalImpulse.Size();
 	LastImpactSpeedKmh = GetPhysicsVelocity().Size() * 0.036f;
+	if (OtherActor && OtherActor->IsA<AVehicleSimCollisionTestPawn>()
+		&& !bVehicleImpactRecorded)
+	{
+		bVehicleImpactRecorded = true;
+		FirstImpactPoint = Hit.ImpactPoint;
+		FirstImpactNormal = Hit.ImpactNormal;
+		FirstImpactImpulse = NormalImpulse.Size();
+		FirstFrontCenterPoint = PhysicsBody->GetComponentTransform()
+			.TransformPositionNoScale(
+				FVector(PhysicsBody->GetScaledBoxExtent().X, 0.0f, 0.0f));
+		FirstImpactLocalX = PhysicsBody->GetComponentTransform()
+			.InverseTransformPositionNoScale(Hit.ImpactPoint).X;
+		ApplyCosmeticCrashDeformation();
+	}
 	IVehicleControlInterface::Execute_OnVehicleImpact(
 		this,
 		OtherActor,
