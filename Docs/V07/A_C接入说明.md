@@ -8,7 +8,7 @@
 - 共享母材质：`/Game/VehicleSim/Art/Materials/MM_Vehicle*`
 - 预览关卡：`/Game/VehicleSim/Art/Vehicles/V07_Wagon/L_V07_WagonPreview`
 
-11 个部件都包含 LOD0/1/2。材质槽已全部赋值，碰撞网格为 48 三角面。
+12 个部件都包含 LOD0/1/2。材质槽已全部赋值，碰撞网格为 48 三角面。
 
 ## 对 A 的接入要求
 
@@ -18,8 +18,9 @@
 3. `Body`、四门、Hood、Trunk、四轮均可作为独立组件挂接。
 4. 不要启用 StaticMeshComponent 的 `reverse_culling`。当前测试确认开启后
    受光材质会接近全黑。
-5. `V07_SteeringWheel` 没有独立几何，只能作为占位控制点；需要独立方向盘
-   时应由 A 明确标记，不能把该项计为已完成。
+5. `V07_SteeringWheel` 已生成独立程序化占位几何，LOD0/1/2 为
+   `752/464/208` 三角面，可直接接入旋转控制。它不是源模型原始几何，
+   交接中必须保留“占位”声明。
 6. UE 当前提示部分网格有近零法线和退化切线。静态预览可用，但正式着色前
    应安排一次切线清理。
 

@@ -34,6 +34,7 @@ PART_NAMES = (
     "V07_Door_RR",
     "V07_Hood",
     "V07_Trunk",
+    "V07_SteeringWheel",
     "V07_Wheel_FL",
     "V07_Wheel_FR",
     "V07_Wheel_RL",
@@ -121,6 +122,8 @@ def parent_path_for(slot_name):
         return f"{MASTER_PATH}/MM_VehicleRubber.MM_VehicleRubber"
     if "CARPAINT" in name or "PAINT" in name:
         return f"{MASTER_PATH}/MM_VehiclePaint.MM_VehiclePaint"
+    if "STEERING" in name:
+        return f"{MASTER_PATH}/MM_VehicleInterior.MM_VehicleInterior"
     if any(
         token in name
         for token in ("CHROME", "METAL", "MIRROR", "BREAKS", "ENGINE", "ENG_PLAS")

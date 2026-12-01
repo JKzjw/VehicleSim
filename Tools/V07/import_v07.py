@@ -26,6 +26,7 @@ PART_NAMES = (
     "V07_Door_RR",
     "V07_Hood",
     "V07_Trunk",
+    "V07_SteeringWheel",
     "V07_Wheel_FL",
     "V07_Wheel_FR",
     "V07_Wheel_RL",

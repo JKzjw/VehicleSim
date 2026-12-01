@@ -44,13 +44,15 @@ Run each script in the Unreal Editor Python environment:
 
 ## Expected result
 
-- 11 part meshes
+- 12 part meshes
 - 3 LODs per part
 - 1 collision mesh with 48 triangles
 - 21 textures
 - 22 material instances
 - body bounds approximately `476.111 x 206.625 x 128.781 cm`
 - 1600 x 900 visible UE preview
+- steering wheel placeholder with `752 / 464 / 208` triangles across LOD0/1/2
 
-The steering-wheel part remains an empty control point because the source
-model has no independent steering-wheel geometry.
+The source model has no independent steering-wheel geometry. The checked-in
+steering wheel is a clearly marked procedural placeholder and can be replaced
+without changing the PartId or pivot.

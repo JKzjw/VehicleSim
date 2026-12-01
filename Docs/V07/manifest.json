@@ -4,7 +4,7 @@
   "assetType": "vehicle",
   "displayName": "2020 Volvo V60 T8 Polestar Engineered",
   "owner": "B",
-  "status": "UE_STATIC_IMPORT_AND_VISUAL_PREVIEW_PASSED_STEERING_AND_BLUEPRINT_PENDING",
+  "status": "UE_STATIC_ASSETS_AND_VISUAL_PREVIEW_PASSED_BLUEPRINT_PENDING",
   "engine": {
     "name": "Unreal Engine",
     "version": "5.8.4"
@@ -61,21 +61,23 @@
       "sha256": "585C7673E689577A4386ECD31172E4B4BD57EA109BBC992D1D8EFB935EB12931"
     },
     "unrealPartsDirectory": "04_导出/UnrealParts",
-    "unrealPartFbxCount": 34,
+    "unrealPartFbxCount": 37,
     "collisionFbx": "04_导出/UnrealParts/SM_V07_Collision.fbx",
     "textureDirectory": "01_源模型/V07_Volvo_V60_Original/textures"
   },
   "statistics": {
     "sourceTextureFiles": 23,
-    "lod0Triangles": 397059,
-    "lod1Triangles": 138962,
-    "lod1Percent": 35.0,
-    "lod2Triangles": 31758,
-    "lod2Percent": 8.0,
+    "lod0Triangles": 397811,
+    "lod1Triangles": 139426,
+    "lod1Percent": 35.05,
+    "lod2Triangles": 31966,
+    "lod2Percent": 8.04,
     "collisionTriangles": 48,
-    "partFbxFiles": 34,
+    "partFbxFiles": 37,
     "unrealBodyTriangles": 264347,
-    "unrealTriangleDeltaFromSource": -2
+    "unrealTriangleDeltaFromSource": -2,
+    "unrealPartMeshCount": 12,
+    "unrealSteeringWheelTriangles": [752, 464, 208]
   },
   "parts": [
     {"partId": "body", "objectName": "V07_Body", "triangles": 264349},
@@ -89,12 +91,12 @@
     {"partId": "wheel_fr", "objectName": "V07_Wheel_FR", "triangles": 16204, "motion": "steer_spin"},
     {"partId": "wheel_rl", "objectName": "V07_Wheel_RL", "triangles": 15804, "motion": "spin"},
     {"partId": "wheel_rr", "objectName": "V07_Wheel_RR", "triangles": 15804, "motion": "spin"},
-    {"partId": "steering_wheel", "objectName": "V07_SteeringWheel", "motion": "rotate", "status": "PLACEHOLDER_SOURCE_GEOMETRY_MISSING"}
+    {"partId": "steering_wheel", "objectName": "V07_SteeringWheel", "triangles": 752, "motion": "rotate", "status": "PROCEDURAL_PLACEHOLDER_GEOMETRY"}
   ],
   "lods": [
-    {"level": 0, "triangles": 397059},
-    {"level": 1, "triangles": 138962, "percentOfLod0": 35.0},
-    {"level": 2, "triangles": 31758, "percentOfLod0": 8.0}
+    {"level": 0, "triangles": 397811},
+    {"level": 1, "triangles": 139426, "percentOfLod0": 35.05},
+    {"level": 2, "triangles": 31966, "percentOfLod0": 8.04}
   ],
   "collision": {
     "proxyRoot": "V07_Collision",
@@ -112,7 +114,7 @@
     "side": "05_渲染/最终检查/V07_Wagon_Side.png",
     "rearThreeQuarter": "05_渲染/最终检查/V07_Wagon_RearThreeQuarter.png",
     "unrealPreview": "05_渲染/V07_UE_静态预览_2026-12-01.png",
-    "unrealPreviewSha256": "6E06B964517E00B517520E6919ECD8B26CDE9689802F02E41F0BFEB9276CF3B1",
+    "unrealPreviewSha256": "7CEBAE53D0A0C20EB43B143167DF3A39662024EC387328405A960041C4F67287",
     "resolution": [1600, 900]
   },
   "checks": {
@@ -124,7 +126,7 @@
     "hoodSeparated": true,
     "trunkSeparated": true,
     "wheelsSeparated": true,
-    "steeringWheelSeparated": false,
+    "steeringWheelSeparated": true,
     "lodBudgetPassed": true,
     "collisionProxyExported": true,
     "fourRendersPassed": true,
@@ -141,7 +143,7 @@
     "vehicleBlueprintIntegrationPassed": false
   },
   "knownIssues": [
-    "The source has no independently named steering-wheel mesh; V07_SteeringWheel is currently an empty control pivot.",
+    "The source has no independently named steering-wheel mesh. A clearly marked procedural placeholder was created with LOD0/1/2 and can be replaced if an official source geometry is found.",
     "UE reports near-zero normals and degenerate tangent bases on imported V07 meshes. The static preview is visible and accepted, but tangent cleanup is still recommended before final shader polish.",
     "The vehicle Blueprint, driving integration, component controls, collision events, and G1 end-to-end acceptance remain owned by A/C integration.",
     "The license is CC BY-NC-SA 4.0 and restricts this asset to non-commercial course use; attribution and ShareAlike obligations must be retained."
@@ -149,7 +151,7 @@
   "validationEvidence": {
     "fbxReadback": "outputs/V07_FBX回读验收_2026-12-01.json",
     "fbxReadbackStatus": "PASS",
-    "fbxReadbackFiles": 34,
+    "fbxReadbackFiles": 37,
     "ueImportReport": "06_交接资料/UE静态导入.json",
     "ueStructureVerification": "06_交接资料/UE结构验证.json",
     "ueMaterialBuild": "06_交接资料/UE共享材质分配.json",

@@ -21,6 +21,7 @@ PART_NAMES = (
     "V07_Door_RR",
     "V07_Hood",
     "V07_Trunk",
+    "V07_SteeringWheel",
     "V07_Wheel_FL",
     "V07_Wheel_FR",
     "V07_Wheel_RL",
@@ -85,7 +86,7 @@ report["collision"] = {
     "vertices": collision.get_num_vertices(0),
 }
 report["checks"] = {
-    "elevenPartMeshes": all(
+    "twelvePartMeshes": all(
         item["lodCount"] == 3 for item in report["parts"].values()
     ),
     "collisionPresent": True,
@@ -105,7 +106,7 @@ report["status"] = (
     "PASS"
     if all(
         (
-            report["checks"]["elevenPartMeshes"],
+            report["checks"]["twelvePartMeshes"],
             report["checks"]["collisionPresent"],
             report["checks"]["allMaterialSlotsAssigned"],
             report["checks"]["vehicleLength476Cm"],

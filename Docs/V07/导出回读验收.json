@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "fileCount": 34,
+  "fileCount": 37,
   "files": [
     {
       "file": "SM_V07_Body.fbx",
@@ -66,7 +66,7 @@
       "dimensions": [
         471.111267,
         194.22757,
-        123.000053
+        123.000038
       ],
       "pass": true
     },
@@ -322,6 +322,57 @@
         136.462769,
         158.993774,
         26.894823
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_SteeringWheel.fbx",
+      "meshObjects": [
+        "SM_V07_SteeringWheel"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 752,
+      "expectedTriangles": 752,
+      "triangleDelta": 0,
+      "materialCount": 2,
+      "dimensions": [
+        13.567558,
+        40.400009,
+        39.023411
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_SteeringWheel_LOD1.fbx",
+      "meshObjects": [
+        "SM_V07_SteeringWheel_LOD1"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 464,
+      "expectedTriangles": 464,
+      "triangleDelta": 0,
+      "materialCount": 2,
+      "dimensions": [
+        13.567558,
+        40.400009,
+        39.023411
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_SteeringWheel_LOD2.fbx",
+      "meshObjects": [
+        "SM_V07_SteeringWheel_LOD2"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 208,
+      "expectedTriangles": 208,
+      "triangleDelta": 0,
+      "materialCount": 2,
+      "dimensions": [
+        13.567558,
+        40.400009,
+        39.023411
       ],
       "pass": true
     },

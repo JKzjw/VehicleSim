@@ -493,6 +493,47 @@
         78.43831300735474
       ]
     },
+    "V07_SteeringWheel": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_SteeringWheel.SM_V07_SteeringWheel",
+      "lodCount": 3,
+      "lodTriangles": [
+        752,
+        464,
+        208
+      ],
+      "lodVertices": [
+        1408,
+        864,
+        384
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "MI_V07_Int_Cab",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Int_Cab.MI_V07_Int_Cab"
+        },
+        {
+          "slot": 1,
+          "name": "MI_V07_Mirror",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Mirror.MI_V07_Mirror"
+        }
+      ],
+      "boundsMinCm": [
+        -6.783779144287109,
+        -20.200000762939453,
+        -19.511701583862305
+      ],
+      "boundsMaxCm": [
+        6.783779144287109,
+        20.200000762939453,
+        19.511701583862305
+      ],
+      "dimensionsCm": [
+        13.567558288574219,
+        40.400001525878906,
+        39.02340316772461
+      ]
+    },
     "V07_Wheel_FL": {
       "assetPath": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Wheel_FL.SM_V07_Wheel_FL",
       "lodCount": 3,
@@ -731,10 +772,10 @@
     "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_tire_normal.T_V07_tire_normal"
   ],
   "checks": {
-    "elevenPartMeshes": true,
+    "twelvePartMeshes": true,
     "collisionPresent": true,
     "allMaterialSlotsAssigned": true,
-    "steeringWheelPresent": false,
+    "steeringWheelPresent": true,
     "vehicleLength476Cm": true
   },
   "status": "PASS"
