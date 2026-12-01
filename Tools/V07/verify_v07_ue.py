@@ -59,6 +59,8 @@ for part_name in PART_NAMES:
                 "path": material.get_path_name() if material else None,
             }
         )
+    bounds = mesh.get_bounding_box()
+    dimensions = bounds.max - bounds.min
     report["parts"][part_name] = {
         "assetPath": mesh.get_path_name(),
         "lodCount": lod_count,
@@ -69,6 +71,9 @@ for part_name in PART_NAMES:
             mesh.get_num_vertices(index) for index in range(lod_count)
         ],
         "materials": materials,
+        "boundsMinCm": [bounds.min.x, bounds.min.y, bounds.min.z],
+        "boundsMaxCm": [bounds.max.x, bounds.max.y, bounds.max.z],
+        "dimensionsCm": [dimensions.x, dimensions.y, dimensions.z],
     }
 
 collision = editor_asset.load_asset(COLLISION_PATH)
@@ -91,6 +96,10 @@ report["checks"] = {
     "steeringWheelPresent": editor_asset.does_asset_exist(
         f"{MESH_PATH}/SM_V07_SteeringWheel"
     ),
+    "vehicleLength476Cm": abs(
+        report["parts"]["V07_Body"]["dimensionsCm"][0] - 476.111
+    )
+    < 1.0,
 }
 report["status"] = (
     "PASS"
@@ -99,6 +108,7 @@ report["status"] = (
             report["checks"]["elevenPartMeshes"],
             report["checks"]["collisionPresent"],
             report["checks"]["allMaterialSlotsAssigned"],
+            report["checks"]["vehicleLength476Cm"],
         )
     )
     else "PARTIAL"
