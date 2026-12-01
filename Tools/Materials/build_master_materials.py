@@ -78,6 +78,14 @@ def texture_parameter(material, name, sampler_type, x, y):
     node.set_editor_property("parameter_name", name)
     if hasattr(unreal, "MaterialSamplerType"):
         node.set_editor_property("sampler_type", sampler_type)
+    default_texture_path = (
+        "/Engine/EngineMaterials/DefaultNormal.DefaultNormal"
+        if sampler_type == unreal.MaterialSamplerType.SAMPLERTYPE_NORMAL
+        else "/Engine/EngineResources/WhiteSquareTexture.WhiteSquareTexture"
+    )
+    node.set_editor_property(
+        "texture", editor_asset.load_asset(default_texture_path)
+    )
     return node
 
 
@@ -140,7 +148,7 @@ def add_lit_texture_inputs(material, roughness_default, metallic_default):
     orm_texture = texture_parameter(
         material,
         "ORMTexture",
-        unreal.MaterialSamplerType.SAMPLERTYPE_LINEAR_COLOR,
+        unreal.MaterialSamplerType.SAMPLERTYPE_COLOR,
         -650,
         500,
     )
