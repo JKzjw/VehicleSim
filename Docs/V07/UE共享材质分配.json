@@ -1,0 +1,676 @@
+{
+  "status": "PASS",
+  "textureCount": 21,
+  "materialInstanceCount": 22,
+  "textures": [
+    {
+      "source": "A_Cab_baseColor.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_A_Cab_baseColor.T_V07_A_Cab_baseColor",
+      "role": "base_color"
+    },
+    {
+      "source": "A_Engine_baseColor.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_A_Engine_baseColor.T_V07_A_Engine_baseColor",
+      "role": "base_color"
+    },
+    {
+      "source": "A_Engine_normal.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_A_Engine_normal.T_V07_A_Engine_normal",
+      "role": "normal"
+    },
+    {
+      "source": "Breaks_baseColor.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_Breaks_baseColor.T_V07_Breaks_baseColor",
+      "role": "base_color"
+    },
+    {
+      "source": "Breaks_normal.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_Breaks_normal.T_V07_Breaks_normal",
+      "role": "normal"
+    },
+    {
+      "source": "CarPaint_2_baseColor.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_CarPaint_2_baseColor.T_V07_CarPaint_2_baseColor",
+      "role": "base_color"
+    },
+    {
+      "source": "Dash_baseColor.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_Dash_baseColor.T_V07_Dash_baseColor",
+      "role": "base_color"
+    },
+    {
+      "source": "Dash_emissive.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_Dash_emissive.T_V07_Dash_emissive",
+      "role": "emissive"
+    },
+    {
+      "source": "INT_SH_normal.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_INT_SH_normal.T_V07_INT_SH_normal",
+      "role": "normal"
+    },
+    {
+      "source": "Int_Cab_baseColor.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_Int_Cab_baseColor.T_V07_Int_Cab_baseColor",
+      "role": "base_color"
+    },
+    {
+      "source": "Int_Cab_normal.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_Int_Cab_normal.T_V07_Int_Cab_normal",
+      "role": "normal"
+    },
+    {
+      "source": "Light_Map_baseColor.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_Light_Map_baseColor.T_V07_Light_Map_baseColor",
+      "role": "base_color"
+    },
+    {
+      "source": "Light_Map_emissive.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_Light_Map_emissive.T_V07_Light_Map_emissive",
+      "role": "emissive"
+    },
+    {
+      "source": "Light_Map_normal.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_Light_Map_normal.T_V07_Light_Map_normal",
+      "role": "normal"
+    },
+    {
+      "source": "material_10_baseColor.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_material_10_baseColor.T_V07_material_10_baseColor",
+      "role": "base_color"
+    },
+    {
+      "source": "material_10_metallicRoughness.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_material_10_metallicRoughness.T_V07_material_10_metallicRoughness",
+      "role": "orm"
+    },
+    {
+      "source": "material_21_baseColor.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_material_21_baseColor.T_V07_material_21_baseColor",
+      "role": "base_color"
+    },
+    {
+      "source": "material_21_normal.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_material_21_normal.T_V07_material_21_normal",
+      "role": "normal"
+    },
+    {
+      "source": "material_baseColor.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_material_baseColor.T_V07_material_baseColor",
+      "role": "base_color"
+    },
+    {
+      "source": "tire_baseColor.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_tire_baseColor.T_V07_tire_baseColor",
+      "role": "base_color"
+    },
+    {
+      "source": "tire_normal.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_tire_normal.T_V07_tire_normal",
+      "role": "normal"
+    }
+  ],
+  "materials": {
+    "V07_A_Cab": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_A_Cab.MI_V07_A_Cab",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_A_Cab_baseColor.T_V07_A_Cab_baseColor",
+        "NormalTexture": null,
+        "ORMTexture": null
+      }
+    },
+    "V07_A_Engine": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_A_Engine.MI_V07_A_Engine",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_A_Engine_baseColor.T_V07_A_Engine_baseColor",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_A_Engine_normal.T_V07_A_Engine_normal",
+        "ORMTexture": null
+      }
+    },
+    "V07_Breaks": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Breaks.MI_V07_Breaks",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_Breaks_baseColor.T_V07_Breaks_baseColor",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_Breaks_normal.T_V07_Breaks_normal",
+        "ORMTexture": null
+      }
+    },
+    "V07_CarPaint_2": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_CarPaint_2.MI_V07_CarPaint_2",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_CarPaint_2_baseColor.T_V07_CarPaint_2_baseColor",
+        "NormalTexture": null,
+        "ORMTexture": null
+      }
+    },
+    "V07_CarPaint_X": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_CarPaint_X.MI_V07_CarPaint_X",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_CarPaint_2_baseColor.T_V07_CarPaint_2_baseColor",
+        "NormalTexture": null,
+        "ORMTexture": null
+      }
+    },
+    "V07_D_glass": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_D_glass.MI_V07_D_glass",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "textures": {
+        "BaseColorTexture": null,
+        "NormalTexture": null
+      }
+    },
+    "V07_Dash": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Dash.MI_V07_Dash",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_Dash_baseColor.T_V07_Dash_baseColor",
+        "NormalTexture": null,
+        "ORMTexture": null
+      }
+    },
+    "V07_Eng_plas": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Eng_plas.MI_V07_Eng_plas",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "textures": {
+        "BaseColorTexture": null,
+        "NormalTexture": null,
+        "ORMTexture": null
+      }
+    },
+    "V07_Glass_Light": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Glass_Light.MI_V07_Glass_Light",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "textures": {
+        "BaseColorTexture": null,
+        "NormalTexture": null
+      }
+    },
+    "V07_INT_L": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_INT_L.MI_V07_INT_L",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "textures": {
+        "BaseColorTexture": null,
+        "NormalTexture": null,
+        "ORMTexture": null
+      }
+    },
+    "V07_INT_N": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_INT_N.MI_V07_INT_N",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "textures": {
+        "BaseColorTexture": null,
+        "NormalTexture": null,
+        "ORMTexture": null
+      }
+    },
+    "V07_INT_SH": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_INT_SH.MI_V07_INT_SH",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "textures": {
+        "BaseColorTexture": null,
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_INT_SH_normal.T_V07_INT_SH_normal",
+        "ORMTexture": null
+      }
+    },
+    "V07_INT_Wood": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_INT_Wood.MI_V07_INT_Wood",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "textures": {
+        "BaseColorTexture": null,
+        "NormalTexture": null,
+        "ORMTexture": null
+      }
+    },
+    "V07_Int_Cab": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Int_Cab.MI_V07_Int_Cab",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_Int_Cab_baseColor.T_V07_Int_Cab_baseColor",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_Int_Cab_normal.T_V07_Int_Cab_normal",
+        "ORMTexture": null
+      }
+    },
+    "V07_Int_L2": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Int_L2.MI_V07_Int_L2",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "textures": {
+        "BaseColorTexture": null,
+        "NormalTexture": null,
+        "ORMTexture": null
+      }
+    },
+    "V07_Light_Map": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Light_Map.MI_V07_Light_Map",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleLights.MM_VehicleLights",
+      "textures": {}
+    },
+    "V07_Mirror": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Mirror.MI_V07_Mirror",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "textures": {
+        "BaseColorTexture": null,
+        "NormalTexture": null,
+        "ORMTexture": null
+      }
+    },
+    "V07_Windoes": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Windoes.MI_V07_Windoes",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "textures": {
+        "BaseColorTexture": null,
+        "NormalTexture": null
+      }
+    },
+    "V07_material": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_material.MI_V07_material",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_material_baseColor.T_V07_material_baseColor",
+        "NormalTexture": null,
+        "ORMTexture": null
+      }
+    },
+    "V07_material_10": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_material_10.MI_V07_material_10",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_material_10_baseColor.T_V07_material_10_baseColor",
+        "NormalTexture": null,
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_material_10_metallicRoughness.T_V07_material_10_metallicRoughness"
+      }
+    },
+    "V07_material_21": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_material_21.MI_V07_material_21",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_material_21_baseColor.T_V07_material_21_baseColor",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_material_21_normal.T_V07_material_21_normal",
+        "ORMTexture": null
+      }
+    },
+    "V07_tire": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_tire.MI_V07_tire",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleRubber.MM_VehicleRubber",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_tire_baseColor.T_V07_tire_baseColor",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Textures/T_V07_tire_normal.T_V07_tire_normal",
+        "ORMTexture": null
+      }
+    }
+  },
+  "assignments": {
+    "V07_Body": [
+      {
+        "slot": 0,
+        "sourceSlot": "V07_CarPaint_X",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_CarPaint_X.MI_V07_CarPaint_X"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "V07_material",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_material.MI_V07_material"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "V07_CarPaint_2",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_CarPaint_2.MI_V07_CarPaint_2"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "V07_Glass_Light",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Glass_Light.MI_V07_Glass_Light"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "V07_Light_Map",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Light_Map.MI_V07_Light_Map"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "V07_Mirror",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Mirror.MI_V07_Mirror"
+      },
+      {
+        "slot": 6,
+        "sourceSlot": "V07_D_glass",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_D_glass.MI_V07_D_glass"
+      },
+      {
+        "slot": 7,
+        "sourceSlot": "V07_Int_Cab",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Int_Cab.MI_V07_Int_Cab"
+      },
+      {
+        "slot": 8,
+        "sourceSlot": "V07_INT_SH",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_INT_SH.MI_V07_INT_SH"
+      },
+      {
+        "slot": 9,
+        "sourceSlot": "V07_A_Engine",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_A_Engine.MI_V07_A_Engine"
+      },
+      {
+        "slot": 10,
+        "sourceSlot": "V07_material_10",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_material_10.MI_V07_material_10"
+      },
+      {
+        "slot": 11,
+        "sourceSlot": "V07_Eng_plas",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Eng_plas.MI_V07_Eng_plas"
+      },
+      {
+        "slot": 12,
+        "sourceSlot": "V07_Windoes",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Windoes.MI_V07_Windoes"
+      },
+      {
+        "slot": 13,
+        "sourceSlot": "V07_INT_L",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_INT_L.MI_V07_INT_L"
+      },
+      {
+        "slot": 14,
+        "sourceSlot": "V07_INT_N",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_INT_N.MI_V07_INT_N"
+      },
+      {
+        "slot": 15,
+        "sourceSlot": "V07_Int_L2",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Int_L2.MI_V07_Int_L2"
+      },
+      {
+        "slot": 16,
+        "sourceSlot": "V07_INT_Wood",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_INT_Wood.MI_V07_INT_Wood"
+      },
+      {
+        "slot": 17,
+        "sourceSlot": "V07_Dash",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Dash.MI_V07_Dash"
+      },
+      {
+        "slot": 18,
+        "sourceSlot": "V07_A_Cab",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_A_Cab.MI_V07_A_Cab"
+      }
+    ],
+    "V07_Door_FL": [
+      {
+        "slot": 0,
+        "sourceSlot": "V07_material",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_material.MI_V07_material"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "V07_CarPaint_X",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_CarPaint_X.MI_V07_CarPaint_X"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "V07_Int_Cab",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Int_Cab.MI_V07_Int_Cab"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "V07_INT_N",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_INT_N.MI_V07_INT_N"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "V07_INT_L",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_INT_L.MI_V07_INT_L"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "V07_A_Cab",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_A_Cab.MI_V07_A_Cab"
+      },
+      {
+        "slot": 6,
+        "sourceSlot": "V07_Windoes",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Windoes.MI_V07_Windoes"
+      }
+    ],
+    "V07_Door_FR": [
+      {
+        "slot": 0,
+        "sourceSlot": "V07_material",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_material.MI_V07_material"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "V07_CarPaint_X",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_CarPaint_X.MI_V07_CarPaint_X"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "V07_Int_Cab",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Int_Cab.MI_V07_Int_Cab"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "V07_INT_N",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_INT_N.MI_V07_INT_N"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "V07_INT_L",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_INT_L.MI_V07_INT_L"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "V07_A_Cab",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_A_Cab.MI_V07_A_Cab"
+      },
+      {
+        "slot": 6,
+        "sourceSlot": "V07_Windoes",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Windoes.MI_V07_Windoes"
+      }
+    ],
+    "V07_Door_RL": [
+      {
+        "slot": 0,
+        "sourceSlot": "V07_material",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_material.MI_V07_material"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "V07_CarPaint_X",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_CarPaint_X.MI_V07_CarPaint_X"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "V07_INT_N",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_INT_N.MI_V07_INT_N"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "V07_Int_Cab",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Int_Cab.MI_V07_Int_Cab"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "V07_INT_L",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_INT_L.MI_V07_INT_L"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "V07_A_Cab",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_A_Cab.MI_V07_A_Cab"
+      },
+      {
+        "slot": 6,
+        "sourceSlot": "V07_Windoes",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Windoes.MI_V07_Windoes"
+      }
+    ],
+    "V07_Door_RR": [
+      {
+        "slot": 0,
+        "sourceSlot": "V07_material",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_material.MI_V07_material"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "V07_CarPaint_X",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_CarPaint_X.MI_V07_CarPaint_X"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "V07_Int_Cab",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Int_Cab.MI_V07_Int_Cab"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "V07_INT_N",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_INT_N.MI_V07_INT_N"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "V07_INT_L",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_INT_L.MI_V07_INT_L"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "V07_A_Cab",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_A_Cab.MI_V07_A_Cab"
+      },
+      {
+        "slot": 6,
+        "sourceSlot": "V07_Windoes",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Windoes.MI_V07_Windoes"
+      }
+    ],
+    "V07_Hood": [
+      {
+        "slot": 0,
+        "sourceSlot": "V07_CarPaint_X",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_CarPaint_X.MI_V07_CarPaint_X"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "V07_material_10",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_material_10.MI_V07_material_10"
+      }
+    ],
+    "V07_Trunk": [
+      {
+        "slot": 0,
+        "sourceSlot": "V07_CarPaint_X",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_CarPaint_X.MI_V07_CarPaint_X"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "V07_Windoes",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Windoes.MI_V07_Windoes"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "V07_Light_Map",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Light_Map.MI_V07_Light_Map"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "V07_Glass_Light",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Glass_Light.MI_V07_Glass_Light"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "V07_material",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_material.MI_V07_material"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "V07_INT_N",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_INT_N.MI_V07_INT_N"
+      }
+    ],
+    "V07_SteeringWheel": [
+      {
+        "slot": 0,
+        "sourceSlot": "V07_Int_Cab",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Int_Cab.MI_V07_Int_Cab"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "V07_Mirror",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Mirror.MI_V07_Mirror"
+      }
+    ],
+    "V07_Wheel_FL": [
+      {
+        "slot": 0,
+        "sourceSlot": "V07_Breaks",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Breaks.MI_V07_Breaks"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "V07_tire",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_tire.MI_V07_tire"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "V07_material_21",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_material_21.MI_V07_material_21"
+      }
+    ],
+    "V07_Wheel_FR": [
+      {
+        "slot": 0,
+        "sourceSlot": "V07_Breaks",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Breaks.MI_V07_Breaks"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "V07_tire",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_tire.MI_V07_tire"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "V07_material_21",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_material_21.MI_V07_material_21"
+      }
+    ],
+    "V07_Wheel_RL": [
+      {
+        "slot": 0,
+        "sourceSlot": "V07_tire",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_tire.MI_V07_tire"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "V07_material_21",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_material_21.MI_V07_material_21"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "V07_Breaks",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Breaks.MI_V07_Breaks"
+      }
+    ],
+    "V07_Wheel_RR": [
+      {
+        "slot": 0,
+        "sourceSlot": "V07_Breaks",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_Breaks.MI_V07_Breaks"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "V07_tire",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_tire.MI_V07_tire"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "V07_material_21",
+        "material": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Materials/MI_V07_material_21.MI_V07_material_21"
+      }
+    ]
+  }
+}
