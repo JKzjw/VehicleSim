@@ -1,0 +1,514 @@
+{
+  "parts": {
+    "V04_Body": {
+      "objectName": "SM_V04_Body",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Body.fbx",
+      "blenderPivot": [
+        0.0,
+        1.824,
+        0.0
+      ],
+      "unrealActorLocationCm": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 219224,
+      "triangles": 210878,
+      "materials": 67
+    },
+    "V04_Door_FL": {
+      "objectName": "SM_V04_Door_FL",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Door_FL.fbx",
+      "blenderPivot": [
+        -1.226865,
+        1.134474,
+        1.231174
+      ],
+      "unrealActorLocationCm": [
+        -68.953,
+        -122.687,
+        123.117
+      ],
+      "vertices": 21252,
+      "triangles": 27701,
+      "materials": 16
+    },
+    "V04_Door_FR": {
+      "objectName": "SM_V04_Door_FR",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Door_FR.fbx",
+      "blenderPivot": [
+        1.233962,
+        1.129823,
+        1.231174
+      ],
+      "unrealActorLocationCm": [
+        -69.418,
+        123.396,
+        123.117
+      ],
+      "vertices": 20130,
+      "triangles": 26880,
+      "materials": 14
+    },
+    "V04_Door_RL": {
+      "objectName": "SM_V04_Door_RL",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Door_RL.fbx",
+      "blenderPivot": [
+        -1.040335,
+        -0.092579,
+        1.23287
+      ],
+      "unrealActorLocationCm": [
+        -191.658,
+        -104.034,
+        123.287
+      ],
+      "vertices": 16967,
+      "triangles": 23198,
+      "materials": 9
+    },
+    "V04_Door_RR": {
+      "objectName": "SM_V04_Door_RR",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Door_RR.fbx",
+      "blenderPivot": [
+        1.037544,
+        -0.096753,
+        1.232871
+      ],
+      "unrealActorLocationCm": [
+        -192.075,
+        103.754,
+        123.287
+      ],
+      "vertices": 17552,
+      "triangles": 23198,
+      "materials": 9
+    },
+    "V04_Hood": {
+      "objectName": "SM_V04_Hood",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Hood.fbx",
+      "blenderPivot": [
+        0.004895,
+        1.396,
+        1.493995
+      ],
+      "unrealActorLocationCm": [
+        -42.8,
+        0.489,
+        149.399
+      ],
+      "vertices": 3322,
+      "triangles": 5152,
+      "materials": 2
+    },
+    "V04_Trunk": {
+      "objectName": "SM_V04_Trunk",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Trunk.fbx",
+      "blenderPivot": [
+        -0.02406,
+        -3.20667,
+        0.776557
+      ],
+      "unrealActorLocationCm": [
+        -503.067,
+        -2.406,
+        77.656
+      ],
+      "vertices": 8794,
+      "triangles": 9221,
+      "materials": 3
+    },
+    "V04_Wheel_FL": {
+      "objectName": "SM_V04_Wheel_FL",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Wheel_FL.fbx",
+      "blenderPivot": [
+        -0.906089,
+        1.821542,
+        0.476863
+      ],
+      "unrealActorLocationCm": [
+        -0.246,
+        -90.609,
+        47.686
+      ],
+      "vertices": 45900,
+      "triangles": 52184,
+      "materials": 4
+    },
+    "V04_Wheel_FR": {
+      "objectName": "SM_V04_Wheel_FR",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Wheel_FR.fbx",
+      "blenderPivot": [
+        0.906089,
+        1.821542,
+        0.476863
+      ],
+      "unrealActorLocationCm": [
+        -0.246,
+        90.609,
+        47.686
+      ],
+      "vertices": 45900,
+      "triangles": 52184,
+      "materials": 4
+    },
+    "V04_Wheel_RL": {
+      "objectName": "SM_V04_Wheel_RL",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Wheel_RL.fbx",
+      "blenderPivot": [
+        -0.906335,
+        -1.924667,
+        0.476862
+      ],
+      "unrealActorLocationCm": [
+        -374.867,
+        -90.633,
+        47.686
+      ],
+      "vertices": 44908,
+      "triangles": 51052,
+      "materials": 3
+    },
+    "V04_Wheel_RR": {
+      "objectName": "SM_V04_Wheel_RR",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Wheel_RR.fbx",
+      "blenderPivot": [
+        0.897114,
+        -1.929148,
+        0.476862
+      ],
+      "unrealActorLocationCm": [
+        -375.315,
+        89.711,
+        47.686
+      ],
+      "vertices": 44930,
+      "triangles": 51052,
+      "materials": 3
+    },
+    "V04_SteeringWheel": {
+      "objectName": "SM_V04_SteeringWheel",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_SteeringWheel.fbx",
+      "blenderPivot": [
+        -0.452299,
+        0.677152,
+        1.411773
+      ],
+      "unrealActorLocationCm": [
+        -114.685,
+        -45.23,
+        141.177
+      ],
+      "vertices": 6508,
+      "triangles": 5474,
+      "materials": 8
+    }
+  },
+  "lods": {
+    "SM_V04_Body_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Body_LOD1.fbx",
+      "sourceObject": "V04_Body_LOD1",
+      "level": "LOD1",
+      "blenderPivot": [
+        0.0,
+        1.824,
+        0.0
+      ],
+      "vertices": 120357,
+      "triangles": 73807
+    },
+    "SM_V04_Door_FL_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Door_FL_LOD1.fbx",
+      "sourceObject": "V04_Door_FL_LOD1",
+      "level": "LOD1",
+      "blenderPivot": [
+        -1.226865,
+        1.134474,
+        1.231174
+      ],
+      "vertices": 11352,
+      "triangles": 9694
+    },
+    "SM_V04_Door_FR_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Door_FR_LOD1.fbx",
+      "sourceObject": "V04_Door_FR_LOD1",
+      "level": "LOD1",
+      "blenderPivot": [
+        1.233962,
+        1.129823,
+        1.231174
+      ],
+      "vertices": 10555,
+      "triangles": 9408
+    },
+    "SM_V04_Door_RL_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Door_RL_LOD1.fbx",
+      "sourceObject": "V04_Door_RL_LOD1",
+      "level": "LOD1",
+      "blenderPivot": [
+        -1.040335,
+        -0.092579,
+        1.23287
+      ],
+      "vertices": 8749,
+      "triangles": 8119
+    },
+    "SM_V04_Door_RR_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Door_RR_LOD1.fbx",
+      "sourceObject": "V04_Door_RR_LOD1",
+      "level": "LOD1",
+      "blenderPivot": [
+        1.037544,
+        -0.096753,
+        1.232871
+      ],
+      "vertices": 9263,
+      "triangles": 8119
+    },
+    "SM_V04_Hood_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Hood_LOD1.fbx",
+      "sourceObject": "V04_Hood_LOD1",
+      "level": "LOD1",
+      "blenderPivot": [
+        0.004895,
+        1.396,
+        1.493995
+      ],
+      "vertices": 1519,
+      "triangles": 1802
+    },
+    "SM_V04_Trunk_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Trunk_LOD1.fbx",
+      "sourceObject": "V04_Trunk_LOD1",
+      "level": "LOD1",
+      "blenderPivot": [
+        -0.02406,
+        -3.20667,
+        0.776557
+      ],
+      "vertices": 5006,
+      "triangles": 3227
+    },
+    "SM_V04_Wheel_FL_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Wheel_FL_LOD1.fbx",
+      "sourceObject": "V04_Wheel_FL_LOD1",
+      "level": "LOD1",
+      "blenderPivot": [
+        -0.906089,
+        1.821542,
+        0.476863
+      ],
+      "vertices": 24995,
+      "triangles": 18264
+    },
+    "SM_V04_Wheel_FR_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Wheel_FR_LOD1.fbx",
+      "sourceObject": "V04_Wheel_FR_LOD1",
+      "level": "LOD1",
+      "blenderPivot": [
+        0.906089,
+        1.821542,
+        0.476863
+      ],
+      "vertices": 24991,
+      "triangles": 18264
+    },
+    "SM_V04_Wheel_RL_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Wheel_RL_LOD1.fbx",
+      "sourceObject": "V04_Wheel_RL_LOD1",
+      "level": "LOD1",
+      "blenderPivot": [
+        -0.906335,
+        -1.924667,
+        0.476862
+      ],
+      "vertices": 24503,
+      "triangles": 17868
+    },
+    "SM_V04_Wheel_RR_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Wheel_RR_LOD1.fbx",
+      "sourceObject": "V04_Wheel_RR_LOD1",
+      "level": "LOD1",
+      "blenderPivot": [
+        0.897114,
+        -1.929148,
+        0.476862
+      ],
+      "vertices": 24518,
+      "triangles": 17868
+    },
+    "SM_V04_SteeringWheel_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_SteeringWheel_LOD1.fbx",
+      "sourceObject": "V04_SteeringWheel_LOD1",
+      "level": "LOD1",
+      "blenderPivot": [
+        -0.452299,
+        0.677152,
+        1.411773
+      ],
+      "vertices": 3741,
+      "triangles": 1915
+    },
+    "SM_V04_Body_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Body_LOD2.fbx",
+      "sourceObject": "V04_Body_LOD2",
+      "level": "LOD2",
+      "blenderPivot": [
+        0.0,
+        1.824,
+        0.0
+      ],
+      "vertices": 73518,
+      "triangles": 19557
+    },
+    "SM_V04_Door_FL_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Door_FL_LOD2.fbx",
+      "sourceObject": "V04_Door_FL_LOD2",
+      "level": "LOD2",
+      "blenderPivot": [
+        -1.226865,
+        1.134474,
+        1.231174
+      ],
+      "vertices": 5744,
+      "triangles": 2568
+    },
+    "SM_V04_Door_FR_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Door_FR_LOD2.fbx",
+      "sourceObject": "V04_Door_FR_LOD2",
+      "level": "LOD2",
+      "blenderPivot": [
+        1.233962,
+        1.129823,
+        1.231174
+      ],
+      "vertices": 5160,
+      "triangles": 2493
+    },
+    "SM_V04_Door_RL_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Door_RL_LOD2.fbx",
+      "sourceObject": "V04_Door_RL_LOD2",
+      "level": "LOD2",
+      "blenderPivot": [
+        -1.040335,
+        -0.092579,
+        1.23287
+      ],
+      "vertices": 4229,
+      "triangles": 2151
+    },
+    "SM_V04_Door_RR_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Door_RR_LOD2.fbx",
+      "sourceObject": "V04_Door_RR_LOD2",
+      "level": "LOD2",
+      "blenderPivot": [
+        1.037544,
+        -0.096753,
+        1.232871
+      ],
+      "vertices": 4649,
+      "triangles": 2151
+    },
+    "SM_V04_Hood_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Hood_LOD2.fbx",
+      "sourceObject": "V04_Hood_LOD2",
+      "level": "LOD2",
+      "blenderPivot": [
+        0.004895,
+        1.396,
+        1.493995
+      ],
+      "vertices": 606,
+      "triangles": 477
+    },
+    "SM_V04_Trunk_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Trunk_LOD2.fbx",
+      "sourceObject": "V04_Trunk_LOD2",
+      "level": "LOD2",
+      "blenderPivot": [
+        -0.02406,
+        -3.20667,
+        0.776557
+      ],
+      "vertices": 2996,
+      "triangles": 854
+    },
+    "SM_V04_Wheel_FL_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Wheel_FL_LOD2.fbx",
+      "sourceObject": "V04_Wheel_FL_LOD2",
+      "level": "LOD2",
+      "blenderPivot": [
+        -0.906089,
+        1.821542,
+        0.476863
+      ],
+      "vertices": 12192,
+      "triangles": 4839
+    },
+    "SM_V04_Wheel_FR_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Wheel_FR_LOD2.fbx",
+      "sourceObject": "V04_Wheel_FR_LOD2",
+      "level": "LOD2",
+      "blenderPivot": [
+        0.906089,
+        1.821542,
+        0.476863
+      ],
+      "vertices": 12196,
+      "triangles": 4839
+    },
+    "SM_V04_Wheel_RL_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Wheel_RL_LOD2.fbx",
+      "sourceObject": "V04_Wheel_RL_LOD2",
+      "level": "LOD2",
+      "blenderPivot": [
+        -0.906335,
+        -1.924667,
+        0.476862
+      ],
+      "vertices": 11884,
+      "triangles": 4735
+    },
+    "SM_V04_Wheel_RR_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Wheel_RR_LOD2.fbx",
+      "sourceObject": "V04_Wheel_RR_LOD2",
+      "level": "LOD2",
+      "blenderPivot": [
+        0.897114,
+        -1.929148,
+        0.476862
+      ],
+      "vertices": 11909,
+      "triangles": 4735
+    },
+    "SM_V04_SteeringWheel_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_SteeringWheel_LOD2.fbx",
+      "sourceObject": "V04_SteeringWheel_LOD2",
+      "level": "LOD2",
+      "blenderPivot": [
+        -0.452299,
+        0.677152,
+        1.411773
+      ],
+      "vertices": 2445,
+      "triangles": 507
+    }
+  },
+  "collision": {
+    "objectName": "SM_V04_Collision",
+    "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V04_皮卡\\04_导出\\UnrealParts\\SM_V04_Collision.fbx",
+    "blenderPivot": [
+      0.0,
+      1.824,
+      0.0
+    ],
+    "unrealActorLocationCm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "vertices": 32,
+    "triangles": 48
+  }
+}

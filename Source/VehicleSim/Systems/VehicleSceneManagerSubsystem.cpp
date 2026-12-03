@@ -7,6 +7,7 @@
 #include "Engine/GameInstance.h"
 #include "Engine/World.h"
 #include "Kismet/GameplayStatics.h"
+#include "Misc/PackageName.h"
 #include "TimerManager.h"
 #include "UObject/UObjectGlobals.h"
 #include "Vehicles/VehicleActor.h"
@@ -82,11 +83,13 @@ EVehicleSceneOperationResult UVehicleSceneManagerSubsystem::LoadScene(
 
 	UGameInstance* GameInstance = GetGameInstance();
 	UWorld* CurrentWorld = GameInstance ? GameInstance->GetWorld() : nullptr;
-	const FString CurrentPackage =
-		CurrentWorld ? CurrentWorld->GetOutermost()->GetName() : FString();
-	const FString TargetPackage =
-		Scene->Level.ToSoftObjectPath().GetLongPackageName();
-	if (!CurrentPackage.IsEmpty() && CurrentPackage == TargetPackage)
+	const FString CurrentMapName = CurrentWorld
+		? FPackageName::GetShortName(
+			UWorld::RemovePIEPrefix(CurrentWorld->GetMapName()))
+		: FString();
+	const FString TargetMapName = FPackageName::GetShortName(
+		Scene->Level.ToSoftObjectPath().GetLongPackageName());
+	if (!CurrentMapName.IsEmpty() && CurrentMapName == TargetMapName)
 	{
 		return ActivateSceneInCurrentWorld(SceneId, VehicleIds, OutMessage);
 	}
@@ -135,16 +138,17 @@ UVehicleSceneManagerSubsystem::ActivateSceneInCurrentWorld(
 
 	if (!Scene->Level.IsNull())
 	{
-		const FString CurrentPackage = World->GetOutermost()->GetName();
-		const FString ExpectedPackage =
-			Scene->Level.ToSoftObjectPath().GetLongPackageName();
-		if (CurrentPackage != ExpectedPackage)
+		const FString CurrentMapName = FPackageName::GetShortName(
+			UWorld::RemovePIEPrefix(World->GetMapName()));
+		const FString ExpectedMapName = FPackageName::GetShortName(
+			Scene->Level.ToSoftObjectPath().GetLongPackageName());
+		if (CurrentMapName != ExpectedMapName)
 		{
 			OutMessage = FString::Printf(
 				TEXT("Scene %s expects %s but the active level is %s."),
 				*SceneId.ToString(),
-				*ExpectedPackage,
-				*CurrentPackage);
+				*ExpectedMapName,
+				*CurrentMapName);
 			return Report(
 				SceneId,
 				EVehicleSceneOperationResult::CurrentLevelMismatch,

@@ -1,6 +1,7 @@
 #include "Vehicles/VehicleActor.h"
 
 #include "Components/ActorComponent.h"
+#include "Components/PrimitiveComponent.h"
 #include "Components/SceneComponent.h"
 #include "Components/StaticMeshComponent.h"
 #include "Core/Interfaces/VehiclePhysicsProviderInterface.h"
@@ -594,6 +595,15 @@ void AVehicleActor::ResetVehicle_Implementation(
 	const FTransform& WorldTransform)
 {
 	SetActorTransform(WorldTransform, false, nullptr, ETeleportType::TeleportPhysics);
+	if (USceneComponent* Root = GetRootComponent())
+	{
+		Root->ComponentVelocity = FVector::ZeroVector;
+		if (UPrimitiveComponent* PrimitiveRoot = Cast<UPrimitiveComponent>(Root))
+		{
+			PrimitiveRoot->SetPhysicsLinearVelocity(FVector::ZeroVector);
+			PrimitiveRoot->SetPhysicsAngularVelocityInDegrees(FVector::ZeroVector);
+		}
+	}
 	VehiclePartController->ResetAllParts();
 	SetDriveInput_Implementation(0.0f, 0.0f, 0.0f, false);
 	ResetDriveVisuals();
