@@ -1,0 +1,71 @@
+#pragma once
+
+#include "CoreMinimal.h"
+#include "GameFramework/Actor.h"
+#include "VehicleV04PhysicsBridgeRunner.generated.h"
+
+class AVehicleActor;
+class AStaticMeshActor;
+
+/** Runtime smoke acceptance for the real V04 Chaos vehicle and UI-facing bridge. */
+UCLASS()
+class VEHICLESIM_API AVehicleV04PhysicsBridgeRunner : public AActor
+{
+	GENERATED_BODY()
+
+public:
+	AVehicleV04PhysicsBridgeRunner();
+
+	virtual void BeginPlay() override;
+	virtual void Tick(float DeltaSeconds) override;
+
+private:
+	void StartScene();
+	void FinishAcceptance();
+	void SetDriveInput(float Throttle, float Brake, float Steering, bool bHandbrake);
+	bool ApplyProviderParameter(FName ParameterId, float Value);
+	float GetForwardSpeedKmh() const;
+	bool PlaceVehicleInsideS03Floor();
+	void LogS03CollisionDiagnostics() const;
+	void LogVehiclePhysicsDiagnostics(const TCHAR* Stage);
+
+	UPROPERTY(Transient)
+	TObjectPtr<AVehicleActor> TestVehicle;
+
+	UPROPERTY(Transient)
+	TObjectPtr<AStaticMeshActor> DebugFloor;
+
+	UPROPERTY(Transient)
+	TObjectPtr<AStaticMeshActor> ControlCube;
+
+	int32 Phase = 0;
+	double PhaseElapsedSeconds = 0.0;
+	double TotalElapsedSeconds = 0.0;
+	bool bCompleted = false;
+
+	bool bSceneSpawned = false;
+	bool bSpawnInsideSceneBounds = false;
+	bool bPhysicsReady = false;
+	bool bMassTelemetryPassed = false;
+	bool bFrictionTelemetryPassed = false;
+	bool bTorqueAccepted = false;
+	bool bBrakeAccepted = false;
+	bool bSuspensionAccepted = false;
+	bool bDrivePassed = false;
+	bool bBrakePassed = false;
+	bool bSteerPassed = false;
+	bool bResetPassed = false;
+	bool bGroundContactPassed = false;
+	bool bControlCubeSpawned = false;
+	bool bControlCubeLanded = false;
+
+	float InitialActorZ = 0.0f;
+	float ControlCubeZ = 0.0f;
+	float ControlCubeVelocityZ = 0.0f;
+	FTransform InitialActorTransform = FTransform::Identity;
+	float DriveSpeedKmh = 0.0f;
+	float SpeedBeforeBrakeKmh = 0.0f;
+	float SpeedAfterBrakeKmh = 0.0f;
+	float StartYawDegrees = 0.0f;
+	float EndYawDegrees = 0.0f;
+};

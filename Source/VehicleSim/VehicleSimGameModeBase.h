@@ -13,5 +13,13 @@ class VEHICLESIM_API AVehicleSimGameModeBase : public AGameModeBase
 
 protected:
 	virtual void BeginPlay() override;
+
+private:
+	void ShowPhysicsPanel();
+
+	UPROPERTY(Transient)
+	TObjectPtr<class UVehiclePhysicsPanelWidget> PhysicsPanel;
+
+	FTimerHandle PhysicsPanelTimer;
 };
 

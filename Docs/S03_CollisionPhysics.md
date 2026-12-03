@@ -1,5 +1,11 @@
 # S03 Vehicle Collision Physics
 
+> 2026-12-03 update: Real V04 collision acceptance now supersedes the isolated
+> rigid-body result as G1 evidence. See `Docs/C_测试矩阵.md` and
+> `Docs/C_物理与参数UI可复现说明.md`. The isolated pawn remains a diagnostic
+> tool only. The current cosmetic deformation still must not be described as
+> plastic or finite-element vehicle damage.
+
 ## Scope
 
 The current S03 dual-vehicle test is an isolated rigid-body collision proxy. It
