@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 1.0,
+  "assetId": "V05",
+  "assetType": "vehicle",
+  "displayName": "Bugatti Chiron Super Sports 300+",
+  "owner": "B",
+  "status": "UE_STATIC_IMPORT_AND_PREVIEW_PASSED_BLUEPRINT_PENDING",
+  "engine": {
+    "name": "Unreal Engine",
+    "version": "5.8.4"
+  },
+  "dcc": {
+    "name": "Blender",
+    "version": "4.2.23 LTS"
+  },
+  "source": {
+    "title": "Bugatti Chiron Super sports 300+",
+    "author": "MdMahib",
+    "sourceUrl": "https://sketchfab.com/3d-models/bugatti-chiron-super-sports-300-4e0d187409d6461483f5113cdde9726c",
+    "license": "CC BY",
+    "licenseEvidence": "08_资源许可/资源来源与许可证台账.csv#CAND-V05-01",
+    "acquiredDate": "2026-11-19",
+    "courseUse": "允许",
+    "attributionRequired": true,
+    "changeNoticeRequired": true
+  },
+  "units": "m",
+  "targetUnits": "cm",
+  "axes": {
+    "blender": {
+      "forward": "+Y",
+      "right": "+X",
+      "up": "+Z"
+    },
+    "unrealTarget": {
+      "forward": "+X",
+      "right": "+Y",
+      "up": "+Z"
+    }
+  },
+  "dimensionsM": {
+    "width": 2.141699,
+    "length": 4.683227,
+    "height": 1.157407
+  },
+  "root": {
+    "objectName": "V05_Root",
+    "origin": "ground_center_between_front_wheels",
+    "blenderLocation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotationDegrees": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sourceScaleCorrection": 0.68,
+    "sourceRotationZDegrees": 180.0
+  },
+  "files": {
+    "blend": {
+      "path": "02_Blender工程/V05_SportsCar.blend",
+      "bytes": 31864461,
+      "sha256": "A076BE565542BCE07AF50AD374D16A55129E088FC89084D0150892794617DA77"
+    },
+    "unrealPartsDirectory": "04_导出/UnrealParts",
+    "unrealPartFbxCount": 28,
+    "collisionFbx": "04_导出/UnrealParts/SM_V05_Collision.fbx",
+    "textureDirectory": "03_贴图/源贴图",
+    "textureManifest": "03_贴图/贴图清单_SHA256.csv",
+    "unrealAssetCopy": "07_Unreal工程副本/V05_SportsCar"
+  },
+  "statistics": {
+    "sourceTextureFiles": 41,
+    "ueTextureAssets": 40,
+    "materialInstances": 28,
+    "partFbxFiles": 28,
+    "lod0Triangles": 186684,
+    "lod1Triangles": 65332,
+    "lod1Percent": 35.0,
+    "lod2Triangles": 14926,
+    "lod2Percent": 8.0,
+    "collisionTriangles": 48,
+    "unrealPartMeshCount": 9
+  },
+  "parts": [
+    {
+      "partId": "body",
+      "objectName": "V05_Body",
+      "unrealObjectName": "SM_V05_Body",
+      "motion": "static",
+      "triangles": 138845,
+      "pivotBlender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unrealActorLocationCm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "partId": "door_fl",
+      "objectName": "V05_Door_FL",
+      "unrealObjectName": "SM_V05_Door_FL",
+      "motion": "hinge",
+      "triangles": 10306,
+      "pivotBlender": [
+        -0.846301,
+        1.018543,
+        0.620657
+      ],
+      "unrealActorLocationCm": [
+        101.854,
+        -84.63,
+        62.066
+      ]
+    },
+    {
+      "partId": "door_fr",
+      "objectName": "V05_Door_FR",
+      "unrealObjectName": "SM_V05_Door_FR",
+      "motion": "hinge",
+      "triangles": 9823,
+      "pivotBlender": [
+        0.846301,
+        1.018543,
+        0.620657
+      ],
+      "unrealActorLocationCm": [
+        101.854,
+        84.63,
+        62.066
+      ]
+    },
+    {
+      "partId": "trunk",
+      "objectName": "V05_Trunk",
+      "unrealObjectName": "SM_V05_Trunk",
+      "motion": "hinge",
+      "triangles": 4167,
+      "pivotBlender": [
+        0.0,
+        1.091767,
+        0.792589
+      ],
+      "unrealActorLocationCm": [
+        109.177,
+        0.0,
+        79.259
+      ]
+    },
+    {
+      "partId": "wheel_fl",
+      "objectName": "V05_Wheel_FL",
+      "unrealObjectName": "SM_V05_Wheel_FL",
+      "motion": "steer_spin",
+      "triangles": 3968,
+      "pivotBlender": [
+        -0.856772,
+        1.403655,
+        0.336894
+      ],
+      "unrealActorLocationCm": [
+        140.365,
+        -85.677,
+        33.689
+      ]
+    },
+    {
+      "partId": "wheel_fr",
+      "objectName": "V05_Wheel_FR",
+      "unrealObjectName": "SM_V05_Wheel_FR",
+      "motion": "steer_spin",
+      "triangles": 3968,
+      "pivotBlender": [
+        0.856772,
+        1.403654,
+        0.336894
+      ],
+      "unrealActorLocationCm": [
+        140.365,
+        85.677,
+        33.689
+      ]
+    },
+    {
+      "partId": "wheel_rl",
+      "objectName": "V05_Wheel_RL",
+      "unrealObjectName": "SM_V05_Wheel_RL",
+      "motion": "spin",
+      "triangles": 4048,
+      "pivotBlender": [
+        -0.819944,
+        -1.257097,
+        0.351092
+      ],
+      "unrealActorLocationCm": [
+        -125.71,
+        -81.994,
+        35.109
+      ]
+    },
+    {
+      "partId": "wheel_rr",
+      "objectName": "V05_Wheel_RR",
+      "unrealObjectName": "SM_V05_Wheel_RR",
+      "motion": "spin",
+      "triangles": 4048,
+      "pivotBlender": [
+        0.819943,
+        -1.257097,
+        0.351092
+      ],
+      "unrealActorLocationCm": [
+        -125.71,
+        81.994,
+        35.109
+      ]
+    },
+    {
+      "partId": "steering_wheel",
+      "objectName": "V05_SteeringWheel",
+      "unrealObjectName": "SM_V05_SteeringWheel",
+      "motion": "rotate",
+      "triangles": 7511,
+      "pivotBlender": [
+        -0.382971,
+        0.642002,
+        0.733798
+      ],
+      "unrealActorLocationCm": [
+        64.2,
+        -38.297,
+        73.38
+      ]
+    }
+  ],
+  "notApplicable": {
+    "hood": "Mid-engine source has no removable hood geometry; it remains static in Body.",
+    "door_rl": "The coupe source has two doors.",
+    "door_rr": "The coupe source has two doors."
+  },
+  "lods": [
+    {
+      "level": 0,
+      "triangles": 186684
+    },
+    {
+      "level": 1,
+      "triangles": 65332,
+      "percentOfLod0": 35.0
+    },
+    {
+      "level": 2,
+      "triangles": 14926,
+      "percentOfLod0": 8.0
+    }
+  ],
+  "collision": {
+    "proxyRoot": "V05_Collision",
+    "compoundParts": [
+      "V05_COL_Chassis",
+      "V05_COL_Cabin",
+      "V05_COL_Front",
+      "V05_COL_Rear"
+    ],
+    "triangleCount": 48
+  },
+  "renders": {
+    "hero": "05_渲染/最终检查/V05_SportsCar_Hero.png",
+    "front": "05_渲染/最终检查/V05_SportsCar_Front.png",
+    "side": "05_渲染/最终检查/V05_SportsCar_Side.png",
+    "rearThreeQuarter": "05_渲染/最终检查/V05_SportsCar_RearThreeQuarter.png",
+    "doorsOpen": "05_渲染/最终检查/V05_SportsCar_DoorsOpen.png",
+    "trunkOpen": "05_渲染/最终检查/V05_SportsCar_TrunkOpen.png",
+    "unrealPreview": "05_渲染/V05_UE_静态预览_2026-12-03.png",
+    "unrealPreviewSha256": "6479E218CE5B67FF205979B06F6BA30E084E2155898705AD2CF264D2E190C20C",
+    "resolution": [
+      1600,
+      900
+    ]
+  },
+  "unreal": {
+    "assetRoot": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar",
+    "meshCount": 9,
+    "lodCountPerPart": 3,
+    "materialCount": 28,
+    "textureCount": 40,
+    "collisionMesh": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Collision/SM_V05_Collision",
+    "previewLevel": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/L_V05_SportsCarPreview"
+  },
+  "checks": {
+    "sourcePreserved": true,
+    "scalePassed": true,
+    "groundContactPassed": true,
+    "rootOriginPassed": true,
+    "doorsSeparated": true,
+    "hoodNotApplicableDocumented": true,
+    "rearDoorsNotApplicableDocumented": true,
+    "trunkSeparated": true,
+    "wheelsSeparated": true,
+    "steeringWheelSeparated": true,
+    "lodBudgetPassed": true,
+    "collisionProxyExported": true,
+    "sixBlenderRendersPassed": true,
+    "sourceTexturesArchived": true,
+    "fbxRoundtripPassed": true,
+    "unrealImportPassed": true,
+    "unrealLodImportPassed": true,
+    "unrealCollisionImportPassed": true,
+    "unrealMaterialSlotsAssigned": true,
+    "unrealVisualCapturePassed": true,
+    "vehicleBlueprintIntegrationPassed": false
+  },
+  "knownIssues": [
+    "源包没有独立 Hood，且后门不适用于双门跑车；Manifest 已记录为不适用。",
+    "源包实际未提供 CalliperZone_diff/gloss/ref 和 Carbon_Fiber_001_normal；材质实例使用共享母材质参数补足，后续如有原图可替换。",
+    "V05 源贴图以独立 gloss 图提供，当前按近似 ORM 采样接入；正式最终着色前应重新打包 AO/Roughness/Metallic 通道，避免把 gloss 直接当作完整 ORM。",
+    "UE 导入提示车体存在近零法线和退化切线；静态预览可见，最终着色打磨前仍建议清理。",
+    "方向盘已独立拆分，但车辆 Blueprint、驾驶、组件控制、碰撞事件与 G1 端到端验收仍由 A/C 完成。"
+  ],
+  "validationEvidence": {
+    "blender": "06_交接资料/V05_Blender工作文件检查.json",
+    "fbxRoundtrip": "06_交接资料/导出回读验收.json",
+    "ueImport": "06_交接资料/UE静态导入.json",
+    "ueMaterials": "06_交接资料/UE共享材质分配.json",
+    "ueStructure": "06_交接资料/UE结构验证.json",
+    "uePreview": "06_交接资料/UE预览捕获.json"
+  }
+}
