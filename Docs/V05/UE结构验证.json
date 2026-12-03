@@ -10,9 +10,9 @@
         11107
       ],
       "lodVertices": [
-        120064,
-        59093,
-        16993
+        119606,
+        58805,
+        16933
       ],
       "materials": [
         {
@@ -237,8 +237,8 @@
         785
       ],
       "lodVertices": [
-        7614,
-        3975,
+        7617,
+        3976,
         1151
       ],
       "materials": [
@@ -308,8 +308,8 @@
         333
       ],
       "lodVertices": [
-        3351,
-        1730,
+        3356,
+        1735,
         522
       ],
       "materials": [
@@ -589,7 +589,14 @@
   "collision": {
     "assetPath": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Collision/SM_V05_Collision.SM_V05_Collision",
     "triangles": 48,
-    "vertices": 96
+    "vertices": 96,
+    "materials": [
+      {
+        "slot": 0,
+        "name": "BasicShapeMaterial",
+        "path": "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+      }
+    ]
   },
   "materialAssets": [
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_bottons.MI_V05_bottons",
@@ -626,47 +633,57 @@
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Badge_gloss.T_V05_Badge_gloss",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Badge_nrml.T_V05_Badge_nrml",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Badge_opac.T_V05_Badge_opac",
+    "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Badge_ORM.T_V05_Badge_ORM",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Badge_ref.T_V05_Badge_ref",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_CalliperBadge_diff.T_V05_CalliperBadge_diff",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_CalliperBadge_gloss.T_V05_CalliperBadge_gloss",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_CalliperBadge_opac.T_V05_CalliperBadge_opac",
+    "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_CalliperBadge_ORM.T_V05_CalliperBadge_ORM",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_CalliperBadge_ref.T_V05_CalliperBadge_ref",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Carbon_Fiber_001_basecolor.T_V05_Carbon_Fiber_001_basecolor",
+    "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Carbon_Fiber_001_ORM.T_V05_Carbon_Fiber_001_ORM",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Carbon_Fiber_001_roughness.T_V05_Carbon_Fiber_001_roughness",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_glass_dark.T_V05_glass_dark",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille1_diff.T_V05_Grille1_diff",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille1_gloss.T_V05_Grille1_gloss",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille1_nrml.T_V05_Grille1_nrml",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille1_opac.T_V05_Grille1_opac",
+    "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille1_ORM.T_V05_Grille1_ORM",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille1_ref.T_V05_Grille1_ref",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille2_diff.T_V05_Grille2_diff",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille2_gloss.T_V05_Grille2_gloss",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille2_nrml.T_V05_Grille2_nrml",
+    "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille2_ORM.T_V05_Grille2_ORM",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille2_ref.T_V05_Grille2_ref",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille3_diff.T_V05_Grille3_diff",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille3_gloss.T_V05_Grille3_gloss",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille3_nrml.T_V05_Grille3_nrml",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille3_opac.T_V05_Grille3_opac",
+    "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille3_ORM.T_V05_Grille3_ORM",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille3_ref.T_V05_Grille3_ref",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_diff.T_V05_Interior_diff",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_emissive.T_V05_Interior_emissive",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_gloss.T_V05_Interior_gloss",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_nrml.T_V05_Interior_nrml",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_opac.T_V05_Interior_opac",
+    "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_ORM.T_V05_Interior_ORM",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_ref.T_V05_Interior_ref",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Light_diff.T_V05_Light_diff",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Light_emissive.T_V05_Light_emissive",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Light_gloss.T_V05_Light_gloss",
+    "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Light_ORM.T_V05_Light_ORM",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Light_ref.T_V05_Light_ref",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1_nrml.T_V05_Wheel1_nrml",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1A_diff.T_V05_Wheel1A_diff",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1A_gloss.T_V05_Wheel1A_gloss",
+    "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1A_ORM.T_V05_Wheel1A_ORM",
     "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1A_ref.T_V05_Wheel1A_ref"
   ],
   "checks": {
     "allNinePartMeshes": true,
     "allPartsHaveThreeLods": true,
     "collisionPresent": true,
+    "collisionMaterialAssigned": true,
     "allMaterialSlotsAssigned": true,
     "steeringWheelPresent": true,
     "vehicleLength468Cm": true

@@ -83,6 +83,24 @@ report["collision"] = {
     "assetPath": collision.get_path_name(),
     "triangles": collision.get_num_triangles(0),
     "vertices": collision.get_num_vertices(0),
+    "materials": [
+        {
+            "slot": index,
+            "name": (
+                collision.get_material(index).get_name()
+                if collision.get_material(index)
+                else None
+            ),
+            "path": (
+                collision.get_material(index).get_path_name()
+                if collision.get_material(index)
+                else None
+            ),
+        }
+        for index in range(
+            static_mesh_subsystem.get_number_materials(collision)
+        )
+    ],
 }
 report["checks"] = {
     "allNinePartMeshes": len(report["parts"]) == len(PART_NAMES),
@@ -90,6 +108,9 @@ report["checks"] = {
         item["lodCount"] == 3 for item in report["parts"].values()
     ),
     "collisionPresent": True,
+    "collisionMaterialAssigned": all(
+        slot["path"] for slot in report["collision"]["materials"]
+    ),
     "allMaterialSlotsAssigned": all(
         all(slot["path"] for slot in item["materials"])
         for item in report["parts"].values()
@@ -109,6 +130,7 @@ report["status"] = (
             report["checks"]["allNinePartMeshes"],
             report["checks"]["allPartsHaveThreeLods"],
             report["checks"]["collisionPresent"],
+            report["checks"]["collisionMaterialAssigned"],
             report["checks"]["steeringWheelPresent"],
             report["checks"]["vehicleLength468Cm"],
         )

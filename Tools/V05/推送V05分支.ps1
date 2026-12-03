@@ -1,9 +1,19 @@
 param(
     [string]$RepoPath = "C:\Users\lhjnc\Documents\Codex\2026-12-01\b-b-b-b-b-github\work\VehicleSim_v07_release",
-    [string]$TokenPath = "C:\Users\lhjnc\Desktop\游戏设计与开发实践任务B\99_工具\GitHub令牌填写.txt"
+    [string]$TokenPath = ""
 )
 
 $ErrorActionPreference = "Stop"
+if ([string]::IsNullOrWhiteSpace($TokenPath)) {
+    $taskRoot = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
+    $tokenFile = Get-ChildItem -LiteralPath $taskRoot -Recurse -File -Filter "GitHub*.txt" |
+        Where-Object { $_.Length -gt 40 } |
+        Select-Object -First 1
+    if (-not $tokenFile) {
+        throw "GitHub token file was not found under $taskRoot"
+    }
+    $TokenPath = $tokenFile.FullName
+}
 $raw = Get-Content -Raw -LiteralPath $TokenPath
 $tokenMatch = [regex]::Match(
     $raw,

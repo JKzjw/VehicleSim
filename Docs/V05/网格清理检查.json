@@ -1,0 +1,222 @@
+{
+  "status": "PASS",
+  "objects": [
+    {
+      "collection": "V05_EXPORT",
+      "object": "V05_Body_Mesh",
+      "facesBefore": 138845,
+      "facesAfter": 138845,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_EXPORT",
+      "object": "V05_Door_FL_Mesh",
+      "facesBefore": 10306,
+      "facesAfter": 10306,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_EXPORT",
+      "object": "V05_Door_FR_Mesh",
+      "facesBefore": 9823,
+      "facesAfter": 9823,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_EXPORT",
+      "object": "V05_Trunk_Mesh",
+      "facesBefore": 4167,
+      "facesAfter": 4167,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_EXPORT",
+      "object": "V05_Wheel_FL_Mesh",
+      "facesBefore": 3968,
+      "facesAfter": 3968,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_EXPORT",
+      "object": "V05_Wheel_FR_Mesh",
+      "facesBefore": 3968,
+      "facesAfter": 3968,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_EXPORT",
+      "object": "V05_Wheel_RL_Mesh",
+      "facesBefore": 4048,
+      "facesAfter": 4048,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_EXPORT",
+      "object": "V05_Wheel_RR_Mesh",
+      "facesBefore": 4048,
+      "facesAfter": 4048,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_EXPORT",
+      "object": "V05_SteeringWheel_Mesh",
+      "facesBefore": 7511,
+      "facesAfter": 7511,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_LOD1",
+      "object": "V05_Body_LOD1",
+      "facesBefore": 48595,
+      "facesAfter": 48595,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_LOD1",
+      "object": "V05_Door_FL_LOD1",
+      "facesBefore": 3607,
+      "facesAfter": 3607,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_LOD1",
+      "object": "V05_Door_FR_LOD1",
+      "facesBefore": 3438,
+      "facesAfter": 3438,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_LOD1",
+      "object": "V05_Trunk_LOD1",
+      "facesBefore": 1457,
+      "facesAfter": 1457,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_LOD1",
+      "object": "V05_Wheel_FL_LOD1",
+      "facesBefore": 1388,
+      "facesAfter": 1388,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_LOD1",
+      "object": "V05_Wheel_FR_LOD1",
+      "facesBefore": 1388,
+      "facesAfter": 1388,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_LOD1",
+      "object": "V05_Wheel_RL_LOD1",
+      "facesBefore": 1416,
+      "facesAfter": 1416,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_LOD1",
+      "object": "V05_Wheel_RR_LOD1",
+      "facesBefore": 1415,
+      "facesAfter": 1415,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_LOD1",
+      "object": "V05_SteeringWheel_LOD1",
+      "facesBefore": 2628,
+      "facesAfter": 2628,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_LOD2",
+      "object": "V05_Body_LOD2",
+      "facesBefore": 11107,
+      "facesAfter": 11107,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_LOD2",
+      "object": "V05_Door_FL_LOD2",
+      "facesBefore": 824,
+      "facesAfter": 824,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_LOD2",
+      "object": "V05_Door_FR_LOD2",
+      "facesBefore": 785,
+      "facesAfter": 785,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_LOD2",
+      "object": "V05_Trunk_LOD2",
+      "facesBefore": 333,
+      "facesAfter": 333,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_LOD2",
+      "object": "V05_Wheel_FL_LOD2",
+      "facesBefore": 316,
+      "facesAfter": 316,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_LOD2",
+      "object": "V05_Wheel_FR_LOD2",
+      "facesBefore": 316,
+      "facesAfter": 316,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_LOD2",
+      "object": "V05_Wheel_RL_LOD2",
+      "facesBefore": 322,
+      "facesAfter": 322,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_LOD2",
+      "object": "V05_Wheel_RR_LOD2",
+      "facesBefore": 323,
+      "facesAfter": 323,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_LOD2",
+      "object": "V05_SteeringWheel_LOD2",
+      "facesBefore": 600,
+      "facesAfter": 600,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_COLLISION",
+      "object": "V05_COL_Chassis",
+      "facesBefore": 6,
+      "facesAfter": 6,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_COLLISION",
+      "object": "V05_COL_Cabin",
+      "facesBefore": 6,
+      "facesAfter": 6,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_COLLISION",
+      "object": "V05_COL_Front",
+      "facesBefore": 6,
+      "facesAfter": 6,
+      "vertexNormalsNonZero": true
+    },
+    {
+      "collection": "V05_COLLISION",
+      "object": "V05_COL_Rear",
+      "facesBefore": 6,
+      "facesAfter": 6,
+      "vertexNormalsNonZero": true
+    }
+  ]
+}

@@ -4,7 +4,7 @@
     "V05_Body": {
       "assetPath": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Body.SM_V05_Body",
       "triangles": 138845,
-      "vertices": 120064,
+      "vertices": 119606,
       "boundsMin": [
         -234.161376953125,
         -100.06783294677734,
@@ -203,7 +203,7 @@
     "V05_Door_FR": {
       "assetPath": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Door_FR.SM_V05_Door_FR",
       "triangles": 9823,
-      "vertices": 7614,
+      "vertices": 7617,
       "boundsMin": [
         -131.67677307128906,
         -22.454879760742188,
@@ -260,7 +260,7 @@
     "V05_Trunk": {
       "assetPath": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Trunk.SM_V05_Trunk",
       "triangles": 4167,
-      "vertices": 3351,
+      "vertices": 3356,
       "boundsMin": [
         5.144930128153646e-06,
         -69.62627410888672,
@@ -567,12 +567,12 @@
       "triangles": 48,
       "vertices": 96,
       "boundsMin": [
-        -231.16140747070312,
+        -231.161376953125,
         -100.65985870361328,
-        12.0
+        12.000003814697266
       ],
       "boundsMax": [
-        230.1613311767578,
+        230.16136169433594,
         100.65988159179688,
         102.0
       ],

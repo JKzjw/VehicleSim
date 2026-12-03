@@ -149,11 +149,13 @@ manifest = {
         "textureManifest": rel(
             os.path.join(TEXTURE_DIR, "贴图清单_SHA256.csv")
         ),
+        "ormTextureDirectory": rel(os.path.join(TEXTURE_DIR, "ORM")),
         "unrealAssetCopy": rel(UE_COPY_DIR),
     },
     "statistics": {
         "sourceTextureFiles": 41,
         "ueTextureAssets": ue_materials["textureCount"],
+        "generatedOrmMaps": 9,
         "materialInstances": ue_materials["materialInstanceCount"],
         "partFbxFiles": readback["fileCount"],
         "lod0Triangles": lod0,
@@ -232,6 +234,10 @@ manifest = {
         "collisionProxyExported": True,
         "sixBlenderRendersPassed": True,
         "sourceTexturesArchived": True,
+        "ormChannelsPacked": True,
+        "collisionMaterialAssigned": (
+            ue_structure["checks"]["collisionMaterialAssigned"]
+        ),
         "fbxRoundtripPassed": readback["status"] == "PASS",
         "unrealImportPassed": ue_import["status"] == "PASS",
         "unrealLodImportPassed": (
@@ -251,7 +257,7 @@ manifest = {
     "knownIssues": [
         "源包没有独立 Hood，且后门不适用于双门跑车；Manifest 已记录为不适用。",
         "源包实际未提供 CalliperZone_diff/gloss/ref 和 Carbon_Fiber_001_normal；材质实例使用共享母材质参数补足，后续如有原图可替换。",
-        "V05 源贴图以独立 gloss 图提供，当前按近似 ORM 采样接入；正式最终着色前应重新打包 AO/Roughness/Metallic 通道，避免把 gloss 直接当作完整 ORM。",
+        "V05 的 ORM 由源 roughness/gloss 规则化生成：R 固定 AO=1，G 使用 roughness 或 1-gloss，B 按材质类别给定金属度；它不是源作者提供的原始 AO/ORM 图。",
         "UE 导入提示车体存在近零法线和退化切线；静态预览可见，最终着色打磨前仍建议清理。",
         "方向盘已独立拆分，但车辆 Blueprint、驾驶、组件控制、碰撞事件与 G1 端到端验收仍由 A/C 完成。",
     ],
@@ -262,6 +268,8 @@ manifest = {
         "ueMaterials": "06_交接资料/UE共享材质分配.json",
         "ueStructure": "06_交接资料/UE结构验证.json",
         "uePreview": "06_交接资料/UE预览捕获.json",
+        "geometryCleanup": "06_交接资料/网格清理检查.json",
+        "ormPacking": "03_贴图/ORM清单.json",
     },
 }
 
@@ -346,11 +354,13 @@ for folder in (
     EXPORT_DIR,
     os.path.join(RENDER_DIR, "最终检查"),
     os.path.join(TEXTURE_DIR, "源贴图"),
+    os.path.join(TEXTURE_DIR, "ORM"),
 ):
     for name in sorted(os.listdir(folder)):
         full_path = os.path.join(folder, name)
         if os.path.isfile(full_path):
             checksum_paths.append(full_path)
+checksum_paths.append(os.path.join(TEXTURE_DIR, "ORM清单.json"))
 
 checksum_lines = []
 seen = set()

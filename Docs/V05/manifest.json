@@ -67,19 +67,21 @@
   "files": {
     "blend": {
       "path": "02_Blender工程/V05_SportsCar.blend",
-      "bytes": 31864461,
-      "sha256": "A076BE565542BCE07AF50AD374D16A55129E088FC89084D0150892794617DA77"
+      "bytes": 31919206,
+      "sha256": "3546051542D9518C3E9419758F487B763292D7935C66BB9EB9FB7F2824DF88C7"
     },
     "unrealPartsDirectory": "04_导出/UnrealParts",
     "unrealPartFbxCount": 28,
     "collisionFbx": "04_导出/UnrealParts/SM_V05_Collision.fbx",
     "textureDirectory": "03_贴图/源贴图",
     "textureManifest": "03_贴图/贴图清单_SHA256.csv",
+    "ormTextureDirectory": "03_贴图/ORM",
     "unrealAssetCopy": "07_Unreal工程副本/V05_SportsCar"
   },
   "statistics": {
     "sourceTextureFiles": 41,
-    "ueTextureAssets": 40,
+    "ueTextureAssets": 49,
+    "generatedOrmMaps": 9,
     "materialInstances": 28,
     "partFbxFiles": 28,
     "lod0Triangles": 186684,
@@ -284,7 +286,7 @@
     "doorsOpen": "05_渲染/最终检查/V05_SportsCar_DoorsOpen.png",
     "trunkOpen": "05_渲染/最终检查/V05_SportsCar_TrunkOpen.png",
     "unrealPreview": "05_渲染/V05_UE_静态预览_2026-12-03.png",
-    "unrealPreviewSha256": "6479E218CE5B67FF205979B06F6BA30E084E2155898705AD2CF264D2E190C20C",
+    "unrealPreviewSha256": "29877E567221EB640347EFF8D2A85A1ACDC80AAD09531B9A7C4AAEF3F5C7B857",
     "resolution": [
       1600,
       900
@@ -295,7 +297,7 @@
     "meshCount": 9,
     "lodCountPerPart": 3,
     "materialCount": 28,
-    "textureCount": 40,
+    "textureCount": 49,
     "collisionMesh": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Collision/SM_V05_Collision",
     "previewLevel": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/L_V05_SportsCarPreview"
   },
@@ -314,6 +316,8 @@
     "collisionProxyExported": true,
     "sixBlenderRendersPassed": true,
     "sourceTexturesArchived": true,
+    "ormChannelsPacked": true,
+    "collisionMaterialAssigned": true,
     "fbxRoundtripPassed": true,
     "unrealImportPassed": true,
     "unrealLodImportPassed": true,
@@ -325,7 +329,7 @@
   "knownIssues": [
     "源包没有独立 Hood，且后门不适用于双门跑车；Manifest 已记录为不适用。",
     "源包实际未提供 CalliperZone_diff/gloss/ref 和 Carbon_Fiber_001_normal；材质实例使用共享母材质参数补足，后续如有原图可替换。",
-    "V05 源贴图以独立 gloss 图提供，当前按近似 ORM 采样接入；正式最终着色前应重新打包 AO/Roughness/Metallic 通道，避免把 gloss 直接当作完整 ORM。",
+    "V05 的 ORM 由源 roughness/gloss 规则化生成：R 固定 AO=1，G 使用 roughness 或 1-gloss，B 按材质类别给定金属度；它不是源作者提供的原始 AO/ORM 图。",
     "UE 导入提示车体存在近零法线和退化切线；静态预览可见，最终着色打磨前仍建议清理。",
     "方向盘已独立拆分，但车辆 Blueprint、驾驶、组件控制、碰撞事件与 G1 端到端验收仍由 A/C 完成。"
   ],
@@ -335,6 +339,8 @@
     "ueImport": "06_交接资料/UE静态导入.json",
     "ueMaterials": "06_交接资料/UE共享材质分配.json",
     "ueStructure": "06_交接资料/UE结构验证.json",
-    "uePreview": "06_交接资料/UE预览捕获.json"
+    "uePreview": "06_交接资料/UE预览捕获.json",
+    "geometryCleanup": "06_交接资料/网格清理检查.json",
+    "ormPacking": "03_贴图/ORM清单.json"
   }
 }

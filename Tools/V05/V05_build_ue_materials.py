@@ -9,6 +9,10 @@ SOURCE_TEXTURE_DIR = (
     r"C:\Users\lhjnc\Desktop\游戏设计与开发实践任务B"
     r"\02_车辆资产\V05_跑车\03_贴图\源贴图"
 )
+ORM_TEXTURE_DIR = (
+    r"C:\Users\lhjnc\Desktop\游戏设计与开发实践任务B"
+    r"\02_车辆资产\V05_跑车\03_贴图\ORM"
+)
 BASE_PATH = "/Game/VehicleSim/Art/Vehicles/V05_SportsCar"
 MESH_PATH = f"{BASE_PATH}/Meshes"
 MATERIAL_PATH = f"{BASE_PATH}/Materials"
@@ -61,10 +65,12 @@ def safe_name(value):
 
 def texture_role(filename):
     lowered = filename.lower()
+    if lowered.endswith("_orm.png"):
+        return "orm"
     if "nrml" in lowered or "normal" in lowered:
         return "normal"
     if "gloss" in lowered or "roughness" in lowered:
-        return "orm"
+        return "source_surface"
     if "emissive" in lowered:
         return "emissive"
     return "base_color"
@@ -234,7 +240,7 @@ def set_texture_for_role(
         ):
             continue
         if role == "orm" and not any(
-            token in stem for token in ("gloss", "roughness")
+            token in stem for token in ("orm", "gloss", "roughness")
         ):
             continue
         material_library.set_material_instance_texture_parameter_value(
@@ -261,6 +267,21 @@ for filename in sorted(os.listdir(SOURCE_TEXTURE_DIR)):
     texture_report.append(
         {
             "source": filename,
+            "asset": texture.get_path_name(),
+            "role": role,
+        }
+    )
+
+for filename in sorted(os.listdir(ORM_TEXTURE_DIR)):
+    if not filename.lower().endswith(".png"):
+        continue
+    asset_name, role, texture = import_texture(
+        os.path.join(ORM_TEXTURE_DIR, filename)
+    )
+    textures[asset_name] = {"role": role, "asset": texture}
+    texture_report.append(
+        {
+            "source": f"ORM/{filename}",
             "asset": texture.get_path_name(),
             "role": role,
         }
@@ -373,6 +394,22 @@ for part_name in PART_NAMES:
     editor_asset.save_loaded_asset(mesh, only_if_is_dirty=True)
     assignment_report[part_name] = assignments
 
+collision_mesh = editor_asset.load_asset(
+    f"{BASE_PATH}/Collision/SM_V05_Collision"
+)
+basic_material = editor_asset.load_asset(
+    "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+)
+if not isinstance(collision_mesh, unreal.StaticMesh):
+    raise RuntimeError("Missing SM_V05_Collision")
+if not basic_material:
+    raise RuntimeError("Missing BasicShapeMaterial")
+for index in range(
+    static_mesh_subsystem.get_number_materials(collision_mesh)
+):
+    collision_mesh.set_material(index, basic_material)
+editor_asset.save_loaded_asset(collision_mesh, only_if_is_dirty=True)
+
 report = {
     "status": (
         "PASS"
@@ -389,6 +426,7 @@ report = {
     "textures": texture_report,
     "materials": material_report,
     "assignments": assignment_report,
+    "collisionMaterial": basic_material.get_path_name(),
     "knownMissingSourceMaps": [
         "CalliperZone_diff.png",
         "CalliperZone_gloss.png",

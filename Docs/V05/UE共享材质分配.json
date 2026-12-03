@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "textureCount": 40,
+  "textureCount": 49,
   "materialInstanceCount": 28,
   "textures": [
     {
@@ -11,7 +11,7 @@
     {
       "source": "Badge_gloss.png",
       "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Badge_gloss.T_V05_Badge_gloss",
-      "role": "orm"
+      "role": "source_surface"
     },
     {
       "source": "Badge_nrml.png",
@@ -36,7 +36,7 @@
     {
       "source": "CalliperBadge_gloss.png",
       "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_CalliperBadge_gloss.T_V05_CalliperBadge_gloss",
-      "role": "orm"
+      "role": "source_surface"
     },
     {
       "source": "CalliperBadge_opac.png",
@@ -56,7 +56,7 @@
     {
       "source": "Carbon_Fiber_001_roughness.jpg",
       "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Carbon_Fiber_001_roughness.T_V05_Carbon_Fiber_001_roughness",
-      "role": "orm"
+      "role": "source_surface"
     },
     {
       "source": "Grille1_diff.png",
@@ -66,7 +66,7 @@
     {
       "source": "Grille1_gloss.png",
       "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille1_gloss.T_V05_Grille1_gloss",
-      "role": "orm"
+      "role": "source_surface"
     },
     {
       "source": "Grille1_nrml.png",
@@ -91,7 +91,7 @@
     {
       "source": "Grille2_gloss.png",
       "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille2_gloss.T_V05_Grille2_gloss",
-      "role": "orm"
+      "role": "source_surface"
     },
     {
       "source": "Grille2_nrml.png",
@@ -111,7 +111,7 @@
     {
       "source": "Grille3_gloss.png",
       "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille3_gloss.T_V05_Grille3_gloss",
-      "role": "orm"
+      "role": "source_surface"
     },
     {
       "source": "Grille3_nrml.png",
@@ -141,7 +141,7 @@
     {
       "source": "Interior_gloss.png",
       "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_gloss.T_V05_Interior_gloss",
-      "role": "orm"
+      "role": "source_surface"
     },
     {
       "source": "Interior_nrml.png",
@@ -171,7 +171,7 @@
     {
       "source": "Light_gloss.png",
       "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Light_gloss.T_V05_Light_gloss",
-      "role": "orm"
+      "role": "source_surface"
     },
     {
       "source": "Light_ref.png",
@@ -186,7 +186,7 @@
     {
       "source": "Wheel1A_gloss.png",
       "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1A_gloss.T_V05_Wheel1A_gloss",
-      "role": "orm"
+      "role": "source_surface"
     },
     {
       "source": "Wheel1A_ref.png",
@@ -202,6 +202,51 @@
       "source": "glass_dark.png",
       "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_glass_dark.T_V05_glass_dark",
       "role": "base_color"
+    },
+    {
+      "source": "ORM/Badge_ORM.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Badge_ORM.T_V05_Badge_ORM",
+      "role": "orm"
+    },
+    {
+      "source": "ORM/CalliperBadge_ORM.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_CalliperBadge_ORM.T_V05_CalliperBadge_ORM",
+      "role": "orm"
+    },
+    {
+      "source": "ORM/Carbon_Fiber_001_ORM.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Carbon_Fiber_001_ORM.T_V05_Carbon_Fiber_001_ORM",
+      "role": "orm"
+    },
+    {
+      "source": "ORM/Grille1_ORM.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille1_ORM.T_V05_Grille1_ORM",
+      "role": "orm"
+    },
+    {
+      "source": "ORM/Grille2_ORM.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille2_ORM.T_V05_Grille2_ORM",
+      "role": "orm"
+    },
+    {
+      "source": "ORM/Grille3_ORM.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille3_ORM.T_V05_Grille3_ORM",
+      "role": "orm"
+    },
+    {
+      "source": "ORM/Interior_ORM.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_ORM.T_V05_Interior_ORM",
+      "role": "orm"
+    },
+    {
+      "source": "ORM/Light_ORM.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Light_ORM.T_V05_Light_ORM",
+      "role": "orm"
+    },
+    {
+      "source": "ORM/Wheel1A_ORM.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1A_ORM.T_V05_Wheel1A_ORM",
+      "role": "orm"
     }
   ],
   "materials": {
@@ -211,7 +256,7 @@
       "textures": {
         "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Badge_diff.T_V05_Badge_diff",
         "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Badge_nrml.T_V05_Badge_nrml",
-        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Badge_gloss.T_V05_Badge_gloss"
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Badge_ORM.T_V05_Badge_ORM"
       }
     },
     "V05_CSR2_Base": {
@@ -229,7 +274,7 @@
       "textures": {
         "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_CalliperBadge_diff.T_V05_CalliperBadge_diff",
         "NormalTexture": null,
-        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_CalliperBadge_gloss.T_V05_CalliperBadge_gloss"
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_CalliperBadge_ORM.T_V05_CalliperBadge_ORM"
       }
     },
     "V05_CSR2_CalliperZone": {
@@ -265,7 +310,7 @@
       "textures": {
         "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Carbon_Fiber_001_basecolor.T_V05_Carbon_Fiber_001_basecolor",
         "NormalTexture": null,
-        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Carbon_Fiber_001_roughness.T_V05_Carbon_Fiber_001_roughness"
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Carbon_Fiber_001_ORM.T_V05_Carbon_Fiber_001_ORM"
       }
     },
     "V05_CSR2_Coloured": {
@@ -283,7 +328,7 @@
       "textures": {
         "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille1_diff.T_V05_Grille1_diff",
         "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille1_nrml.T_V05_Grille1_nrml",
-        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille1_gloss.T_V05_Grille1_gloss"
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille1_ORM.T_V05_Grille1_ORM"
       }
     },
     "V05_CSR2_Grille2": {
@@ -292,7 +337,7 @@
       "textures": {
         "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille2_diff.T_V05_Grille2_diff",
         "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille2_nrml.T_V05_Grille2_nrml",
-        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille2_gloss.T_V05_Grille2_gloss"
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille2_ORM.T_V05_Grille2_ORM"
       }
     },
     "V05_CSR2_Grille3": {
@@ -301,7 +346,7 @@
       "textures": {
         "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille3_diff.T_V05_Grille3_diff",
         "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille3_nrml.T_V05_Grille3_nrml",
-        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille3_gloss.T_V05_Grille3_gloss"
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Grille3_ORM.T_V05_Grille3_ORM"
       }
     },
     "V05_CSR2_Interior": {
@@ -310,7 +355,7 @@
       "textures": {
         "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_diff.T_V05_Interior_diff",
         "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_nrml.T_V05_Interior_nrml",
-        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_gloss.T_V05_Interior_gloss"
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_ORM.T_V05_Interior_ORM"
       }
     },
     "V05_CSR2_InteriorZone2": {
@@ -319,7 +364,7 @@
       "textures": {
         "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_diff.T_V05_Interior_diff",
         "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_nrml.T_V05_Interior_nrml",
-        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_gloss.T_V05_Interior_gloss"
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_ORM.T_V05_Interior_ORM"
       }
     },
     "V05_CSR2_InteriorZone2A": {
@@ -328,7 +373,7 @@
       "textures": {
         "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_diff.T_V05_Interior_diff",
         "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_nrml.T_V05_Interior_nrml",
-        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_gloss.T_V05_Interior_gloss"
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Interior_ORM.T_V05_Interior_ORM"
       }
     },
     "V05_CSR2_Light": {
@@ -342,7 +387,7 @@
       "textures": {
         "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1A_diff.T_V05_Wheel1A_diff",
         "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1_nrml.T_V05_Wheel1_nrml",
-        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1A_gloss.T_V05_Wheel1A_gloss"
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1A_ORM.T_V05_Wheel1A_ORM"
       }
     },
     "V05_CSR2_Wheel1A_Rotor": {
@@ -351,7 +396,7 @@
       "textures": {
         "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1A_diff.T_V05_Wheel1A_diff",
         "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1_nrml.T_V05_Wheel1_nrml",
-        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1A_gloss.T_V05_Wheel1A_gloss"
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1A_ORM.T_V05_Wheel1A_ORM"
       }
     },
     "V05_CSR2_Wheel1A_Tire": {
@@ -360,7 +405,7 @@
       "textures": {
         "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1A_diff.T_V05_Wheel1A_diff",
         "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1_nrml.T_V05_Wheel1_nrml",
-        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1A_gloss.T_V05_Wheel1A_gloss"
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Textures/T_V05_Wheel1A_ORM.T_V05_Wheel1A_ORM"
       }
     },
     "V05_GlassClear": {
@@ -760,6 +805,7 @@
       }
     ]
   },
+  "collisionMaterial": "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial",
   "knownMissingSourceMaps": [
     "CalliperZone_diff.png",
     "CalliperZone_gloss.png",
