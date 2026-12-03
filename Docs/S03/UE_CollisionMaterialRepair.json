@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "createdMaterial": true,
+  "materialPath": "/Game/VehicleSim/Art/Scenes/S03_Showroom/Collision/MI_S03_CollisionPreview.MI_S03_CollisionPreview",
+  "parentPath": "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial",
+  "collisionMeshPath": "/Game/VehicleSim/Art/Scenes/S03_Showroom/Collision/SM_S03_Collision.SM_S03_Collision",
+  "materialSlots": [
+    {
+      "index": 0,
+      "slotName": "MI_S03_CollisionPreview",
+      "material": "/Game/VehicleSim/Art/Scenes/S03_Showroom/Collision/MI_S03_CollisionPreview.MI_S03_CollisionPreview"
+    }
+  ]
+}
