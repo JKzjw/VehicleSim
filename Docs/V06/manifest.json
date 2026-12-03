@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1.0,
+  "assetId": "V06",
+  "assetType": "vehicle",
+  "displayName": "Honda Odyssey Elite 2018",
+  "owner": "B",
+  "status": "UE_STATIC_IMPORT_AND_PREVIEW_PASSED_BLUEPRINT_PENDING",
+  "engine": {
+    "name": "Unreal Engine",
+    "version": "5.8.4"
+  },
+  "dcc": {
+    "name": "Blender",
+    "version": "4.2.23 LTS"
+  },
+  "source": {
+    "title": "Honda Odyssey Elite 2018",
+    "author": "geyges",
+    "sourceUrl": "https://sketchfab.com/3d-models/honda-odyssey-elite-2018-36f5ebdde1954bd58573b60b77500e36",
+    "license": "Sketchfab Free Standard",
+    "licenseEvidence": "08_资源许可/资源来源与许可证台账.csv#CAND-V06-01",
+    "acquiredDate": "2026-11-19",
+    "courseUse": "允许仅用于课程内部展示与提交",
+    "commercialUse": false,
+    "attributionRequired": true,
+    "changeNoticeRequired": true
+  },
+  "units": "m",
+  "targetUnits": "cm",
+  "axes": {
+    "blender": {
+      "forward": "+Y",
+      "right": "+X",
+      "up": "+Z"
+    },
+    "unrealTarget": {
+      "forward": "+X",
+      "right": "+Y",
+      "up": "+Z"
+    }
+  },
+  "dimensionsM": {
+    "width": 2.340613,
+    "length": 5.165867,
+    "height": 1.802276
+  },
+  "root": {
+    "objectName": "V06_Root",
+    "origin": "ground_center_between_front_wheels",
+    "blenderLocation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotationDegrees": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sourceRotationZDegrees": 0.0
+  },
+  "files": {
+    "sourceGlb": "01_源模型/V06_Honda_Odyssey_Original/source/Honda_Odyssey_2018_FM7_Sketchfab.glb",
+    "blend": {
+      "path": "02_Blender工程/V06_MPV.blend",
+      "bytes": 67129675,
+      "sha256": "03013B6EE61AF171A5731828AC26C5DD0ECD6EA1CEE22E279E22C88F6B411049"
+    },
+    "unrealPartsDirectory": "04_导出/UnrealParts",
+    "unrealPartFbxCount": 37,
+    "collisionFbx": "04_导出/UnrealParts/SM_V06_Collision.fbx",
+    "textureDirectory": "03_贴图/源贴图",
+    "textureManifest": "03_贴图/贴图清单_SHA256.csv",
+    "unrealAssetCopy": "07_Unreal工程副本/V06_MPV"
+  },
+  "statistics": {
+    "sourceTextureFiles": 122,
+    "ueTextureAssets": 122,
+    "materialInstances": 99,
+    "partFbxFiles": 37,
+    "unrealPartMeshCount": 12,
+    "lod0Triangles": 319872,
+    "lod1Triangles": 111951,
+    "lod1Percent": 35.0,
+    "lod2Triangles": 25582,
+    "lod2Percent": 8.0,
+    "collisionTriangles": 48
+  },
+  "parts": [
+    {
+      "partId": "body",
+      "objectName": "V06_Body",
+      "unrealObjectName": "SM_V06_Body",
+      "motion": "static",
+      "triangles": 192384,
+      "pivotBlender": [0.0, 0.0, 0.0],
+      "unrealActorLocationCm": [0.0, 0.0, 0.0]
+    },
+    {
+      "partId": "door_fl",
+      "objectName": "V06_Door_FL",
+      "unrealObjectName": "SM_V06_Door_FL",
+      "motion": "hinge",
+      "maxAngleDegrees": 70.0,
+      "triangles": 11223,
+      "pivotBlender": [-0.851672, 1.185453, 1.714752],
+      "unrealActorLocationCm": [118.545, -85.167, 171.475]
+    },
+    {
+      "partId": "door_fr",
+      "objectName": "V06_Door_FR",
+      "unrealObjectName": "SM_V06_Door_FR",
+      "motion": "hinge",
+      "maxAngleDegrees": 70.0,
+      "triangles": 10580,
+      "pivotBlender": [0.851672, 1.185452, 1.714751],
+      "unrealActorLocationCm": [118.545, 85.167, 171.475]
+    },
+    {
+      "partId": "door_rl",
+      "objectName": "V06_Door_RL",
+      "unrealObjectName": "SM_V06_Door_RL",
+      "motion": "slider",
+      "maxSlideMeters": 0.70,
+      "triangles": 9223,
+      "pivotBlender": [-0.737854, 0.0, 1.756603],
+      "unrealActorLocationCm": [0.0, -73.785, 175.66]
+    },
+    {
+      "partId": "door_rr",
+      "objectName": "V06_Door_RR",
+      "unrealObjectName": "SM_V06_Door_RR",
+      "motion": "slider",
+      "maxSlideMeters": 0.70,
+      "triangles": 9219,
+      "pivotBlender": [0.761895, 0.0, 1.756603],
+      "unrealActorLocationCm": [0.0, 76.189, 175.66]
+    },
+    {
+      "partId": "hood",
+      "objectName": "V06_Hood",
+      "unrealObjectName": "SM_V06_Hood",
+      "motion": "hinge",
+      "maxAngleDegrees": 55.0,
+      "triangles": 7939,
+      "pivotBlender": [0.0, 1.551975, 1.918248],
+      "unrealActorLocationCm": [155.197, 0.0, 191.825]
+    },
+    {
+      "partId": "trunk",
+      "objectName": "V06_Trunk",
+      "unrealObjectName": "SM_V06_Trunk",
+      "motion": "hinge",
+      "maxAngleDegrees": 80.0,
+      "triangles": 28753,
+      "pivotBlender": [-0.000005, -1.832042, 2.448548],
+      "unrealActorLocationCm": [-183.204, -0.001, 244.855]
+    },
+    {
+      "partId": "wheel_fl",
+      "objectName": "V06_Wheel_FL",
+      "unrealObjectName": "SM_V06_Wheel_FL",
+      "motion": "steer_spin",
+      "triangles": 11550,
+      "pivotBlender": [-0.849801, 1.635788, 1.1105],
+      "unrealActorLocationCm": [163.579, -84.98, 111.05]
+    },
+    {
+      "partId": "wheel_fr",
+      "objectName": "V06_Wheel_FR",
+      "unrealObjectName": "SM_V06_Wheel_FR",
+      "motion": "steer_spin",
+      "triangles": 11550,
+      "pivotBlender": [0.849801, 1.635789, 1.1105],
+      "unrealActorLocationCm": [163.579, 84.98, 111.05]
+    },
+    {
+      "partId": "wheel_rl",
+      "objectName": "V06_Wheel_RL",
+      "unrealObjectName": "SM_V06_Wheel_RL",
+      "motion": "spin",
+      "triangles": 10480,
+      "pivotBlender": [-0.849801, -1.364206, 1.1105],
+      "unrealActorLocationCm": [-136.421, -84.98, 111.05]
+    },
+    {
+      "partId": "wheel_rr",
+      "objectName": "V06_Wheel_RR",
+      "unrealObjectName": "SM_V06_Wheel_RR",
+      "motion": "spin",
+      "triangles": 10480,
+      "pivotBlender": [0.849801, -1.364205, 1.1105],
+      "unrealActorLocationCm": [-136.421, 84.98, 111.05]
+    },
+    {
+      "partId": "steering_wheel",
+      "objectName": "V06_SteeringWheel",
+      "unrealObjectName": "SM_V06_SteeringWheel",
+      "motion": "rotate",
+      "triangles": 6491,
+      "pivotBlender": [-0.401117, 0.775096, 1.856689],
+      "unrealActorLocationCm": [77.51, -40.112, 185.669]
+    }
+  ],
+  "lods": [
+    {
+      "level": 0,
+      "triangles": 319872
+    },
+    {
+      "level": 1,
+      "triangles": 111951,
+      "percentOfLod0": 35.0
+    },
+    {
+      "level": 2,
+      "triangles": 25582,
+      "percentOfLod0": 8.0
+    }
+  ],
+  "collision": {
+    "proxyRoot": "V06_Collision",
+    "compoundParts": [
+      "V06_COL_Chassis",
+      "V06_COL_Cabin",
+      "V06_COL_Front",
+      "V06_COL_Rear"
+    ],
+    "triangleCount": 48,
+    "unrealCollisionMaterial": "/Engine/BasicShapes/BasicShapeMaterial"
+  },
+  "renders": {
+    "hero": "05_渲染/最终检查/V06_MPV_Hero.png",
+    "front": "05_渲染/最终检查/V06_MPV_Front.png",
+    "side": "05_渲染/最终检查/V06_MPV_Side.png",
+    "rearThreeQuarter": "05_渲染/最终检查/V06_MPV_RearThreeQuarter.png",
+    "allOpen": "05_渲染/最终检查/V06_MPV_AllOpen.png",
+    "unrealPreview": "05_渲染/V06_UE_静态预览_2026-12-03.png",
+    "unrealPreviewSha256": "E6DE120D1192C6F9BD4A00A562633DD3EA6B58AB86635BFAEBF4B7676641CB8F",
+    "resolution": [1600, 900]
+  },
+  "unreal": {
+    "assetRoot": "/Game/VehicleSim/Art/Vehicles/V06_MPV",
+    "meshCount": 12,
+    "lodCountPerPart": 3,
+    "materialCount": 99,
+    "textureCount": 122,
+    "ballCollisionMesh": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Collision/SM_V06_Collision",
+    "previewLevel": "/Game/VehicleSim/Art/Vehicles/V06_MPV/L_V06_MPVPreview"
+  },
+  "checks": {
+    "sourcePreserved": true,
+    "scalePassed": true,
+    "groundContactPassed": true,
+    "rootOriginPassed": true,
+    "doorsSeparated": true,
+    "hoodSeparated": true,
+    "trunkSeparated": true,
+    "wheelsSeparated": true,
+    "steeringWheelSeparated": true,
+    "lodBudgetPassed": true,
+    "collisionProxyExported": true,
+    "fiveBlenderRendersPassed": true,
+    "sourceTexturesArchived": true,
+    "fbxRoundtripPassed": true,
+    "unrealImportPassed": true,
+    "unrealLodImportPassed": true,
+    "unrealCollisionImportPassed": true,
+    "unrealMaterialSlotsAssigned": true,
+    "unrealVisualCapturePassed": true,
+    "sourceMaterialColorFidelityPassed": false,
+    "vehicleBlueprintIntegrationPassed": false
+  },
+  "knownIssues": [
+    "UE 静态预览中部分饰条、轮拱和轮毂区域仍呈明显的橙红色，与 Blender 终图白车外观不完全一致；已修正 LIGHTSILVER 误判并调整发光强度，但最终源槽颜色映射仍需在 A/C 联合场景中复核。",
+    "源模型采用 Sketchfab Free Standard 许可，只允许课程内部使用，不得用于商业发布；交付和展示必须保留作者署名与修改说明。",
+    "车辆 Blueprint、Chaos Vehicles 物理、碰撞事件、部件控制和 UI 仍由 A/C 完成；本 Manifest 不把静态导入写成 G1 完成。",
+    "UE 预览为独立静态拼装关卡，不代表正式游戏中的驾驶、场景切换或重置已验证。"
+  ],
+  "validationEvidence": {
+    "blender": "06_交接资料/V06_Blender工作文件检查_2026-12-03.json",
+    "fbxRoundtrip": "06_交接资料/导出回读验收.json",
+    "ueImport": "06_交接资料/UE静态导入.json",
+    "ueMaterials": "06_交接资料/UE材质分配.json",
+    "ueMaterialDependencies": "06_交接资料/UE材质依赖检查_2026-12-03.json",
+    "uePreview": "06_交接资料/UE静态预览.json"
+  }
+}

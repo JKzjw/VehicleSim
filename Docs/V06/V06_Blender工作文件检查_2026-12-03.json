@@ -1,0 +1,198 @@
+{
+  "assetId": "V06",
+  "status": "BLENDER_WORKFILE_CREATED_LOD_COLLISION_RENDER_PASSED",
+  "source": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V06_MPV\\01_源模型\\V06_Honda_Odyssey_Original\\source\\Honda_Odyssey_2018_FM7_Sketchfab.glb",
+  "sourceUnits": "meters",
+  "sourceRotationZDegrees": 180.0,
+  "bounds": {
+    "minimum": [
+      -1.170307,
+      -2.582934,
+      0.73773
+    ],
+    "maximum": [
+      1.170306,
+      2.582934,
+      2.540005
+    ],
+    "dimensions": [
+      2.340613,
+      5.165867,
+      1.802276
+    ]
+  },
+  "sourceGroupCounts": {
+    "V06_Door_FL": 35,
+    "V06_Door_FR": 32,
+    "V06_Door_RL": 27,
+    "V06_Door_RR": 27,
+    "V06_Hood": 7,
+    "V06_Trunk": 41,
+    "V06_SteeringWheel": 17,
+    "V06_Wheel_FL": 17,
+    "V06_Wheel_FR": 17,
+    "V06_Wheel_RL": 17,
+    "V06_Wheel_RR": 17,
+    "V06_Body": 417
+  },
+  "parts": {
+    "V06_Body": {
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "motionType": "static",
+      "triangles": 192384
+    },
+    "V06_Door_FL": {
+      "pivot": [
+        -0.851672,
+        1.185453,
+        1.714752
+      ],
+      "motionType": "hinge",
+      "triangles": 11223
+    },
+    "V06_Door_FR": {
+      "pivot": [
+        0.851672,
+        1.185452,
+        1.714751
+      ],
+      "motionType": "hinge",
+      "triangles": 10580
+    },
+    "V06_Door_RL": {
+      "pivot": [
+        -0.737854,
+        0.0,
+        1.756603
+      ],
+      "motionType": "slider",
+      "triangles": 9223
+    },
+    "V06_Door_RR": {
+      "pivot": [
+        0.761895,
+        0.0,
+        1.756603
+      ],
+      "motionType": "slider",
+      "triangles": 9219
+    },
+    "V06_Hood": {
+      "pivot": [
+        0.0,
+        1.551975,
+        1.918248
+      ],
+      "motionType": "hinge",
+      "triangles": 7939
+    },
+    "V06_Trunk": {
+      "pivot": [
+        -5e-06,
+        -1.832042,
+        2.448548
+      ],
+      "motionType": "hinge",
+      "triangles": 28753
+    },
+    "V06_Wheel_FL": {
+      "pivot": [
+        -0.849801,
+        1.635788,
+        1.1105
+      ],
+      "motionType": "steer_spin",
+      "triangles": 11550
+    },
+    "V06_Wheel_FR": {
+      "pivot": [
+        0.849801,
+        1.635789,
+        1.1105
+      ],
+      "motionType": "steer_spin",
+      "triangles": 11550
+    },
+    "V06_Wheel_RL": {
+      "pivot": [
+        -0.849801,
+        -1.364206,
+        1.1105
+      ],
+      "motionType": "spin",
+      "triangles": 10480
+    },
+    "V06_Wheel_RR": {
+      "pivot": [
+        0.849801,
+        -1.364205,
+        1.1105
+      ],
+      "motionType": "spin",
+      "triangles": 10480
+    },
+    "V06_SteeringWheel": {
+      "pivot": [
+        -0.401117,
+        0.775096,
+        1.856689
+      ],
+      "motionType": "rotate",
+      "triangles": 6491
+    }
+  },
+  "doorMappings": {
+    "door_fl": "boneDoorLF / hinge",
+    "door_fr": "boneDoorRF / hinge",
+    "door_rl": "boneDoorLR / slider",
+    "door_rr": "boneDoorRR / slider"
+  },
+  "lodTriangles": {
+    "LOD1": {
+      "V06_Body_LOD1": 67334,
+      "V06_Door_FL_LOD1": 3928,
+      "V06_Door_FR_LOD1": 3703,
+      "V06_Door_RL_LOD1": 3228,
+      "V06_Door_RR_LOD1": 3226,
+      "V06_Hood_LOD1": 2778,
+      "V06_Trunk_LOD1": 10063,
+      "V06_Wheel_FL_LOD1": 4042,
+      "V06_Wheel_FR_LOD1": 4042,
+      "V06_Wheel_RL_LOD1": 3668,
+      "V06_Wheel_RR_LOD1": 3668,
+      "V06_SteeringWheel_LOD1": 2271
+    },
+    "LOD2": {
+      "V06_Body_LOD2": 15390,
+      "V06_Door_FL_LOD2": 897,
+      "V06_Door_FR_LOD2": 846,
+      "V06_Door_RL_LOD2": 737,
+      "V06_Door_RR_LOD2": 737,
+      "V06_Hood_LOD2": 635,
+      "V06_Trunk_LOD2": 2299,
+      "V06_Wheel_FL_LOD2": 924,
+      "V06_Wheel_FR_LOD2": 923,
+      "V06_Wheel_RL_LOD2": 838,
+      "V06_Wheel_RR_LOD2": 838,
+      "V06_SteeringWheel_LOD2": 518
+    }
+  },
+  "collisionObjects": [
+    "V06_COL_Chassis",
+    "V06_COL_Cabin",
+    "V06_COL_Front",
+    "V06_COL_Rear"
+  ],
+  "renders": {
+    "Hero": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V06_MPV\\05_渲染\\最终检查\\V06_MPV_Hero.png",
+    "Front": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V06_MPV\\05_渲染\\最终检查\\V06_MPV_Front.png",
+    "Side": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V06_MPV\\05_渲染\\最终检查\\V06_MPV_Side.png",
+    "RearThreeQuarter": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V06_MPV\\05_渲染\\最终检查\\V06_MPV_RearThreeQuarter.png",
+    "AllOpen": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V06_MPV\\05_渲染\\最终检查\\V06_MPV_AllOpen.png"
+  },
+  "blend": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V06_MPV\\02_Blender工程\\V06_MPV.blend"
+}

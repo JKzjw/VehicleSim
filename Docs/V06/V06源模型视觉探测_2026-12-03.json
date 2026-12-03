@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "source": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V06_MPV\\01_源模型\\V06_Honda_Odyssey_Original\\source\\Honda_Odyssey_2018_FM7_Sketchfab.glb",
+  "renders": {
+    "FrontThreeQuarter": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V06_MPV\\05_渲染\\源模型探测\\V06_source_FrontThreeQuarter.png",
+    "Front": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V06_MPV\\05_渲染\\源模型探测\\V06_source_Front.png",
+    "RearThreeQuarter": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V06_MPV\\05_渲染\\源模型探测\\V06_source_RearThreeQuarter.png",
+    "LeftSide": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V06_MPV\\05_渲染\\源模型探测\\V06_source_LeftSide.png",
+    "RightSide": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V06_MPV\\05_渲染\\源模型探测\\V06_source_RightSide.png",
+    "Top": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V06_MPV\\05_渲染\\源模型探测\\V06_source_Top.png"
+  },
+  "objects": 681,
+  "meshes": 673
+}
