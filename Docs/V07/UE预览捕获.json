@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "level": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/L_V07_WagonPreview",
+  "cameraLocation": [
+    800.0,
+    750.0,
+    330.0
+  ],
+  "cameraRotation": [
+    -12.436956367545234,
+    -138.57633437499737,
+    -2.3118661881562114e-07
+  ],
+  "actorCount": 17,
+  "renderPath": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\05_渲染\\V07_UE_静态预览_2026-12-01.png"
+}

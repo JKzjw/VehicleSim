@@ -2,7 +2,7 @@
 
 #include "CoreMinimal.h"
 #include "Core/Interfaces/VehicleControlInterface.h"
-#include "GameFramework/Actor.h"
+#include "GameFramework/Pawn.h"
 #include "VehicleActor.generated.h"
 
 class UActorComponent;
@@ -10,6 +10,7 @@ class UStaticMeshComponent;
 class USceneComponent;
 class UVehiclePartController;
 class UVehicleProfileDataAsset;
+class UVehicleChaosPhysicsComponent;
 
 /**
  * Native base for BP_Vehicle_VXX.
@@ -20,12 +21,14 @@ class UVehicleProfileDataAsset;
  * UVehiclePartController.
  */
 UCLASS(Blueprintable)
-class VEHICLESIM_API AVehicleActor : public AActor, public IVehicleControlInterface
+class VEHICLESIM_API AVehicleActor : public APawn, public IVehicleControlInterface
 {
 	GENERATED_BODY()
 
 public:
 	AVehicleActor();
+
+	void EnsurePhysicsReadyForAcceptance();
 
 	UFUNCTION(BlueprintCallable, Category = "Vehicle|Hierarchy")
 	bool ValidateFixedHierarchy(TArray<FString>& OutErrors) const;
@@ -41,6 +44,12 @@ public:
 
 	UFUNCTION(BlueprintPure, Category = "Vehicle|Physics")
 	UActorComponent* GetVehiclePhysicsComponent() const;
+
+	UFUNCTION(BlueprintPure, Category = "Vehicle|Collision")
+	bool HasImpactDeformation() const;
+
+	UFUNCTION(BlueprintCallable, Category = "Vehicle|Collision")
+	void ApplyCollisionDamage(float ImpactSpeedKmh, float ImpactImpulseNs);
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Vehicle|Config")
 	TObjectPtr<UVehicleProfileDataAsset> VehicleProfile;
@@ -84,8 +93,28 @@ public:
 		meta = (ClampMin = "0.0", Units = "s"))
 	float ImpactEventCooldownSeconds = 0.15f;
 
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Vehicle|Collision",
+		meta = (ClampMin = "0.0", Units = "km/h"))
+	float VisualDeformationMinSpeedKmh = 10.0f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Vehicle|Collision",
+		meta = (ClampMin = "0.0"))
+	float VisualDeformationMinImpulseNs = 2000.0f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Vehicle|Collision",
+		meta = (ClampMin = "0.0", Units = "cm"))
+	float VisualCrushDepthCm = 24.0f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Vehicle|Collision",
+		meta = (ClampMin = "0.0", Units = "cm"))
+	float VisualCrushLiftCm = 10.0f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Vehicle|Collision",
+		meta = (ClampMin = "0.0", Units = "deg"))
+	float VisualHoodLiftDegrees = 24.0f;
+
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Vehicle|Hierarchy")
-	TObjectPtr<USceneComponent> VehicleRoot;
+	TObjectPtr<UStaticMeshComponent> VehicleRoot;
 
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Vehicle|Hierarchy")
 	TObjectPtr<USceneComponent> VisualRoot;
@@ -101,6 +130,9 @@ public:
 
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Vehicle|Parts")
 	TObjectPtr<UVehiclePartController> VehiclePartController;
+
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Vehicle|Physics")
+	TObjectPtr<UVehicleChaosPhysicsComponent> ChaosVehicleMovement;
 
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Vehicle|Parts")
 	TObjectPtr<UStaticMeshComponent> Body;
@@ -178,6 +210,7 @@ public:
 	TObjectPtr<UStaticMeshComponent> Wheel_RR;
 
 protected:
+	virtual void BeginPlay() override;
 	virtual void PostInitializeComponents() override;
 	virtual void Tick(float DeltaSeconds) override;
 	virtual void NotifyHit(
@@ -212,8 +245,18 @@ protected:
 	UFUNCTION()
 	void HandlePartChanged(EVehiclePartId PartId, float CurrentValue);
 
+	UFUNCTION()
+	void HandleRootHit(
+		UPrimitiveComponent* HitComponent,
+		AActor* OtherActor,
+		UPrimitiveComponent* OtherComponent,
+		FVector NormalImpulse,
+		const FHitResult& Hit);
+
 private:
 	TArray<FVehiclePartDefinition> BuildDefaultPartDefinitions() const;
+	void ConfigureChaosPhysics();
+	void EnsureRootPhysicsState();
 	void CacheDriveRestTransforms();
 	void ApplyDriveVisuals(float DeltaSeconds);
 	void ResetDriveVisuals();
@@ -222,6 +265,8 @@ private:
 		const FTransform& RestTransform,
 		const FVector& Axis,
 		float AngleDegrees);
+	void ApplyImpactDeformation(float ImpactSpeedKmh, float ImpactImpulseNs);
+	void RestoreImpactDeformation();
 
 	float ThrottleInput = 0.0f;
 	float BrakeInput = 0.0f;
@@ -238,6 +283,10 @@ private:
 	FTransform WheelRLSpinRestTransform = FTransform::Identity;
 	FTransform WheelRRSpinRestTransform = FTransform::Identity;
 	FTransform SteeringWheelRestTransform = FTransform::Identity;
+	FTransform BodyImpactRestTransform = FTransform::Identity;
+	FTransform HoodHingeImpactRestTransform = FTransform::Identity;
+	float ImpactDeformationAlpha = 0.0f;
+	bool bImpactDeformationApplied = false;
 
 	UPROPERTY(Transient)
 	TObjectPtr<AActor> LastImpactActor;
