@@ -23,6 +23,8 @@ DEFINE_LOG_CATEGORY_STATIC(LogCV04ParameterResponse, Log, All);
 
 namespace
 {
+namespace ParameterResponseValidation
+{
 	constexpr float StartZ = 20.0f;
 	constexpr float StageSettleSeconds = 0.6f;
 	constexpr float ImpactImpulseNs = 180000.0f;
@@ -51,6 +53,9 @@ namespace
 			|| MeshPath.Contains(TEXT("SM_S03_Showroom"));
 	}
 }
+}
+
+using namespace ParameterResponseValidation;
 
 AVehicleV04ParameterResponseRunner::AVehicleV04ParameterResponseRunner()
 {

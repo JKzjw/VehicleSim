@@ -25,6 +25,8 @@ DEFINE_LOG_CATEGORY_STATIC(LogV04PhysicsBridge, Log, All);
 
 namespace
 {
+namespace PhysicsBridgeValidation
+{
 	constexpr float TelemetryTolerance = 0.05f;
 	constexpr float MinimumDriveSpeedKmh = 2.0f;
 	constexpr float MinimumBrakeSpeedDropKmh = 0.75f;
@@ -83,6 +85,10 @@ namespace
 		}
 	}
 }
+}
+
+using namespace PhysicsBridgeValidation;
+
 AVehicleV04PhysicsBridgeRunner::AVehicleV04PhysicsBridgeRunner()
 {
 	PrimaryActorTick.bCanEverTick = true;

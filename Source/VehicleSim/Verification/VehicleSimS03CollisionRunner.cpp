@@ -329,5 +329,39 @@ void AVehicleSimS03CollisionRunner::FinishAcceptance()
 		return;
 	}
 
-	FPlatformMisc::RequestExitWithStatus(false, bPassed ? 0 : 5);
+	if (!FParse::Param(
+		FCommandLine::Get(),
+		TEXT("ExitAfterS03CollisionAcceptance")))
+	{
+		UE_LOG(LogTemp, Display,
+			TEXT("S03_DUAL_VEHICLE_ACCEPTANCE_READY_FOR_EXTERNAL_EXIT"));
+		return;
+	}
+
+	PendingExitStatus = bPassed ? 0 : 5;
+	GetWorld()->GetTimerManager().SetTimer(
+		ExitTimer,
+		this,
+		&AVehicleSimS03CollisionRunner::RequestAcceptanceExit,
+		1.0f,
+		false);
+}
+
+void AVehicleSimS03CollisionRunner::RequestAcceptanceExit()
+{
+	if (VehicleA)
+	{
+		VehicleA->GetPhysicsBody()->SetSimulatePhysics(false);
+		VehicleA->SetActorTickEnabled(false);
+	}
+	if (VehicleB)
+	{
+		VehicleB->GetPhysicsBody()->SetSimulatePhysics(false);
+		VehicleB->SetActorTickEnabled(false);
+	}
+
+	UE_LOG(LogTemp, Display,
+		TEXT("S03_DUAL_VEHICLE_ACCEPTANCE_EXIT status=%d"),
+		PendingExitStatus);
+	FPlatformMisc::RequestExitWithStatus(false, PendingExitStatus);
 }

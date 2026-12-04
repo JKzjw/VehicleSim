@@ -28,6 +28,8 @@ DEFINE_LOG_CATEGORY_STATIC(LogCV04HeadOn, Log, All);
 
 namespace
 {
+namespace HeadOnValidation
+{
 	AStaticMeshActor* FindS03CollisionProxy(UWorld* World)
 	{
 		if (!World)
@@ -91,6 +93,9 @@ namespace
 		}
 	}
 }
+}
+
+using namespace HeadOnValidation;
 
 AVehicleV04HeadOnRunner::AVehicleV04HeadOnRunner()
 {

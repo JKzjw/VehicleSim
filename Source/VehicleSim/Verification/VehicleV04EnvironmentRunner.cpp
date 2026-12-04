@@ -23,6 +23,8 @@ DEFINE_LOG_CATEGORY_STATIC(LogCV04Environment, Log, All);
 
 namespace
 {
+namespace EnvironmentValidation
+{
 	constexpr float ImpactGapCm = 40.0f;
 	constexpr float ImpactSpeedCmPerSecond = 1000.0f;
 	constexpr float MinimumImpactSpeedKmh = 10.0f;
@@ -204,6 +206,9 @@ namespace
 		return MostForward;
 	}
 }
+}
+
+using namespace EnvironmentValidation;
 
 AVehicleV04EnvironmentRunner::AVehicleV04EnvironmentRunner()
 {
