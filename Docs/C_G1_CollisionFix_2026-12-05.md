@@ -73,3 +73,24 @@ $process.ExitCode
 `S03_COL_Proxy` 地面上的真实 Chaos Vehicles 自由驾驶验收。真实车辆物理、参数
 UI、环境碰撞和双车真实车辆碰撞使用 C 的正式 V04 Runner，见
 `Docs/C_FinalIntegration_2026-12-05.md`。
+
+## 真实 V04 S03 冒烟测试
+
+在补齐 S03 场景注册表和场景配置后，真实 V04 已能生成到 S03，物理组件、质量、
+摩擦、扭矩、制动力和悬挂遥测均可读取，四轮也有地面接触，但自由驾驶仍失败：
+
+- 状态：FAIL
+- `sceneSpawn`: true
+- `physicsReady`: true
+- `groundContact`: true
+- `driveBehavior`: false
+- `steerBehavior`: false
+- `resetBehavior`: false
+- `driveSpeedKmh`: `0.000`
+- `startYawDegrees`: `180.000`
+- `endYawDegrees`: `-180.000`
+
+证据：`Docs/Reports/C/C_V04PhysicsBridge_S03_AfterG1Fix_FAIL.json`
+
+因此，本修复关闭的是“双车代理碰撞未检测”问题；S03 真实 V04 自由驾驶仍需继续
+处理 `S03_COL_Proxy` 地面接触。G1 驾驶项不能据此标记为通过。
