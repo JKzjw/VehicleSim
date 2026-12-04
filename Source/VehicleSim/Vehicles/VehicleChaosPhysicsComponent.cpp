@@ -67,6 +67,15 @@ UVehicleChaosWheelRear::UVehicleChaosWheelRear()
 
 UVehicleChaosPhysicsComponent::UVehicleChaosPhysicsComponent()
 {
+	// Static-mesh vehicles cannot use skeletal-wheel constraint suspension.
+	// Set this before component registration so the Chaos vehicle is created
+	// through the force-based suspension path from its first physics state.
+	if (IConsoleVariable* ConstraintSuspension = IConsoleManager::Get()
+		.FindConsoleVariable(TEXT("p.Vehicle.DisableConstraintSuspension")))
+	{
+		ConstraintSuspension->Set(1, ECVF_SetByGameSetting);
+	}
+
 	bMechanicalSimEnabled = true;
 	bSuspensionEnabled = true;
 	bWheelFrictionEnabled = true;
@@ -120,7 +129,17 @@ void UVehicleChaosPhysicsComponent::BeginPlay()
 	Super::BeginPlay();
 	ApplyVehicleProfile(PhysicsProfile);
 	SetSleeping(false);
-	SetTargetGear(1, true);
+	const bool bLegacyWheelTuning = FParse::Param(
+		FCommandLine::Get(),
+		TEXT("CPhysicsLegacyWheelTuning"));
+	if (bLegacyWheelTuning)
+	{
+		SetTargetGear(1, true);
+	}
+	else
+	{
+		EnsureDriveGearEngaged();
+	}
 	RuntimeWheelTuningAttempts = 0;
 	if (UWorld* World = GetWorld())
 	{
@@ -150,19 +169,27 @@ void UVehicleChaosPhysicsComponent::ConfigureWheelSetups()
 	AddWheel(
 		UVehicleChaosWheelFront::StaticClass(),
 		TEXT("Wheel_FL"),
-		FVector(-0.246f, -90.609f, 47.686f));
+		PhysicsProfile
+			? PhysicsProfile->FrontLeftWheelOffset
+			: FVector(-0.246f, -90.609f, 47.686f));
 	AddWheel(
 		UVehicleChaosWheelFront::StaticClass(),
 		TEXT("Wheel_FR"),
-		FVector(-0.246f, 90.609f, 47.686f));
+		PhysicsProfile
+			? PhysicsProfile->FrontRightWheelOffset
+			: FVector(-0.246f, 90.609f, 47.686f));
 	AddWheel(
 		UVehicleChaosWheelRear::StaticClass(),
 		TEXT("Wheel_RL"),
-		FVector(-374.867f, -90.633f, 47.686f));
+		PhysicsProfile
+			? PhysicsProfile->RearLeftWheelOffset
+			: FVector(-374.867f, -90.633f, 47.686f));
 	AddWheel(
 		UVehicleChaosWheelRear::StaticClass(),
 		TEXT("Wheel_RR"),
-		FVector(-374.867f, 90.623f, 47.686f));
+		PhysicsProfile
+			? PhysicsProfile->RearRightWheelOffset
+			: FVector(-374.867f, 90.623f, 47.686f));
 }
 
 void UVehicleChaosPhysicsComponent::ApplyVehicleProfile(
@@ -194,6 +221,26 @@ void UVehicleChaosPhysicsComponent::ApplyVehicleProfile(
 	RearSuspensionStiffness = FMath::Max(Profile->RearSuspensionStiffness, 0.0f);
 	FrontSuspensionDamping = FMath::Clamp(Profile->FrontSuspensionDamping, 0.0f, 1.0f);
 	RearSuspensionDamping = FMath::Clamp(Profile->RearSuspensionDamping, 0.0f, 1.0f);
+	const bool bLegacyWheelTuning = FParse::Param(
+		FCommandLine::Get(),
+		TEXT("CPhysicsLegacyWheelTuning"));
+	if (!bLegacyWheelTuning)
+	{
+		ConfigureWheelSetups();
+	}
+
+	if (!bLegacyWheelTuning && Wheels.Num() == WheelSetups.Num())
+	{
+		for (int32 WheelIndex = 0; WheelIndex < Wheels.Num(); ++WheelIndex)
+		{
+			if (UChaosVehicleWheel* Wheel = Wheels[WheelIndex])
+			{
+				Wheel->WheelRadius = FMath::Max(Profile->WheelRadiusCm, 1.0f);
+				Wheel->WheelWidth = FMath::Max(Profile->WheelWidthCm, 1.0f);
+				Wheel->WheelMass = FMath::Max(Profile->WheelMassKg, 1.0f);
+			}
+		}
+	}
 }
 
 void UVehicleChaosPhysicsComponent::ConfigureEngineTorqueCurve()
@@ -211,6 +258,24 @@ void UVehicleChaosPhysicsComponent::ConfigureEngineTorqueCurve()
 	Curve->AddKey(MaxRpm, 0.68f);
 }
 
+void UVehicleChaosPhysicsComponent::EnsureDriveGearEngaged()
+{
+	if (GetCurrentGear() == 1)
+	{
+		if (GetTargetGear() != 1)
+		{
+			SetTargetGear(1, true);
+		}
+		return;
+	}
+
+	// SetTargetGear is a no-op when TargetGear already equals the requested
+	// gear. Passing through neutral guarantees the physical transmission is
+	// synchronized even when the component starts with TargetGear=1/CurrentGear=0.
+	SetTargetGear(0, true);
+	SetTargetGear(1, true);
+}
+
 bool UVehicleChaosPhysicsComponent::ApplyRuntimeWheelTuning()
 {
 	if (!HasReadyRuntimeWheelState())
@@ -222,6 +287,17 @@ bool UVehicleChaosPhysicsComponent::ApplyRuntimeWheelTuning()
 	{
 		const bool bFront =
 			WheelIndex == FrontLeftWheel || WheelIndex == FrontRightWheel;
+		const bool bLegacyWheelTuning = FParse::Param(
+			FCommandLine::Get(),
+			TEXT("CPhysicsLegacyWheelTuning"));
+		if (!bLegacyWheelTuning)
+		{
+			SetWheelRadius(
+				WheelIndex,
+				PhysicsProfile
+					? FMath::Max(PhysicsProfile->WheelRadiusCm, 1.0f)
+					: 47.686f);
+		}
 		ApplyWheelFriction(
 			WheelIndex,
 			bFront ? FrontTireFriction : RearTireFriction);
@@ -233,6 +309,14 @@ bool UVehicleChaosPhysicsComponent::ApplyRuntimeWheelTuning()
 			DefaultSuspensionMaxRaise,
 			DefaultSuspensionMaxDrop);
 		ApplyWheelBrakeTorque(WheelIndex, MaxBrakeTorqueNm);
+		if (bFront && !bLegacyWheelTuning)
+		{
+			ApplyWheelSteeringAngle(
+				WheelIndex,
+				PhysicsProfile
+					? PhysicsProfile->MaxSteeringAngleDegrees
+					: 35.0f);
+		}
 	}
 	return true;
 }
@@ -352,6 +436,14 @@ void UVehicleChaosPhysicsComponent::ApplyDriveInput(
 		|| bHandbrake;
 	if (bHasActiveInput)
 	{
+		if (Throttle > KINDA_SMALL_NUMBER
+			&& GetCurrentGear() == 0
+			&& !FParse::Param(
+				FCommandLine::Get(),
+				TEXT("CPhysicsLegacyWheelTuning")))
+		{
+			EnsureDriveGearEngaged();
+		}
 		if (UPrimitiveComponent* Primitive = GetOwner()
 			? Cast<UPrimitiveComponent>(GetOwner()->GetRootComponent())
 			: nullptr)
@@ -381,6 +473,50 @@ const FWheelsOutput* UVehicleChaosPhysicsComponent::GetWheelOutput(
 		: nullptr;
 }
 
+void UVehicleChaosPhysicsComponent::LogRuntimeWheelDynamics(
+	const TCHAR* Stage) const
+{
+	if (!HasReadyRuntimeWheelState())
+	{
+		UE_LOG(LogTemp, Warning,
+			TEXT("CHAOS_WHEEL_INTERNAL: stage=%s unavailable"),
+			Stage);
+		return;
+	}
+
+	for (int32 WheelIndex = 0;
+		WheelIndex < VehicleSimulationPT->PVehicle->Wheels.Num();
+		++WheelIndex)
+	{
+		const Chaos::FSimpleWheelSim& Wheel =
+			VehicleSimulationPT->PVehicle->Wheels[WheelIndex];
+		const FVector FrictionForce = Wheel.GetForceFromFriction();
+		const UChaosVehicleWheel* WheelObject =
+			Wheels.IsValidIndex(WheelIndex) ? Wheels[WheelIndex] : nullptr;
+		const FVector SetupOffset =
+			WheelSetups.IsValidIndex(WheelIndex)
+				? WheelSetups[WheelIndex].AdditionalOffset
+				: FVector::ZeroVector;
+		UE_LOG(LogTemp, Display,
+			TEXT("CHAOS_WHEEL_INTERNAL: stage=%s index=%d setupOffset=%s objectRadius=%.3f effectiveRadius=%.3f contact=%d load=%.3f surfaceFriction=%.3f driveTorque=%.3f brakeTorque=%.3f angularVelocity=%.5f roadSpeed=%.5f wheelSpeed=%.5f slip=%.5f frictionForce=%s"),
+			Stage,
+			WheelIndex,
+			*SetupOffset.ToCompactString(),
+			WheelObject ? WheelObject->WheelRadius : -1.0f,
+			Wheel.GetEffectiveRadius(),
+			Wheel.InContact(),
+			Wheel.GetWheelLoadForce(),
+			Wheel.GetSurfaceFriction(),
+			Wheel.GetDriveTorque(),
+			Wheel.GetBrakeTorque(),
+			Wheel.GetAngularVelocity(),
+			Wheel.GetRoadSpeed(),
+			Wheel.GetWheelGroundSpeed(),
+			Wheel.GetNormalizedLongitudinalSlip(),
+			*FrictionForce.ToCompactString());
+	}
+}
+
 void UVehicleChaosPhysicsComponent::ResetVehiclePhysics(
 	const FVector& LinearVelocity)
 {
@@ -392,7 +528,7 @@ void UVehicleChaosPhysicsComponent::ResetVehiclePhysics(
 	SetSleeping(false);
 	// ResetVehicle recreates the simulation and forces neutral, so engage the
 	// forward gear only after the reset has completed.
-	SetTargetGear(1, true);
+	EnsureDriveGearEngaged();
 
 	if (UPrimitiveComponent* Primitive = GetOwner()
 		? Cast<UPrimitiveComponent>(GetOwner()->GetRootComponent())

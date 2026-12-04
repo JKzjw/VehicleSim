@@ -22,6 +22,7 @@ public:
 	virtual void Tick(float DeltaSeconds) override;
 
 private:
+	FName GetTargetVehicleId() const;
 	void StartScene();
 	void FinishAcceptance();
 	bool FindWallAndPodium();
@@ -52,6 +53,7 @@ private:
 	TObjectPtr<UStaticMeshComponent> CollisionProxyComponent;
 
 	int32 Phase = 0;
+	FName TargetVehicleId = NAME_None;
 	double PhaseElapsedSeconds = 0.0;
 	bool bCompleted = false;
 	bool bWallHit = false;
@@ -79,6 +81,7 @@ private:
 	float PodiumSpeedAfterKmh = 0.0f;
 	float WallFrontGapCm = 0.0f;
 	float PodiumFrontGapCm = 0.0f;
+	float PodiumFrontGapAfterCm = 0.0f;
 	FVector WallResetDelta = FVector::ZeroVector;
 	FVector PodiumResetDelta = FVector::ZeroVector;
 };

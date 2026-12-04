@@ -100,12 +100,52 @@ AVehicleV04HeadOnRunner::AVehicleV04HeadOnRunner()
 void AVehicleV04HeadOnRunner::BeginPlay()
 {
 	Super::BeginPlay();
+	FString SharedVehicleId;
+	FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CVehicleId="),
+		SharedVehicleId);
+	TargetVehicleIdA = SharedVehicleId.IsEmpty()
+		? GetTargetVehicleId(TEXT("CVehicleA="))
+		: FName(*SharedVehicleId.ToUpper());
+	TargetVehicleIdB = SharedVehicleId.IsEmpty()
+		? GetTargetVehicleId(TEXT("CVehicleB="))
+		: FName(*SharedVehicleId.ToUpper());
 	bVisualizationMode = FParse::Param(
 		FCommandLine::Get(),
 		TEXT("VisualizeCHeadOnAcceptance"));
 	GetWorld()->GetTimerManager().SetTimerForNextTick(
 		this,
 		&AVehicleV04HeadOnRunner::StartScene);
+}
+
+FName AVehicleV04HeadOnRunner::GetTargetVehicleId(
+	const TCHAR* ParameterName) const
+{
+	FString ConfiguredVehicleId;
+	FParse::Value(
+		FCommandLine::Get(),
+		ParameterName,
+		ConfiguredVehicleId);
+	return ConfiguredVehicleId.IsEmpty()
+		? FName(TEXT("V04"))
+		: FName(*ConfiguredVehicleId.ToUpper());
+}
+
+FString AVehicleV04HeadOnRunner::GetReportPath() const
+{
+	const FString VehicleAId = TargetVehicleIdA.ToString();
+	const FString VehicleBId = TargetVehicleIdB.ToString();
+	const FString ReportFilename = TargetVehicleIdA == TargetVehicleIdB
+		? FString::Printf(TEXT("C_%sHeadOnCollision.json"), *VehicleAId)
+		: FString::Printf(
+			TEXT("C_%s_vs_%sHeadOnCollision.json"),
+			*VehicleAId,
+			*VehicleBId);
+	return FPaths::Combine(
+		FPaths::ProjectSavedDir(),
+		TEXT("S03"),
+		ReportFilename);
 }
 
 void AVehicleV04HeadOnRunner::StartScene()
@@ -124,7 +164,10 @@ void AVehicleV04HeadOnRunner::StartScene()
 	}
 
 	FString Message;
-	const TArray<FName> VehicleIds = { FName(TEXT("V04")), FName(TEXT("V04")) };
+	const TArray<FName> VehicleIds = {
+		TargetVehicleIdA,
+		TargetVehicleIdB
+	};
 	const EVehicleSceneOperationResult Result =
 		Manager->ActivateSceneInCurrentWorld(TEXT("S03"), VehicleIds, Message);
 	const TArray<AVehicleActor*> Vehicles = Manager->GetSpawnedVehicles();
@@ -142,6 +185,8 @@ void AVehicleV04HeadOnRunner::StartScene()
 	EnsureS03CollisionProxyRuntimeShape(World);
 	VehicleA = Vehicles[0];
 	VehicleB = Vehicles[1];
+	VehicleA->EnsurePhysicsReadyForAcceptance();
+	VehicleB->EnsurePhysicsReadyForAcceptance();
 
 	InitialA = FTransform(FRotator::ZeroRotator, FVector(-250.0f, 0.0f, 10.0f));
 	InitialB = FTransform(FRotator(0.0f, 180.0f, 0.0f), FVector(250.0f, 0.0f, 10.0f));
@@ -171,7 +216,9 @@ void AVehicleV04HeadOnRunner::StartScene()
 			FPostProcessSettings& PostProcess =
 				CameraComponent->PostProcessSettings;
 			PostProcess.bOverride_AutoExposureBias = true;
-			PostProcess.AutoExposureBias = -1.0f;
+			PostProcess.AutoExposureBias = -3.0f;
+			PostProcess.bOverride_MotionBlurAmount = true;
+			PostProcess.MotionBlurAmount = 0.0f;
 			if (APlayerController* PlayerController =
 				World->GetFirstPlayerController())
 			{
@@ -196,7 +243,9 @@ void AVehicleV04HeadOnRunner::StartScene()
 	Phase = 1;
 	PhaseElapsedSeconds = 0.0;
 	UE_LOG(LogCV04HeadOn, Display,
-		TEXT("C_V04_HEAD_ON: scene spawned A=%s B=%s initialA=%s initialB=%s"),
+		TEXT("C_V04_HEAD_ON: scene spawned ids=%s,%s A=%s B=%s initialA=%s initialB=%s"),
+		*TargetVehicleIdA.ToString(),
+		*TargetVehicleIdB.ToString(),
 		*VehicleA->GetName(),
 		*VehicleB->GetName(),
 		*InitialA.GetLocation().ToCompactString(),
@@ -395,15 +444,13 @@ void AVehicleV04HeadOnRunner::FinishAcceptance()
 		&& bVerticalMotionContained
 		&& bResetPassed;
 
-	const FString ReportPath = FPaths::Combine(
-		FPaths::ProjectSavedDir(),
-		TEXT("S03"),
-		TEXT("C_V04HeadOnCollision.json"));
+	const FString ReportPath = GetReportPath();
 	IFileManager::Get().MakeDirectory(*FPaths::GetPath(ReportPath), true);
 	const FString Report = FString::Printf(
 		TEXT("{\n")
 		TEXT("  \"status\": \"%s\",\n")
 		TEXT("  \"testKind\": \"real_chaos_vehicle_head_on\",\n")
+		TEXT("  \"vehicleIds\": [\"%s\", \"%s\"],\n")
 		TEXT("  \"vehicles\": [\"%s\", \"%s\"],\n")
 		TEXT("  \"collisionObserved\": %s,\n")
 		TEXT("  \"collisionEvents\": %d,\n")
@@ -427,6 +474,8 @@ void AVehicleV04HeadOnRunner::FinishAcceptance()
 		TEXT("  \"resetSpeedBKmh\": %.3f\n")
 		TEXT("}\n"),
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
+		*TargetVehicleIdA.ToString(),
+		*TargetVehicleIdB.ToString(),
 		bVehiclesValid ? *VehicleA->GetName() : TEXT("None"),
 		bVehiclesValid ? *VehicleB->GetName() : TEXT("None"),
 		bCollisionObserved ? TEXT("true") : TEXT("false"),

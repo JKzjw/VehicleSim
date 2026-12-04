@@ -21,6 +21,8 @@ public:
 	virtual void Tick(float DeltaSeconds) override;
 
 private:
+	FName GetTargetVehicleId(const TCHAR* ParameterName) const;
+	FString GetReportPath() const;
 	void StartScene();
 	void FinishAcceptance();
 
@@ -47,6 +49,8 @@ private:
 	TObjectPtr<AVehicleActor> VehicleB;
 
 	int32 Phase = 0;
+	FName TargetVehicleIdA = TEXT("V04");
+	FName TargetVehicleIdB = TEXT("V04");
 	double PhaseElapsedSeconds = 0.0;
 	int32 CollisionEvents = 0;
 	bool bCompleted = false;

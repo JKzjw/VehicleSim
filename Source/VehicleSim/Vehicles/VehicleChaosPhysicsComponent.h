@@ -47,6 +47,7 @@ public:
 		float& OutTransmissionTorque,
 		float& OutEngineRpm) const;
 	const FWheelsOutput* GetWheelOutput(int32 WheelIndex) const;
+	void LogRuntimeWheelDynamics(const TCHAR* Stage) const;
 
 	virtual FVehiclePhysicsTelemetry GetPhysicsTelemetry_Implementation() override;
 	virtual bool SetPhysicsParameter_Implementation(
@@ -80,6 +81,7 @@ public:
 private:
 	void ConfigureWheelSetups();
 	void ConfigureEngineTorqueCurve();
+	void EnsureDriveGearEngaged();
 	bool ApplyRuntimeWheelTuning();
 	void RetryRuntimeWheelTuning();
 	bool SetWheelParameterByAxle(FName ParameterId, float Value, bool bFront);

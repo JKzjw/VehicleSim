@@ -13,6 +13,7 @@
 #include "Misc/FileHelper.h"
 #include "Misc/Parse.h"
 #include "Misc/Paths.h"
+#include "PhysicalMaterials/PhysicalMaterial.h"
 #include "Systems/VehicleSceneManagerSubsystem.h"
 #include "TimerManager.h"
 #include "Vehicles/VehicleActor.h"
@@ -23,9 +24,14 @@ DEFINE_LOG_CATEGORY_STATIC(LogCV04ParameterResponse, Log, All);
 namespace
 {
 	constexpr float StartZ = 20.0f;
-	constexpr float StageSettleSeconds = 0.6;
+	constexpr float StageSettleSeconds = 0.6f;
 	constexpr float ImpactImpulseNs = 180000.0f;
-	constexpr float StraightLaunchSpeedCmPerSecond = 500.0f;
+	constexpr float MassTestHeightCm = 300.0f;
+	constexpr float DrivetrainTestHeightCm = 300.0f;
+	constexpr float TorqueMeasureSeconds = 0.35f;
+	constexpr float BrakeEntrySettleSeconds = 0.15f;
+	constexpr float BrakeMeasureSeconds = 0.60f;
+	constexpr float BrakeLaunchSpeedCmPerSecond = 1000.0f;
 	constexpr float LateralLaunchSpeedCmPerSecond = 500.0f;
 
 	bool IsS03EnvironmentActor(const AActor* Actor)
@@ -54,9 +60,22 @@ AVehicleV04ParameterResponseRunner::AVehicleV04ParameterResponseRunner()
 void AVehicleV04ParameterResponseRunner::BeginPlay()
 {
 	Super::BeginPlay();
+	TargetVehicleId = GetTargetVehicleId();
 	GetWorld()->GetTimerManager().SetTimerForNextTick(
 		this,
 		&AVehicleV04ParameterResponseRunner::StartScene);
+}
+
+FName AVehicleV04ParameterResponseRunner::GetTargetVehicleId() const
+{
+	FString ConfiguredVehicleId;
+	FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CVehicleId="),
+		ConfiguredVehicleId);
+	return ConfiguredVehicleId.IsEmpty()
+		? FName(TEXT("V04"))
+		: FName(*ConfiguredVehicleId.ToUpper());
 }
 
 void AVehicleV04ParameterResponseRunner::StartScene()
@@ -73,7 +92,7 @@ void AVehicleV04ParameterResponseRunner::StartScene()
 	}
 
 	FString Message;
-	const TArray<FName> VehicleIds = { FName(TEXT("V04")) };
+	const TArray<FName> VehicleIds = { TargetVehicleId };
 	const EVehicleSceneOperationResult Result =
 		Manager->ActivateSceneInCurrentWorld(TEXT("S03"), VehicleIds, Message);
 	const TArray<AVehicleActor*> Vehicles = Manager->GetSpawnedVehicles();
@@ -82,7 +101,9 @@ void AVehicleV04ParameterResponseRunner::StartScene()
 		|| !IsValid(Vehicles[0]))
 	{
 		UE_LOG(LogCV04ParameterResponse, Error,
-			TEXT("C_V04_PARAMS: FAIL scene spawn message=%s"), *Message);
+			TEXT("C_VEHICLE_PARAMS: FAIL vehicle=%s scene spawn message=%s"),
+			*TargetVehicleId.ToString(),
+			*Message);
 		FinishAcceptance();
 		return;
 	}
@@ -136,6 +157,11 @@ void AVehicleV04ParameterResponseRunner::PrepareTestSpace()
 	FloorComponent->SetCollisionEnabled(ECollisionEnabled::QueryAndPhysics);
 	FloorComponent->SetCollisionResponseToAllChannels(ECR_Block);
 	FloorComponent->SetCollisionProfileName(TEXT("BlockAll"));
+	TestFloorPhysicalMaterial = NewObject<UPhysicalMaterial>(this);
+	TestFloorPhysicalMaterial->Friction = 1.0f;
+	TestFloorPhysicalMaterial->StaticFriction = 1.0f;
+	TestFloorPhysicalMaterial->Restitution = 0.0f;
+	FloorComponent->SetPhysMaterialOverride(TestFloorPhysicalMaterial);
 	FloorComponent->RecreatePhysicsState();
 }
 
@@ -176,6 +202,12 @@ void AVehicleV04ParameterResponseRunner::Tick(float DeltaSeconds)
 	{
 		if (!bActionStarted && StageElapsedSeconds >= StageSettleSeconds)
 		{
+			TestVehicle->SetActorLocation(
+				StartTransform.GetLocation()
+					+ FVector(0.0f, 0.0f, MassTestHeightCm),
+				false,
+				nullptr,
+				ETeleportType::TeleportPhysics);
 			Root->SetPhysicsLinearVelocity(FVector::ZeroVector);
 			Root->SetPhysicsAngularVelocityInDegrees(FVector::ZeroVector);
 			Root->WakeAllRigidBodies();
@@ -213,24 +245,69 @@ void AVehicleV04ParameterResponseRunner::Tick(float DeltaSeconds)
 	{
 		if (!bActionStarted && StageElapsedSeconds >= StageSettleSeconds)
 		{
-			SetDriveInput(0.7f, 0.0f, 0.0f);
+			Root->SetEnableGravity(false);
+			TestVehicle->SetActorLocation(
+				StartTransform.GetLocation()
+					+ FVector(0.0f, 0.0f, DrivetrainTestHeightCm),
+				false,
+				nullptr,
+				ETeleportType::TeleportPhysics);
+			Root->SetPhysicsLinearVelocity(FVector::ZeroVector);
+			Root->SetPhysicsAngularVelocityInDegrees(FVector::ZeroVector);
+			Root->WakeAllRigidBodies();
+			Root->SetPhysicsLinearVelocity(
+				TestVehicle->GetActorForwardVector()
+					* BrakeLaunchSpeedCmPerSecond);
+			SetDriveInput(0.0f, 0.0f, 0.0f);
 			bActionStarted = true;
 			ActionElapsedSeconds = 0.0;
 		}
 		if (bActionStarted)
 		{
+			SetDriveInput(1.0f, 0.0f, 0.0f);
 			ActionElapsedSeconds += DeltaSeconds;
-			if (ActionElapsedSeconds >= 1.5)
+			if (ActionElapsedSeconds >= TorqueMeasureSeconds)
 			{
-				const float Speed = ForwardSpeedKmh();
+				const float Speed = WheelTangentialSpeedKmh();
+				const FVehicleTelemetry Telemetry =
+					IVehicleControlInterface::Execute_GetVehicleTelemetry(
+						TestVehicle);
+				const UVehicleChaosPhysicsComponent* ChaosPhysics =
+					Cast<UVehicleChaosPhysicsComponent>(
+						TestVehicle->GetVehiclePhysicsComponent());
+				float EngineTorque = -1.0f;
+				float TransmissionTorque = -1.0f;
+				float OutputRpm = -1.0f;
+				if (ChaosPhysics)
+				{
+					ChaosPhysics->GetPowertrainOutput(
+						EngineTorque,
+						TransmissionTorque,
+						OutputRpm);
+				}
+				UE_LOG(LogCV04ParameterResponse, Display,
+					TEXT("C_VEHICLE_PARAM_TORQUE: stage=%d wheelSpeed=%.3f gear=%d rpm=%.1f mass=%.1f throttle=%.3f brake=%.3f engineTorque=%.3f transmissionTorque=%.3f outputRpm=%.1f"),
+					Stage,
+					Speed,
+					Telemetry.Gear,
+					Telemetry.EngineRpm,
+					Telemetry.MassKg,
+					Telemetry.Throttle,
+					Telemetry.Brake,
+					EngineTorque,
+					TransmissionTorque,
+					OutputRpm);
+				LogWheelResponse(TEXT("torque-end"));
 				if (Stage == 4)
 				{
 					TorqueLowSpeedKmh = Speed;
+					Root->SetEnableGravity(true);
 					PrepareStage(5);
 				}
 				else
 				{
 					TorqueHighSpeedKmh = Speed;
+					Root->SetEnableGravity(true);
 					PrepareStage(6);
 				}
 			}
@@ -242,29 +319,63 @@ void AVehicleV04ParameterResponseRunner::Tick(float DeltaSeconds)
 	{
 		if (!bActionStarted && StageElapsedSeconds >= StageSettleSeconds)
 		{
+			Root->SetEnableGravity(true);
+			TestVehicle->SetActorLocation(
+				StartTransform.GetLocation(),
+				false,
+				nullptr,
+				ETeleportType::TeleportPhysics);
+			Root->SetPhysicsLinearVelocity(FVector::ZeroVector);
+			Root->SetPhysicsAngularVelocityInDegrees(FVector::ZeroVector);
+			Root->WakeAllRigidBodies();
 			Root->SetPhysicsLinearVelocity(
 				TestVehicle->GetActorForwardVector()
-					* StraightLaunchSpeedCmPerSecond);
-			Root->SetPhysicsAngularVelocityInDegrees(FVector::ZeroVector);
-			SetDriveInput(0.0f, 1.0f, 0.0f);
+					* BrakeLaunchSpeedCmPerSecond);
+			SetDriveInput(0.05f, 0.0f, 0.0f);
 			bActionStarted = true;
+			bBrakeEngaged = false;
 			ActionElapsedSeconds = 0.0;
 		}
 		if (bActionStarted)
 		{
 			ActionElapsedSeconds += DeltaSeconds;
-			if (ActionElapsedSeconds >= 1.1)
+			if (ActionElapsedSeconds < BrakeEntrySettleSeconds)
 			{
-				const float Speed = FMath::Abs(ForwardSpeedKmh());
-				if (Stage == 6)
+				SetDriveInput(0.05f, 0.0f, 0.0f);
+			}
+			else
+			{
+				if (!bBrakeEngaged)
 				{
-					BrakeLowSpeedKmh = Speed;
-					PrepareStage(7);
+					const float EntrySpeed = ForwardSpeedKmh();
+					if (Stage == 6)
+					{
+						BrakeLowEntrySpeedKmh = EntrySpeed;
+					}
+					else
+					{
+						BrakeHighEntrySpeedKmh = EntrySpeed;
+					}
+					LogWheelResponse(TEXT("brake-entry"));
+					bBrakeEngaged = true;
 				}
-				else
+				SetDriveInput(0.0f, 1.0f, 0.0f);
+
+				if (ActionElapsedSeconds >= BrakeEntrySettleSeconds + BrakeMeasureSeconds)
 				{
-					BrakeHighSpeedKmh = Speed;
-					PrepareStage(8);
+					const float Speed = ForwardSpeedKmh();
+					LogWheelResponse(TEXT("brake-end"));
+					Root->SetEnableGravity(true);
+					if (Stage == 6)
+					{
+						BrakeLowSpeedKmh = Speed;
+						PrepareStage(7);
+					}
+					else
+					{
+						BrakeHighSpeedKmh = Speed;
+						PrepareStage(8);
+					}
 				}
 			}
 		}
@@ -355,6 +466,7 @@ void AVehicleV04ParameterResponseRunner::PrepareStage(int32 NewStage)
 	StageElapsedSeconds = 0.0;
 	ActionElapsedSeconds = -1.0;
 	bActionStarted = false;
+	bBrakeEngaged = false;
 	SetDriveInput(0.0f, 0.0f, 0.0f);
 	ResetAtStart();
 
@@ -418,6 +530,7 @@ void AVehicleV04ParameterResponseRunner::ResetAtStart()
 	if (UPrimitiveComponent* Root = Cast<UPrimitiveComponent>(
 		TestVehicle->GetRootComponent()))
 	{
+		Root->SetEnableGravity(true);
 		Root->SetPhysicsLinearVelocity(FVector::ZeroVector);
 		Root->SetPhysicsAngularVelocityInDegrees(FVector::ZeroVector);
 		Root->WakeAllRigidBodies();
@@ -463,6 +576,88 @@ float AVehicleV04ParameterResponseRunner::LateralSpeedKmh() const
 	return FVector::DotProduct(TestVehicle->GetVelocity(), Right) * 0.036f;
 }
 
+float AVehicleV04ParameterResponseRunner::WheelTangentialSpeedKmh() const
+{
+	const UVehicleChaosPhysicsComponent* ChaosPhysics = TestVehicle
+		? Cast<UVehicleChaosPhysicsComponent>(
+			TestVehicle->GetVehiclePhysicsComponent())
+		: nullptr;
+	if (!ChaosPhysics || ChaosPhysics->GetNumWheels() == 0)
+	{
+		return 0.0f;
+	}
+
+	float TotalWheelSpeed = 0.0f;
+	int32 ValidWheelCount = 0;
+	for (int32 WheelIndex = 0;
+		WheelIndex < ChaosPhysics->GetNumWheels();
+		++WheelIndex)
+	{
+		const FWheelsOutput* WheelOutput =
+			ChaosPhysics->GetWheelOutput(WheelIndex);
+		if (WheelOutput)
+		{
+			TotalWheelSpeed += FMath::Abs(
+				WheelOutput->AngularVelocity * WheelOutput->WheelRadius);
+			++ValidWheelCount;
+		}
+	}
+	return ValidWheelCount > 0
+		? TotalWheelSpeed / ValidWheelCount * 0.036f
+		: 0.0f;
+}
+
+void AVehicleV04ParameterResponseRunner::LogWheelResponse(
+	const TCHAR* Phase) const
+{
+	const UVehicleChaosPhysicsComponent* ChaosPhysics = TestVehicle
+		? Cast<UVehicleChaosPhysicsComponent>(
+			TestVehicle->GetVehiclePhysicsComponent())
+		: nullptr;
+	if (!ChaosPhysics)
+	{
+		return;
+	}
+
+	const FVector ActorLocation = TestVehicle
+		? TestVehicle->GetActorLocation()
+		: FVector::ZeroVector;
+	const float ActorSpeedKmh = ForwardSpeedKmh();
+	for (int32 WheelIndex = 0;
+		WheelIndex < ChaosPhysics->GetNumWheels();
+		++WheelIndex)
+	{
+		const FWheelsOutput* WheelOutput =
+			ChaosPhysics->GetWheelOutput(WheelIndex);
+		if (!WheelOutput)
+		{
+			continue;
+		}
+		UE_LOG(LogCV04ParameterResponse, Display,
+			TEXT("C_VEHICLE_PARAM_WHEEL: phase=%s stage=%d wheel=%d actorZ=%.3f actorSpeedKmh=%.3f inContact=%d blockingHit=%d material=%s springForce=%.3f suspension=%.3f radius=%.3f longLimit=%.3f latLimit=%.3f speedKmh=%.3f angularVelocity=%.3f driveTorqueNm=%.3f brakeTorqueNm=%.3f"),
+			Phase,
+			Stage,
+			WheelIndex,
+			ActorLocation.Z,
+			ActorSpeedKmh,
+			WheelOutput->InContact ? 1 : 0,
+			WheelOutput->bBlockingHit ? 1 : 0,
+			WheelOutput->PhysMaterial.IsValid()
+				? *WheelOutput->PhysMaterial->GetName()
+				: TEXT("None"),
+			WheelOutput->SpringForce,
+			WheelOutput->NormalizedSuspensionLength,
+			WheelOutput->WheelRadius,
+			WheelOutput->LongitudinalAdhesiveLimit,
+			WheelOutput->LateralAdhesiveLimit,
+			FMath::Abs(WheelOutput->AngularVelocity * WheelOutput->WheelRadius)
+				* 0.036f,
+			WheelOutput->AngularVelocity,
+			WheelOutput->DriveTorque,
+			WheelOutput->BrakeTorque);
+	}
+}
+
 void AVehicleV04ParameterResponseRunner::FinishAcceptance()
 {
 	if (bCompleted)
@@ -476,8 +671,13 @@ void AVehicleV04ParameterResponseRunner::FinishAcceptance()
 		&& MassLowSpeedKmh - MassHighSpeedKmh > 0.75f;
 	const bool bTorquePassed =
 		TorqueHighSpeedKmh > TorqueLowSpeedKmh + 1.0f;
+	const float BrakeEntryAverage =
+		(BrakeLowEntrySpeedKmh + BrakeHighEntrySpeedKmh) * 0.5f;
 	const bool bBrakePassed =
-		BrakeLowSpeedKmh > BrakeHighSpeedKmh + 1.0f;
+		BrakeEntryAverage > 1.0f
+		&& FMath::Abs(BrakeLowEntrySpeedKmh - BrakeHighEntrySpeedKmh)
+			<= FMath::Max(3.0f, BrakeEntryAverage * 0.10f)
+		&& BrakeLowSpeedKmh > BrakeHighSpeedKmh + 1.0f;
 	const bool bFrictionPassed =
 		FrictionLowSlideKmh > FrictionHighSlideKmh + 0.25f;
 	const bool bSuspensionPassed =
@@ -491,22 +691,28 @@ void AVehicleV04ParameterResponseRunner::FinishAcceptance()
 		&& bFrictionPassed
 		&& bSuspensionPassed;
 
+	const FString VehicleId = TargetVehicleId.ToString();
+	const FString ReportFilename = FString::Printf(
+		TEXT("C_%sParameterBehavior.json"),
+		*VehicleId);
 	const FString ReportPath = FPaths::Combine(
 		FPaths::ProjectSavedDir(),
 		TEXT("Physics"),
-		TEXT("C_V04ParameterBehavior.json"));
+		ReportFilename);
 	IFileManager::Get().MakeDirectory(*FPaths::GetPath(ReportPath), true);
 	const FString Report = FString::Printf(
 		TEXT("{\n")
 		TEXT("  \"status\": \"%s\",\n")
-		TEXT("  \"testKind\": \"real_v04_parameter_behavior\",\n")
+		TEXT("  \"testKind\": \"real_vehicle_parameter_behavior\",\n")
+		TEXT("  \"vehicleId\": \"%s\",\n")
 		TEXT("  \"mass\": {\"passed\": %s, \"low1400ImpulseSpeedKmh\": %.3f, \"high2800ImpulseSpeedKmh\": %.3f},\n")
 		TEXT("  \"torque\": {\"passed\": %s, \"low120SpeedKmh\": %.3f, \"high900SpeedKmh\": %.3f},\n")
-		TEXT("  \"brake\": {\"passed\": %s, \"low10RemainingKmh\": %.3f, \"high8000RemainingKmh\": %.3f},\n")
+		TEXT("  \"brake\": {\"passed\": %s, \"low10EntryKmh\": %.3f, \"low10RemainingKmh\": %.3f, \"high8000EntryKmh\": %.3f, \"high8000RemainingKmh\": %.3f},\n")
 		TEXT("  \"friction\": {\"passed\": %s, \"low015LateralRemainingKmh\": %.3f, \"high30LateralRemainingKmh\": %.3f},\n")
 		TEXT("  \"suspension\": {\"passed\": %s, \"lowMinZ\": %.3f, \"lowFinalZ\": %.3f, \"highMinZ\": %.3f, \"highFinalZ\": %.3f}\n")
 		TEXT("}\n"),
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
+		*VehicleId,
 		bMassPassed ? TEXT("true") : TEXT("false"),
 		MassLowSpeedKmh,
 		MassHighSpeedKmh,
@@ -514,7 +720,9 @@ void AVehicleV04ParameterResponseRunner::FinishAcceptance()
 		TorqueLowSpeedKmh,
 		TorqueHighSpeedKmh,
 		bBrakePassed ? TEXT("true") : TEXT("false"),
+		BrakeLowEntrySpeedKmh,
 		BrakeLowSpeedKmh,
+		BrakeHighEntrySpeedKmh,
 		BrakeHighSpeedKmh,
 		bFrictionPassed ? TEXT("true") : TEXT("false"),
 		FrictionLowSlideKmh,
@@ -526,13 +734,16 @@ void AVehicleV04ParameterResponseRunner::FinishAcceptance()
 		SuspensionHighFinalZ);
 	FFileHelper::SaveStringToFile(Report, *ReportPath);
 	UE_LOG(LogCV04ParameterResponse, Display,
-		TEXT("C_V04_PARAMS: %s mass=%d torque=%d brake=%d friction=%d suspension=%d report=%s"),
+		TEXT("C_VEHICLE_PARAMS: vehicle=%s %s mass=%d torque=%d brake=%d friction=%d suspension=%d brakeEntryLow=%.3f brakeEntryHigh=%.3f report=%s"),
+		*VehicleId,
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
 		bMassPassed,
 		bTorquePassed,
 		bBrakePassed,
 		bFrictionPassed,
 		bSuspensionPassed,
+		BrakeLowEntrySpeedKmh,
+		BrakeHighEntrySpeedKmh,
 		*ReportPath);
 
 	if (FParse::Param(

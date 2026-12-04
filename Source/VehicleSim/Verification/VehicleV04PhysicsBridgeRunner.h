@@ -20,6 +20,7 @@ public:
 	virtual void Tick(float DeltaSeconds) override;
 
 private:
+	FName GetTargetVehicleId() const;
 	void StartScene();
 	void FinishAcceptance();
 	void SetDriveInput(float Throttle, float Brake, float Steering, bool bHandbrake);
@@ -39,6 +40,7 @@ private:
 	TObjectPtr<AStaticMeshActor> ControlCube;
 
 	int32 Phase = 0;
+	FName TargetVehicleId = NAME_None;
 	double PhaseElapsedSeconds = 0.0;
 	double TotalElapsedSeconds = 0.0;
 	bool bCompleted = false;
@@ -63,6 +65,7 @@ private:
 	float ControlCubeZ = 0.0f;
 	float ControlCubeVelocityZ = 0.0f;
 	FTransform InitialActorTransform = FTransform::Identity;
+	FTransform ResetReferenceTransform = FTransform::Identity;
 	float DriveSpeedKmh = 0.0f;
 	float SpeedBeforeBrakeKmh = 0.0f;
 	float SpeedAfterBrakeKmh = 0.0f;

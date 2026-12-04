@@ -6,6 +6,7 @@
 
 class AVehicleActor;
 class AStaticMeshActor;
+class UPhysicalMaterial;
 class UPrimitiveComponent;
 struct FHitResult;
 
@@ -22,6 +23,7 @@ public:
 	virtual void Tick(float DeltaSeconds) override;
 
 private:
+	FName GetTargetVehicleId() const;
 	void StartScene();
 	void PrepareTestSpace();
 	void PrepareStage(int32 NewStage);
@@ -31,6 +33,8 @@ private:
 	void FinishAcceptance();
 	float ForwardSpeedKmh() const;
 	float LateralSpeedKmh() const;
+	float WheelTangentialSpeedKmh() const;
+	void LogWheelResponse(const TCHAR* Phase) const;
 
 	UPROPERTY(Transient)
 	TObjectPtr<AVehicleActor> TestVehicle;
@@ -38,11 +42,16 @@ private:
 	UPROPERTY(Transient)
 	TObjectPtr<AStaticMeshActor> TestFloor;
 
+	UPROPERTY(Transient)
+	TObjectPtr<UPhysicalMaterial> TestFloorPhysicalMaterial;
+
+	FName TargetVehicleId = NAME_None;
 	FTransform StartTransform = FTransform::Identity;
 	int32 Stage = 0;
 	double StageElapsedSeconds = 0.0;
 	double ActionElapsedSeconds = -1.0;
 	bool bActionStarted = false;
+	bool bBrakeEngaged = false;
 	bool bCompleted = false;
 	float MinVehicleZAfterDrop = BIG_NUMBER;
 
@@ -52,6 +61,8 @@ private:
 	float TorqueHighSpeedKmh = 0.0f;
 	float BrakeLowSpeedKmh = 0.0f;
 	float BrakeHighSpeedKmh = 0.0f;
+	float BrakeLowEntrySpeedKmh = 0.0f;
+	float BrakeHighEntrySpeedKmh = 0.0f;
 	float FrictionLowSlideKmh = 0.0f;
 	float FrictionHighSlideKmh = 0.0f;
 	float SuspensionLowMinZ = 0.0f;

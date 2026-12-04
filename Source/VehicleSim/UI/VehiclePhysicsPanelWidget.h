@@ -10,7 +10,7 @@ class USlider;
 class UTextBlock;
 class UVerticalBox;
 
-/** Runtime C-owned parameter and telemetry panel for the active V04 vehicle. */
+/** Runtime C-owned parameter and telemetry panel for the active vehicle. */
 UCLASS()
 class VEHICLESIM_API UVehiclePhysicsPanelWidget : public UUserWidget
 {
@@ -39,6 +39,8 @@ private:
 	void AddSectionLabel(UVerticalBox* Parent, const FString& Label);
 	void AddSeparator(UVerticalBox* Parent);
 	void ResolveVehicle();
+	void RefreshVehicleIdentity();
+	FString GetVehicleAssetId() const;
 	void RefreshTelemetry();
 	void RefreshValueLabels();
 	void ApplyParameter(FName ParameterId, float Value, const FString& Label);
@@ -83,6 +85,8 @@ private:
 	TObjectPtr<UTextBlock> SuspensionValueText;
 	UPROPERTY(Transient)
 	TObjectPtr<UTextBlock> TelemetryText;
+	UPROPERTY(Transient)
+	TObjectPtr<UTextBlock> TitleText;
 	UPROPERTY(Transient)
 	TObjectPtr<UTextBlock> StatusText;
 	UPROPERTY(Transient)

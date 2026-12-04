@@ -126,11 +126,37 @@ namespace
 		}
 	}
 
+	FBox GetVehicleCollisionBounds(AVehicleActor* Vehicle)
+	{
+		UStaticMeshComponent* Root = Vehicle
+			? Cast<UStaticMeshComponent>(Vehicle->GetRootComponent())
+			: nullptr;
+		if (!Root)
+		{
+			return FBox(ForceInit);
+		}
+
+		const FBodyInstance* BodyInstance = Root->GetBodyInstance();
+		const UBodySetup* BodySetup = BodyInstance
+			? BodyInstance->GetBodySetup()
+			: nullptr;
+		if (BodySetup)
+		{
+			const FBox LocalBounds = BodySetup->AggGeom.CalcAABB(
+				FTransform::Identity);
+			if (LocalBounds.IsValid)
+			{
+				return LocalBounds.TransformBy(Root->GetComponentTransform());
+			}
+		}
+		return Root->Bounds.GetBox();
+	}
+
 	float ComputeForwardExtent(
-		const AVehicleActor* Vehicle,
+		AVehicleActor* Vehicle,
 		const FVector& Direction)
 	{
-		const FBox Bounds = Vehicle->GetComponentsBoundingBox(true);
+		const FBox Bounds = GetVehicleCollisionBounds(Vehicle);
 		const FVector Origin = Vehicle->GetActorLocation();
 		float ForwardExtent = 0.0f;
 		for (int32 X = 0; X < 2; ++X)
@@ -153,11 +179,11 @@ namespace
 	}
 
 	float ComputeDistancePastPlane(
-		const AVehicleActor* Vehicle,
+		AVehicleActor* Vehicle,
 		const FVector& PlanePoint,
 		const FVector& PlaneDirection)
 	{
-		const FBox Bounds = Vehicle->GetComponentsBoundingBox(true);
+		const FBox Bounds = GetVehicleCollisionBounds(Vehicle);
 		float MostForward = -BIG_NUMBER;
 		for (int32 X = 0; X < 2; ++X)
 		{
@@ -187,9 +213,22 @@ AVehicleV04EnvironmentRunner::AVehicleV04EnvironmentRunner()
 void AVehicleV04EnvironmentRunner::BeginPlay()
 {
 	Super::BeginPlay();
+	TargetVehicleId = GetTargetVehicleId();
 	GetWorld()->GetTimerManager().SetTimerForNextTick(
 		this,
 		&AVehicleV04EnvironmentRunner::StartScene);
+}
+
+FName AVehicleV04EnvironmentRunner::GetTargetVehicleId() const
+{
+	FString ConfiguredVehicleId;
+	FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CVehicleId="),
+		ConfiguredVehicleId);
+	return ConfiguredVehicleId.IsEmpty()
+		? FName(TEXT("V04"))
+		: FName(*ConfiguredVehicleId.ToUpper());
 }
 
 void AVehicleV04EnvironmentRunner::StartScene()
@@ -206,7 +245,7 @@ void AVehicleV04EnvironmentRunner::StartScene()
 	}
 
 	FString Message;
-	const TArray<FName> VehicleIds = { FName(TEXT("V04")) };
+	const TArray<FName> VehicleIds = { TargetVehicleId };
 	const EVehicleSceneOperationResult Result =
 		Manager->ActivateSceneInCurrentWorld(TEXT("S03"), VehicleIds, Message);
 	const TArray<AVehicleActor*> Vehicles = Manager->GetSpawnedVehicles();
@@ -222,6 +261,7 @@ void AVehicleV04EnvironmentRunner::StartScene()
 
 	EnsureS03CollisionProxyRuntimeShape(World);
 	TestVehicle = Vehicles[0];
+	TestVehicle->EnsurePhysicsReadyForAcceptance();
 	AStaticMeshActor* CollisionProxy = FindS03CollisionProxy(World);
 	CollisionProxyComponent = CollisionProxy
 		? CollisionProxy->GetStaticMeshComponent()
@@ -462,6 +502,14 @@ FTransform AVehicleV04EnvironmentRunner::BuildImpactStart(
 		false,
 		nullptr,
 		ETeleportType::TeleportPhysics);
+	const FBox StartBounds = TestVehicle->GetComponentsBoundingBox(true);
+	UE_LOG(LogCV04Environment, Display,
+		TEXT("C_V04_ENV_START: impact=%s direction=%s actor=%s bounds=%s forwardExtent=%.3f"),
+		*ImpactPoint.ToCompactString(),
+		*IncomingDirection.ToCompactString(),
+		*TestVehicle->GetActorLocation().ToCompactString(),
+		*StartBounds.ToString(),
+		ForwardExtent);
 	return TestVehicle->GetActorTransform();
 }
 
@@ -513,10 +561,16 @@ void AVehicleV04EnvironmentRunner::Tick(float DeltaSeconds)
 			nullptr,
 			ETeleportType::TeleportPhysics);
 		StopVehicle();
-		PodiumFrontGapCm = -ComputeDistancePastPlane(
+		PodiumFrontGapAfterCm = -ComputeDistancePastPlane(
 			TestVehicle,
 			PodiumImpactPoint,
 			PodiumIncomingDirection);
+		UE_LOG(LogCV04Environment, Display,
+			TEXT("C_V04_ENV_PODIUM_SETUP: actor=%s bounds=%s expectedStart=%s gap=%.3f"),
+			*TestVehicle->GetActorLocation().ToCompactString(),
+			*TestVehicle->GetComponentsBoundingBox(true).ToString(),
+			*PodiumStart.GetLocation().ToCompactString(),
+			PodiumFrontGapCm);
 		Phase = 4;
 		PhaseElapsedSeconds = 0.0;
 		return;
@@ -526,6 +580,11 @@ void AVehicleV04EnvironmentRunner::Tick(float DeltaSeconds)
 	{
 		LaunchVehicle(ImpactSpeedCmPerSecond);
 		PodiumSpeedBeforeKmh = TestVehicle->GetVelocity().Size() * 0.036f;
+		UE_LOG(LogCV04Environment, Display,
+			TEXT("C_V04_ENV_PODIUM_LAUNCH: actor=%s velocity=%s bounds=%s"),
+			*TestVehicle->GetActorLocation().ToCompactString(),
+			*TestVehicle->GetVelocity().ToCompactString(),
+			*TestVehicle->GetComponentsBoundingBox(true).ToString());
 		Phase = 5;
 		PhaseElapsedSeconds = 0.0;
 		return;
@@ -535,6 +594,11 @@ void AVehicleV04EnvironmentRunner::Tick(float DeltaSeconds)
 	{
 		PodiumSpeedAfterKmh = TestVehicle->GetVelocity().Size() * 0.036f;
 		bPodiumDeformation = TestVehicle->HasImpactDeformation();
+		UE_LOG(LogCV04Environment, Display,
+			TEXT("C_V04_ENV_PODIUM_END: actor=%s velocity=%s bounds=%s"),
+			*TestVehicle->GetActorLocation().ToCompactString(),
+			*TestVehicle->GetVelocity().ToCompactString(),
+			*TestVehicle->GetComponentsBoundingBox(true).ToString());
 		PodiumFrontGapCm = -ComputeDistancePastPlane(
 			TestVehicle,
 			PodiumImpactPoint,
@@ -669,15 +733,20 @@ void AVehicleV04EnvironmentRunner::FinishAcceptance()
 		&& bPodiumResetPassed;
 	const bool bPassed = bVehicleValid && bWallPassed && bPodiumPassed;
 
+	const FString VehicleId = TargetVehicleId.ToString();
+	const FString ReportFilename = FString::Printf(
+		TEXT("C_%sEnvironmentCollision.json"),
+		*VehicleId);
 	const FString ReportPath = FPaths::Combine(
 		FPaths::ProjectSavedDir(),
 		TEXT("S03"),
-		TEXT("C_V04EnvironmentCollision.json"));
+		ReportFilename);
 	IFileManager::Get().MakeDirectory(*FPaths::GetPath(ReportPath), true);
 	const FString Report = FString::Printf(
 		TEXT("{\n")
 		TEXT("  \"status\": \"%s\",\n")
 		TEXT("  \"testKind\": \"real_chaos_vehicle_environment_collision\",\n")
+		TEXT("  \"vehicleId\": \"%s\",\n")
 		TEXT("  \"vehicle\": \"%s\",\n")
 		TEXT("  \"wall\": {\n")
 		TEXT("    \"passed\": %s,\n")
@@ -704,12 +773,14 @@ void AVehicleV04EnvironmentRunner::FinishAcceptance()
 		TEXT("    \"speedBeforeKmh\": %.3f,\n")
 		TEXT("    \"speedAfterKmh\": %.3f,\n")
 		TEXT("    \"frontGapAtStartCm\": %.3f,\n")
+		TEXT("    \"frontGapAfterCm\": %.3f,\n")
 		TEXT("    \"visualDeformation\": %s,\n")
 		TEXT("    \"resetPassed\": %s,\n")
 		TEXT("    \"resetDelta\": [%.3f, %.3f, %.3f]\n")
 		TEXT("  }\n")
 		TEXT("}\n"),
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
+		*VehicleId,
 		bVehicleValid ? *TestVehicle->GetName() : TEXT("None"),
 		bWallPassed ? TEXT("true") : TEXT("false"),
 		bWallHit ? TEXT("true") : TEXT("false"),
@@ -743,6 +814,7 @@ void AVehicleV04EnvironmentRunner::FinishAcceptance()
 		PodiumSpeedBeforeKmh,
 		PodiumSpeedAfterKmh,
 		PodiumFrontGapCm,
+		PodiumFrontGapAfterCm,
 		bPodiumDeformation ? TEXT("true") : TEXT("false"),
 		bPodiumResetPassed ? TEXT("true") : TEXT("false"),
 		PodiumResetDelta.X,
@@ -750,7 +822,8 @@ void AVehicleV04EnvironmentRunner::FinishAcceptance()
 		PodiumResetDelta.Z);
 	FFileHelper::SaveStringToFile(Report, *ReportPath);
 	UE_LOG(LogCV04Environment, Display,
-		TEXT("C_V04_ENV: %s wall=%d podium=%d wallImpulse=%.3f podiumImpulse=%.3f resetWall=%d resetPodium=%d report=%s"),
+		TEXT("C_VEHICLE_ENV: vehicle=%s %s wall=%d podium=%d wallImpulse=%.3f podiumImpulse=%.3f resetWall=%d resetPodium=%d report=%s"),
+		*VehicleId,
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
 		bWallHit,
 		bPodiumHit,

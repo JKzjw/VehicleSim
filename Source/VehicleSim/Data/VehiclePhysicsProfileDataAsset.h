@@ -69,4 +69,25 @@ public:
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Steering", meta = (ClampMin = "0.1", ClampMax = "90.0"))
 	float MaxSteeringAngleDegrees = 35.0f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Wheels")
+	FVector FrontLeftWheelOffset = FVector(-0.246f, -90.609f, 47.686f);
+
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Wheels")
+	FVector FrontRightWheelOffset = FVector(-0.246f, 90.609f, 47.686f);
+
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Wheels")
+	FVector RearLeftWheelOffset = FVector(-374.867f, -90.633f, 47.686f);
+
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Wheels")
+	FVector RearRightWheelOffset = FVector(-374.867f, 90.623f, 47.686f);
+
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Wheels", meta = (ClampMin = "1.0"))
+	float WheelRadiusCm = 47.686f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Wheels", meta = (ClampMin = "1.0"))
+	float WheelWidthCm = 30.0f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Wheels", meta = (ClampMin = "1.0"))
+	float WheelMassKg = 42.0f;
 };

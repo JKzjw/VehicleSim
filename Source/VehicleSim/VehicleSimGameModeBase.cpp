@@ -55,8 +55,16 @@ void AVehicleSimGameModeBase::BeginPlay()
 			if (UVehicleSceneManagerSubsystem* Manager =
 				GameInstance->GetSubsystem<UVehicleSceneManagerSubsystem>())
 			{
+				FString ConfiguredVehicleId;
+				FParse::Value(
+					CommandLine,
+					TEXT("CVehicleId="),
+					ConfiguredVehicleId);
+				const FName VehicleId = ConfiguredVehicleId.IsEmpty()
+					? FName(TEXT("V04"))
+					: FName(*ConfiguredVehicleId.ToUpper());
 				FString Message;
-				const TArray<FName> VehicleIds = { FName(TEXT("V04")) };
+				const TArray<FName> VehicleIds = { VehicleId };
 				Manager->ActivateSceneInCurrentWorld(TEXT("S03"), VehicleIds, Message);
 			}
 		}

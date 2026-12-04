@@ -2,6 +2,7 @@
 
 #include "Core/Interfaces/VehicleControlInterface.h"
 #include "Blueprint/WidgetTree.h"
+#include "Data/VehicleProfileDataAsset.h"
 #include "Components/Border.h"
 #include "Components/Button.h"
 #include "Components/CanvasPanel.h"
@@ -59,6 +60,7 @@ namespace
 void UVehiclePhysicsPanelWidget::SetVehicle(AVehicleActor* InVehicle)
 {
 	Vehicle = InVehicle;
+	RefreshVehicleIdentity();
 }
 
 void UVehiclePhysicsPanelWidget::NativeOnInitialized()
@@ -101,8 +103,8 @@ void UVehiclePhysicsPanelWidget::BuildLayout()
 	Panel->SetContent(Content);
 
 	UHorizontalBox* Header = WidgetTree->ConstructWidget<UHorizontalBox>();
-	UTextBlock* Title = MakeText(WidgetTree, TEXT("V04 PHYSICS"), 20, PrimaryText, true);
-	Header->AddChildToHorizontalBox(Title);
+	TitleText = MakeText(WidgetTree, TEXT("VEHICLE PHYSICS"), 20, PrimaryText, true);
+	Header->AddChildToHorizontalBox(TitleText);
 	USpacer* HeaderSpacer = WidgetTree->ConstructWidget<USpacer>();
 	HeaderSpacer->SetSize(FVector2D(1.0f, 1.0f));
 	UHorizontalBoxSlot* HeaderSpacerSlot = Header->AddChildToHorizontalBox(HeaderSpacer);
@@ -121,7 +123,7 @@ void UVehiclePhysicsPanelWidget::BuildLayout()
 	Content->AddChildToVerticalBox(TelemetryHeader);
 	TelemetryText = MakeText(
 		WidgetTree,
-		TEXT("Waiting for V04"),
+		TEXT("Waiting for vehicle"),
 		13,
 		PrimaryText);
 	UVerticalBoxSlot* TelemetrySlot = Content->AddChildToVerticalBox(TelemetryText);
@@ -148,7 +150,7 @@ void UVehiclePhysicsPanelWidget::BuildLayout()
 	ResetButton = WidgetTree->ConstructWidget<UButton>();
 	ResetButton->SetBackgroundColor(FLinearColor(0.08f, 0.44f, 0.50f, 1.0f));
 	ResetButton->OnClicked.AddDynamic(this, &UVehiclePhysicsPanelWidget::HandleResetClicked);
-	UTextBlock* ResetLabel = MakeText(WidgetTree, TEXT("Reset V04"), 13, PrimaryText, true);
+	UTextBlock* ResetLabel = MakeText(WidgetTree, TEXT("Reset Vehicle"), 13, PrimaryText, true);
 	ResetLabel->SetJustification(ETextJustify::Center);
 	ResetButton->AddChild(ResetLabel);
 	Content->AddChildToVerticalBox(ResetButton);
@@ -246,8 +248,54 @@ void UVehiclePhysicsPanelWidget::ResolveVehicle()
 		if (Vehicles.Num() > 0 && IsValid(Vehicles[0]))
 		{
 			Vehicle = Vehicles[0];
+			RefreshVehicleIdentity();
 		}
 	}
+}
+
+void UVehiclePhysicsPanelWidget::RefreshVehicleIdentity()
+{
+	if (!TitleText)
+	{
+		return;
+	}
+
+	const FString AssetId = GetVehicleAssetId();
+	TitleText->SetText(FText::FromString(
+		AssetId.IsEmpty()
+			? TEXT("VEHICLE PHYSICS")
+			: FString::Printf(TEXT("%s PHYSICS"), *AssetId)));
+}
+
+FString UVehiclePhysicsPanelWidget::GetVehicleAssetId() const
+{
+	FString AssetId;
+	if (IsValid(Vehicle) && Vehicle->VehicleProfile)
+	{
+		AssetId = Vehicle->VehicleProfile->AssetId.ToString();
+	}
+	else
+	{
+		FString ConfiguredVehicleId;
+		FParse::Value(
+			FCommandLine::Get(),
+			TEXT("CVehicleId="),
+			ConfiguredVehicleId);
+		AssetId = ConfiguredVehicleId.IsEmpty()
+			? TEXT("V04")
+			: ConfiguredVehicleId;
+	}
+	AssetId.ToUpperInline();
+	FString Sanitized;
+	Sanitized.Reserve(AssetId.Len());
+	for (const TCHAR Character : AssetId)
+	{
+		if (FChar::IsAlnum(Character) || Character == TEXT('_'))
+		{
+			Sanitized.AppendChar(Character);
+		}
+	}
+	return Sanitized;
 }
 
 void UVehiclePhysicsPanelWidget::RefreshTelemetry()
@@ -258,7 +306,7 @@ void UVehiclePhysicsPanelWidget::RefreshTelemetry()
 	}
 	if (!IsValid(Vehicle))
 	{
-		TelemetryText->SetText(FText::FromString(TEXT("Waiting for V04")));
+		TelemetryText->SetText(FText::FromString(TEXT("Waiting for vehicle")));
 		return;
 	}
 
@@ -312,7 +360,7 @@ void UVehiclePhysicsPanelWidget::ApplyParameter(
 	{
 		if (StatusText)
 		{
-			StatusText->SetText(FText::FromString(TEXT("No active V04")));
+			StatusText->SetText(FText::FromString(TEXT("No active vehicle")));
 		}
 		return;
 	}
@@ -386,6 +434,7 @@ void UVehiclePhysicsPanelWidget::RunAutomatedAcceptance(float DeltaSeconds)
 		&& IsValid(Vehicle))
 	{
 		bAcceptanceStarted = true;
+		RefreshVehicleIdentity();
 		MassSlider->SetValue(2100.0f);
 		TorqueSlider->SetValue(550.0f);
 		BrakeSlider->SetValue(3200.0f);
@@ -406,8 +455,14 @@ void UVehiclePhysicsPanelWidget::RunAutomatedAcceptance(float DeltaSeconds)
 		ScreenshotCountdown -= DeltaSeconds;
 		if (ScreenshotCountdown <= 0.0f)
 		{
+			const FString VehicleId = GetVehicleAssetId().IsEmpty()
+				? TEXT("VEHICLE")
+				: GetVehicleAssetId();
+			const FString ScreenshotName = FString::Printf(
+				TEXT("C_%sParameterUI"),
+				*VehicleId);
 			FScreenshotRequest::RequestScreenshot(
-				TEXT("C_V04ParameterUI"),
+				ScreenshotName,
 				true,
 				false);
 			const FVehicleTelemetry Telemetry =
@@ -437,24 +492,37 @@ void UVehiclePhysicsPanelWidget::RunAutomatedAcceptance(float DeltaSeconds)
 void UVehiclePhysicsPanelWidget::SaveAcceptanceReport(bool bPassed)
 {
 	bReportSaved = true;
+	const FString VehicleId = GetVehicleAssetId().IsEmpty()
+		? TEXT("VEHICLE")
+		: GetVehicleAssetId();
+	const FString Filename = FString::Printf(
+		TEXT("C_%sParameterUI"),
+		*VehicleId);
 	const FString ReportPath = FPaths::Combine(
 		FPaths::ProjectSavedDir(),
 		TEXT("UI"),
-		TEXT("C_V04ParameterUI.json"));
+		Filename + TEXT(".json"));
 	IFileManager::Get().MakeDirectory(*FPaths::GetPath(ReportPath), true);
 	const FString Report = FString::Printf(
 		TEXT("{\n")
 		TEXT("  \"status\": \"%s\",\n")
-		TEXT("  \"testKind\": \"v04_parameter_ui\",\n")
+		TEXT("  \"testKind\": \"%s_parameter_ui\",\n")
+		TEXT("  \"vehicleId\": \"%s\",\n")
 		TEXT("  \"controls\": 5,\n")
 		TEXT("  \"applied\": {\"massKg\": 2100, \"engineTorqueNm\": 550, \"brakeTorqueNm\": 3200, \"tireFriction\": 2.2, \"suspensionStiffness\": 480},\n")
 		TEXT("  \"telemetryConfirmed\": %s,\n")
-		TEXT("  \"screenshot\": \"C_V04ParameterUI.png\",\n")
+		TEXT("  \"screenshot\": \"%s.png\",\n")
 		TEXT("  \"screenshotRequested\": true\n")
 		TEXT("}\n"),
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
-		bPassed ? TEXT("true") : TEXT("false"));
+		*VehicleId.ToLower(),
+		*VehicleId,
+		bPassed ? TEXT("true") : TEXT("false"),
+		*Filename);
 	FFileHelper::SaveStringToFile(Report, *ReportPath);
 	UE_LOG(LogCVehiclePhysicsUI, Display,
-		TEXT("C_V04_UI: %s report=%s"), bPassed ? TEXT("PASS") : TEXT("FAIL"), *ReportPath);
+		TEXT("C_VEHICLE_UI: %s vehicle=%s report=%s"),
+		bPassed ? TEXT("PASS") : TEXT("FAIL"),
+		*VehicleId,
+		*ReportPath);
 }

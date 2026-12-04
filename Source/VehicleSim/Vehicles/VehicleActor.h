@@ -28,6 +28,8 @@ class VEHICLESIM_API AVehicleActor : public APawn, public IVehicleControlInterfa
 public:
 	AVehicleActor();
 
+	void EnsurePhysicsReadyForAcceptance();
+
 	UFUNCTION(BlueprintCallable, Category = "Vehicle|Hierarchy")
 	bool ValidateFixedHierarchy(TArray<FString>& OutErrors) const;
 
