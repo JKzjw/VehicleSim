@@ -90,8 +90,6 @@ def parent_path_for(slot_name):
     name = slot_name.upper()
     if "METALICPAINT_LIGHTSILVER" in name:
         return f"{MASTER_PATH}/MM_VehicleMetal.MM_VehicleMetal"
-    if "SHARED_75___EMITTER_CH1_005" in name:
-        return f"{MASTER_PATH}/MM_VehicleMetal.MM_VehicleMetal"
     if any(token in name for token in ("GLASS", "WINDOW", "GLS_")):
         return f"{MASTER_PATH}/MM_VehicleGlass.MM_VehicleGlass"
     if any(
@@ -133,8 +131,6 @@ def parent_path_for(slot_name):
 
 def tint_for(name):
     upper = name.upper()
-    if "SHARED_75___EMITTER_CH1_005" in upper:
-        return unreal.LinearColor(0.025, 0.028, 0.032, 1.0)
     if "METALICPAINT_LIGHTSILVER" in upper:
         return unreal.LinearColor(0.82, 0.84, 0.88, 1.0)
     if any(
@@ -161,7 +157,9 @@ def tint_for(name):
         return unreal.LinearColor(0.72, 0.76, 0.82, 1.0)
     if "CARPAINT" in upper or "LIVERY" in upper:
         return unreal.LinearColor(0.76, 0.78, 0.80, 1.0)
-    if any(token in upper for token in ("RED", "BRAKE")):
+    if "BRAKE" in upper or re.search(
+        r"(?:^|[_\s])RED(?:[_\s]|$)", upper
+    ):
         return unreal.LinearColor(0.80, 0.03, 0.02, 1.0)
     if any(token in upper for token in ("INTERIOR", "CARPET", "FABRIC", "SEAT")):
         return unreal.LinearColor(0.055, 0.05, 0.045, 1.0)

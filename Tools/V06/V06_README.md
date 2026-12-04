@@ -15,6 +15,8 @@
 - `V06_verify_fbx_readback.py`: re-import all FBX files and compare geometry.
 - `V06_import_ue.py`: import meshes, LODs and collision into UE 5.8.4.
 - `V06_build_ue_materials.py`: import textures, create material instances and assign slots.
+- `V06_repair_mesh_materials.py`: reapply and verify all 252 static-mesh material slots.
+- `V06_inspect_effective_materials.py`: dump effective instance parameters and texture bindings.
 - `V06_tune_emissive_instances.py`: tighten V06 light brightness and correct the wheel accent source slot.
 - `V06_inspect_ue_materials.py`: inspect asset dependencies and assignments.
 - `V06_create_ue_preview.py`: create the static preview level and export the screenshot.
@@ -27,9 +29,9 @@
 -ShaderWorkingDir=<project>/Saved/ShaderWorkingDir
 ```
 
-## Known visual issue
+## Material correction
 
-The UE static preview is structurally valid but still shows strongly saturated
-orange-red areas on selected trim and wheel parts. The Blender final renders do
-not show the same result. This remains an explicit source-slot color audit item
-for the integrated scene.
+The earlier orange-red trim came from matching the substring `RED` inside
+material names containing `TEXTURED`. The corrected rule uses a whole-word
+match. All 99 material instances were rebuilt, the red-tint count reached zero,
+and the final UE preview was recaptured successfully.

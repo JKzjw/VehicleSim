@@ -241,7 +241,7 @@
     "rearThreeQuarter": "05_渲染/最终检查/V06_MPV_RearThreeQuarter.png",
     "allOpen": "05_渲染/最终检查/V06_MPV_AllOpen.png",
     "unrealPreview": "05_渲染/V06_UE_静态预览_2026-12-03.png",
-    "unrealPreviewSha256": "E6DE120D1192C6F9BD4A00A562633DD3EA6B58AB86635BFAEBF4B7676641CB8F",
+    "unrealPreviewSha256": "9E01AD17C4B1FCD397F05BFA08E5D45BE6690960C07A549A6AB59B0262E4FA2F",
     "resolution": [1600, 900]
   },
   "unreal": {
@@ -273,11 +273,11 @@
     "unrealCollisionImportPassed": true,
     "unrealMaterialSlotsAssigned": true,
     "unrealVisualCapturePassed": true,
-    "sourceMaterialColorFidelityPassed": false,
+    "sourceMaterialColorFidelityPassed": true,
     "vehicleBlueprintIntegrationPassed": false
   },
   "knownIssues": [
-    "UE 静态预览中部分饰条、轮拱和轮毂区域仍呈明显的橙红色，与 Blender 终图白车外观不完全一致；已修正 LIGHTSILVER 误判并调整发光强度，但最终源槽颜色映射仍需在 A/C 联合场景中复核。",
+    "V06 静态预览的 `TEXTURED`/`RED` 子串误判已修复，错误橙红色 tint 已清零；最终场景灯光下仍应做一次联合视觉复核。",
     "源模型采用 Sketchfab Free Standard 许可，只允许课程内部使用，不得用于商业发布；交付和展示必须保留作者署名与修改说明。",
     "车辆 Blueprint、Chaos Vehicles 物理、碰撞事件、部件控制和 UI 仍由 A/C 完成；本 Manifest 不把静态导入写成 G1 完成。",
     "UE 预览为独立静态拼装关卡，不代表正式游戏中的驾驶、场景切换或重置已验证。"
@@ -288,6 +288,8 @@
     "ueImport": "06_交接资料/UE静态导入.json",
     "ueMaterials": "06_交接资料/UE材质分配.json",
     "ueMaterialDependencies": "06_交接资料/UE材质依赖检查_2026-12-03.json",
-    "uePreview": "06_交接资料/UE静态预览.json"
+    "uePreview": "06_交接资料/UE静态预览.json",
+    "ueRetint": "06_交接资料/UE材质重着色_2026-12-04.json",
+    "ueEffectiveMaterials": "06_交接资料/UE材质生效参数_2026-12-04.json"
   }
 }

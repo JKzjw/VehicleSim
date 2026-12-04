@@ -202,7 +202,7 @@ for master_name in (
     if master:
         unreal.MaterialEditingLibrary.recompile_material(master)
 
-for _ in range(12):
+for _ in range(30):
     capture_component.capture_scene()
     time.sleep(1.0)
 
