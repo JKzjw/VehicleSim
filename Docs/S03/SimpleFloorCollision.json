@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "levelPath": "/Game/VehicleSim/Art/Scenes/S03_Showroom/L_S03_Showroom",
+  "floorActor": "S03_COL_SimpleFloorActor",
+  "actorClass": "StaticMeshActor",
+  "componentName": "StaticMeshComponent0",
+  "meshPath": "/Engine/BasicShapes/Cube.Cube",
+  "locationCm": [
+    0.0,
+    0.0,
+    -100.0
+  ],
+  "scale": [
+    19.0,
+    23.15,
+    2.0
+  ],
+  "collisionProfile": "BlockAll",
+  "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+  "hiddenInGame": true,
+  "expectedFloorTopZ": 0.0,
+  "legacyChildCollisionDisabled": true,
+  "spawnLocationsCm": {
+    "S03_Spawn_Vehicle_A": [
+      -650.0,
+      -850.0,
+      10.0,
+      90.0
+    ],
+    "S03_Spawn_Vehicle_B": [
+      650.0,
+      850.0,
+      10.0,
+      270.0
+    ]
+  },
+  "levelActorCount": 16
+}

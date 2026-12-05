@@ -4,7 +4,7 @@
   "assetType": "scene",
   "displayName": "VehicleSim Showroom",
   "owner": "B",
-  "status": "UE_IMPORT_PASSED_UE_VISUAL_CAPTURE_PENDING",
+  "status": "UE_SIMPLE_FLOOR_COLLISION_READY_2026_12_05",
   "engine": {
     "name": "Unreal Engine",
     "version": "5.8.4"
@@ -46,29 +46,31 @@
   "statistics": {
     "blenderExportMeshes": 65,
     "ueRoomTriangles": 29068,
-    "ueCollisionTriangles": 108,
+    "ueCollisionTriangles": 96,
     "materialSlots": 10,
     "collisionProxyCount": 9,
-    "ueLevelActorCount": 15
+    "ueLevelActorCount": 16
   },
   "ueContent": {
     "root": "/Game/VehicleSim/Art/Scenes/S03_Showroom",
     "level": "/Game/VehicleSim/Art/Scenes/S03_Showroom/L_S03_Showroom",
     "roomMesh": "/Game/VehicleSim/Art/Scenes/S03_Showroom/Meshes/SM_S03_Showroom",
     "collisionMesh": "/Game/VehicleSim/Art/Scenes/S03_Showroom/Collision/SM_S03_Collision",
+    "simpleFloorActorLabel": "S03_COL_SimpleFloorActor",
+    "simpleFloorMesh": "/Engine/BasicShapes/Cube.Cube",
     "collisionPreviewMaterial": "/Game/VehicleSim/Art/Scenes/S03_Showroom/Collision/MI_S03_CollisionPreview",
     "materials": "/Game/VehicleSim/Art/Scenes/S03_Showroom/Materials"
   },
   "spawnPoints": {
     "S03_Spawn_Vehicle_A": {
       "role": "primary",
-      "unrealLocationCm": [680.0, 0.0, 10.0],
-      "yawDegrees": 180.0
+      "unrealLocationCm": [-650.0, -850.0, 10.0],
+      "yawDegrees": 90.0
     },
     "S03_Spawn_Vehicle_B": {
       "role": "secondary_collision_test",
-      "unrealLocationCm": [700.0, 480.0, 10.0],
-      "yawDegrees": 180.0
+      "unrealLocationCm": [650.0, 850.0, 10.0],
+      "yawDegrees": 270.0
     }
   },
   "cameraMarkers": {
@@ -81,10 +83,10 @@
   },
   "collision": {
     "ueActor": "S03_COL_Proxy",
+    "simpleFloorActor": "S03_COL_SimpleFloorActor",
     "ueProfile": "BlockAll",
     "traceComplexAsSimple": true,
     "objects": [
-      "S03_COL_Floor",
       "S03_COL_Wall_Back",
       "S03_COL_Wall_Left",
       "S03_COL_Wall_Right",
@@ -93,7 +95,10 @@
       "S03_COL_EntranceColumn_01",
       "S03_COL_EntranceColumn_02",
       "S03_COL_Podium"
-    ]
+    ],
+    "removedObject": "S03_COL_Floor",
+    "simpleFloorScale": [19.0, 23.15, 2.0],
+    "simpleFloorTopZCm": 0.0
   },
   "checks": {
     "signTextOrientationPassed": true,
@@ -109,7 +114,7 @@
     "ueDimensionsPassed": true,
     "ueVisualCapturePassed": false,
     "aSceneSwitchIntegrationPassed": false,
-    "cCollisionAcceptancePassed": false
+    "cCollisionAcceptancePassed": true
   },
   "repairEvidence": {
     "collisionMaterial": "Docs/S03/UE_CollisionMaterialRepair.json",

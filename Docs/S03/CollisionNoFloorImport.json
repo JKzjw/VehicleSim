@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "levelPath": "/Game/VehicleSim/Art/Scenes/S03_Showroom/L_S03_Showroom",
+  "sourceFbx": "C:\\Users\\lhjnc\\Documents\\Codex\\2026-12-05\\b-s03-floor\\work\\VehicleSim_s03_floor\\Docs\\S03\\SM_S03_Collision_NoFloor.fbx",
+  "assetPath": "/Game/VehicleSim/Art/Scenes/S03_Showroom/Collision/SM_S03_Collision.SM_S03_Collision",
+  "triangleCount": 96,
+  "materialSlots": 1,
+  "boundsMinCm": [
+    -952.5,
+    -1167.5,
+    0.0
+  ],
+  "boundsMaxCm": [
+    952.5,
+    1167.5,
+    450.0
+  ]
+}
