@@ -30,7 +30,9 @@ def main():
         raise RuntimeError("Unable to spawn Stage 5 acceptance runner")
     runner.set_actor_label("A_Stage5AcceptanceRunner")
     runner.set_editor_property("tags", [RUNNER_TAG])
+    unreal.EditorPythonScripting.set_keep_python_script_alive(True)
     unreal.log(f"S03_STAGE5_PREPARE: loaded={LEVEL_PATH} runner={runner.get_path_name()}")
+    level_subsystem.editor_request_begin_play()
 
 
 main()

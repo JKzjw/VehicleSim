@@ -2,10 +2,15 @@
 
 #include "Core/Interfaces/VehicleControlInterface.h"
 #include "Engine/GameInstance.h"
+#include "Engine/StaticMeshActor.h"
 #include "Engine/World.h"
+#include "EngineUtils.h"
 #include "HAL/FileManager.h"
+#include "HAL/PlatformMisc.h"
 #include "Kismet/GameplayStatics.h"
+#include "Misc/CommandLine.h"
 #include "Misc/FileHelper.h"
+#include "Misc/Parse.h"
 #include "Misc/Paths.h"
 #include "Systems/VehicleSceneManagerSubsystem.h"
 #include "TimerManager.h"
@@ -59,17 +64,73 @@ void AVehicleS03Stage5AcceptanceRunner::RunAcceptance()
 		return;
 	}
 
-	const FName V04(TEXT("V04"));
-	const TArray<FName> VehicleIds = { V04, V04 };
+	const FVector ExpectedSpawnA(-650.0f, -850.0f, 10.0f);
+	const FVector ExpectedSpawnB(650.0f, 850.0f, 10.0f);
+	const bool bSpawnMarkersPassed =
+		SpawnA[0]->GetActorLocation().Equals(ExpectedSpawnA, 0.5f)
+		&& SpawnB[0]->GetActorLocation().Equals(ExpectedSpawnB, 0.5f)
+		&& FMath::Abs(FRotator::NormalizeAxis(
+			SpawnA[0]->GetActorRotation().Yaw - 90.0f)) <= 0.1f
+		&& FMath::Abs(FRotator::NormalizeAxis(
+			SpawnB[0]->GetActorRotation().Yaw - 270.0f)) <= 0.1f;
+
+	AStaticMeshActor* SimpleFloor = nullptr;
+	for (TActorIterator<AStaticMeshActor> It(World); It; ++It)
+	{
+		if (It->GetActorNameOrLabel() == TEXT("S03_COL_SimpleFloorActor"))
+		{
+			SimpleFloor = *It;
+			break;
+		}
+	}
+	FHitResult FloorHit;
+	FCollisionQueryParams FloorQuery(
+		SCENE_QUERY_STAT(S03Stage5SimpleFloor), false);
+	FloorQuery.AddIgnoredActor(this);
+	const bool bFloorTraceHit = World->LineTraceSingleByChannel(
+		FloorHit,
+		FVector(0.0f, 0.0f, 100.0f),
+		FVector(0.0f, 0.0f, -100.0f),
+		ECC_Visibility,
+		FloorQuery);
+	const UStaticMeshComponent* FloorComponent = SimpleFloor
+		? SimpleFloor->GetStaticMeshComponent()
+		: nullptr;
+	const bool bSimpleFloorPassed =
+		SimpleFloor
+		&& FloorComponent
+		&& bFloorTraceHit
+		&& FloorHit.GetActor() == SimpleFloor
+		&& FMath::Abs(FloorHit.ImpactPoint.Z) <= 0.1f
+		&& FloorComponent->GetCollisionProfileName()
+			== FName(TEXT("BlockAll"))
+		&& FloorComponent->GetCollisionEnabled()
+			== ECollisionEnabled::QueryAndPhysics
+		&& SimpleFloor->GetActorEnableCollision();
+
+	const TArray<FName> DefaultVehicleIds;
 	FString Message;
 	const EVehicleSceneOperationResult LoadResult =
 		Manager->ActivateSceneInCurrentWorld(
 			TEXT("S03"),
-			VehicleIds,
+			DefaultVehicleIds,
 			Message);
 	TArray<AVehicleActor*> Vehicles = Manager->GetSpawnedVehicles();
+	const bool bDefaultV04Vehicles =
+		Vehicles.Num() == 2
+		&& Vehicles[0]->Tags.Contains(
+			FName(TEXT("VehicleProfile_V04")))
+		&& Vehicles[1]->Tags.Contains(
+			FName(TEXT("VehicleProfile_V04")))
+		&& Vehicles[0]->GetClass()->GetName().Contains(
+			TEXT("BP_Vehicle_V04"))
+		&& Vehicles[1]->GetClass()->GetName().Contains(
+			TEXT("BP_Vehicle_V04"));
 	const bool bSpawnPassed =
 		LoadResult == EVehicleSceneOperationResult::Success
+		&& bSpawnMarkersPassed
+		&& bSimpleFloorPassed
+		&& bDefaultV04Vehicles
 		&& Vehicles.Num() == 2
 		&& Vehicles[0]->GetActorLocation().Equals(
 			SpawnA[0]->GetActorLocation(),
@@ -140,7 +201,7 @@ void AVehicleS03Stage5AcceptanceRunner::RunAcceptance()
 		&& TelemetryB.LastImpactObject == nullptr;
 
 	const EVehicleSceneOperationResult SwitchResult =
-		Manager->SwitchScene(TEXT("S03"), VehicleIds, Message);
+		Manager->SwitchScene(TEXT("S03"), DefaultVehicleIds, Message);
 	Vehicles = Manager->GetSpawnedVehicles();
 	const bool bSwitchPassed =
 		SwitchResult == EVehicleSceneOperationResult::Success
@@ -168,6 +229,9 @@ void AVehicleS03Stage5AcceptanceRunner::RunAcceptance()
 		TEXT("{\n")
 		TEXT("  \"status\": \"%s\",\n")
 		TEXT("  \"sceneSpawn\": %s,\n")
+		TEXT("  \"spawnMarkers\": %s,\n")
+		TEXT("  \"simpleFloor\": %s,\n")
+		TEXT("  \"defaultV04Vehicles\": %s,\n")
 		TEXT("  \"vehicleReset\": %s,\n")
 		TEXT("  \"collisionStateReset\": %s,\n")
 		TEXT("  \"sceneSwitch\": %s,\n")
@@ -177,6 +241,9 @@ void AVehicleS03Stage5AcceptanceRunner::RunAcceptance()
 		TEXT("}\n"),
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
 		bSpawnPassed ? TEXT("true") : TEXT("false"),
+		bSpawnMarkersPassed ? TEXT("true") : TEXT("false"),
+		bSimpleFloorPassed ? TEXT("true") : TEXT("false"),
+		bDefaultV04Vehicles ? TEXT("true") : TEXT("false"),
 		bResetPassed ? TEXT("true") : TEXT("false"),
 		bCollisionStateReset ? TEXT("true") : TEXT("false"),
 		bSwitchPassed ? TEXT("true") : TEXT("false"),
@@ -185,13 +252,23 @@ void AVehicleS03Stage5AcceptanceRunner::RunAcceptance()
 		*Message.Replace(TEXT("\""), TEXT("'")));
 	FFileHelper::SaveStringToFile(Report, *ReportPath);
 	UE_LOG(LogS03Stage5Acceptance, Display,
-		TEXT("S03_STAGE5_ACCEPTANCE: %s spawn=%d reset=%d collisionState=%d switch=%d sceneReset=%d report=%s message=%s"),
+		TEXT("S03_STAGE5_ACCEPTANCE: %s spawn=%d markers=%d floor=%d defaults=%d reset=%d collisionState=%d switch=%d sceneReset=%d report=%s message=%s"),
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
 		bSpawnPassed,
+		bSpawnMarkersPassed,
+		bSimpleFloorPassed,
+		bDefaultV04Vehicles,
 		bResetPassed,
 		bCollisionStateReset,
 		bSwitchPassed,
 		bSceneResetPassed,
 		*ReportPath,
 		*Message);
+
+	if (FParse::Param(
+		FCommandLine::Get(),
+		TEXT("ExitAfterS03Stage5Acceptance")))
+	{
+		FPlatformMisc::RequestExit(false);
+	}
 }
