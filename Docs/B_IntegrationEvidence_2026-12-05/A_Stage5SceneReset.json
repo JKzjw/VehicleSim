@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "sceneSpawn": true,
+  "vehicleReset": true,
+  "collisionStateReset": true,
+  "sceneSwitch": true,
+  "sceneReset": true,
+  "spawnedVehicles": 2,
+  "message": "Loaded scene S03 with 2 vehicle(s)."
+}
