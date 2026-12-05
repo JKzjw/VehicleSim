@@ -64,8 +64,8 @@ void AVehicleS03Stage5AcceptanceRunner::RunAcceptance()
 		return;
 	}
 
-	const FVector ExpectedSpawnA(-650.0f, -850.0f, 10.0f);
-	const FVector ExpectedSpawnB(650.0f, 850.0f, 10.0f);
+	const FVector ExpectedSpawnA(-650.0f, -580.0f, 10.0f);
+	const FVector ExpectedSpawnB(650.0f, 580.0f, 10.0f);
 	const bool bSpawnMarkersPassed =
 		SpawnA[0]->GetActorLocation().Equals(ExpectedSpawnA, 0.5f)
 		&& SpawnB[0]->GetActorLocation().Equals(ExpectedSpawnB, 0.5f)

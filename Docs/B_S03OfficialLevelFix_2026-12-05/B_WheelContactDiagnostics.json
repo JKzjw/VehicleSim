@@ -1,0 +1,70 @@
+{
+  "status": "DIAGNOSTIC",
+  "date": "2026-12-05",
+  "baseCommit": "b17c0e1",
+  "officialLevel": {
+    "visualActor": "S03_Showroom_Visual",
+    "visualCollisionEnabled": "NoCollision",
+    "visualCollisionProfile": "NoCollision",
+    "simpleFloorActor": "S03_COL_SimpleFloorActor",
+    "simpleFloorCollisionEnabled": "QueryAndPhysics",
+    "simpleFloorCollisionProfile": "BlockAll",
+    "persistedAfterReload": true
+  },
+  "spawns": {
+    "S03_Spawn_Vehicle_A": [-650.0, -580.0, 10.0, 90.0],
+    "S03_Spawn_Vehicle_B": [650.0, 580.0, 10.0, -90.0]
+  },
+  "placement": {
+    "neededCorrection": false,
+    "vehicleBoundsMinY": -1092.068,
+    "vehicleBoundsMaxY": -480.733,
+    "floorBoundsMinY": -1117.5,
+    "floorBoundsMaxY": 1117.5
+  },
+  "readyWheelContacts": [
+    {
+      "wheel": 0,
+      "actor": "S03_COL_SimpleFloorActor",
+      "component": "StaticMeshComponent0",
+      "locationCm": [-559.38, -582.35, 0.0],
+      "normal": [0.0, 0.0, 1.0]
+    },
+    {
+      "wheel": 1,
+      "actor": "S03_COL_SimpleFloorActor",
+      "component": "StaticMeshComponent0",
+      "locationCm": [-740.60, -582.34, 0.0],
+      "normal": [0.0, 0.0, 1.0]
+    },
+    {
+      "wheel": 2,
+      "actor": "S03_COL_SimpleFloorActor",
+      "component": "StaticMeshComponent0",
+      "locationCm": [-559.36, -954.71, 0.0],
+      "normal": [0.0, 0.0, 1.0]
+    },
+    {
+      "wheel": 3,
+      "actor": "S03_COL_SimpleFloorActor",
+      "component": "StaticMeshComponent0",
+      "locationCm": [-739.70, -955.15, 0.0],
+      "normal": [0.0, 0.0, 1.0]
+    }
+  ],
+  "driveStage": {
+    "driveBehavior": true,
+    "steerBehavior": true,
+    "brakeBehavior": false,
+    "resetBehavior": false,
+    "driveSpeedKmh": 42.481,
+    "wheelContacts": [
+      {"wheel": 0, "contact": false, "springForce": 680000.0},
+      {"wheel": 1, "contact": false, "springForce": 680000.0},
+      {"wheel": 2, "contact": false, "springForce": -10797768.0},
+      {"wheel": 3, "contact": false, "springForce": -10807610.0}
+    ],
+    "springWarning": true
+  },
+  "conclusion": "The official level and simple floor are correct at rest. The vehicle loses all wheel contact during the drive stage, indicating a C-side suspension, center-of-mass, or force-transfer issue rather than missing S03 floor collision."
+}

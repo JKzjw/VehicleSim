@@ -874,6 +874,38 @@ void AVehicleV04PhysicsBridgeRunner::LogS03CollisionDiagnostics() const
 			: -1,
 		Component ? *Component->Bounds.BoxExtent.ToCompactString() : TEXT("None"));
 
+	if (AStaticMeshActor* SimpleFloor =
+		FindS03SimpleFloorPhysics(World))
+	{
+		UStaticMeshComponent* FloorComponent =
+			SimpleFloor->GetStaticMeshComponent();
+		FBodyInstance* FloorBodyInstance =
+			FloorComponent ? FloorComponent->GetBodyInstance() : nullptr;
+		UBodySetup* FloorBodySetup = FloorBodyInstance
+			? FloorBodyInstance->GetBodySetup()
+			: nullptr;
+		UE_LOG(LogV04PhysicsBridge, Display,
+			TEXT("S03_SIMPLE_FLOOR_DIAGNOSTICS: actor=%s actorCollision=%d hidden=%d componentCollision=%d profile=%s simulate=%d physicsCreated=%d bodyValid=%d simpleElements=%d bounds=%s"),
+			*SimpleFloor->GetActorNameOrLabel(),
+			SimpleFloor->GetActorEnableCollision(),
+			SimpleFloor->IsHidden(),
+			FloorComponent
+				? static_cast<int32>(FloorComponent->GetCollisionEnabled())
+				: -1,
+			FloorComponent
+				? *FloorComponent->GetCollisionProfileName().ToString()
+				: TEXT("None"),
+			FloorComponent ? FloorComponent->IsSimulatingPhysics() : false,
+			FloorComponent ? FloorComponent->IsPhysicsStateCreated() : false,
+			FloorBodyInstance
+				? FloorBodyInstance->IsValidBodyInstance()
+				: false,
+			FloorBodySetup ? FloorBodySetup->AggGeom.GetElementCount() : -1,
+			FloorComponent
+				? *FloorComponent->Bounds.BoxExtent.ToCompactString()
+				: TEXT("None"));
+	}
+
 	const FVector Start(650.0f, 0.0f, 200.0f);
 	const FVector End(650.0f, 0.0f, -50.0f);
 	FCollisionQueryParams QueryParams(SCENE_QUERY_STAT(S03CollisionDiagnostics), false);
@@ -952,6 +984,12 @@ void AVehicleV04PhysicsBridgeRunner::LogVehiclePhysicsDiagnostics(
 			TestVehicle->Wheel_RL->GetComponentLocation());
 		const FVector RearRight = ActorTransform.InverseTransformPosition(
 			TestVehicle->Wheel_RR->GetComponentLocation());
+		const TArray<USceneComponent*, TInlineAllocator<4>> VisualWheels = {
+			TestVehicle->Wheel_FL,
+			TestVehicle->Wheel_FR,
+			TestVehicle->Wheel_RL,
+			TestVehicle->Wheel_RR,
+		};
 		UE_LOG(LogV04PhysicsBridge, Display,
 			TEXT("V04_VISUAL_WHEEL_DIAGNOSTICS: stage=%s fl=%s fr=%s rl=%s rr=%s"),
 			Stage,
@@ -959,31 +997,69 @@ void AVehicleV04PhysicsBridgeRunner::LogVehiclePhysicsDiagnostics(
 			*FrontRight.ToCompactString(),
 			*RearLeft.ToCompactString(),
 			*RearRight.ToCompactString());
-	}
 
-	for (int32 WheelIndex = 0;
-		WheelIndex < ChaosPhysics->GetNumWheels();
-		++WheelIndex)
-	{
-		const FWheelStatus& WheelState =
-			ChaosPhysics->GetWheelState(WheelIndex);
-		const FWheelsOutput* WheelOutput =
-			ChaosPhysics->GetWheelOutput(WheelIndex);
-		UE_LOG(LogV04PhysicsBridge, Display,
-			TEXT("V04_WHEEL_DIAGNOSTICS: stage=%s index=%d contact=%d suspension=%.3f springForce=%.3f driveTorque=%.3f brakeTorque=%.3f hit=%s angularVelocity=%.3f slipAngle=%.3f slipMagnitude=%.3f radius=%.3f suspensionOffset=%.3f"),
-			Stage,
-			WheelIndex,
-			WheelState.bInContact,
-			WheelState.NormalizedSuspensionLength,
-			WheelState.SpringForce,
-			WheelState.DriveTorque,
-			WheelState.BrakeTorque,
-			*WheelState.HitLocation.ToCompactString(),
-			WheelOutput ? WheelOutput->AngularVelocity : -1.0f,
-			WheelOutput ? WheelOutput->SlipAngle : -1.0f,
-			WheelOutput ? WheelOutput->SlipMagnitude : -1.0f,
-			WheelOutput ? WheelOutput->WheelRadius : -1.0f,
-			WheelOutput ? WheelOutput->SuspensionOffset : -1.0f);
+		for (int32 WheelIndex = 0;
+			WheelIndex < ChaosPhysics->GetNumWheels();
+			++WheelIndex)
+		{
+			const FWheelStatus& WheelState =
+				ChaosPhysics->GetWheelState(WheelIndex);
+			const FWheelsOutput* WheelOutput =
+				ChaosPhysics->GetWheelOutput(WheelIndex);
+			UE_LOG(LogV04PhysicsBridge, Display,
+				TEXT("V04_WHEEL_DIAGNOSTICS: stage=%s index=%d contact=%d suspension=%.3f springForce=%.3f driveTorque=%.3f brakeTorque=%.3f hit=%s angularVelocity=%.3f slipAngle=%.3f slipMagnitude=%.3f radius=%.3f suspensionOffset=%.3f"),
+				Stage,
+				WheelIndex,
+				WheelState.bInContact,
+				WheelState.NormalizedSuspensionLength,
+				WheelState.SpringForce,
+				WheelState.DriveTorque,
+				WheelState.BrakeTorque,
+				*WheelState.HitLocation.ToCompactString(),
+				WheelOutput ? WheelOutput->AngularVelocity : -1.0f,
+				WheelOutput ? WheelOutput->SlipAngle : -1.0f,
+				WheelOutput ? WheelOutput->SlipMagnitude : -1.0f,
+				WheelOutput ? WheelOutput->WheelRadius : -1.0f,
+				WheelOutput ? WheelOutput->SuspensionOffset : -1.0f);
+
+			USceneComponent* VisualWheel =
+				VisualWheels.IsValidIndex(WheelIndex)
+					? VisualWheels[WheelIndex]
+					: nullptr;
+			if (WheelState.bInContact && VisualWheel)
+			{
+				const FVector Start =
+					VisualWheel->GetComponentLocation() + FVector(0.0f, 0.0f, 30.0f);
+				const FVector End =
+					VisualWheel->GetComponentLocation() - FVector(0.0f, 0.0f, 150.0f);
+				FCollisionQueryParams WheelQuery(
+					SCENE_QUERY_STAT(V04WheelGroundDiagnostics),
+					false,
+					TestVehicle);
+				FHitResult GroundHit;
+				const bool bGroundHit = GetWorld()->LineTraceSingleByChannel(
+					GroundHit,
+					Start,
+					End,
+					ECC_GameTraceChannel1,
+					WheelQuery);
+				UE_LOG(LogV04PhysicsBridge, Display,
+					TEXT("V04_WHEEL_GROUND_DIAGNOSTICS: stage=%s index=%d hit=%d actor=%s component=%s location=%s normal=%s"),
+					Stage,
+					WheelIndex,
+					bGroundHit,
+					GroundHit.GetActor()
+						? *GroundHit.GetActor()->GetActorNameOrLabel()
+						: TEXT("None"),
+					*GetNameSafe(GroundHit.GetComponent()),
+					bGroundHit
+						? *GroundHit.ImpactPoint.ToCompactString()
+						: TEXT("None"),
+					bGroundHit
+						? *GroundHit.ImpactNormal.ToCompactString()
+						: TEXT("None"));
+			}
+		}
 	}
 }
 
