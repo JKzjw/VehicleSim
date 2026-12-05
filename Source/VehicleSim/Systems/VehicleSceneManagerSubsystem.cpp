@@ -323,10 +323,6 @@ UVehicleSceneManagerSubsystem::SpawnSceneVehicles(
 
 	ClearSpawnedVehicles();
 
-	FActorSpawnParameters SpawnParameters;
-	SpawnParameters.SpawnCollisionHandlingOverride =
-		ESpawnActorCollisionHandlingMethod::AlwaysSpawn;
-
 	for (int32 Index = 0; Index < EffectiveVehicleIds.Num(); ++Index)
 	{
 		const FName VehicleId = EffectiveVehicleIds[Index];
@@ -386,10 +382,12 @@ UVehicleSceneManagerSubsystem::SpawnSceneVehicles(
 		}
 
 		const FTransform SpawnTransform = SpawnActors[0]->GetActorTransform();
-		AVehicleActor* Vehicle = World->SpawnActor<AVehicleActor>(
+		AVehicleActor* Vehicle = World->SpawnActorDeferred<AVehicleActor>(
 			VehicleClass,
 			SpawnTransform,
-			SpawnParameters);
+			nullptr,
+			nullptr,
+			ESpawnActorCollisionHandlingMethod::AlwaysSpawn);
 		if (!Vehicle)
 		{
 			ClearSpawnedVehicles();
@@ -402,6 +400,12 @@ UVehicleSceneManagerSubsystem::SpawnSceneVehicles(
 				EVehicleSceneOperationResult::SpawnFailed,
 				OutMessage);
 		}
+
+		// PostInitializeComponents configures Chaos from this asset. Assign it
+		// before finishing the deferred spawn so V05 does not inherit V04's
+		// chassis mesh, mass, wheel offsets, or clearance.
+		Vehicle->VehicleProfile = VehicleProfile;
+		Vehicle->FinishSpawning(SpawnTransform);
 
 		Vehicle->Tags.AddUnique(FName(*FString::Printf(
 			TEXT("VehicleProfile_%s"),

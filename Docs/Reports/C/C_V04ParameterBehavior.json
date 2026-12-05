@@ -3,8 +3,8 @@
   "testKind": "real_vehicle_parameter_behavior",
   "vehicleId": "V04",
   "mass": {"passed": true, "low1400ImpulseSpeedKmh": 4.616, "high2800ImpulseSpeedKmh": 2.308},
-  "torque": {"passed": true, "low120SpeedKmh": 12.586, "high900SpeedKmh": 51.615},
-  "brake": {"passed": true, "low10EntryKmh": 35.878, "low10RemainingKmh": 29.973, "high8000EntryKmh": 35.883, "high8000RemainingKmh": 0.671},
-  "friction": {"passed": true, "low015LateralRemainingKmh": 12.600, "high30LateralRemainingKmh": 0.008},
-  "suspension": {"passed": true, "lowMinZ": -24.990, "lowFinalZ": -24.598, "highMinZ": -25.000, "highFinalZ": 5.141}
+  "torque": {"passed": true, "low120SpeedKmh": 12.586, "high900SpeedKmh": 52.274},
+  "brake": {"passed": true, "low10EntryKmh": 35.883, "low10RemainingKmh": 31.475, "high8000EntryKmh": 35.888, "high8000RemainingKmh": 0.189},
+  "friction": {"passed": true, "low015LateralRemainingKmh": 12.681, "high30LateralRemainingKmh": 0.069},
+  "suspension": {"passed": true, "lowMinZ": -24.988, "lowFinalZ": -23.986, "lowPeakSpringForce": 4687815.000, "lowMinLength": 0.0000, "highMinZ": -25.000, "highFinalZ": 6.318, "highPeakSpringForce": 4674080.000, "highMinLength": 0.0000}
 }

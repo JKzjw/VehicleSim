@@ -80,6 +80,8 @@ AVehicleActor::AVehicleActor()
 	VehicleRoot->SetEnableGravity(true);
 	VehicleRoot->SetUseCCD(true);
 	VehicleRoot->SetNotifyRigidBodyCollision(true);
+	VehicleRoot->SetVisibility(false, true);
+	VehicleRoot->SetHiddenInGame(true, true);
 	SetRootComponent(VehicleRoot);
 
 	static ConstructorHelpers::FObjectFinder<UStaticMesh> DefaultCollisionMesh(
@@ -137,6 +139,19 @@ AVehicleActor::AVehicleActor()
 			TEXT("ChaosVehicleMovement"));
 }
 
+void AVehicleActor::OnConstruction(const FTransform& Transform)
+{
+	Super::OnConstruction(Transform);
+
+	// Chaos creates its wheel and suspension simulation while the actor is
+	// being constructed. Configure the vehicle here so the profile-supplied
+	// wheel offsets, mass, and chassis mesh are in place before that state is
+	// created instead of mutating an already-running simulation.
+	bChaosPhysicsPrepared = false;
+	ConfigureChaosPhysics();
+	bChaosPhysicsPrepared = true;
+}
+
 void AVehicleActor::BeginPlay()
 {
 	Super::BeginPlay();
@@ -169,7 +184,11 @@ void AVehicleActor::PostInitializeComponents()
 {
 	Super::PostInitializeComponents();
 
-	ConfigureChaosPhysics();
+	if (!bChaosPhysicsPrepared)
+	{
+		ConfigureChaosPhysics();
+		bChaosPhysicsPrepared = true;
+	}
 	RefreshVehiclePhysicsComponent();
 	VehiclePartController->OnPartChanged.AddDynamic(
 		this,
@@ -210,6 +229,9 @@ void AVehicleActor::ConfigureChaosPhysics()
 	}
 	if (Profile)
 	{
+		PreparedChassisFloorClearanceCm = FMath::Max(
+			Profile->ChassisFloorClearanceCm,
+			0.0f);
 		ChaosVehicleMovement->ApplyVehicleProfile(Profile);
 		if (UStaticMesh* CollisionMesh = Profile->ChassisCollisionMesh.LoadSynchronous())
 		{
@@ -221,13 +243,11 @@ void AVehicleActor::ConfigureChaosPhysics()
 			VehicleRoot->SetCollisionObjectType(ECC_Vehicle);
 			VehicleRoot->SetCollisionResponseToAllChannels(ECR_Block);
 
-			// V04's imported proxy box reaches below the wheel contact plane.
-			// Adjust the simple collision before Chaos builds its vehicle body;
-			// changing BodySetup after Chaos initialization leaves the active
-			// rigid body on the old sled-like shape.
+			// Move the main proxy floor above the wheel contact plane before
+			// Chaos creates its vehicle body. The required clearance differs
+			// by vehicle proxy and comes from the physics profile.
 			if (UBodySetup* BodySetup = CollisionMesh->GetBodySetup())
 			{
-				constexpr float MinimumChassisFloorClearance = 60.0f;
 				FKBoxElem* ChassisBox = nullptr;
 				float LargestFootprint = 0.0f;
 				for (FKBoxElem& Box : BodySetup->AggGeom.BoxElems)
@@ -246,11 +266,11 @@ void AVehicleActor::ConfigureChaosPhysics()
 						ChassisBox->Center.Z + ChassisBox->Z * 0.5f;
 					const float BoxBottom =
 						ChassisBox->Center.Z - ChassisBox->Z * 0.5f;
-					if (BoxBottom < MinimumChassisFloorClearance)
+					if (BoxBottom < PreparedChassisFloorClearanceCm)
 					{
 						const float AdjustedBottom = FMath::Min(
 							BoxTop - 1.0f,
-							MinimumChassisFloorClearance);
+							PreparedChassisFloorClearanceCm);
 						ChassisBox->Center.Z =
 							(BoxTop + AdjustedBottom) * 0.5f;
 						ChassisBox->Z = BoxTop - AdjustedBottom;
@@ -258,13 +278,19 @@ void AVehicleActor::ConfigureChaosPhysics()
 						BodySetup->CreatePhysicsMeshes();
 						VehicleRoot->RecreatePhysicsState();
 						UE_LOG(LogVehicleActor, Display,
-							TEXT("VehicleRoot collision prepared before Chaos: boxBottom=%.3f boxTop=%.3f mesh=%s"),
+							TEXT("VehicleRoot collision prepared before Chaos: targetBottom=%.3f adjustedBottom=%.3f boxTop=%.3f mesh=%s"),
+							PreparedChassisFloorClearanceCm,
 							AdjustedBottom,
 							BoxTop,
 							*CollisionMesh->GetPathName());
 					}
 				}
 			}
+			UE_LOG(LogVehicleActor, Display,
+				TEXT("Vehicle physics profile=%s chassisFloorClearance=%.3f collision=%s"),
+				*Profile->GetPathName(),
+				PreparedChassisFloorClearanceCm,
+				*CollisionMesh->GetPathName());
 		}
 	}
 
@@ -274,7 +300,8 @@ void AVehicleActor::ConfigureChaosPhysics()
 
 void AVehicleActor::EnsureRootPhysicsState()
 {
-	float MinimumChassisFloorClearance = 30.0f;
+	float MinimumChassisFloorClearance =
+		PreparedChassisFloorClearanceCm;
 	if (FParse::Param(
 		FCommandLine::Get(),
 		TEXT("CPhysicsLegacyV07ChassisHeight")))
@@ -886,6 +913,23 @@ void AVehicleActor::HandleRootHit(
 	FVector NormalImpulse,
 	const FHitResult& Hit)
 {
+	static int32 RemainingRootHitDiagnostics = 20;
+	if (RemainingRootHitDiagnostics > 0
+		&& FParse::Param(FCommandLine::Get(), TEXT("CPhysicsTraceDrive")))
+	{
+		--RemainingRootHitDiagnostics;
+		UE_LOG(LogVehicleActor, Display,
+			TEXT("VEHICLE_ROOT_HIT: actor=%s component=%s otherActor=%s otherComponent=%s velocity=%s otherVelocity=%s location=%s normalImpulse=%s"),
+			*GetNameSafe(this),
+			*GetNameSafe(HitComponent),
+			*GetNameSafe(OtherActor),
+			*GetNameSafe(OtherComponent),
+			*GetVelocity().ToCompactString(),
+			OtherActor ? *OtherActor->GetVelocity().ToCompactString() : TEXT("None"),
+			*Hit.ImpactPoint.ToCompactString(),
+			*NormalImpulse.ToCompactString());
+	}
+
 	if (!OtherActor || OtherActor == this || OtherActor->IsAttachedTo(this))
 	{
 		return;

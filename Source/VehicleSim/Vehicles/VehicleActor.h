@@ -28,6 +28,8 @@ class VEHICLESIM_API AVehicleActor : public APawn, public IVehicleControlInterfa
 public:
 	AVehicleActor();
 
+	virtual void OnConstruction(const FTransform& Transform) override;
+
 	void EnsurePhysicsReadyForAcceptance();
 
 	UFUNCTION(BlueprintCallable, Category = "Vehicle|Hierarchy")
@@ -275,6 +277,8 @@ private:
 	float SmoothedSteeringInput = 0.0f;
 	float AccumulatedWheelSpinDegrees = 0.0f;
 	float CurrentFrontWheelAngleDegrees = 0.0f;
+	float PreparedChassisFloorClearanceCm = 30.0f;
+	bool bChaosPhysicsPrepared = false;
 
 	FTransform WheelFLSteerRestTransform = FTransform::Identity;
 	FTransform WheelFRSteerRestTransform = FTransform::Identity;

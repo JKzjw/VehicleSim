@@ -5,6 +5,8 @@
 #include "Misc/CommandLine.h"
 #include "Misc/Parse.h"
 #include "Blueprint/UserWidget.h"
+#include "Camera/CameraActor.h"
+#include "Camera/CameraComponent.h"
 #include "Engine/GameInstance.h"
 #include "GameFramework/PlayerController.h"
 #include "Systems/VehicleSceneManagerSubsystem.h"
@@ -91,6 +93,31 @@ void AVehicleSimGameModeBase::ShowPhysicsPanel()
 			0.2f,
 			false);
 		return;
+	}
+
+	FActorSpawnParameters CameraSpawnParameters;
+	CameraSpawnParameters.SpawnCollisionHandlingOverride =
+		ESpawnActorCollisionHandlingMethod::AlwaysSpawn;
+	const FVector CameraLocation(1100.0f, -700.0f, 360.0f);
+	const FRotator CameraRotation =
+		(FVector(620.0f, 0.0f, 80.0f) - CameraLocation).Rotation();
+	if (ACameraActor* Camera = GetWorld()->SpawnActor<ACameraActor>(
+		ACameraActor::StaticClass(),
+		CameraLocation,
+		CameraRotation,
+		CameraSpawnParameters))
+	{
+		Camera->SetActorLabel(TEXT("C_PhysicsUI_Camera"));
+		UCameraComponent* CameraComponent = Camera->GetCameraComponent();
+		CameraComponent->SetFieldOfView(58.0f);
+		FPostProcessSettings& PostProcess = CameraComponent->PostProcessSettings;
+		PostProcess.bOverride_AutoExposureBias = true;
+		PostProcess.AutoExposureBias = -3.0f;
+		PostProcess.bOverride_MotionBlurAmount = true;
+		PostProcess.MotionBlurAmount = 0.0f;
+		PostProcess.bOverride_BloomIntensity = true;
+		PostProcess.BloomIntensity = 0.25f;
+		PlayerController->SetViewTargetWithBlend(Camera, 0.0f);
 	}
 
 	PhysicsPanel = CreateWidget<UVehiclePhysicsPanelWidget>(
