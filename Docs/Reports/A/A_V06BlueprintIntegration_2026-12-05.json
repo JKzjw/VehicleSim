@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "date": "2026-12-05",
+  "engineVersion": "5.8.4",
+  "branch": "feat/g1-v04-s03-integration",
+  "sourceIntegration": "feat/b-g1-c-b-s03-verify@bbd058676695f0fd40393b0c9153822c2c992f6c",
+  "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V06",
+  "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V06",
+  "registry": "/Game/VehicleSim/Data/Systems/DA_VehicleSceneRegistry",
+  "partsMatched": 12,
+  "meshReferencesMatched": 12,
+  "hierarchyMatched": true,
+  "rearDoorMotion": "Slider_Y_Minus70Cm",
+  "wheelRadiusMeters": 0.37277039885520935,
+  "registeredVehicleProfiles": [
+    "V04",
+    "V05",
+    "V06"
+  ],
+  "physicsProfile": null,
+  "pendingOwner": "C",
+  "evidence": [
+    "Saved/V06/A_V06BlueprintVerification.json",
+    "Saved/Logs/A_V06Create.log",
+    "Saved/Logs/A_V06Verify_2.log"
+  ]
+}
