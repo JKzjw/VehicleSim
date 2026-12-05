@@ -1,0 +1,2748 @@
+{
+  "status": "PASS",
+  "textureCount": 122,
+  "materialInstanceCount": 99,
+  "textures": [
+    {
+      "source": "CTSV_basecolor_0739fcabdffa7dcfb7d2_5.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_basecolor_0739fcabdffa7dcfb7d2_5.T_V06_CTSV_basecolor_0739fcabdffa7dcfb7d2_5",
+      "role": "base_color"
+    },
+    {
+      "source": "CTSV_basecolor_0b53c043988253e69e8e_10.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_basecolor_0b53c043988253e69e8e_10.T_V06_CTSV_basecolor_0b53c043988253e69e8e_10",
+      "role": "base_color"
+    },
+    {
+      "source": "CTSV_basecolor_0d47e396dbc87b7d4d41_9.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_basecolor_0d47e396dbc87b7d4d41_9.T_V06_CTSV_basecolor_0d47e396dbc87b7d4d41_9",
+      "role": "base_color"
+    },
+    {
+      "source": "CTSV_basecolor_32bc15c676992b130525_7.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_basecolor_32bc15c676992b130525_7.T_V06_CTSV_basecolor_32bc15c676992b130525_7",
+      "role": "base_color"
+    },
+    {
+      "source": "CTSV_basecolor_6cfe658b067b0cd15848_8.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_basecolor_6cfe658b067b0cd15848_8.T_V06_CTSV_basecolor_6cfe658b067b0cd15848_8",
+      "role": "base_color"
+    },
+    {
+      "source": "CTSV_basecolor_718c2b46378cf70085bb_4.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_basecolor_718c2b46378cf70085bb_4.T_V06_CTSV_basecolor_718c2b46378cf70085bb_4",
+      "role": "base_color"
+    },
+    {
+      "source": "CTSV_basecolor_82bbe4bb565ce7523451_1.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_basecolor_82bbe4bb565ce7523451_1.T_V06_CTSV_basecolor_82bbe4bb565ce7523451_1",
+      "role": "base_color"
+    },
+    {
+      "source": "CTSV_basecolor_c83ea853ce4a55be1865_3.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_basecolor_c83ea853ce4a55be1865_3.T_V06_CTSV_basecolor_c83ea853ce4a55be1865_3",
+      "role": "base_color"
+    },
+    {
+      "source": "CTSV_basecolor_e780c501724626831df5_6.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_basecolor_e780c501724626831df5_6.T_V06_CTSV_basecolor_e780c501724626831df5_6",
+      "role": "base_color"
+    },
+    {
+      "source": "CTSV_normal_51e790732965f3041299_2.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_normal_51e790732965f3041299_2.T_V06_CTSV_normal_51e790732965f3041299_2",
+      "role": "normal"
+    },
+    {
+      "source": "CTSV_normal_ae8b3b9d2af53af5f8ac_0.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_normal_ae8b3b9d2af53af5f8ac_0.T_V06_CTSV_normal_ae8b3b9d2af53af5f8ac_0",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_finish_glass.010_normal_acb732af69_63.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_finish_glass_010_normal_acb732af69_63.T_V06_FM7_finish_glass_010_normal_acb732af69_63",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_finish_glass.032_normal_f7c14f30d1_64.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_finish_glass_032_normal_f7c14f30d1_64.T_V06_FM7_finish_glass_032_normal_f7c14f30d1_64",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_lamp_emitter_ch1.011_normal_096b8d217a_61.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_lamp_emitter_ch1_011_normal_096b8d217a_61.T_V06_FM7_lamp_emitter_ch1_011_normal_096b8d217a_61",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_lens_honeycomb_normal_84.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_lens_honeycomb_normal_84.T_V06_FM7_lens_honeycomb_normal_84",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_lens_honeycomb_roughness_81@channels=G.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_lens_honeycomb_roughness_81_channels_G.T_V06_FM7_lens_honeycomb_roughness_81_channels_G",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_lens_honeycomb_roughness_83@channels=G.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_lens_honeycomb_roughness_83_channels_G.T_V06_FM7_lens_honeycomb_roughness_83_channels_G",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_normal_0e746e502f59_35.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_0e746e502f59_35.T_V06_FM7_normal_0e746e502f59_35",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_14d3bbbc068d_22.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_14d3bbbc068d_22.T_V06_FM7_normal_14d3bbbc068d_22",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_16b6ca97a6c7_36.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_16b6ca97a6c7_36.T_V06_FM7_normal_16b6ca97a6c7_36",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_1d518148cd0f_29.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_1d518148cd0f_29.T_V06_FM7_normal_1d518148cd0f_29",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_372902140c56_26.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_372902140c56_26.T_V06_FM7_normal_372902140c56_26",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_3cea045bc638_18.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_3cea045bc638_18.T_V06_FM7_normal_3cea045bc638_18",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_3f127e0ea90f_12.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_3f127e0ea90f_12.T_V06_FM7_normal_3f127e0ea90f_12",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_47454daa3676_51.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_47454daa3676_51.T_V06_FM7_normal_47454daa3676_51",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_55445a54e18c_39.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_55445a54e18c_39.T_V06_FM7_normal_55445a54e18c_39",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_5adcf272654d_38.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_5adcf272654d_38.T_V06_FM7_normal_5adcf272654d_38",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_5e935d896d29_30.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_5e935d896d29_30.T_V06_FM7_normal_5e935d896d29_30",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_69a319691f9f_32.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_69a319691f9f_32.T_V06_FM7_normal_69a319691f9f_32",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_69f46d1f588a_44.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_69f46d1f588a_44.T_V06_FM7_normal_69f46d1f588a_44",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_6be9837807f2_24.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_6be9837807f2_24.T_V06_FM7_normal_6be9837807f2_24",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_6f7b6092996d_11.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_6f7b6092996d_11.T_V06_FM7_normal_6f7b6092996d_11",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_81bcb9f1da17_33.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_81bcb9f1da17_33.T_V06_FM7_normal_81bcb9f1da17_33",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_8b0335957b69_15.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_8b0335957b69_15.T_V06_FM7_normal_8b0335957b69_15",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_92643ffa7307_44.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_92643ffa7307_44.T_V06_FM7_normal_92643ffa7307_44",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_9cc443bbc894_52.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_9cc443bbc894_52.T_V06_FM7_normal_9cc443bbc894_52",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_9d1bb5ad61f9_20.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_9d1bb5ad61f9_20.T_V06_FM7_normal_9d1bb5ad61f9_20",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_9e8b7974df24_47.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_9e8b7974df24_47.T_V06_FM7_normal_9e8b7974df24_47",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_a33167e583cb_28.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_a33167e583cb_28.T_V06_FM7_normal_a33167e583cb_28",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_b01cf20f34e1_21.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_b01cf20f34e1_21.T_V06_FM7_normal_b01cf20f34e1_21",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_b4296489e85a_25.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_b4296489e85a_25.T_V06_FM7_normal_b4296489e85a_25",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_b61d18590f9a_37.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_b61d18590f9a_37.T_V06_FM7_normal_b61d18590f9a_37",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_b7f61a526c2e_41.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_b7f61a526c2e_41.T_V06_FM7_normal_b7f61a526c2e_41",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_bd8eee01d6d2_31.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_bd8eee01d6d2_31.T_V06_FM7_normal_bd8eee01d6d2_31",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_bd94cf5675ef_13.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_bd94cf5675ef_13.T_V06_FM7_normal_bd94cf5675ef_13",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_c73619ff5ee0_19.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_c73619ff5ee0_19.T_V06_FM7_normal_c73619ff5ee0_19",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_c7ecc8a8c577_34.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_c7ecc8a8c577_34.T_V06_FM7_normal_c7ecc8a8c577_34",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_c904fa9b5717_27.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_c904fa9b5717_27.T_V06_FM7_normal_c904fa9b5717_27",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_cb36daa07c52_46.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_cb36daa07c52_46.T_V06_FM7_normal_cb36daa07c52_46",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_cbde6e5a1f24_40.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_cbde6e5a1f24_40.T_V06_FM7_normal_cbde6e5a1f24_40",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_d1605ad0f121_45.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_d1605ad0f121_45.T_V06_FM7_normal_d1605ad0f121_45",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_d39a6d931a9f_23.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_d39a6d931a9f_23.T_V06_FM7_normal_d39a6d931a9f_23",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_ede6075a4170_14.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_ede6075a4170_14.T_V06_FM7_normal_ede6075a4170_14",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_f3d427d24ca2_46.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_f3d427d24ca2_46.T_V06_FM7_normal_f3d427d24ca2_46",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_normal_f3d427d24ca2_48.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_f3d427d24ca2_48.T_V06_FM7_normal_f3d427d24ca2_48",
+      "role": "normal"
+    },
+    {
+      "source": "FM7_orm_5461eea20ea5_50@channels=B.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_orm_5461eea20ea5_50_channels_B.T_V06_FM7_orm_5461eea20ea5_50_channels_B",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_orm_5461eea20ea5_50@channels=G.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_orm_5461eea20ea5_50_channels_G.T_V06_FM7_orm_5461eea20ea5_50_channels_G",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_orm_9f917e6e7022_47@channels=B.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_orm_9f917e6e7022_47_channels_B.T_V06_FM7_orm_9f917e6e7022_47_channels_B",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_orm_9f917e6e7022_47@channels=G.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_orm_9f917e6e7022_47_channels_G.T_V06_FM7_orm_9f917e6e7022_47_channels_G",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_orm_b6af4ffbec9d_16@channels=B.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_orm_b6af4ffbec9d_16_channels_B.T_V06_FM7_orm_b6af4ffbec9d_16_channels_B",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_orm_b6af4ffbec9d_16@channels=G.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_orm_b6af4ffbec9d_16_channels_G.T_V06_FM7_orm_b6af4ffbec9d_16_channels_G",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_paint_black_roughness_2a33b45c6d_55@channels=G.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_paint_black_roughness_2a33b45c6d_55_channels_G.T_V06_FM7_paint_black_roughness_2a33b45c6d_55_channels_G",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_paint_carpaint.003_roughness_7c41b0f928_57@channels=B.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_paint_carpaint_003_roughness_7c41b0f928_57_channels_B.T_V06_FM7_paint_carpaint_003_roughness_7c41b0f928_57_channels_B",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_paint_carpaint.003_roughness_7c41b0f928_57@channels=G.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_paint_carpaint_003_roughness_7c41b0f928_57_channels_G.T_V06_FM7_paint_carpaint_003_roughness_7c41b0f928_57_channels_G",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_paint_carpaint_flake_7915d33024_52.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_paint_carpaint_flake_7915d33024_52.T_V06_FM7_paint_carpaint_flake_7915d33024_52",
+      "role": "surface"
+    },
+    {
+      "source": "FM7_paint_carpaint_flake_7915d33024_53.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_paint_carpaint_flake_7915d33024_53.T_V06_FM7_paint_carpaint_flake_7915d33024_53",
+      "role": "surface"
+    },
+    {
+      "source": "FM7_paint_carpaint_livery.001_flake_3321e16153_56.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_paint_carpaint_livery_001_flake_3321e16153_56.T_V06_FM7_paint_carpaint_livery_001_flake_3321e16153_56",
+      "role": "surface"
+    },
+    {
+      "source": "FM7_paint_carpaint_roughness_dcbd9526d3_53@channels=B.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_paint_carpaint_roughness_dcbd9526d3_53_channels_B.T_V06_FM7_paint_carpaint_roughness_dcbd9526d3_53_channels_B",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_paint_carpaint_roughness_dcbd9526d3_53@channels=G.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_paint_carpaint_roughness_dcbd9526d3_53_channels_G.T_V06_FM7_paint_carpaint_roughness_dcbd9526d3_53_channels_G",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_paint_metalicpaint_lightsilver_roughness_39e4b2bba2_60@c.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_paint_metalicpaint_lightsilver_roughness_39e4b2bba2_60_c.T_V06_FM7_paint_metalicpaint_lightsilver_roughness_39e4b2bba2_60_c",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_paint_metalicpaint_midgrey_roughness_cf2ee301f7_59@chann.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_paint_metalicpaint_midgrey_roughness_cf2ee301f7_59_chann.T_V06_FM7_paint_metalicpaint_midgrey_roughness_cf2ee301f7_59_chann",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_paint_orange_peel_b7f61a526c_54.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_paint_orange_peel_b7f61a526c_54.T_V06_FM7_paint_orange_peel_b7f61a526c_54",
+      "role": "surface"
+    },
+    {
+      "source": "FM7_paint_paint_matteblack_roughness_51f3e7ce87_58@channels=.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_paint_paint_matteblack_roughness_51f3e7ce87_58_channels.T_V06_FM7_paint_paint_matteblack_roughness_51f3e7ce87_58_channels",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_reflectance_54e9c373a4c6_48.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_reflectance_54e9c373a4c6_48.T_V06_FM7_reflectance_54e9c373a4c6_48",
+      "role": "surface"
+    },
+    {
+      "source": "FM7_reflectance_54e9c373a4c6_49.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_reflectance_54e9c373a4c6_49.T_V06_FM7_reflectance_54e9c373a4c6_49",
+      "role": "surface"
+    },
+    {
+      "source": "FM7_source_rtint_5d7e06fbd34d_17.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_source_rtint_5d7e06fbd34d_17.T_V06_FM7_source_rtint_5d7e06fbd34d_17",
+      "role": "surface"
+    },
+    {
+      "source": "FM7_surface_heatsheild_001_roughness_48003c5411_80@channels=.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_heatsheild_001_roughness_48003c5411_80_channels.T_V06_FM7_surface_heatsheild_001_roughness_48003c5411_80_channels",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_surface_leather_smooth_mgl_roughness_6011388c7d_78@chann.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_leather_smooth_mgl_roughness_6011388c7d_78_chann.T_V06_FM7_surface_leather_smooth_mgl_roughness_6011388c7d_78_chann",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_surface_leather_textured_custom_roughness_bf148d7c34_79@.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_leather_textured_custom_roughness_bf148d7c34_79.T_V06_FM7_surface_leather_textured_custom_roughness_bf148d7c34_79",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_surface_metal_brushed.001_roughness_78666a8e33_75@channe.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_metal_brushed_001_roughness_78666a8e33_75_channe.T_V06_FM7_surface_metal_brushed_001_roughness_78666a8e33_75_channe",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_surface_metal_brushed_black.001_roughness_12fe95a1f9_72@.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_metal_brushed_black_001_roughness_12fe95a1f9_72.T_V06_FM7_surface_metal_brushed_black_001_roughness_12fe95a1f9_72",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_surface_metal_brushed_black.002_roughness_741a34e7b9_70@.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_metal_brushed_black_002_roughness_741a34e7b9_70.T_V06_FM7_surface_metal_brushed_black_002_roughness_741a34e7b9_70",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_surface_metal_brushed_black_roughness_1cee65a6b5_65@chan.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_metal_brushed_black_roughness_1cee65a6b5_65_chan.T_V06_FM7_surface_metal_brushed_black_roughness_1cee65a6b5_65_chan",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_surface_plastic_hgl_roughness_4ec95b5bc7_74@channels=G.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_plastic_hgl_roughness_4ec95b5bc7_74_channels_G.T_V06_FM7_surface_plastic_hgl_roughness_4ec95b5bc7_74_channels_G",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_surface_plastic_rgh_001.001_roughness_9c8bb71f8c_67@chan.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_plastic_rgh_001_001_roughness_9c8bb71f8c_67_chan.T_V06_FM7_surface_plastic_rgh_001_001_roughness_9c8bb71f8c_67_chan",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_surface_plastic_rgh_002_roughness_c745d6a0b5_76@channels.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_plastic_rgh_002_roughness_c745d6a0b5_76_channels.T_V06_FM7_surface_plastic_rgh_002_roughness_c745d6a0b5_76_channels",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_surface_plastic_rgh_lgl_roughness_b903001928_73@channels.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_plastic_rgh_lgl_roughness_b903001928_73_channels.T_V06_FM7_surface_plastic_rgh_lgl_roughness_b903001928_73_channels",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_surface_plastic_smooth.018_roughness_0e212f0605_68@chann.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_plastic_smooth_018_roughness_0e212f0605_68_chann.T_V06_FM7_surface_plastic_smooth_018_roughness_0e212f0605_68_chann",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_surface_plastic_smooth.020_roughness_366773a46a_77@chann.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_plastic_smooth_020_roughness_366773a46a_77_chann.T_V06_FM7_surface_plastic_smooth_020_roughness_366773a46a_77_chann",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_surface_plastic_textured_custom_updated.001_roughness_11.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_plastic_textured_custom_updated_001_roughness_11.T_V06_FM7_surface_plastic_textured_custom_updated_001_roughness_11",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_surface_plastic_textured_custom_updated.002_roughness_2c.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_plastic_textured_custom_updated_002_roughness_2c.T_V06_FM7_surface_plastic_textured_custom_updated_002_roughness_2c",
+      "role": "orm"
+    },
+    {
+      "source": "FM7_surface_rubbertrim.001_roughness_99b9fcb1ed_71@channels=.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_rubbertrim_001_roughness_99b9fcb1ed_71_channels.T_V06_FM7_surface_rubbertrim_001_roughness_99b9fcb1ed_71_channels",
+      "role": "orm"
+    },
+    {
+      "source": "HON_Odyssey_18_continuous_roughness_metalness_111@channels=B.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B",
+      "role": "orm"
+    },
+    {
+      "source": "HON_Odyssey_18_continuous_roughness_metalness_111@channels=G.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_G.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_G",
+      "role": "orm"
+    },
+    {
+      "source": "HON_Odyssey_18_continuous_roughness_metalness_114@channels=B.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_114_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_114_channels_B",
+      "role": "orm"
+    },
+    {
+      "source": "HON_Odyssey_18_continuous_roughness_metalness_114@channels=G.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_114_channels_G.T_V06_HON_Odyssey_18_continuous_roughness_metalness_114_channels_G",
+      "role": "orm"
+    },
+    {
+      "source": "HON_Odyssey_18_film_glass.006_85.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_film_glass_006_85.T_V06_HON_Odyssey_18_film_glass_006_85",
+      "role": "surface"
+    },
+    {
+      "source": "HON_Odyssey_18_film_glass.010_86.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_film_glass_010_86.T_V06_HON_Odyssey_18_film_glass_010_86",
+      "role": "surface"
+    },
+    {
+      "source": "HON_Odyssey_18_film_glass.032_87.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_film_glass_032_87.T_V06_HON_Odyssey_18_film_glass_032_87",
+      "role": "surface"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_0_baseColorTexture_32b5b89a73b7f9f.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_0_baseColorTexture_32b5b89a73b7f9f.T_V06_HON_Odyssey_18_pixel_copy_0_baseColorTexture_32b5b89a73b7f9f",
+      "role": "base_color"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_0_normalTexture_8f333108b8244fbd_8.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_0_normalTexture_8f333108b8244fbd_8.T_V06_HON_Odyssey_18_pixel_copy_0_normalTexture_8f333108b8244fbd_8",
+      "role": "normal"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_10_normalTexture_6252a2a7148ba6e4_.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_10_normalTexture_6252a2a7148ba6e4.T_V06_HON_Odyssey_18_pixel_copy_10_normalTexture_6252a2a7148ba6e4",
+      "role": "normal"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_11_normalTexture_b9264b449cdd17d0_.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_11_normalTexture_b9264b449cdd17d0.T_V06_HON_Odyssey_18_pixel_copy_11_normalTexture_b9264b449cdd17d0",
+      "role": "normal"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_12_baseColorTexture_43a26359211682.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_12_baseColorTexture_43a26359211682.T_V06_HON_Odyssey_18_pixel_copy_12_baseColorTexture_43a26359211682",
+      "role": "base_color"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_12_normalTexture_2e61b4fc5663c1dc_.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_12_normalTexture_2e61b4fc5663c1dc.T_V06_HON_Odyssey_18_pixel_copy_12_normalTexture_2e61b4fc5663c1dc",
+      "role": "normal"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_13_normalTexture_07a252f359989e1b_.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_13_normalTexture_07a252f359989e1b.T_V06_HON_Odyssey_18_pixel_copy_13_normalTexture_07a252f359989e1b",
+      "role": "normal"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_14_normalTexture_968cdbf4a880ccd0_.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_14_normalTexture_968cdbf4a880ccd0.T_V06_HON_Odyssey_18_pixel_copy_14_normalTexture_968cdbf4a880ccd0",
+      "role": "normal"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_15_metallicRoughnessTexture_d3d873.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_15_metallicRoughnessTexture_d3d873.T_V06_HON_Odyssey_18_pixel_copy_15_metallicRoughnessTexture_d3d873",
+      "role": "orm"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_15_normalTexture_bdabd1d6b3819a9d_.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_15_normalTexture_bdabd1d6b3819a9d.T_V06_HON_Odyssey_18_pixel_copy_15_normalTexture_bdabd1d6b3819a9d",
+      "role": "normal"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_1_baseColorTexture_ec76857647a4215.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_1_baseColorTexture_ec76857647a4215.T_V06_HON_Odyssey_18_pixel_copy_1_baseColorTexture_ec76857647a4215",
+      "role": "base_color"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_1_metallicRoughnessTexture_acc5ec4.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_1_metallicRoughnessTexture_acc5ec4.T_V06_HON_Odyssey_18_pixel_copy_1_metallicRoughnessTexture_acc5ec4",
+      "role": "orm"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_1_normalTexture_2e6da8557fa0fdf0_9.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_1_normalTexture_2e6da8557fa0fdf0_9.T_V06_HON_Odyssey_18_pixel_copy_1_normalTexture_2e6da8557fa0fdf0_9",
+      "role": "normal"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_2_normalTexture_56a3b84734c60bdd_9.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_2_normalTexture_56a3b84734c60bdd_9.T_V06_HON_Odyssey_18_pixel_copy_2_normalTexture_56a3b84734c60bdd_9",
+      "role": "normal"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_3_normalTexture_1f4a2f2f6658c671_9.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_3_normalTexture_1f4a2f2f6658c671_9.T_V06_HON_Odyssey_18_pixel_copy_3_normalTexture_1f4a2f2f6658c671_9",
+      "role": "normal"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_4_baseColorTexture_d8b3a5f26bf109e.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_4_baseColorTexture_d8b3a5f26bf109e.T_V06_HON_Odyssey_18_pixel_copy_4_baseColorTexture_d8b3a5f26bf109e",
+      "role": "base_color"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_5_baseColorTexture_110e852a8451399.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_5_baseColorTexture_110e852a8451399.T_V06_HON_Odyssey_18_pixel_copy_5_baseColorTexture_110e852a8451399",
+      "role": "base_color"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_5_normalTexture_d9476ca2fd52ea84_9.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_5_normalTexture_d9476ca2fd52ea84_9.T_V06_HON_Odyssey_18_pixel_copy_5_normalTexture_d9476ca2fd52ea84_9",
+      "role": "normal"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_6_metallicRoughnessTexture_34dcf58.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_6_metallicRoughnessTexture_34dcf58.T_V06_HON_Odyssey_18_pixel_copy_6_metallicRoughnessTexture_34dcf58",
+      "role": "orm"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_7_baseColorTexture_5116b09310d0553.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_7_baseColorTexture_5116b09310d0553.T_V06_HON_Odyssey_18_pixel_copy_7_baseColorTexture_5116b09310d0553",
+      "role": "base_color"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_7_metallicRoughnessTexture_2527890.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_7_metallicRoughnessTexture_2527890.T_V06_HON_Odyssey_18_pixel_copy_7_metallicRoughnessTexture_2527890",
+      "role": "orm"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_8_metallicRoughnessTexture_56ad372.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_8_metallicRoughnessTexture_56ad372.T_V06_HON_Odyssey_18_pixel_copy_8_metallicRoughnessTexture_56ad372",
+      "role": "orm"
+    },
+    {
+      "source": "HON_Odyssey_18_pixel_copy_9_baseColorTexture_229b996c4522f44.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_9_baseColorTexture_229b996c4522f44.T_V06_HON_Odyssey_18_pixel_copy_9_baseColorTexture_229b996c4522f44",
+      "role": "base_color"
+    }
+  ],
+  "materials": {
+    "HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e.MI_V06_HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "HON_Odyssey_18 shared 0 | gls_limotint | binding_38c16f1906438e",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "HON_Odyssey_18_shared_10___rivetpainted_001___binding_7a9a41008": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_10___rivetpainted_001___binding_7a9a41008.MI_V06_HON_Odyssey_18_shared_10___rivetpainted_001___binding_7a9a41008",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "HON_Odyssey_18 shared 10 | rivetpainted_001 | binding_7a9a41008",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_1_normalTexture_2e6da8557fa0fdf0_9.T_V06_HON_Odyssey_18_pixel_copy_1_normalTexture_2e6da8557fa0fdf0_9"
+      }
+    },
+    "HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0.MI_V06_HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "HON_Odyssey_18 shared 13 | metal_ch1_custom | binding_10ff7ccb0",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_2_normalTexture_56a3b84734c60bdd_9.T_V06_HON_Odyssey_18_pixel_copy_2_normalTexture_56a3b84734c60bdd_9"
+      }
+    },
+    "HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001_": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001.MI_V06_HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "HON_Odyssey_18 shared 15 | plastic_textured_custom_updated.001 ",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_c73619ff5ee0_19.T_V06_FM7_normal_c73619ff5ee0_19"
+      }
+    },
+    "HON_Odyssey_18_shared_16___plastic_rgh_001_001___binding_6a894d": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_16___plastic_rgh_001_001___binding_6a894d.MI_V06_HON_Odyssey_18_shared_16___plastic_rgh_001_001___binding_6a894d",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "HON_Odyssey_18 shared 16 | plastic_rgh_001.001 | binding_6a894d",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_9d1bb5ad61f9_20.T_V06_FM7_normal_9d1bb5ad61f9_20",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_plastic_rgh_001_001_roughness_9c8bb71f8c_67_chan.T_V06_FM7_surface_plastic_rgh_001_001_roughness_9c8bb71f8c_67_chan"
+      }
+    },
+    "HON_Odyssey_18_shared_17___int_symbols_emissive_001___binding_9": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_17___int_symbols_emissive_001___binding_9.MI_V06_HON_Odyssey_18_shared_17___int_symbols_emissive_001___binding_9",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleLights.MM_VehicleLights",
+      "sourceMaterial": "HON_Odyssey_18 shared 17 | int_symbols_emissive.001 | binding_9",
+      "textures": {}
+    },
+    "HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding.MI_V06_HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "HON_Odyssey_18 shared 20 | plastic_embossed_alpha.011 | binding",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_5_normalTexture_d9476ca2fd52ea84_9.T_V06_HON_Odyssey_18_pixel_copy_5_normalTexture_d9476ca2fd52ea84_9"
+      }
+    },
+    "HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350.MI_V06_HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "HON_Odyssey_18 shared 21 | plastic_smooth.018 | binding_abb2350",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_plastic_smooth_018_roughness_0e212f0605_68_chann.T_V06_FM7_surface_plastic_smooth_018_roughness_0e212f0605_68_chann"
+      }
+    },
+    "HON_Odyssey_18_shared_23___plastic_sgl___binding_c812379caa46e6": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_23___plastic_sgl___binding_c812379caa46e6.MI_V06_HON_Odyssey_18_shared_23___plastic_sgl___binding_c812379caa46e6",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "HON_Odyssey_18 shared 23 | plastic_sgl | binding_c812379caa46e6",
+      "textures": {}
+    },
+    "HON_Odyssey_18_shared_25___plastic_textured_custom_updated_006_": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_25___plastic_textured_custom_updated_006.MI_V06_HON_Odyssey_18_shared_25___plastic_textured_custom_updated_006",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "HON_Odyssey_18 shared 25 | plastic_textured_custom_updated.006 ",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_b01cf20f34e1_21.T_V06_FM7_normal_b01cf20f34e1_21"
+      }
+    },
+    "HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561.MI_V06_HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "HON_Odyssey_18 shared 26 | plastic_embossed.005 | binding_ce561",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_3_normalTexture_1f4a2f2f6658c671_9.T_V06_HON_Odyssey_18_pixel_copy_3_normalTexture_1f4a2f2f6658c671_9"
+      }
+    },
+    "HON_Odyssey_18_shared_2___plastic_rgh_001___binding_600540dd8c0": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_2___plastic_rgh_001___binding_600540dd8c0.MI_V06_HON_Odyssey_18_shared_2___plastic_rgh_001___binding_600540dd8c0",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "HON_Odyssey_18 shared 2 | plastic_rgh.001 | binding_600540dd8c0",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_6f7b6092996d_11.T_V06_FM7_normal_6f7b6092996d_11",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "HON_Odyssey_18_shared_41___metal_satin_dark_001___binding_15fc6": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_41___metal_satin_dark_001___binding_15fc6.MI_V06_HON_Odyssey_18_shared_41___metal_satin_dark_001___binding_15fc6",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "HON_Odyssey_18 shared 41 | metal_satin_dark.001 | binding_15fc6",
+      "textures": {}
+    },
+    "HON_Odyssey_18_shared_51___metal_dirty_001___binding_17284617af": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_51___metal_dirty_001___binding_17284617af.MI_V06_HON_Odyssey_18_shared_51___metal_dirty_001___binding_17284617af",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "HON_Odyssey_18 shared 51 | metal_dirty_001 | binding_17284617af",
+      "textures": {}
+    },
+    "HON_Odyssey_18_shared_57___emitter_ch1_002___binding_f1d4a52539": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_57___emitter_ch1_002___binding_f1d4a52539.MI_V06_HON_Odyssey_18_shared_57___emitter_ch1_002___binding_f1d4a52539",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleLights.MM_VehicleLights",
+      "sourceMaterial": "HON_Odyssey_18 shared 57 | emitter_ch1.002 | binding_f1d4a52539",
+      "textures": {}
+    },
+    "HON_Odyssey_18_shared_61___glass_018___binding_11609a34019bf3fa": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_61___glass_018___binding_11609a34019bf3fa.MI_V06_HON_Odyssey_18_shared_61___glass_018___binding_11609a34019bf3fa",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "HON_Odyssey_18 shared 61 | glass.018 | binding_11609a34019bf3fa",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_12_normalTexture_2e61b4fc5663c1dc.T_V06_HON_Odyssey_18_pixel_copy_12_normalTexture_2e61b4fc5663c1dc"
+      }
+    },
+    "HON_Odyssey_18_shared_75___emitter_ch1_005___binding_020dff02e1": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_75___emitter_ch1_005___binding_020dff02e1.MI_V06_HON_Odyssey_18_shared_75___emitter_ch1_005___binding_020dff02e1",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleLights.MM_VehicleLights",
+      "sourceMaterial": "HON_Odyssey_18 shared 75 | emitter_ch1.005 | binding_020dff02e1",
+      "textures": {}
+    },
+    "HON_Odyssey_18_shared_78___gls_ch1custom___binding_7fcf1be299c0": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_78___gls_ch1custom___binding_7fcf1be299c0.MI_V06_HON_Odyssey_18_shared_78___gls_ch1custom___binding_7fcf1be299c0",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "HON_Odyssey_18 shared 78 | gls_ch1custom | binding_7fcf1be299c0",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_14_normalTexture_968cdbf4a880ccd0.T_V06_HON_Odyssey_18_pixel_copy_14_normalTexture_968cdbf4a880ccd0"
+      }
+    },
+    "HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3.MI_V06_HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "HON_Odyssey_18 shared 7 | screw_010 | binding_b5e1940cc21418d3",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_0_normalTexture_8f333108b8244fbd_8.T_V06_HON_Odyssey_18_pixel_copy_0_normalTexture_8f333108b8244fbd_8"
+      }
+    },
+    "HON_Odyssey_18_shared_82___plastic_textured_custom_updated_011_": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_82___plastic_textured_custom_updated_011.MI_V06_HON_Odyssey_18_shared_82___plastic_textured_custom_updated_011",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "HON_Odyssey_18 shared 82 | plastic_textured_custom_updated.011 ",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_15_normalTexture_bdabd1d6b3819a9d.T_V06_HON_Odyssey_18_pixel_copy_15_normalTexture_bdabd1d6b3819a9d"
+      }
+    },
+    "aluminum_machined_matte___native_UV_glTF___binding_24be8ea5299f": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_aluminum_machined_matte___native_UV_glTF___binding_24be8ea5299f.MI_V06_aluminum_machined_matte___native_UV_glTF___binding_24be8ea5299f",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "aluminum_machined_matte | native UV glTF | binding_24be8ea5299f",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_f3d427d24ca2_46.T_V06_FM7_normal_f3d427d24ca2_46",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_orm_9f917e6e7022_47_channels_B.T_V06_FM7_orm_9f917e6e7022_47_channels_B"
+      }
+    },
+    "aluminum_machined_satin___native_UV_glTF___binding_98f53770b53a": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_aluminum_machined_satin___native_UV_glTF___binding_98f53770b53a.MI_V06_aluminum_machined_satin___native_UV_glTF___binding_98f53770b53a",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "aluminum_machined_satin | native UV glTF | binding_98f53770b53a",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_f3d427d24ca2_46.T_V06_FM7_normal_f3d427d24ca2_46",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_orm_5461eea20ea5_50_channels_B.T_V06_FM7_orm_5461eea20ea5_50_channels_B"
+      }
+    },
+    "backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c.MI_V06_backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "backfacinggeo | native UV glTF | binding_14ca2c124bec6a8c",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "black___native_UV_glTF___binding_55565d7fb131aeec": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_black___native_UV_glTF___binding_55565d7fb131aeec.MI_V06_black___native_UV_glTF___binding_55565d7fb131aeec",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "black | native UV glTF | binding_55565d7fb131aeec",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_paint_black_roughness_2a33b45c6d_55_channels_G.T_V06_FM7_paint_black_roughness_2a33b45c6d_55_channels_G"
+      }
+    },
+    "carpaint_003___native_UV_glTF___binding_091ba22a7440178f": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_carpaint_003___native_UV_glTF___binding_091ba22a7440178f.MI_V06_carpaint_003___native_UV_glTF___binding_091ba22a7440178f",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "sourceMaterial": "carpaint.003 | native UV glTF | binding_091ba22a7440178f",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_paint_carpaint_003_roughness_7c41b0f928_57_channels_B.T_V06_FM7_paint_carpaint_003_roughness_7c41b0f928_57_channels_B"
+      }
+    },
+    "carpaint___native_UV_glTF___binding_b890ed703035bce7": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_carpaint___native_UV_glTF___binding_b890ed703035bce7.MI_V06_carpaint___native_UV_glTF___binding_b890ed703035bce7",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "sourceMaterial": "carpaint | native UV glTF | binding_b890ed703035bce7",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_paint_carpaint_roughness_dcbd9526d3_53_channels_B.T_V06_FM7_paint_carpaint_roughness_dcbd9526d3_53_channels_B"
+      }
+    },
+    "carpaint_livery_001___native_UV_glTF___binding_a34b452e85f2457a": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_carpaint_livery_001___native_UV_glTF___binding_a34b452e85f2457a.MI_V06_carpaint_livery_001___native_UV_glTF___binding_a34b452e85f2457a",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "sourceMaterial": "carpaint_livery.001 | native UV glTF | binding_a34b452e85f2457a",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_basecolor_e780c501724626831df5_6.T_V06_CTSV_basecolor_e780c501724626831df5_6",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_6f7b6092996d_11.T_V06_FM7_normal_6f7b6092996d_11",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "carpet_006___native_UV_glTF___binding_41826371fe34d562": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_carpet_006___native_UV_glTF___binding_41826371fe34d562.MI_V06_carpet_006___native_UV_glTF___binding_41826371fe34d562",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "carpet_006 | native UV glTF | binding_41826371fe34d562",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_basecolor_718c2b46378cf70085bb_4.T_V06_CTSV_basecolor_718c2b46378cf70085bb_4",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_372902140c56_26.T_V06_FM7_normal_372902140c56_26",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "defrostlines___native_UV_glTF___binding_ebf096eacb8d3e66": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_defrostlines___native_UV_glTF___binding_ebf096eacb8d3e66.MI_V06_defrostlines___native_UV_glTF___binding_ebf096eacb8d3e66",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "defrostlines | native UV glTF | binding_ebf096eacb8d3e66",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_basecolor_0b53c043988253e69e8e_10.T_V06_CTSV_basecolor_0b53c043988253e69e8e_10",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "emitter_ch1_011___native_UV_glTF___binding_839cdac8db39d5d5": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_emitter_ch1_011___native_UV_glTF___binding_839cdac8db39d5d5.MI_V06_emitter_ch1_011___native_UV_glTF___binding_839cdac8db39d5d5",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleLights.MM_VehicleLights",
+      "sourceMaterial": "emitter_ch1.011 | native UV glTF | binding_839cdac8db39d5d5",
+      "textures": {}
+    },
+    "fabric_017___native_UV_glTF___binding_1077bcc41e0c6650": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_fabric_017___native_UV_glTF___binding_1077bcc41e0c6650.MI_V06_fabric_017___native_UV_glTF___binding_1077bcc41e0c6650",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "fabric_017 | native UV glTF | binding_1077bcc41e0c6650",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_b61d18590f9a_37.T_V06_FM7_normal_b61d18590f9a_37",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "fabric_ch1_custom___native_UV_glTF___binding_fce65ff606f091b7": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_fabric_ch1_custom___native_UV_glTF___binding_fce65ff606f091b7.MI_V06_fabric_ch1_custom___native_UV_glTF___binding_fce65ff606f091b7",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "fabric_ch1_custom | native UV glTF | binding_fce65ff606f091b7",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_d1605ad0f121_45.T_V06_FM7_normal_d1605ad0f121_45",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "glass_002___native_UV_glTF___binding_dc760d2b70b2c78c": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_002___native_UV_glTF___binding_dc760d2b70b2c78c.MI_V06_glass_002___native_UV_glTF___binding_dc760d2b70b2c78c",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass.002 | native UV glTF | binding_dc760d2b70b2c78c",
+      "textures": {}
+    },
+    "glass_003___native_UV_glTF___binding_35914d071365149c": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_003___native_UV_glTF___binding_35914d071365149c.MI_V06_glass_003___native_UV_glTF___binding_35914d071365149c",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass.003 | native UV glTF | binding_35914d071365149c",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "glass_004___native_UV_glTF___binding_7ee12ffa32bab7e4": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_004___native_UV_glTF___binding_7ee12ffa32bab7e4.MI_V06_glass_004___native_UV_glTF___binding_7ee12ffa32bab7e4",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass.004 | native UV glTF | binding_7ee12ffa32bab7e4",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "glass_006___native_UV_glTF___binding_303d89e5948bdf62": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_006___native_UV_glTF___binding_303d89e5948bdf62.MI_V06_glass_006___native_UV_glTF___binding_303d89e5948bdf62",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass.006 | native UV glTF | binding_303d89e5948bdf62",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "glass_009___native_UV_glTF___binding_5ace0c9176b442b0": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_009___native_UV_glTF___binding_5ace0c9176b442b0.MI_V06_glass_009___native_UV_glTF___binding_5ace0c9176b442b0",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass.009 | native UV glTF | binding_5ace0c9176b442b0",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "glass_010___native_UV_glTF___binding_827e5e4d2cd6e18d": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_010___native_UV_glTF___binding_827e5e4d2cd6e18d.MI_V06_glass_010___native_UV_glTF___binding_827e5e4d2cd6e18d",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass.010 | native UV glTF | binding_827e5e4d2cd6e18d",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_finish_glass_010_normal_acb732af69_63.T_V06_FM7_finish_glass_010_normal_acb732af69_63",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "glass_011___native_UV_glTF___binding_16bb8d5476e2d28d": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_011___native_UV_glTF___binding_16bb8d5476e2d28d.MI_V06_glass_011___native_UV_glTF___binding_16bb8d5476e2d28d",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass.011 | native UV glTF | binding_16bb8d5476e2d28d",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_11_normalTexture_b9264b449cdd17d0.T_V06_HON_Odyssey_18_pixel_copy_11_normalTexture_b9264b449cdd17d0"
+      }
+    },
+    "glass_015___native_UV_glTF___binding_4a2ac6eaba6e6591": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_015___native_UV_glTF___binding_4a2ac6eaba6e6591.MI_V06_glass_015___native_UV_glTF___binding_4a2ac6eaba6e6591",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass.015 | native UV glTF | binding_4a2ac6eaba6e6591",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_lens_honeycomb_normal_84.T_V06_FM7_lens_honeycomb_normal_84",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_lens_honeycomb_roughness_81_channels_G.T_V06_FM7_lens_honeycomb_roughness_81_channels_G"
+      }
+    },
+    "glass_017___native_UV_glTF___binding_07de69c51efa73dd": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_017___native_UV_glTF___binding_07de69c51efa73dd.MI_V06_glass_017___native_UV_glTF___binding_07de69c51efa73dd",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass.017 | native UV glTF | binding_07de69c51efa73dd",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_11_normalTexture_b9264b449cdd17d0.T_V06_HON_Odyssey_18_pixel_copy_11_normalTexture_b9264b449cdd17d0"
+      }
+    },
+    "glass_019___native_UV_glTF___binding_aaa48d76896e1fc5": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_019___native_UV_glTF___binding_aaa48d76896e1fc5.MI_V06_glass_019___native_UV_glTF___binding_aaa48d76896e1fc5",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass.019 | native UV glTF | binding_aaa48d76896e1fc5",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_14d3bbbc068d_22.T_V06_FM7_normal_14d3bbbc068d_22",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "glass_023___native_UV_glTF___binding_f25fd6b153249cac": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_023___native_UV_glTF___binding_f25fd6b153249cac.MI_V06_glass_023___native_UV_glTF___binding_f25fd6b153249cac",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass.023 | native UV glTF | binding_f25fd6b153249cac",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_14d3bbbc068d_22.T_V06_FM7_normal_14d3bbbc068d_22",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "glass_025___native_UV_glTF___binding_684d4b40c04b6aca": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_025___native_UV_glTF___binding_684d4b40c04b6aca.MI_V06_glass_025___native_UV_glTF___binding_684d4b40c04b6aca",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass.025 | native UV glTF | binding_684d4b40c04b6aca",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "glass_028___native_UV_glTF___binding_ecee9c259a256551": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_028___native_UV_glTF___binding_ecee9c259a256551.MI_V06_glass_028___native_UV_glTF___binding_ecee9c259a256551",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass.028 | native UV glTF | binding_ecee9c259a256551",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "glass_031___native_UV_glTF___binding_10aac9a93cf65743": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_031___native_UV_glTF___binding_10aac9a93cf65743.MI_V06_glass_031___native_UV_glTF___binding_10aac9a93cf65743",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass.031 | native UV glTF | binding_10aac9a93cf65743",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_10_normalTexture_6252a2a7148ba6e4.T_V06_HON_Odyssey_18_pixel_copy_10_normalTexture_6252a2a7148ba6e4"
+      }
+    },
+    "glass_032___native_UV_glTF___binding_fc2879e4baf37cae": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_032___native_UV_glTF___binding_fc2879e4baf37cae.MI_V06_glass_032___native_UV_glTF___binding_fc2879e4baf37cae",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass.032 | native UV glTF | binding_fc2879e4baf37cae",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_finish_glass_032_normal_f7c14f30d1_64.T_V06_FM7_finish_glass_032_normal_f7c14f30d1_64",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "glass_033___native_UV_glTF___binding_31597cfbd92b218b": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_033___native_UV_glTF___binding_31597cfbd92b218b.MI_V06_glass_033___native_UV_glTF___binding_31597cfbd92b218b",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass.033 | native UV glTF | binding_31597cfbd92b218b",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "glass_034___native_UV_glTF___binding_4231e7cf769ae640": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_034___native_UV_glTF___binding_4231e7cf769ae640.MI_V06_glass_034___native_UV_glTF___binding_4231e7cf769ae640",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass.034 | native UV glTF | binding_4231e7cf769ae640",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "glass___native_UV_glTF___binding_e6f8c392cec89d71": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass___native_UV_glTF___binding_e6f8c392cec89d71.MI_V06_glass___native_UV_glTF___binding_e6f8c392cec89d71",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass | native UV glTF | binding_e6f8c392cec89d71",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_pixel_copy_10_normalTexture_6252a2a7148ba6e4.T_V06_HON_Odyssey_18_pixel_copy_10_normalTexture_6252a2a7148ba6e4"
+      }
+    },
+    "glass_window_001___native_UV_glTF___binding_776870431a73abe3": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_window_001___native_UV_glTF___binding_776870431a73abe3.MI_V06_glass_window_001___native_UV_glTF___binding_776870431a73abe3",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass_window.001 | native UV glTF | binding_776870431a73abe3",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "glass_window___native_UV_glTF___binding_26f1a0b74c61c49c": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_window___native_UV_glTF___binding_26f1a0b74c61c49c.MI_V06_glass_window___native_UV_glTF___binding_26f1a0b74c61c49c",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass_window | native UV glTF | binding_26f1a0b74c61c49c",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "glass_windshield_001___native_UV_glTF___binding_a3a9057f0471b37": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_windshield_001___native_UV_glTF___binding_a3a9057f0471b37.MI_V06_glass_windshield_001___native_UV_glTF___binding_a3a9057f0471b37",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass_windshield.001 | native UV glTF | binding_a3a9057f0471b37",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "glass_windshield___native_UV_glTF___binding_c2ead6aeee1beb2a": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_windshield___native_UV_glTF___binding_c2ead6aeee1beb2a.MI_V06_glass_windshield___native_UV_glTF___binding_c2ead6aeee1beb2a",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "glass_windshield | native UV glTF | binding_c2ead6aeee1beb2a",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "gls_rearglass___native_UV_glTF___binding_2885c8317b0cdf4c": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_gls_rearglass___native_UV_glTF___binding_2885c8317b0cdf4c.MI_V06_gls_rearglass___native_UV_glTF___binding_2885c8317b0cdf4c",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "sourceMaterial": "gls_rearglass | native UV glTF | binding_2885c8317b0cdf4c",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "grille_custom_001___native_UV_glTF___binding_ef328809e71b4016": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_grille_custom_001___native_UV_glTF___binding_ef328809e71b4016.MI_V06_grille_custom_001___native_UV_glTF___binding_ef328809e71b4016",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "grille_custom.001 | native UV glTF | binding_ef328809e71b4016",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_92643ffa7307_44.T_V06_FM7_normal_92643ffa7307_44",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "heatsheild_001___native_UV_glTF___binding_0d9e6b3d9a21bb93": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_heatsheild_001___native_UV_glTF___binding_0d9e6b3d9a21bb93.MI_V06_heatsheild_001___native_UV_glTF___binding_0d9e6b3d9a21bb93",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "heatsheild_001 | native UV glTF | binding_0d9e6b3d9a21bb93",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_47454daa3676_51.T_V06_FM7_normal_47454daa3676_51",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_heatsheild_001_roughness_48003c5411_80_channels.T_V06_FM7_surface_heatsheild_001_roughness_48003c5411_80_channels"
+      }
+    },
+    "int_doortags___native_UV_glTF___binding_fdaee985c0130c05": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_int_doortags___native_UV_glTF___binding_fdaee985c0130c05.MI_V06_int_doortags___native_UV_glTF___binding_fdaee985c0130c05",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "int_doortags | native UV glTF | binding_fdaee985c0130c05",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_basecolor_32bc15c676992b130525_7.T_V06_CTSV_basecolor_32bc15c676992b130525_7",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "leather_perforated_001___native_UV_glTF___binding_1effc4bc98503": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_leather_perforated_001___native_UV_glTF___binding_1effc4bc98503.MI_V06_leather_perforated_001___native_UV_glTF___binding_1effc4bc98503",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "leather_perforated_001 | native UV glTF | binding_1effc4bc98503",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_cb36daa07c52_46.T_V06_FM7_normal_cb36daa07c52_46",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "leather_smooth_mgl___native_UV_glTF___binding_5591c1622c53a8be": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_leather_smooth_mgl___native_UV_glTF___binding_5591c1622c53a8be.MI_V06_leather_smooth_mgl___native_UV_glTF___binding_5591c1622c53a8be",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "leather_smooth_mgl | native UV glTF | binding_5591c1622c53a8be",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_69f46d1f588a_44.T_V06_FM7_normal_69f46d1f588a_44",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_leather_smooth_mgl_roughness_6011388c7d_78_chann.T_V06_FM7_surface_leather_smooth_mgl_roughness_6011388c7d_78_chann"
+      }
+    },
+    "leather_textured_custom___native_UV_glTF___binding_c19b4f2c8e2a": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_leather_textured_custom___native_UV_glTF___binding_c19b4f2c8e2a.MI_V06_leather_textured_custom___native_UV_glTF___binding_c19b4f2c8e2a",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "leather_textured_custom | native UV glTF | binding_c19b4f2c8e2a",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_c73619ff5ee0_19.T_V06_FM7_normal_c73619ff5ee0_19",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_leather_textured_custom_roughness_bf148d7c34_79.T_V06_FM7_surface_leather_textured_custom_roughness_bf148d7c34_79"
+      }
+    },
+    "metal_brushed_001___native_UV_glTF___binding_a3ab66e406fa54f1": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed_001___native_UV_glTF___binding_a3ab66e406fa54f1.MI_V06_metal_brushed_001___native_UV_glTF___binding_a3ab66e406fa54f1",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "metal_brushed.001 | native UV glTF | binding_a3ab66e406fa54f1",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_bd94cf5675ef_13.T_V06_FM7_normal_bd94cf5675ef_13",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_metal_brushed_001_roughness_78666a8e33_75_channe.T_V06_FM7_surface_metal_brushed_001_roughness_78666a8e33_75_channe"
+      }
+    },
+    "metal_brushed___native_UV_glTF___binding_06108cf18b6342e4": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed___native_UV_glTF___binding_06108cf18b6342e4.MI_V06_metal_brushed___native_UV_glTF___binding_06108cf18b6342e4",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "metal_brushed | native UV glTF | binding_06108cf18b6342e4",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_bd94cf5675ef_13.T_V06_FM7_normal_bd94cf5675ef_13",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "metal_brushed_black_001___native_UV_glTF___binding_10ea61be9198": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed_black_001___native_UV_glTF___binding_10ea61be9198.MI_V06_metal_brushed_black_001___native_UV_glTF___binding_10ea61be9198",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "metal_brushed_black.001 | native UV glTF | binding_10ea61be9198",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_bd94cf5675ef_13.T_V06_FM7_normal_bd94cf5675ef_13",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_metal_brushed_black_001_roughness_12fe95a1f9_72.T_V06_FM7_surface_metal_brushed_black_001_roughness_12fe95a1f9_72"
+      }
+    },
+    "metal_brushed_black_002___native_UV_glTF___binding_82647e635a47": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed_black_002___native_UV_glTF___binding_82647e635a47.MI_V06_metal_brushed_black_002___native_UV_glTF___binding_82647e635a47",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "metal_brushed_black.002 | native UV glTF | binding_82647e635a47",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_d39a6d931a9f_23.T_V06_FM7_normal_d39a6d931a9f_23",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_metal_brushed_black_002_roughness_741a34e7b9_70.T_V06_FM7_surface_metal_brushed_black_002_roughness_741a34e7b9_70"
+      }
+    },
+    "metal_brushed_black_003___native_UV_glTF___binding_23bd51596baf": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed_black_003___native_UV_glTF___binding_23bd51596baf.MI_V06_metal_brushed_black_003___native_UV_glTF___binding_23bd51596baf",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "metal_brushed_black.003 | native UV glTF | binding_23bd51596baf",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_metal_brushed_black_roughness_1cee65a6b5_65_chan.T_V06_FM7_surface_metal_brushed_black_roughness_1cee65a6b5_65_chan"
+      }
+    },
+    "metal_brushed_black___native_UV_glTF___binding_80e00f1b8334274c": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed_black___native_UV_glTF___binding_80e00f1b8334274c.MI_V06_metal_brushed_black___native_UV_glTF___binding_80e00f1b8334274c",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "metal_brushed_black | native UV glTF | binding_80e00f1b8334274c",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_bd94cf5675ef_13.T_V06_FM7_normal_bd94cf5675ef_13",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_metal_brushed_black_roughness_1cee65a6b5_65_chan.T_V06_FM7_surface_metal_brushed_black_roughness_1cee65a6b5_65_chan"
+      }
+    },
+    "metal_clearcoat_rough___native_UV_glTF___binding_b0cf49198436c3": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_clearcoat_rough___native_UV_glTF___binding_b0cf49198436c3.MI_V06_metal_clearcoat_rough___native_UV_glTF___binding_b0cf49198436c3",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "metal_clearcoat_rough | native UV glTF | binding_b0cf49198436c3",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_bd8eee01d6d2_31.T_V06_FM7_normal_bd8eee01d6d2_31",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "metal_rgh_dirty___native_UV_glTF___binding_e945b7463ab5e78a": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_rgh_dirty___native_UV_glTF___binding_e945b7463ab5e78a.MI_V06_metal_rgh_dirty___native_UV_glTF___binding_e945b7463ab5e78a",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "metal_rgh_dirty | native UV glTF | binding_e945b7463ab5e78a",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_9cc443bbc894_52.T_V06_FM7_normal_9cc443bbc894_52",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_orm_b6af4ffbec9d_16_channels_B.T_V06_FM7_orm_b6af4ffbec9d_16_channels_B"
+      }
+    },
+    "metalicpaint_lightsilver___native_UV_glTF___binding_07e8d429aec": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metalicpaint_lightsilver___native_UV_glTF___binding_07e8d429aec.MI_V06_metalicpaint_lightsilver___native_UV_glTF___binding_07e8d429aec",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "metalicpaint_lightsilver | native UV glTF | binding_07e8d429aec",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_6f7b6092996d_11.T_V06_FM7_normal_6f7b6092996d_11",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_paint_metalicpaint_lightsilver_roughness_39e4b2bba2_60_c.T_V06_FM7_paint_metalicpaint_lightsilver_roughness_39e4b2bba2_60_c"
+      }
+    },
+    "metalicpaint_midgrey___native_UV_glTF___binding_229368231f9566c": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metalicpaint_midgrey___native_UV_glTF___binding_229368231f9566c.MI_V06_metalicpaint_midgrey___native_UV_glTF___binding_229368231f9566c",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "metalicpaint_midgrey | native UV glTF | binding_229368231f9566c",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_6f7b6092996d_11.T_V06_FM7_normal_6f7b6092996d_11",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_paint_metalicpaint_midgrey_roughness_cf2ee301f7_59_chann.T_V06_FM7_paint_metalicpaint_midgrey_roughness_cf2ee301f7_59_chann"
+      }
+    },
+    "paint_matteblack___native_UV_glTF___binding_95a52c2f1b8f1ad8": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_paint_matteblack___native_UV_glTF___binding_95a52c2f1b8f1ad8.MI_V06_paint_matteblack___native_UV_glTF___binding_95a52c2f1b8f1ad8",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "paint_matteblack | native UV glTF | binding_95a52c2f1b8f1ad8",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_6f7b6092996d_11.T_V06_FM7_normal_6f7b6092996d_11",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_paint_paint_matteblack_roughness_51f3e7ce87_58_channels.T_V06_FM7_paint_paint_matteblack_roughness_51f3e7ce87_58_channels"
+      }
+    },
+    "painted_metal_ch1_002___native_UV_glTF___binding_1d6b02c22ff435": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_painted_metal_ch1_002___native_UV_glTF___binding_1d6b02c22ff435.MI_V06_painted_metal_ch1_002___native_UV_glTF___binding_1d6b02c22ff435",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "painted_metal_ch1.002 | native UV glTF | binding_1d6b02c22ff435",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_0e746e502f59_35.T_V06_FM7_normal_0e746e502f59_35",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "painted_metal_metallic_cast___native_UV_glTF___binding_a04972b2": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_painted_metal_metallic_cast___native_UV_glTF___binding_a04972b2.MI_V06_painted_metal_metallic_cast___native_UV_glTF___binding_a04972b2",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "painted_metal_metallic_cast | native UV glTF | binding_a04972b2",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_normal_51e790732965f3041299_2.T_V06_CTSV_normal_51e790732965f3041299_2",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca.MI_V06_painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "painted_metal_rgh | native UV glTF | binding_d330f0fb76cc3fca",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_ede6075a4170_14.T_V06_FM7_normal_ede6075a4170_14",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "plastic_ch1_custom___native_UV_glTF___binding_5076a83349cf067f": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_ch1_custom___native_UV_glTF___binding_5076a83349cf067f.MI_V06_plastic_ch1_custom___native_UV_glTF___binding_5076a83349cf067f",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "plastic_ch1_custom | native UV glTF | binding_5076a83349cf067f",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_55445a54e18c_39.T_V06_FM7_normal_55445a54e18c_39",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "plastic_embossed_007___native_UV_glTF___binding_43d64cd48d45e63": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_embossed_007___native_UV_glTF___binding_43d64cd48d45e63.MI_V06_plastic_embossed_007___native_UV_glTF___binding_43d64cd48d45e63",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "plastic_embossed.007 | native UV glTF | binding_43d64cd48d45e63",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_3cea045bc638_18.T_V06_FM7_normal_3cea045bc638_18",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "plastic_embossed_alpha_001___native_UV_glTF___binding_072aff965": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_embossed_alpha_001___native_UV_glTF___binding_072aff965.MI_V06_plastic_embossed_alpha_001___native_UV_glTF___binding_072aff965",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "plastic_embossed_alpha.001 | native UV glTF | binding_072aff965",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_69a319691f9f_32.T_V06_FM7_normal_69a319691f9f_32",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "plastic_embossed_alpha_005___native_UV_glTF___binding_57aab1b7f": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_embossed_alpha_005___native_UV_glTF___binding_57aab1b7f.MI_V06_plastic_embossed_alpha_005___native_UV_glTF___binding_57aab1b7f",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "plastic_embossed_alpha.005 | native UV glTF | binding_57aab1b7f",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_81bcb9f1da17_33.T_V06_FM7_normal_81bcb9f1da17_33",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "plastic_embossed_alpha_008___native_UV_glTF___binding_b6e807e1d": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_embossed_alpha_008___native_UV_glTF___binding_b6e807e1d.MI_V06_plastic_embossed_alpha_008___native_UV_glTF___binding_b6e807e1d",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "plastic_embossed_alpha.008 | native UV glTF | binding_b6e807e1d",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_basecolor_6cfe658b067b0cd15848_8.T_V06_CTSV_basecolor_6cfe658b067b0cd15848_8",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_c7ecc8a8c577_34.T_V06_FM7_normal_c7ecc8a8c577_34",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "plastic_embossed_alpha_032___native_UV_glTF___binding_7c9aa612b": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_embossed_alpha_032___native_UV_glTF___binding_7c9aa612b.MI_V06_plastic_embossed_alpha_032___native_UV_glTF___binding_7c9aa612b",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "plastic_embossed_alpha.032 | native UV glTF | binding_7c9aa612b",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_basecolor_0d47e396dbc87b7d4d41_9.T_V06_CTSV_basecolor_0d47e396dbc87b7d4d41_9",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_5adcf272654d_38.T_V06_FM7_normal_5adcf272654d_38",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "plastic_embossed_alpha___native_UV_glTF___binding_ab4b6e3742585": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_embossed_alpha___native_UV_glTF___binding_ab4b6e3742585.MI_V06_plastic_embossed_alpha___native_UV_glTF___binding_ab4b6e3742585",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "plastic_embossed_alpha | native UV glTF | binding_ab4b6e3742585",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_1d518148cd0f_29.T_V06_FM7_normal_1d518148cd0f_29",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "plastic_hgl___native_UV_glTF___binding_f2bffbf0a1d19c88": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_hgl___native_UV_glTF___binding_f2bffbf0a1d19c88.MI_V06_plastic_hgl___native_UV_glTF___binding_f2bffbf0a1d19c88",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "plastic_hgl | native UV glTF | binding_f2bffbf0a1d19c88",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_plastic_hgl_roughness_4ec95b5bc7_74_channels_G.T_V06_FM7_surface_plastic_hgl_roughness_4ec95b5bc7_74_channels_G"
+      }
+    },
+    "plastic_rgh_002___native_UV_glTF___binding_1d2b540199b1734d": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_rgh_002___native_UV_glTF___binding_1d2b540199b1734d.MI_V06_plastic_rgh_002___native_UV_glTF___binding_1d2b540199b1734d",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "plastic_rgh_002 | native UV glTF | binding_1d2b540199b1734d",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_16b6ca97a6c7_36.T_V06_FM7_normal_16b6ca97a6c7_36",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_plastic_rgh_002_roughness_c745d6a0b5_76_channels.T_V06_FM7_surface_plastic_rgh_002_roughness_c745d6a0b5_76_channels"
+      }
+    },
+    "plastic_rgh_lgl___native_UV_glTF___binding_a06e0d427a6fcc32": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_rgh_lgl___native_UV_glTF___binding_a06e0d427a6fcc32.MI_V06_plastic_rgh_lgl___native_UV_glTF___binding_a06e0d427a6fcc32",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "plastic_rgh_lgl | native UV glTF | binding_a06e0d427a6fcc32",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_a33167e583cb_28.T_V06_FM7_normal_a33167e583cb_28",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_plastic_rgh_lgl_roughness_b903001928_73_channels.T_V06_FM7_surface_plastic_rgh_lgl_roughness_b903001928_73_channels"
+      }
+    },
+    "plastic_smooth_020___native_UV_glTF___binding_cbd1b1e95bdc77a8": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_smooth_020___native_UV_glTF___binding_cbd1b1e95bdc77a8.MI_V06_plastic_smooth_020___native_UV_glTF___binding_cbd1b1e95bdc77a8",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "plastic_smooth.020 | native UV glTF | binding_cbd1b1e95bdc77a8",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_plastic_smooth_020_roughness_366773a46a_77_chann.T_V06_FM7_surface_plastic_smooth_020_roughness_366773a46a_77_chann"
+      }
+    },
+    "plastic_textured_custom_updated_002___native_UV_glTF___binding_": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_textured_custom_updated_002___native_UV_glTF___binding.MI_V06_plastic_textured_custom_updated_002___native_UV_glTF___binding",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "plastic_textured_custom_updated.002 | native UV glTF | binding_",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_b01cf20f34e1_21.T_V06_FM7_normal_b01cf20f34e1_21"
+      }
+    },
+    "plastic_textured_custom_updated_003___native_UV_glTF___binding_": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_textured_custom_updated_003___native_UV_glTF___binding.MI_V06_plastic_textured_custom_updated_003___native_UV_glTF___binding",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "plastic_textured_custom_updated.003 | native UV glTF | binding_",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_b4296489e85a_25.T_V06_FM7_normal_b4296489e85a_25"
+      }
+    },
+    "plastic_textured_custom_updated_010___native_UV_glTF___binding_": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_textured_custom_updated_010___native_UV_glTF___binding.MI_V06_plastic_textured_custom_updated_010___native_UV_glTF___binding",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "plastic_textured_custom_updated.010 | native UV glTF | binding_",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_9e8b7974df24_47.T_V06_FM7_normal_9e8b7974df24_47"
+      }
+    },
+    "plastic_textured_custom_updated___native_UV_glTF___binding_330c": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_textured_custom_updated___native_UV_glTF___binding_330c.MI_V06_plastic_textured_custom_updated___native_UV_glTF___binding_330c",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "plastic_textured_custom_updated | native UV glTF | binding_330c",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_c73619ff5ee0_19.T_V06_FM7_normal_c73619ff5ee0_19"
+      }
+    },
+    "plasticridges_002___native_UV_glTF___binding_2cd9a0ae822f52aa": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plasticridges_002___native_UV_glTF___binding_2cd9a0ae822f52aa.MI_V06_plasticridges_002___native_UV_glTF___binding_2cd9a0ae822f52aa",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "plasticridges_002 | native UV glTF | binding_2cd9a0ae822f52aa",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_5e935d896d29_30.T_V06_FM7_normal_5e935d896d29_30",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "rad_ch1_metal_002___native_UV_glTF___binding_755c966dfd736aba": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_rad_ch1_metal_002___native_UV_glTF___binding_755c966dfd736aba.MI_V06_rad_ch1_metal_002___native_UV_glTF___binding_755c966dfd736aba",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "rad_ch1_metal.002 | native UV glTF | binding_755c966dfd736aba",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_cbde6e5a1f24_40.T_V06_FM7_normal_cbde6e5a1f24_40",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "rubbertrim_001___native_UV_glTF___binding_b36a3d81ad0bbbad": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_rubbertrim_001___native_UV_glTF___binding_b36a3d81ad0bbbad.MI_V06_rubbertrim_001___native_UV_glTF___binding_b36a3d81ad0bbbad",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleRubber.MM_VehicleRubber",
+      "sourceMaterial": "rubbertrim.001 | native UV glTF | binding_b36a3d81ad0bbbad",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_rubbertrim_001_roughness_99b9fcb1ed_71_channels.T_V06_FM7_surface_rubbertrim_001_roughness_99b9fcb1ed_71_channels"
+      }
+    },
+    "rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a.MI_V06_rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleRubber.MM_VehicleRubber",
+      "sourceMaterial": "rubbertrim | native UV glTF | binding_37a355ec6ca4192a",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_3f127e0ea90f_12.T_V06_FM7_normal_3f127e0ea90f_12",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "steel___native_UV_glTF___binding_359f84d2088c4309": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_steel___native_UV_glTF___binding_359f84d2088c4309.MI_V06_steel___native_UV_glTF___binding_359f84d2088c4309",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "steel | native UV glTF | binding_359f84d2088c4309",
+      "textures": {
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_surface_metal_brushed_black_roughness_1cee65a6b5_65_chan.T_V06_FM7_surface_metal_brushed_black_roughness_1cee65a6b5_65_chan"
+      }
+    },
+    "stitch_001___native_UV_glTF___binding_ac155fba199c1b90": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_stitch_001___native_UV_glTF___binding_ac155fba199c1b90.MI_V06_stitch_001___native_UV_glTF___binding_ac155fba199c1b90",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "stitch_001 | native UV glTF | binding_ac155fba199c1b90",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_basecolor_0739fcabdffa7dcfb7d2_5.T_V06_CTSV_basecolor_0739fcabdffa7dcfb7d2_5",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_c904fa9b5717_27.T_V06_FM7_normal_c904fa9b5717_27",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "stitch_010___native_UV_glTF___binding_0c667bacecd05ef8": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_stitch_010___native_UV_glTF___binding_0c667bacecd05ef8.MI_V06_stitch_010___native_UV_glTF___binding_0c667bacecd05ef8",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "sourceMaterial": "stitch_010 | native UV glTF | binding_0c667bacecd05ef8",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_basecolor_c83ea853ce4a55be1865_3.T_V06_CTSV_basecolor_c83ea853ce4a55be1865_3",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_6be9837807f2_24.T_V06_FM7_normal_6be9837807f2_24",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    },
+    "titanium_tarnished___native_UV_glTF___binding_661d189b1b18c7e9": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_titanium_tarnished___native_UV_glTF___binding_661d189b1b18c7e9.MI_V06_titanium_tarnished___native_UV_glTF___binding_661d189b1b18c7e9",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "titanium_tarnished | native UV glTF | binding_661d189b1b18c7e9",
+      "textures": {
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_normal_8b0335957b69_15.T_V06_FM7_normal_8b0335957b69_15",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_FM7_orm_b6af4ffbec9d_16_channels_B.T_V06_FM7_orm_b6af4ffbec9d_16_channels_B"
+      }
+    },
+    "undercarriage___native_UV_glTF___binding_8241ab1343ec8efd": {
+      "instance": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_undercarriage___native_UV_glTF___binding_8241ab1343ec8efd.MI_V06_undercarriage___native_UV_glTF___binding_8241ab1343ec8efd",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "sourceMaterial": "undercarriage | native UV glTF | binding_8241ab1343ec8efd",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_basecolor_82bbe4bb565ce7523451_1.T_V06_CTSV_basecolor_82bbe4bb565ce7523451_1",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_CTSV_normal_ae8b3b9d2af53af5f8ac_0.T_V06_CTSV_normal_ae8b3b9d2af53af5f8ac_0",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Textures/T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B.T_V06_HON_Odyssey_18_continuous_roughness_metalness_111_channels_B"
+      }
+    }
+  },
+  "assignments": {
+    "V06_Body": [
+      {
+        "slot": 0,
+        "sourceSlot": "HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e.MI_V06_HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "carpaint___native_UV_glTF___binding_b890ed703035bce7",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_carpaint___native_UV_glTF___binding_b890ed703035bce7.MI_V06_carpaint___native_UV_glTF___binding_b890ed703035bce7"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "HON_Odyssey_18_shared_2___plastic_rgh_001___binding_600540dd8c0",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_2___plastic_rgh_001___binding_600540dd8c0.MI_V06_HON_Odyssey_18_shared_2___plastic_rgh_001___binding_600540dd8c0"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a.MI_V06_rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c.MI_V06_backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "undercarriage___native_UV_glTF___binding_8241ab1343ec8efd",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_undercarriage___native_UV_glTF___binding_8241ab1343ec8efd.MI_V06_undercarriage___native_UV_glTF___binding_8241ab1343ec8efd"
+      },
+      {
+        "slot": 6,
+        "sourceSlot": "glass_windshield___native_UV_glTF___binding_c2ead6aeee1beb2a",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_windshield___native_UV_glTF___binding_c2ead6aeee1beb2a.MI_V06_glass_windshield___native_UV_glTF___binding_c2ead6aeee1beb2a"
+      },
+      {
+        "slot": 7,
+        "sourceSlot": "HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3.MI_V06_HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3"
+      },
+      {
+        "slot": 8,
+        "sourceSlot": "metal_brushed_black___native_UV_glTF___binding_80e00f1b8334274c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed_black___native_UV_glTF___binding_80e00f1b8334274c.MI_V06_metal_brushed_black___native_UV_glTF___binding_80e00f1b8334274c"
+      },
+      {
+        "slot": 9,
+        "sourceSlot": "painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca.MI_V06_painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca"
+      },
+      {
+        "slot": 10,
+        "sourceSlot": "HON_Odyssey_18_shared_10___rivetpainted_001___binding_7a9a41008",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_10___rivetpainted_001___binding_7a9a41008.MI_V06_HON_Odyssey_18_shared_10___rivetpainted_001___binding_7a9a41008"
+      },
+      {
+        "slot": 11,
+        "sourceSlot": "metal_brushed___native_UV_glTF___binding_06108cf18b6342e4",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed___native_UV_glTF___binding_06108cf18b6342e4.MI_V06_metal_brushed___native_UV_glTF___binding_06108cf18b6342e4"
+      },
+      {
+        "slot": 12,
+        "sourceSlot": "titanium_tarnished___native_UV_glTF___binding_661d189b1b18c7e9",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_titanium_tarnished___native_UV_glTF___binding_661d189b1b18c7e9.MI_V06_titanium_tarnished___native_UV_glTF___binding_661d189b1b18c7e9"
+      },
+      {
+        "slot": 13,
+        "sourceSlot": "HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0.MI_V06_HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0"
+      },
+      {
+        "slot": 14,
+        "sourceSlot": "steel___native_UV_glTF___binding_359f84d2088c4309",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_steel___native_UV_glTF___binding_359f84d2088c4309.MI_V06_steel___native_UV_glTF___binding_359f84d2088c4309"
+      },
+      {
+        "slot": 15,
+        "sourceSlot": "HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001_",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001.MI_V06_HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001"
+      },
+      {
+        "slot": 16,
+        "sourceSlot": "HON_Odyssey_18_shared_16___plastic_rgh_001_001___binding_6a894d",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_16___plastic_rgh_001_001___binding_6a894d.MI_V06_HON_Odyssey_18_shared_16___plastic_rgh_001_001___binding_6a894d"
+      },
+      {
+        "slot": 17,
+        "sourceSlot": "HON_Odyssey_18_shared_17___int_symbols_emissive_001___binding_9",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_17___int_symbols_emissive_001___binding_9.MI_V06_HON_Odyssey_18_shared_17___int_symbols_emissive_001___binding_9"
+      },
+      {
+        "slot": 18,
+        "sourceSlot": "glass_window_001___native_UV_glTF___binding_776870431a73abe3",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_window_001___native_UV_glTF___binding_776870431a73abe3.MI_V06_glass_window_001___native_UV_glTF___binding_776870431a73abe3"
+      },
+      {
+        "slot": 19,
+        "sourceSlot": "glass_033___native_UV_glTF___binding_31597cfbd92b218b",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_033___native_UV_glTF___binding_31597cfbd92b218b.MI_V06_glass_033___native_UV_glTF___binding_31597cfbd92b218b"
+      },
+      {
+        "slot": 20,
+        "sourceSlot": "HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding.MI_V06_HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding"
+      },
+      {
+        "slot": 21,
+        "sourceSlot": "HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350.MI_V06_HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350"
+      },
+      {
+        "slot": 22,
+        "sourceSlot": "plastic_textured_custom_updated_002___native_UV_glTF___binding_",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_textured_custom_updated_002___native_UV_glTF___binding.MI_V06_plastic_textured_custom_updated_002___native_UV_glTF___binding"
+      },
+      {
+        "slot": 23,
+        "sourceSlot": "HON_Odyssey_18_shared_23___plastic_sgl___binding_c812379caa46e6",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_23___plastic_sgl___binding_c812379caa46e6.MI_V06_HON_Odyssey_18_shared_23___plastic_sgl___binding_c812379caa46e6"
+      },
+      {
+        "slot": 24,
+        "sourceSlot": "metal_brushed_black_002___native_UV_glTF___binding_82647e635a47",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed_black_002___native_UV_glTF___binding_82647e635a47.MI_V06_metal_brushed_black_002___native_UV_glTF___binding_82647e635a47"
+      },
+      {
+        "slot": 25,
+        "sourceSlot": "HON_Odyssey_18_shared_25___plastic_textured_custom_updated_006_",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_25___plastic_textured_custom_updated_006.MI_V06_HON_Odyssey_18_shared_25___plastic_textured_custom_updated_006"
+      },
+      {
+        "slot": 26,
+        "sourceSlot": "HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561.MI_V06_HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561"
+      },
+      {
+        "slot": 27,
+        "sourceSlot": "stitch_010___native_UV_glTF___binding_0c667bacecd05ef8",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_stitch_010___native_UV_glTF___binding_0c667bacecd05ef8.MI_V06_stitch_010___native_UV_glTF___binding_0c667bacecd05ef8"
+      },
+      {
+        "slot": 28,
+        "sourceSlot": "plastic_textured_custom_updated_003___native_UV_glTF___binding_",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_textured_custom_updated_003___native_UV_glTF___binding.MI_V06_plastic_textured_custom_updated_003___native_UV_glTF___binding"
+      },
+      {
+        "slot": 29,
+        "sourceSlot": "metal_brushed_black_001___native_UV_glTF___binding_10ea61be9198",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed_black_001___native_UV_glTF___binding_10ea61be9198.MI_V06_metal_brushed_black_001___native_UV_glTF___binding_10ea61be9198"
+      },
+      {
+        "slot": 30,
+        "sourceSlot": "carpaint_livery_001___native_UV_glTF___binding_a34b452e85f2457a",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_carpaint_livery_001___native_UV_glTF___binding_a34b452e85f2457a.MI_V06_carpaint_livery_001___native_UV_glTF___binding_a34b452e85f2457a"
+      },
+      {
+        "slot": 31,
+        "sourceSlot": "rubbertrim_001___native_UV_glTF___binding_b36a3d81ad0bbbad",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_rubbertrim_001___native_UV_glTF___binding_b36a3d81ad0bbbad.MI_V06_rubbertrim_001___native_UV_glTF___binding_b36a3d81ad0bbbad"
+      },
+      {
+        "slot": 32,
+        "sourceSlot": "painted_metal_metallic_cast___native_UV_glTF___binding_a04972b2",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_painted_metal_metallic_cast___native_UV_glTF___binding_a04972b2.MI_V06_painted_metal_metallic_cast___native_UV_glTF___binding_a04972b2"
+      },
+      {
+        "slot": 33,
+        "sourceSlot": "plastic_embossed_alpha___native_UV_glTF___binding_ab4b6e3742585",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_embossed_alpha___native_UV_glTF___binding_ab4b6e3742585.MI_V06_plastic_embossed_alpha___native_UV_glTF___binding_ab4b6e3742585"
+      },
+      {
+        "slot": 34,
+        "sourceSlot": "plastic_hgl___native_UV_glTF___binding_f2bffbf0a1d19c88",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_hgl___native_UV_glTF___binding_f2bffbf0a1d19c88.MI_V06_plastic_hgl___native_UV_glTF___binding_f2bffbf0a1d19c88"
+      },
+      {
+        "slot": 35,
+        "sourceSlot": "int_doortags___native_UV_glTF___binding_fdaee985c0130c05",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_int_doortags___native_UV_glTF___binding_fdaee985c0130c05.MI_V06_int_doortags___native_UV_glTF___binding_fdaee985c0130c05"
+      },
+      {
+        "slot": 36,
+        "sourceSlot": "HON_Odyssey_18_shared_41___metal_satin_dark_001___binding_15fc6",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_41___metal_satin_dark_001___binding_15fc6.MI_V06_HON_Odyssey_18_shared_41___metal_satin_dark_001___binding_15fc6"
+      },
+      {
+        "slot": 37,
+        "sourceSlot": "plasticridges_002___native_UV_glTF___binding_2cd9a0ae822f52aa",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plasticridges_002___native_UV_glTF___binding_2cd9a0ae822f52aa.MI_V06_plasticridges_002___native_UV_glTF___binding_2cd9a0ae822f52aa"
+      },
+      {
+        "slot": 38,
+        "sourceSlot": "metal_clearcoat_rough___native_UV_glTF___binding_b0cf49198436c3",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_clearcoat_rough___native_UV_glTF___binding_b0cf49198436c3.MI_V06_metal_clearcoat_rough___native_UV_glTF___binding_b0cf49198436c3"
+      },
+      {
+        "slot": 39,
+        "sourceSlot": "plastic_embossed_alpha_001___native_UV_glTF___binding_072aff965",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_embossed_alpha_001___native_UV_glTF___binding_072aff965.MI_V06_plastic_embossed_alpha_001___native_UV_glTF___binding_072aff965"
+      },
+      {
+        "slot": 40,
+        "sourceSlot": "carpet_006___native_UV_glTF___binding_41826371fe34d562",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_carpet_006___native_UV_glTF___binding_41826371fe34d562.MI_V06_carpet_006___native_UV_glTF___binding_41826371fe34d562"
+      },
+      {
+        "slot": 41,
+        "sourceSlot": "plastic_embossed_alpha_005___native_UV_glTF___binding_57aab1b7f",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_embossed_alpha_005___native_UV_glTF___binding_57aab1b7f.MI_V06_plastic_embossed_alpha_005___native_UV_glTF___binding_57aab1b7f"
+      },
+      {
+        "slot": 42,
+        "sourceSlot": "plastic_embossed_alpha_008___native_UV_glTF___binding_b6e807e1d",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_embossed_alpha_008___native_UV_glTF___binding_b6e807e1d.MI_V06_plastic_embossed_alpha_008___native_UV_glTF___binding_b6e807e1d"
+      },
+      {
+        "slot": 43,
+        "sourceSlot": "metal_brushed_001___native_UV_glTF___binding_a3ab66e406fa54f1",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed_001___native_UV_glTF___binding_a3ab66e406fa54f1.MI_V06_metal_brushed_001___native_UV_glTF___binding_a3ab66e406fa54f1"
+      },
+      {
+        "slot": 44,
+        "sourceSlot": "glass_003___native_UV_glTF___binding_35914d071365149c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_003___native_UV_glTF___binding_35914d071365149c.MI_V06_glass_003___native_UV_glTF___binding_35914d071365149c"
+      },
+      {
+        "slot": 45,
+        "sourceSlot": "painted_metal_ch1_002___native_UV_glTF___binding_1d6b02c22ff435",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_painted_metal_ch1_002___native_UV_glTF___binding_1d6b02c22ff435.MI_V06_painted_metal_ch1_002___native_UV_glTF___binding_1d6b02c22ff435"
+      },
+      {
+        "slot": 46,
+        "sourceSlot": "HON_Odyssey_18_shared_51___metal_dirty_001___binding_17284617af",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_51___metal_dirty_001___binding_17284617af.MI_V06_HON_Odyssey_18_shared_51___metal_dirty_001___binding_17284617af"
+      },
+      {
+        "slot": 47,
+        "sourceSlot": "black___native_UV_glTF___binding_55565d7fb131aeec",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_black___native_UV_glTF___binding_55565d7fb131aeec.MI_V06_black___native_UV_glTF___binding_55565d7fb131aeec"
+      },
+      {
+        "slot": 48,
+        "sourceSlot": "glass_004___native_UV_glTF___binding_7ee12ffa32bab7e4",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_004___native_UV_glTF___binding_7ee12ffa32bab7e4.MI_V06_glass_004___native_UV_glTF___binding_7ee12ffa32bab7e4"
+      },
+      {
+        "slot": 49,
+        "sourceSlot": "carpaint_003___native_UV_glTF___binding_091ba22a7440178f",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_carpaint_003___native_UV_glTF___binding_091ba22a7440178f.MI_V06_carpaint_003___native_UV_glTF___binding_091ba22a7440178f"
+      },
+      {
+        "slot": 50,
+        "sourceSlot": "plastic_rgh_002___native_UV_glTF___binding_1d2b540199b1734d",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_rgh_002___native_UV_glTF___binding_1d2b540199b1734d.MI_V06_plastic_rgh_002___native_UV_glTF___binding_1d2b540199b1734d"
+      },
+      {
+        "slot": 51,
+        "sourceSlot": "fabric_017___native_UV_glTF___binding_1077bcc41e0c6650",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_fabric_017___native_UV_glTF___binding_1077bcc41e0c6650.MI_V06_fabric_017___native_UV_glTF___binding_1077bcc41e0c6650"
+      },
+      {
+        "slot": 52,
+        "sourceSlot": "plastic_textured_custom_updated___native_UV_glTF___binding_330c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_textured_custom_updated___native_UV_glTF___binding_330c.MI_V06_plastic_textured_custom_updated___native_UV_glTF___binding_330c"
+      },
+      {
+        "slot": 53,
+        "sourceSlot": "HON_Odyssey_18_shared_57___emitter_ch1_002___binding_f1d4a52539",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_57___emitter_ch1_002___binding_f1d4a52539.MI_V06_HON_Odyssey_18_shared_57___emitter_ch1_002___binding_f1d4a52539"
+      },
+      {
+        "slot": 54,
+        "sourceSlot": "glass_009___native_UV_glTF___binding_5ace0c9176b442b0",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_009___native_UV_glTF___binding_5ace0c9176b442b0.MI_V06_glass_009___native_UV_glTF___binding_5ace0c9176b442b0"
+      },
+      {
+        "slot": 55,
+        "sourceSlot": "glass___native_UV_glTF___binding_e6f8c392cec89d71",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass___native_UV_glTF___binding_e6f8c392cec89d71.MI_V06_glass___native_UV_glTF___binding_e6f8c392cec89d71"
+      },
+      {
+        "slot": 56,
+        "sourceSlot": "glass_windshield_001___native_UV_glTF___binding_a3a9057f0471b37",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_windshield_001___native_UV_glTF___binding_a3a9057f0471b37.MI_V06_glass_windshield_001___native_UV_glTF___binding_a3a9057f0471b37"
+      },
+      {
+        "slot": 57,
+        "sourceSlot": "HON_Odyssey_18_shared_61___glass_018___binding_11609a34019bf3fa",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_61___glass_018___binding_11609a34019bf3fa.MI_V06_HON_Odyssey_18_shared_61___glass_018___binding_11609a34019bf3fa"
+      },
+      {
+        "slot": 58,
+        "sourceSlot": "glass_006___native_UV_glTF___binding_303d89e5948bdf62",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_006___native_UV_glTF___binding_303d89e5948bdf62.MI_V06_glass_006___native_UV_glTF___binding_303d89e5948bdf62"
+      },
+      {
+        "slot": 59,
+        "sourceSlot": "plastic_embossed_alpha_032___native_UV_glTF___binding_7c9aa612b",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_embossed_alpha_032___native_UV_glTF___binding_7c9aa612b.MI_V06_plastic_embossed_alpha_032___native_UV_glTF___binding_7c9aa612b"
+      },
+      {
+        "slot": 60,
+        "sourceSlot": "glass_010___native_UV_glTF___binding_827e5e4d2cd6e18d",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_010___native_UV_glTF___binding_827e5e4d2cd6e18d.MI_V06_glass_010___native_UV_glTF___binding_827e5e4d2cd6e18d"
+      },
+      {
+        "slot": 61,
+        "sourceSlot": "glass_011___native_UV_glTF___binding_16bb8d5476e2d28d",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_011___native_UV_glTF___binding_16bb8d5476e2d28d.MI_V06_glass_011___native_UV_glTF___binding_16bb8d5476e2d28d"
+      },
+      {
+        "slot": 62,
+        "sourceSlot": "glass_window___native_UV_glTF___binding_26f1a0b74c61c49c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_window___native_UV_glTF___binding_26f1a0b74c61c49c.MI_V06_glass_window___native_UV_glTF___binding_26f1a0b74c61c49c"
+      },
+      {
+        "slot": 63,
+        "sourceSlot": "glass_023___native_UV_glTF___binding_f25fd6b153249cac",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_023___native_UV_glTF___binding_f25fd6b153249cac.MI_V06_glass_023___native_UV_glTF___binding_f25fd6b153249cac"
+      },
+      {
+        "slot": 64,
+        "sourceSlot": "glass_017___native_UV_glTF___binding_07de69c51efa73dd",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_017___native_UV_glTF___binding_07de69c51efa73dd.MI_V06_glass_017___native_UV_glTF___binding_07de69c51efa73dd"
+      },
+      {
+        "slot": 65,
+        "sourceSlot": "plastic_ch1_custom___native_UV_glTF___binding_5076a83349cf067f",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_ch1_custom___native_UV_glTF___binding_5076a83349cf067f.MI_V06_plastic_ch1_custom___native_UV_glTF___binding_5076a83349cf067f"
+      },
+      {
+        "slot": 66,
+        "sourceSlot": "glass_015___native_UV_glTF___binding_4a2ac6eaba6e6591",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_015___native_UV_glTF___binding_4a2ac6eaba6e6591.MI_V06_glass_015___native_UV_glTF___binding_4a2ac6eaba6e6591"
+      },
+      {
+        "slot": 67,
+        "sourceSlot": "HON_Odyssey_18_shared_75___emitter_ch1_005___binding_020dff02e1",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_75___emitter_ch1_005___binding_020dff02e1.MI_V06_HON_Odyssey_18_shared_75___emitter_ch1_005___binding_020dff02e1"
+      },
+      {
+        "slot": 68,
+        "sourceSlot": "rad_ch1_metal_002___native_UV_glTF___binding_755c966dfd736aba",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_rad_ch1_metal_002___native_UV_glTF___binding_755c966dfd736aba.MI_V06_rad_ch1_metal_002___native_UV_glTF___binding_755c966dfd736aba"
+      },
+      {
+        "slot": 69,
+        "sourceSlot": "plastic_smooth_020___native_UV_glTF___binding_cbd1b1e95bdc77a8",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_smooth_020___native_UV_glTF___binding_cbd1b1e95bdc77a8.MI_V06_plastic_smooth_020___native_UV_glTF___binding_cbd1b1e95bdc77a8"
+      },
+      {
+        "slot": 70,
+        "sourceSlot": "HON_Odyssey_18_shared_78___gls_ch1custom___binding_7fcf1be299c0",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_78___gls_ch1custom___binding_7fcf1be299c0.MI_V06_HON_Odyssey_18_shared_78___gls_ch1custom___binding_7fcf1be299c0"
+      },
+      {
+        "slot": 71,
+        "sourceSlot": "leather_smooth_mgl___native_UV_glTF___binding_5591c1622c53a8be",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_leather_smooth_mgl___native_UV_glTF___binding_5591c1622c53a8be.MI_V06_leather_smooth_mgl___native_UV_glTF___binding_5591c1622c53a8be"
+      },
+      {
+        "slot": 72,
+        "sourceSlot": "leather_textured_custom___native_UV_glTF___binding_c19b4f2c8e2a",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_leather_textured_custom___native_UV_glTF___binding_c19b4f2c8e2a.MI_V06_leather_textured_custom___native_UV_glTF___binding_c19b4f2c8e2a"
+      },
+      {
+        "slot": 73,
+        "sourceSlot": "fabric_ch1_custom___native_UV_glTF___binding_fce65ff606f091b7",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_fabric_ch1_custom___native_UV_glTF___binding_fce65ff606f091b7.MI_V06_fabric_ch1_custom___native_UV_glTF___binding_fce65ff606f091b7"
+      },
+      {
+        "slot": 74,
+        "sourceSlot": "HON_Odyssey_18_shared_82___plastic_textured_custom_updated_011_",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_82___plastic_textured_custom_updated_011.MI_V06_HON_Odyssey_18_shared_82___plastic_textured_custom_updated_011"
+      },
+      {
+        "slot": 75,
+        "sourceSlot": "leather_perforated_001___native_UV_glTF___binding_1effc4bc98503",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_leather_perforated_001___native_UV_glTF___binding_1effc4bc98503.MI_V06_leather_perforated_001___native_UV_glTF___binding_1effc4bc98503"
+      },
+      {
+        "slot": 76,
+        "sourceSlot": "glass_031___native_UV_glTF___binding_10aac9a93cf65743",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_031___native_UV_glTF___binding_10aac9a93cf65743.MI_V06_glass_031___native_UV_glTF___binding_10aac9a93cf65743"
+      },
+      {
+        "slot": 77,
+        "sourceSlot": "emitter_ch1_011___native_UV_glTF___binding_839cdac8db39d5d5",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_emitter_ch1_011___native_UV_glTF___binding_839cdac8db39d5d5.MI_V06_emitter_ch1_011___native_UV_glTF___binding_839cdac8db39d5d5"
+      },
+      {
+        "slot": 78,
+        "sourceSlot": "glass_028___native_UV_glTF___binding_ecee9c259a256551",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_028___native_UV_glTF___binding_ecee9c259a256551.MI_V06_glass_028___native_UV_glTF___binding_ecee9c259a256551"
+      },
+      {
+        "slot": 79,
+        "sourceSlot": "plastic_rgh_lgl___native_UV_glTF___binding_a06e0d427a6fcc32",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_rgh_lgl___native_UV_glTF___binding_a06e0d427a6fcc32.MI_V06_plastic_rgh_lgl___native_UV_glTF___binding_a06e0d427a6fcc32"
+      },
+      {
+        "slot": 80,
+        "sourceSlot": "glass_002___native_UV_glTF___binding_dc760d2b70b2c78c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_002___native_UV_glTF___binding_dc760d2b70b2c78c.MI_V06_glass_002___native_UV_glTF___binding_dc760d2b70b2c78c"
+      },
+      {
+        "slot": 81,
+        "sourceSlot": "metal_rgh_dirty___native_UV_glTF___binding_e945b7463ab5e78a",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_rgh_dirty___native_UV_glTF___binding_e945b7463ab5e78a.MI_V06_metal_rgh_dirty___native_UV_glTF___binding_e945b7463ab5e78a"
+      }
+    ],
+    "V06_Door_FL": [
+      {
+        "slot": 0,
+        "sourceSlot": "HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561.MI_V06_HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350.MI_V06_HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001_",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001.MI_V06_HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "HON_Odyssey_18_shared_23___plastic_sgl___binding_c812379caa46e6",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_23___plastic_sgl___binding_c812379caa46e6.MI_V06_HON_Odyssey_18_shared_23___plastic_sgl___binding_c812379caa46e6"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "HON_Odyssey_18_shared_25___plastic_textured_custom_updated_006_",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_25___plastic_textured_custom_updated_006.MI_V06_HON_Odyssey_18_shared_25___plastic_textured_custom_updated_006"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "plastic_embossed_007___native_UV_glTF___binding_43d64cd48d45e63",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_embossed_007___native_UV_glTF___binding_43d64cd48d45e63.MI_V06_plastic_embossed_007___native_UV_glTF___binding_43d64cd48d45e63"
+      },
+      {
+        "slot": 6,
+        "sourceSlot": "metal_brushed_black_003___native_UV_glTF___binding_23bd51596baf",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed_black_003___native_UV_glTF___binding_23bd51596baf.MI_V06_metal_brushed_black_003___native_UV_glTF___binding_23bd51596baf"
+      },
+      {
+        "slot": 7,
+        "sourceSlot": "HON_Odyssey_18_shared_17___int_symbols_emissive_001___binding_9",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_17___int_symbols_emissive_001___binding_9.MI_V06_HON_Odyssey_18_shared_17___int_symbols_emissive_001___binding_9"
+      },
+      {
+        "slot": 8,
+        "sourceSlot": "HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e.MI_V06_HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e"
+      },
+      {
+        "slot": 9,
+        "sourceSlot": "HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3.MI_V06_HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3"
+      },
+      {
+        "slot": 10,
+        "sourceSlot": "stitch_010___native_UV_glTF___binding_0c667bacecd05ef8",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_stitch_010___native_UV_glTF___binding_0c667bacecd05ef8.MI_V06_stitch_010___native_UV_glTF___binding_0c667bacecd05ef8"
+      },
+      {
+        "slot": 11,
+        "sourceSlot": "carpaint___native_UV_glTF___binding_b890ed703035bce7",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_carpaint___native_UV_glTF___binding_b890ed703035bce7.MI_V06_carpaint___native_UV_glTF___binding_b890ed703035bce7"
+      },
+      {
+        "slot": 12,
+        "sourceSlot": "rubbertrim_001___native_UV_glTF___binding_b36a3d81ad0bbbad",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_rubbertrim_001___native_UV_glTF___binding_b36a3d81ad0bbbad.MI_V06_rubbertrim_001___native_UV_glTF___binding_b36a3d81ad0bbbad"
+      },
+      {
+        "slot": 13,
+        "sourceSlot": "backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c.MI_V06_backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c"
+      },
+      {
+        "slot": 14,
+        "sourceSlot": "black___native_UV_glTF___binding_55565d7fb131aeec",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_black___native_UV_glTF___binding_55565d7fb131aeec.MI_V06_black___native_UV_glTF___binding_55565d7fb131aeec"
+      },
+      {
+        "slot": 15,
+        "sourceSlot": "painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca.MI_V06_painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca"
+      },
+      {
+        "slot": 16,
+        "sourceSlot": "rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a.MI_V06_rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a"
+      },
+      {
+        "slot": 17,
+        "sourceSlot": "metal_brushed_black___native_UV_glTF___binding_80e00f1b8334274c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed_black___native_UV_glTF___binding_80e00f1b8334274c.MI_V06_metal_brushed_black___native_UV_glTF___binding_80e00f1b8334274c"
+      },
+      {
+        "slot": 18,
+        "sourceSlot": "plastic_rgh_lgl___native_UV_glTF___binding_a06e0d427a6fcc32",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_rgh_lgl___native_UV_glTF___binding_a06e0d427a6fcc32.MI_V06_plastic_rgh_lgl___native_UV_glTF___binding_a06e0d427a6fcc32"
+      },
+      {
+        "slot": 19,
+        "sourceSlot": "glass_window___native_UV_glTF___binding_26f1a0b74c61c49c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_window___native_UV_glTF___binding_26f1a0b74c61c49c.MI_V06_glass_window___native_UV_glTF___binding_26f1a0b74c61c49c"
+      },
+      {
+        "slot": 20,
+        "sourceSlot": "glass_window_001___native_UV_glTF___binding_776870431a73abe3",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_window_001___native_UV_glTF___binding_776870431a73abe3.MI_V06_glass_window_001___native_UV_glTF___binding_776870431a73abe3"
+      },
+      {
+        "slot": 21,
+        "sourceSlot": "grille_custom_001___native_UV_glTF___binding_ef328809e71b4016",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_grille_custom_001___native_UV_glTF___binding_ef328809e71b4016.MI_V06_grille_custom_001___native_UV_glTF___binding_ef328809e71b4016"
+      }
+    ],
+    "V06_Door_FR": [
+      {
+        "slot": 0,
+        "sourceSlot": "stitch_010___native_UV_glTF___binding_0c667bacecd05ef8",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_stitch_010___native_UV_glTF___binding_0c667bacecd05ef8.MI_V06_stitch_010___native_UV_glTF___binding_0c667bacecd05ef8"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350.MI_V06_HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "HON_Odyssey_18_shared_25___plastic_textured_custom_updated_006_",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_25___plastic_textured_custom_updated_006.MI_V06_HON_Odyssey_18_shared_25___plastic_textured_custom_updated_006"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "HON_Odyssey_18_shared_23___plastic_sgl___binding_c812379caa46e6",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_23___plastic_sgl___binding_c812379caa46e6.MI_V06_HON_Odyssey_18_shared_23___plastic_sgl___binding_c812379caa46e6"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001_",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001.MI_V06_HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "metal_brushed_black_003___native_UV_glTF___binding_23bd51596baf",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed_black_003___native_UV_glTF___binding_23bd51596baf.MI_V06_metal_brushed_black_003___native_UV_glTF___binding_23bd51596baf"
+      },
+      {
+        "slot": 6,
+        "sourceSlot": "HON_Odyssey_18_shared_17___int_symbols_emissive_001___binding_9",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_17___int_symbols_emissive_001___binding_9.MI_V06_HON_Odyssey_18_shared_17___int_symbols_emissive_001___binding_9"
+      },
+      {
+        "slot": 7,
+        "sourceSlot": "HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561.MI_V06_HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561"
+      },
+      {
+        "slot": 8,
+        "sourceSlot": "plastic_embossed_007___native_UV_glTF___binding_43d64cd48d45e63",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_embossed_007___native_UV_glTF___binding_43d64cd48d45e63.MI_V06_plastic_embossed_007___native_UV_glTF___binding_43d64cd48d45e63"
+      },
+      {
+        "slot": 9,
+        "sourceSlot": "HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e.MI_V06_HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e"
+      },
+      {
+        "slot": 10,
+        "sourceSlot": "HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3.MI_V06_HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3"
+      },
+      {
+        "slot": 11,
+        "sourceSlot": "rubbertrim_001___native_UV_glTF___binding_b36a3d81ad0bbbad",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_rubbertrim_001___native_UV_glTF___binding_b36a3d81ad0bbbad.MI_V06_rubbertrim_001___native_UV_glTF___binding_b36a3d81ad0bbbad"
+      },
+      {
+        "slot": 12,
+        "sourceSlot": "backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c.MI_V06_backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c"
+      },
+      {
+        "slot": 13,
+        "sourceSlot": "carpaint___native_UV_glTF___binding_b890ed703035bce7",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_carpaint___native_UV_glTF___binding_b890ed703035bce7.MI_V06_carpaint___native_UV_glTF___binding_b890ed703035bce7"
+      },
+      {
+        "slot": 14,
+        "sourceSlot": "black___native_UV_glTF___binding_55565d7fb131aeec",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_black___native_UV_glTF___binding_55565d7fb131aeec.MI_V06_black___native_UV_glTF___binding_55565d7fb131aeec"
+      },
+      {
+        "slot": 15,
+        "sourceSlot": "painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca.MI_V06_painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca"
+      },
+      {
+        "slot": 16,
+        "sourceSlot": "rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a.MI_V06_rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a"
+      },
+      {
+        "slot": 17,
+        "sourceSlot": "metal_brushed_black___native_UV_glTF___binding_80e00f1b8334274c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed_black___native_UV_glTF___binding_80e00f1b8334274c.MI_V06_metal_brushed_black___native_UV_glTF___binding_80e00f1b8334274c"
+      },
+      {
+        "slot": 18,
+        "sourceSlot": "plastic_rgh_lgl___native_UV_glTF___binding_a06e0d427a6fcc32",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_rgh_lgl___native_UV_glTF___binding_a06e0d427a6fcc32.MI_V06_plastic_rgh_lgl___native_UV_glTF___binding_a06e0d427a6fcc32"
+      },
+      {
+        "slot": 19,
+        "sourceSlot": "glass_window___native_UV_glTF___binding_26f1a0b74c61c49c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_window___native_UV_glTF___binding_26f1a0b74c61c49c.MI_V06_glass_window___native_UV_glTF___binding_26f1a0b74c61c49c"
+      },
+      {
+        "slot": 20,
+        "sourceSlot": "glass_window_001___native_UV_glTF___binding_776870431a73abe3",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_window_001___native_UV_glTF___binding_776870431a73abe3.MI_V06_glass_window_001___native_UV_glTF___binding_776870431a73abe3"
+      },
+      {
+        "slot": 21,
+        "sourceSlot": "grille_custom_001___native_UV_glTF___binding_ef328809e71b4016",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_grille_custom_001___native_UV_glTF___binding_ef328809e71b4016.MI_V06_grille_custom_001___native_UV_glTF___binding_ef328809e71b4016"
+      }
+    ],
+    "V06_Door_RL": [
+      {
+        "slot": 0,
+        "sourceSlot": "HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3.MI_V06_HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e.MI_V06_HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "stitch_001___native_UV_glTF___binding_ac155fba199c1b90",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_stitch_001___native_UV_glTF___binding_ac155fba199c1b90.MI_V06_stitch_001___native_UV_glTF___binding_ac155fba199c1b90"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001_",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001.MI_V06_HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "HON_Odyssey_18_shared_25___plastic_textured_custom_updated_006_",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_25___plastic_textured_custom_updated_006.MI_V06_HON_Odyssey_18_shared_25___plastic_textured_custom_updated_006"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "carpaint___native_UV_glTF___binding_b890ed703035bce7",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_carpaint___native_UV_glTF___binding_b890ed703035bce7.MI_V06_carpaint___native_UV_glTF___binding_b890ed703035bce7"
+      },
+      {
+        "slot": 6,
+        "sourceSlot": "black___native_UV_glTF___binding_55565d7fb131aeec",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_black___native_UV_glTF___binding_55565d7fb131aeec.MI_V06_black___native_UV_glTF___binding_55565d7fb131aeec"
+      },
+      {
+        "slot": 7,
+        "sourceSlot": "rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a.MI_V06_rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a"
+      },
+      {
+        "slot": 8,
+        "sourceSlot": "metal_brushed_black_001___native_UV_glTF___binding_10ea61be9198",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed_black_001___native_UV_glTF___binding_10ea61be9198.MI_V06_metal_brushed_black_001___native_UV_glTF___binding_10ea61be9198"
+      },
+      {
+        "slot": 9,
+        "sourceSlot": "HON_Odyssey_18_shared_16___plastic_rgh_001_001___binding_6a894d",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_16___plastic_rgh_001_001___binding_6a894d.MI_V06_HON_Odyssey_18_shared_16___plastic_rgh_001_001___binding_6a894d"
+      },
+      {
+        "slot": 10,
+        "sourceSlot": "backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c.MI_V06_backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c"
+      },
+      {
+        "slot": 11,
+        "sourceSlot": "HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0.MI_V06_HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0"
+      },
+      {
+        "slot": 12,
+        "sourceSlot": "HON_Odyssey_18_shared_10___rivetpainted_001___binding_7a9a41008",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_10___rivetpainted_001___binding_7a9a41008.MI_V06_HON_Odyssey_18_shared_10___rivetpainted_001___binding_7a9a41008"
+      },
+      {
+        "slot": 13,
+        "sourceSlot": "glass_window___native_UV_glTF___binding_26f1a0b74c61c49c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_window___native_UV_glTF___binding_26f1a0b74c61c49c.MI_V06_glass_window___native_UV_glTF___binding_26f1a0b74c61c49c"
+      },
+      {
+        "slot": 14,
+        "sourceSlot": "glass_window_001___native_UV_glTF___binding_776870431a73abe3",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_window_001___native_UV_glTF___binding_776870431a73abe3.MI_V06_glass_window_001___native_UV_glTF___binding_776870431a73abe3"
+      },
+      {
+        "slot": 15,
+        "sourceSlot": "grille_custom_001___native_UV_glTF___binding_ef328809e71b4016",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_grille_custom_001___native_UV_glTF___binding_ef328809e71b4016.MI_V06_grille_custom_001___native_UV_glTF___binding_ef328809e71b4016"
+      },
+      {
+        "slot": 16,
+        "sourceSlot": "HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350.MI_V06_HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350"
+      }
+    ],
+    "V06_Door_RR": [
+      {
+        "slot": 0,
+        "sourceSlot": "HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001_",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001.MI_V06_HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "HON_Odyssey_18_shared_25___plastic_textured_custom_updated_006_",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_25___plastic_textured_custom_updated_006.MI_V06_HON_Odyssey_18_shared_25___plastic_textured_custom_updated_006"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e.MI_V06_HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3.MI_V06_HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "stitch_001___native_UV_glTF___binding_ac155fba199c1b90",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_stitch_001___native_UV_glTF___binding_ac155fba199c1b90.MI_V06_stitch_001___native_UV_glTF___binding_ac155fba199c1b90"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "carpaint___native_UV_glTF___binding_b890ed703035bce7",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_carpaint___native_UV_glTF___binding_b890ed703035bce7.MI_V06_carpaint___native_UV_glTF___binding_b890ed703035bce7"
+      },
+      {
+        "slot": 6,
+        "sourceSlot": "black___native_UV_glTF___binding_55565d7fb131aeec",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_black___native_UV_glTF___binding_55565d7fb131aeec.MI_V06_black___native_UV_glTF___binding_55565d7fb131aeec"
+      },
+      {
+        "slot": 7,
+        "sourceSlot": "rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a.MI_V06_rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a"
+      },
+      {
+        "slot": 8,
+        "sourceSlot": "metal_brushed_black___native_UV_glTF___binding_80e00f1b8334274c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed_black___native_UV_glTF___binding_80e00f1b8334274c.MI_V06_metal_brushed_black___native_UV_glTF___binding_80e00f1b8334274c"
+      },
+      {
+        "slot": 9,
+        "sourceSlot": "HON_Odyssey_18_shared_16___plastic_rgh_001_001___binding_6a894d",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_16___plastic_rgh_001_001___binding_6a894d.MI_V06_HON_Odyssey_18_shared_16___plastic_rgh_001_001___binding_6a894d"
+      },
+      {
+        "slot": 10,
+        "sourceSlot": "backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c.MI_V06_backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c"
+      },
+      {
+        "slot": 11,
+        "sourceSlot": "HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0.MI_V06_HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0"
+      },
+      {
+        "slot": 12,
+        "sourceSlot": "HON_Odyssey_18_shared_10___rivetpainted_001___binding_7a9a41008",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_10___rivetpainted_001___binding_7a9a41008.MI_V06_HON_Odyssey_18_shared_10___rivetpainted_001___binding_7a9a41008"
+      },
+      {
+        "slot": 13,
+        "sourceSlot": "glass_window___native_UV_glTF___binding_26f1a0b74c61c49c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_window___native_UV_glTF___binding_26f1a0b74c61c49c.MI_V06_glass_window___native_UV_glTF___binding_26f1a0b74c61c49c"
+      },
+      {
+        "slot": 14,
+        "sourceSlot": "glass_window_001___native_UV_glTF___binding_776870431a73abe3",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_window_001___native_UV_glTF___binding_776870431a73abe3.MI_V06_glass_window_001___native_UV_glTF___binding_776870431a73abe3"
+      },
+      {
+        "slot": 15,
+        "sourceSlot": "grille_custom_001___native_UV_glTF___binding_ef328809e71b4016",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_grille_custom_001___native_UV_glTF___binding_ef328809e71b4016.MI_V06_grille_custom_001___native_UV_glTF___binding_ef328809e71b4016"
+      },
+      {
+        "slot": 16,
+        "sourceSlot": "HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350.MI_V06_HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350"
+      }
+    ],
+    "V06_Hood": [
+      {
+        "slot": 0,
+        "sourceSlot": "carpaint___native_UV_glTF___binding_b890ed703035bce7",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_carpaint___native_UV_glTF___binding_b890ed703035bce7.MI_V06_carpaint___native_UV_glTF___binding_b890ed703035bce7"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "carpaint_livery_001___native_UV_glTF___binding_a34b452e85f2457a",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_carpaint_livery_001___native_UV_glTF___binding_a34b452e85f2457a.MI_V06_carpaint_livery_001___native_UV_glTF___binding_a34b452e85f2457a"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a.MI_V06_rubbertrim___native_UV_glTF___binding_37a355ec6ca4192a"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "HON_Odyssey_18_shared_16___plastic_rgh_001_001___binding_6a894d",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_16___plastic_rgh_001_001___binding_6a894d.MI_V06_HON_Odyssey_18_shared_16___plastic_rgh_001_001___binding_6a894d"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c.MI_V06_backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c"
+      }
+    ],
+    "V06_Trunk": [
+      {
+        "slot": 0,
+        "sourceSlot": "glass_017___native_UV_glTF___binding_07de69c51efa73dd",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_017___native_UV_glTF___binding_07de69c51efa73dd.MI_V06_glass_017___native_UV_glTF___binding_07de69c51efa73dd"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "HON_Odyssey_18_shared_61___glass_018___binding_11609a34019bf3fa",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_61___glass_018___binding_11609a34019bf3fa.MI_V06_HON_Odyssey_18_shared_61___glass_018___binding_11609a34019bf3fa"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "glass_019___native_UV_glTF___binding_aaa48d76896e1fc5",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_019___native_UV_glTF___binding_aaa48d76896e1fc5.MI_V06_glass_019___native_UV_glTF___binding_aaa48d76896e1fc5"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "gls_rearglass___native_UV_glTF___binding_2885c8317b0cdf4c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_gls_rearglass___native_UV_glTF___binding_2885c8317b0cdf4c.MI_V06_gls_rearglass___native_UV_glTF___binding_2885c8317b0cdf4c"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "defrostlines___native_UV_glTF___binding_ebf096eacb8d3e66",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_defrostlines___native_UV_glTF___binding_ebf096eacb8d3e66.MI_V06_defrostlines___native_UV_glTF___binding_ebf096eacb8d3e66"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e.MI_V06_HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e"
+      },
+      {
+        "slot": 6,
+        "sourceSlot": "glass_window_001___native_UV_glTF___binding_776870431a73abe3",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_window_001___native_UV_glTF___binding_776870431a73abe3.MI_V06_glass_window_001___native_UV_glTF___binding_776870431a73abe3"
+      },
+      {
+        "slot": 7,
+        "sourceSlot": "glass_032___native_UV_glTF___binding_fc2879e4baf37cae",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_032___native_UV_glTF___binding_fc2879e4baf37cae.MI_V06_glass_032___native_UV_glTF___binding_fc2879e4baf37cae"
+      },
+      {
+        "slot": 8,
+        "sourceSlot": "glass___native_UV_glTF___binding_e6f8c392cec89d71",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass___native_UV_glTF___binding_e6f8c392cec89d71.MI_V06_glass___native_UV_glTF___binding_e6f8c392cec89d71"
+      },
+      {
+        "slot": 9,
+        "sourceSlot": "emitter_ch1_011___native_UV_glTF___binding_839cdac8db39d5d5",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_emitter_ch1_011___native_UV_glTF___binding_839cdac8db39d5d5.MI_V06_emitter_ch1_011___native_UV_glTF___binding_839cdac8db39d5d5"
+      },
+      {
+        "slot": 10,
+        "sourceSlot": "backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c.MI_V06_backfacinggeo___native_UV_glTF___binding_14ca2c124bec6a8c"
+      },
+      {
+        "slot": 11,
+        "sourceSlot": "glass_025___native_UV_glTF___binding_684d4b40c04b6aca",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_025___native_UV_glTF___binding_684d4b40c04b6aca.MI_V06_glass_025___native_UV_glTF___binding_684d4b40c04b6aca"
+      },
+      {
+        "slot": 12,
+        "sourceSlot": "carpaint___native_UV_glTF___binding_b890ed703035bce7",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_carpaint___native_UV_glTF___binding_b890ed703035bce7.MI_V06_carpaint___native_UV_glTF___binding_b890ed703035bce7"
+      },
+      {
+        "slot": 13,
+        "sourceSlot": "black___native_UV_glTF___binding_55565d7fb131aeec",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_black___native_UV_glTF___binding_55565d7fb131aeec.MI_V06_black___native_UV_glTF___binding_55565d7fb131aeec"
+      },
+      {
+        "slot": 14,
+        "sourceSlot": "painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca.MI_V06_painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca"
+      },
+      {
+        "slot": 15,
+        "sourceSlot": "HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3.MI_V06_HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3"
+      },
+      {
+        "slot": 16,
+        "sourceSlot": "metal_brushed_black___native_UV_glTF___binding_80e00f1b8334274c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed_black___native_UV_glTF___binding_80e00f1b8334274c.MI_V06_metal_brushed_black___native_UV_glTF___binding_80e00f1b8334274c"
+      },
+      {
+        "slot": 17,
+        "sourceSlot": "HON_Odyssey_18_shared_16___plastic_rgh_001_001___binding_6a894d",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_16___plastic_rgh_001_001___binding_6a894d.MI_V06_HON_Odyssey_18_shared_16___plastic_rgh_001_001___binding_6a894d"
+      },
+      {
+        "slot": 18,
+        "sourceSlot": "HON_Odyssey_18_shared_41___metal_satin_dark_001___binding_15fc6",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_41___metal_satin_dark_001___binding_15fc6.MI_V06_HON_Odyssey_18_shared_41___metal_satin_dark_001___binding_15fc6"
+      }
+    ],
+    "V06_SteeringWheel": [
+      {
+        "slot": 0,
+        "sourceSlot": "HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding.MI_V06_HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "steel___native_UV_glTF___binding_359f84d2088c4309",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_steel___native_UV_glTF___binding_359f84d2088c4309.MI_V06_steel___native_UV_glTF___binding_359f84d2088c4309"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001_",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001.MI_V06_HON_Odyssey_18_shared_15___plastic_textured_custom_updated_001"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "glass_034___native_UV_glTF___binding_4231e7cf769ae640",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_glass_034___native_UV_glTF___binding_4231e7cf769ae640.MI_V06_glass_034___native_UV_glTF___binding_4231e7cf769ae640"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "HON_Odyssey_18_shared_17___int_symbols_emissive_001___binding_9",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_17___int_symbols_emissive_001___binding_9.MI_V06_HON_Odyssey_18_shared_17___int_symbols_emissive_001___binding_9"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e.MI_V06_HON_Odyssey_18_shared_0___gls_limotint___binding_38c16f1906438e"
+      },
+      {
+        "slot": 6,
+        "sourceSlot": "HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3.MI_V06_HON_Odyssey_18_shared_7___screw_010___binding_b5e1940cc21418d3"
+      },
+      {
+        "slot": 7,
+        "sourceSlot": "stitch_010___native_UV_glTF___binding_0c667bacecd05ef8",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_stitch_010___native_UV_glTF___binding_0c667bacecd05ef8.MI_V06_stitch_010___native_UV_glTF___binding_0c667bacecd05ef8"
+      },
+      {
+        "slot": 8,
+        "sourceSlot": "HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350.MI_V06_HON_Odyssey_18_shared_21___plastic_smooth_018___binding_abb2350"
+      },
+      {
+        "slot": 9,
+        "sourceSlot": "HON_Odyssey_18_shared_82___plastic_textured_custom_updated_011_",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_82___plastic_textured_custom_updated_011.MI_V06_HON_Odyssey_18_shared_82___plastic_textured_custom_updated_011"
+      },
+      {
+        "slot": 10,
+        "sourceSlot": "HON_Odyssey_18_shared_23___plastic_sgl___binding_c812379caa46e6",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_23___plastic_sgl___binding_c812379caa46e6.MI_V06_HON_Odyssey_18_shared_23___plastic_sgl___binding_c812379caa46e6"
+      },
+      {
+        "slot": 11,
+        "sourceSlot": "plastic_textured_custom_updated_010___native_UV_glTF___binding_",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_plastic_textured_custom_updated_010___native_UV_glTF___binding.MI_V06_plastic_textured_custom_updated_010___native_UV_glTF___binding"
+      }
+    ],
+    "V06_Wheel_FL": [
+      {
+        "slot": 0,
+        "sourceSlot": "HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding.MI_V06_HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "paint_matteblack___native_UV_glTF___binding_95a52c2f1b8f1ad8",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_paint_matteblack___native_UV_glTF___binding_95a52c2f1b8f1ad8.MI_V06_paint_matteblack___native_UV_glTF___binding_95a52c2f1b8f1ad8"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "metalicpaint_midgrey___native_UV_glTF___binding_229368231f9566c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metalicpaint_midgrey___native_UV_glTF___binding_229368231f9566c.MI_V06_metalicpaint_midgrey___native_UV_glTF___binding_229368231f9566c"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "metalicpaint_lightsilver___native_UV_glTF___binding_07e8d429aec",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metalicpaint_lightsilver___native_UV_glTF___binding_07e8d429aec.MI_V06_metalicpaint_lightsilver___native_UV_glTF___binding_07e8d429aec"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "aluminum_machined_matte___native_UV_glTF___binding_24be8ea5299f",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_aluminum_machined_matte___native_UV_glTF___binding_24be8ea5299f.MI_V06_aluminum_machined_matte___native_UV_glTF___binding_24be8ea5299f"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "aluminum_machined_satin___native_UV_glTF___binding_98f53770b53a",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_aluminum_machined_satin___native_UV_glTF___binding_98f53770b53a.MI_V06_aluminum_machined_satin___native_UV_glTF___binding_98f53770b53a"
+      },
+      {
+        "slot": 6,
+        "sourceSlot": "HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561.MI_V06_HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561"
+      },
+      {
+        "slot": 7,
+        "sourceSlot": "HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0.MI_V06_HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0"
+      },
+      {
+        "slot": 8,
+        "sourceSlot": "painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca.MI_V06_painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca"
+      },
+      {
+        "slot": 9,
+        "sourceSlot": "HON_Odyssey_18_shared_2___plastic_rgh_001___binding_600540dd8c0",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_2___plastic_rgh_001___binding_600540dd8c0.MI_V06_HON_Odyssey_18_shared_2___plastic_rgh_001___binding_600540dd8c0"
+      },
+      {
+        "slot": 10,
+        "sourceSlot": "HON_Odyssey_18_shared_75___emitter_ch1_005___binding_020dff02e1",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_75___emitter_ch1_005___binding_020dff02e1.MI_V06_HON_Odyssey_18_shared_75___emitter_ch1_005___binding_020dff02e1"
+      },
+      {
+        "slot": 11,
+        "sourceSlot": "heatsheild_001___native_UV_glTF___binding_0d9e6b3d9a21bb93",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_heatsheild_001___native_UV_glTF___binding_0d9e6b3d9a21bb93.MI_V06_heatsheild_001___native_UV_glTF___binding_0d9e6b3d9a21bb93"
+      },
+      {
+        "slot": 12,
+        "sourceSlot": "metal_brushed___native_UV_glTF___binding_06108cf18b6342e4",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed___native_UV_glTF___binding_06108cf18b6342e4.MI_V06_metal_brushed___native_UV_glTF___binding_06108cf18b6342e4"
+      },
+      {
+        "slot": 13,
+        "sourceSlot": "HON_Odyssey_18_shared_51___metal_dirty_001___binding_17284617af",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_51___metal_dirty_001___binding_17284617af.MI_V06_HON_Odyssey_18_shared_51___metal_dirty_001___binding_17284617af"
+      }
+    ],
+    "V06_Wheel_FR": [
+      {
+        "slot": 0,
+        "sourceSlot": "HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding.MI_V06_HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "paint_matteblack___native_UV_glTF___binding_95a52c2f1b8f1ad8",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_paint_matteblack___native_UV_glTF___binding_95a52c2f1b8f1ad8.MI_V06_paint_matteblack___native_UV_glTF___binding_95a52c2f1b8f1ad8"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "metalicpaint_midgrey___native_UV_glTF___binding_229368231f9566c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metalicpaint_midgrey___native_UV_glTF___binding_229368231f9566c.MI_V06_metalicpaint_midgrey___native_UV_glTF___binding_229368231f9566c"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "metalicpaint_lightsilver___native_UV_glTF___binding_07e8d429aec",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metalicpaint_lightsilver___native_UV_glTF___binding_07e8d429aec.MI_V06_metalicpaint_lightsilver___native_UV_glTF___binding_07e8d429aec"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "aluminum_machined_matte___native_UV_glTF___binding_24be8ea5299f",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_aluminum_machined_matte___native_UV_glTF___binding_24be8ea5299f.MI_V06_aluminum_machined_matte___native_UV_glTF___binding_24be8ea5299f"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "aluminum_machined_satin___native_UV_glTF___binding_98f53770b53a",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_aluminum_machined_satin___native_UV_glTF___binding_98f53770b53a.MI_V06_aluminum_machined_satin___native_UV_glTF___binding_98f53770b53a"
+      },
+      {
+        "slot": 6,
+        "sourceSlot": "HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561.MI_V06_HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561"
+      },
+      {
+        "slot": 7,
+        "sourceSlot": "HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0.MI_V06_HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0"
+      },
+      {
+        "slot": 8,
+        "sourceSlot": "painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca.MI_V06_painted_metal_rgh___native_UV_glTF___binding_d330f0fb76cc3fca"
+      },
+      {
+        "slot": 9,
+        "sourceSlot": "HON_Odyssey_18_shared_2___plastic_rgh_001___binding_600540dd8c0",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_2___plastic_rgh_001___binding_600540dd8c0.MI_V06_HON_Odyssey_18_shared_2___plastic_rgh_001___binding_600540dd8c0"
+      },
+      {
+        "slot": 10,
+        "sourceSlot": "HON_Odyssey_18_shared_75___emitter_ch1_005___binding_020dff02e1",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_75___emitter_ch1_005___binding_020dff02e1.MI_V06_HON_Odyssey_18_shared_75___emitter_ch1_005___binding_020dff02e1"
+      },
+      {
+        "slot": 11,
+        "sourceSlot": "heatsheild_001___native_UV_glTF___binding_0d9e6b3d9a21bb93",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_heatsheild_001___native_UV_glTF___binding_0d9e6b3d9a21bb93.MI_V06_heatsheild_001___native_UV_glTF___binding_0d9e6b3d9a21bb93"
+      },
+      {
+        "slot": 12,
+        "sourceSlot": "metal_brushed___native_UV_glTF___binding_06108cf18b6342e4",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed___native_UV_glTF___binding_06108cf18b6342e4.MI_V06_metal_brushed___native_UV_glTF___binding_06108cf18b6342e4"
+      },
+      {
+        "slot": 13,
+        "sourceSlot": "HON_Odyssey_18_shared_51___metal_dirty_001___binding_17284617af",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_51___metal_dirty_001___binding_17284617af.MI_V06_HON_Odyssey_18_shared_51___metal_dirty_001___binding_17284617af"
+      }
+    ],
+    "V06_Wheel_RL": [
+      {
+        "slot": 0,
+        "sourceSlot": "HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding.MI_V06_HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "paint_matteblack___native_UV_glTF___binding_95a52c2f1b8f1ad8",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_paint_matteblack___native_UV_glTF___binding_95a52c2f1b8f1ad8.MI_V06_paint_matteblack___native_UV_glTF___binding_95a52c2f1b8f1ad8"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "metalicpaint_midgrey___native_UV_glTF___binding_229368231f9566c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metalicpaint_midgrey___native_UV_glTF___binding_229368231f9566c.MI_V06_metalicpaint_midgrey___native_UV_glTF___binding_229368231f9566c"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "metalicpaint_lightsilver___native_UV_glTF___binding_07e8d429aec",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metalicpaint_lightsilver___native_UV_glTF___binding_07e8d429aec.MI_V06_metalicpaint_lightsilver___native_UV_glTF___binding_07e8d429aec"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "aluminum_machined_matte___native_UV_glTF___binding_24be8ea5299f",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_aluminum_machined_matte___native_UV_glTF___binding_24be8ea5299f.MI_V06_aluminum_machined_matte___native_UV_glTF___binding_24be8ea5299f"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "aluminum_machined_satin___native_UV_glTF___binding_98f53770b53a",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_aluminum_machined_satin___native_UV_glTF___binding_98f53770b53a.MI_V06_aluminum_machined_satin___native_UV_glTF___binding_98f53770b53a"
+      },
+      {
+        "slot": 6,
+        "sourceSlot": "HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561.MI_V06_HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561"
+      },
+      {
+        "slot": 7,
+        "sourceSlot": "HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0.MI_V06_HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0"
+      },
+      {
+        "slot": 8,
+        "sourceSlot": "HON_Odyssey_18_shared_41___metal_satin_dark_001___binding_15fc6",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_41___metal_satin_dark_001___binding_15fc6.MI_V06_HON_Odyssey_18_shared_41___metal_satin_dark_001___binding_15fc6"
+      },
+      {
+        "slot": 9,
+        "sourceSlot": "HON_Odyssey_18_shared_2___plastic_rgh_001___binding_600540dd8c0",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_2___plastic_rgh_001___binding_600540dd8c0.MI_V06_HON_Odyssey_18_shared_2___plastic_rgh_001___binding_600540dd8c0"
+      },
+      {
+        "slot": 10,
+        "sourceSlot": "HON_Odyssey_18_shared_75___emitter_ch1_005___binding_020dff02e1",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_75___emitter_ch1_005___binding_020dff02e1.MI_V06_HON_Odyssey_18_shared_75___emitter_ch1_005___binding_020dff02e1"
+      },
+      {
+        "slot": 11,
+        "sourceSlot": "heatsheild_001___native_UV_glTF___binding_0d9e6b3d9a21bb93",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_heatsheild_001___native_UV_glTF___binding_0d9e6b3d9a21bb93.MI_V06_heatsheild_001___native_UV_glTF___binding_0d9e6b3d9a21bb93"
+      },
+      {
+        "slot": 12,
+        "sourceSlot": "metal_brushed___native_UV_glTF___binding_06108cf18b6342e4",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed___native_UV_glTF___binding_06108cf18b6342e4.MI_V06_metal_brushed___native_UV_glTF___binding_06108cf18b6342e4"
+      },
+      {
+        "slot": 13,
+        "sourceSlot": "HON_Odyssey_18_shared_51___metal_dirty_001___binding_17284617af",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_51___metal_dirty_001___binding_17284617af.MI_V06_HON_Odyssey_18_shared_51___metal_dirty_001___binding_17284617af"
+      }
+    ],
+    "V06_Wheel_RR": [
+      {
+        "slot": 0,
+        "sourceSlot": "HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding.MI_V06_HON_Odyssey_18_shared_20___plastic_embossed_alpha_011___binding"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "paint_matteblack___native_UV_glTF___binding_95a52c2f1b8f1ad8",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_paint_matteblack___native_UV_glTF___binding_95a52c2f1b8f1ad8.MI_V06_paint_matteblack___native_UV_glTF___binding_95a52c2f1b8f1ad8"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "metalicpaint_midgrey___native_UV_glTF___binding_229368231f9566c",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metalicpaint_midgrey___native_UV_glTF___binding_229368231f9566c.MI_V06_metalicpaint_midgrey___native_UV_glTF___binding_229368231f9566c"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "metalicpaint_lightsilver___native_UV_glTF___binding_07e8d429aec",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metalicpaint_lightsilver___native_UV_glTF___binding_07e8d429aec.MI_V06_metalicpaint_lightsilver___native_UV_glTF___binding_07e8d429aec"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "aluminum_machined_matte___native_UV_glTF___binding_24be8ea5299f",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_aluminum_machined_matte___native_UV_glTF___binding_24be8ea5299f.MI_V06_aluminum_machined_matte___native_UV_glTF___binding_24be8ea5299f"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "aluminum_machined_satin___native_UV_glTF___binding_98f53770b53a",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_aluminum_machined_satin___native_UV_glTF___binding_98f53770b53a.MI_V06_aluminum_machined_satin___native_UV_glTF___binding_98f53770b53a"
+      },
+      {
+        "slot": 6,
+        "sourceSlot": "HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561.MI_V06_HON_Odyssey_18_shared_26___plastic_embossed_005___binding_ce561"
+      },
+      {
+        "slot": 7,
+        "sourceSlot": "HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0.MI_V06_HON_Odyssey_18_shared_13___metal_ch1_custom___binding_10ff7ccb0"
+      },
+      {
+        "slot": 8,
+        "sourceSlot": "HON_Odyssey_18_shared_41___metal_satin_dark_001___binding_15fc6",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_41___metal_satin_dark_001___binding_15fc6.MI_V06_HON_Odyssey_18_shared_41___metal_satin_dark_001___binding_15fc6"
+      },
+      {
+        "slot": 9,
+        "sourceSlot": "HON_Odyssey_18_shared_2___plastic_rgh_001___binding_600540dd8c0",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_2___plastic_rgh_001___binding_600540dd8c0.MI_V06_HON_Odyssey_18_shared_2___plastic_rgh_001___binding_600540dd8c0"
+      },
+      {
+        "slot": 10,
+        "sourceSlot": "HON_Odyssey_18_shared_75___emitter_ch1_005___binding_020dff02e1",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_75___emitter_ch1_005___binding_020dff02e1.MI_V06_HON_Odyssey_18_shared_75___emitter_ch1_005___binding_020dff02e1"
+      },
+      {
+        "slot": 11,
+        "sourceSlot": "heatsheild_001___native_UV_glTF___binding_0d9e6b3d9a21bb93",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_heatsheild_001___native_UV_glTF___binding_0d9e6b3d9a21bb93.MI_V06_heatsheild_001___native_UV_glTF___binding_0d9e6b3d9a21bb93"
+      },
+      {
+        "slot": 12,
+        "sourceSlot": "metal_brushed___native_UV_glTF___binding_06108cf18b6342e4",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_metal_brushed___native_UV_glTF___binding_06108cf18b6342e4.MI_V06_metal_brushed___native_UV_glTF___binding_06108cf18b6342e4"
+      },
+      {
+        "slot": 13,
+        "sourceSlot": "HON_Odyssey_18_shared_51___metal_dirty_001___binding_17284617af",
+        "material": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Materials/MI_V06_HON_Odyssey_18_shared_51___metal_dirty_001___binding_17284617af.MI_V06_HON_Odyssey_18_shared_51___metal_dirty_001___binding_17284617af"
+      }
+    ]
+  },
+  "collisionMaterial": "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+}

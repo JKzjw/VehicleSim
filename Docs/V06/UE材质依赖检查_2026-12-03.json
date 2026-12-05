@@ -1,0 +1,1294 @@
+{
+  "basePath": "/Game/VehicleSim/Art/Vehicles/V06_MPV",
+  "assetCount": 13,
+  "classCounts": {
+    "StaticMesh": 13
+  },
+  "textures": [],
+  "meshMaterials": {
+    "SM_V06_Body": [
+      {
+        "slot": 0,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 1,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 2,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 3,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 4,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 5,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 6,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 7,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 8,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 9,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 10,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 11,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 12,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 13,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 14,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 15,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 16,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 17,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 18,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 19,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 20,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 21,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 22,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 23,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 24,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 25,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 26,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 27,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 28,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 29,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 30,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 31,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 32,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 33,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 34,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 35,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 36,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 37,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 38,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 39,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 40,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 41,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 42,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 43,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 44,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 45,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 46,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 47,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 48,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 49,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 50,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 51,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 52,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 53,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 54,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 55,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 56,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 57,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 58,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 59,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 60,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 61,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 62,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 63,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 64,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 65,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 66,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 67,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 68,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 69,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 70,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 71,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 72,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 73,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 74,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 75,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 76,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 77,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 78,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 79,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 80,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 81,
+        "path": null,
+        "class": null
+      }
+    ],
+    "SM_V06_Door_FL": [
+      {
+        "slot": 0,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 1,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 2,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 3,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 4,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 5,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 6,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 7,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 8,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 9,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 10,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 11,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 12,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 13,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 14,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 15,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 16,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 17,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 18,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 19,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 20,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 21,
+        "path": null,
+        "class": null
+      }
+    ],
+    "SM_V06_Door_FR": [
+      {
+        "slot": 0,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 1,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 2,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 3,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 4,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 5,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 6,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 7,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 8,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 9,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 10,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 11,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 12,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 13,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 14,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 15,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 16,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 17,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 18,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 19,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 20,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 21,
+        "path": null,
+        "class": null
+      }
+    ],
+    "SM_V06_Door_RL": [
+      {
+        "slot": 0,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 1,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 2,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 3,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 4,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 5,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 6,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 7,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 8,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 9,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 10,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 11,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 12,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 13,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 14,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 15,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 16,
+        "path": null,
+        "class": null
+      }
+    ],
+    "SM_V06_Door_RR": [
+      {
+        "slot": 0,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 1,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 2,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 3,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 4,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 5,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 6,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 7,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 8,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 9,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 10,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 11,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 12,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 13,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 14,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 15,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 16,
+        "path": null,
+        "class": null
+      }
+    ],
+    "SM_V06_Hood": [
+      {
+        "slot": 0,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 1,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 2,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 3,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 4,
+        "path": null,
+        "class": null
+      }
+    ],
+    "SM_V06_SteeringWheel": [
+      {
+        "slot": 0,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 1,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 2,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 3,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 4,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 5,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 6,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 7,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 8,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 9,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 10,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 11,
+        "path": null,
+        "class": null
+      }
+    ],
+    "SM_V06_Trunk": [
+      {
+        "slot": 0,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 1,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 2,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 3,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 4,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 5,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 6,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 7,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 8,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 9,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 10,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 11,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 12,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 13,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 14,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 15,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 16,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 17,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 18,
+        "path": null,
+        "class": null
+      }
+    ],
+    "SM_V06_Wheel_FL": [
+      {
+        "slot": 0,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 1,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 2,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 3,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 4,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 5,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 6,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 7,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 8,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 9,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 10,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 11,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 12,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 13,
+        "path": null,
+        "class": null
+      }
+    ],
+    "SM_V06_Wheel_FR": [
+      {
+        "slot": 0,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 1,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 2,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 3,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 4,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 5,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 6,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 7,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 8,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 9,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 10,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 11,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 12,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 13,
+        "path": null,
+        "class": null
+      }
+    ],
+    "SM_V06_Wheel_RL": [
+      {
+        "slot": 0,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 1,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 2,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 3,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 4,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 5,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 6,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 7,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 8,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 9,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 10,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 11,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 12,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 13,
+        "path": null,
+        "class": null
+      }
+    ],
+    "SM_V06_Wheel_RR": [
+      {
+        "slot": 0,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 1,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 2,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 3,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 4,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 5,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 6,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 7,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 8,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 9,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 10,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 11,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 12,
+        "path": null,
+        "class": null
+      },
+      {
+        "slot": 13,
+        "path": null,
+        "class": null
+      }
+    ]
+  }
+}

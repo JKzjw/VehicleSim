@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "level": "/Game/VehicleSim/Art/Vehicles/V06_MPV/L_V06_MPVPreview",
+  "spawnedParts": [
+    "V06_Body",
+    "V06_Door_FL",
+    "V06_Door_FR",
+    "V06_Door_RL",
+    "V06_Door_RR",
+    "V06_Hood",
+    "V06_Trunk",
+    "V06_SteeringWheel",
+    "V06_Wheel_FL",
+    "V06_Wheel_FR",
+    "V06_Wheel_RL",
+    "V06_Wheel_RR"
+  ],
+  "renderPath": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V06_MPV\\05_渲染\\V06_UE_静态预览_2026-12-03.png",
+  "renderExported": null,
+  "cameraLocationCm": [
+    570.0,
+    610.0,
+    285.0
+  ],
+  "cameraRotation": [
+    -13.068862889390637,
+    -134.0451587461278,
+    -2.3479668164937332e-07
+  ]
+}
