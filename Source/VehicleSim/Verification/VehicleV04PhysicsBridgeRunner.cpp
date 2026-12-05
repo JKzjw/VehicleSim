@@ -31,7 +31,7 @@ namespace
 	constexpr float MinimumSteerYawDegrees = 3.0f;
 	constexpr float DriveMeasureSeconds = 5.0f;
 
-	AStaticMeshActor* FindS03CollisionProxy(UWorld* World)
+	AStaticMeshActor* FindS03CollisionProxyPhysics(UWorld* World)
 	{
 		if (!World)
 		{
@@ -51,9 +51,28 @@ namespace
 		return nullptr;
 	}
 
-	void EnsureS03CollisionProxyRuntimeShape(UWorld* World)
+	AStaticMeshActor* FindS03SimpleFloorPhysics(UWorld* World)
 	{
-		AStaticMeshActor* CollisionProxy = FindS03CollisionProxy(World);
+		if (!World)
+		{
+			return nullptr;
+		}
+
+		for (TActorIterator<AStaticMeshActor> It(World); It; ++It)
+		{
+			if (It->GetActorNameOrLabel()
+				== TEXT("S03_COL_SimpleFloorActor"))
+			{
+				return *It;
+			}
+		}
+		return nullptr;
+	}
+
+	void EnsureS03CollisionProxyRuntimeShapePhysics(UWorld* World)
+	{
+		AStaticMeshActor* CollisionProxy =
+			FindS03CollisionProxyPhysics(World);
 		UStaticMeshComponent* Component = CollisionProxy
 			? CollisionProxy->GetStaticMeshComponent()
 			: nullptr;
@@ -142,13 +161,13 @@ void AVehicleV04PhysicsBridgeRunner::StartScene()
 		return;
 	}
 
-	EnsureS03CollisionProxyRuntimeShape(GetWorld());
+	EnsureS03CollisionProxyRuntimeShapePhysics(GetWorld());
 	if (FParse::Param(
 		FCommandLine::Get(),
 		TEXT("CPhysicsUseOnlyDebugFloor")))
 	{
 		if (AStaticMeshActor* CollisionProxy =
-			FindS03CollisionProxy(GetWorld()))
+			FindS03CollisionProxyPhysics(GetWorld()))
 		{
 			UStaticMeshComponent* Component =
 				CollisionProxy->GetStaticMeshComponent();
@@ -699,7 +718,10 @@ float AVehicleV04PhysicsBridgeRunner::GetForwardSpeedKmh() const
 
 bool AVehicleV04PhysicsBridgeRunner::PlaceVehicleInsideS03Floor()
 {
-	AStaticMeshActor* CollisionProxy = FindS03CollisionProxy(GetWorld());
+	AStaticMeshActor* CollisionProxy =
+		FindS03CollisionProxyPhysics(GetWorld());
+	AStaticMeshActor* SimpleFloor =
+		FindS03SimpleFloorPhysics(GetWorld());
 	UStaticMeshComponent* Component = CollisionProxy
 		? CollisionProxy->GetStaticMeshComponent()
 		: nullptr;
@@ -790,17 +812,21 @@ bool AVehicleV04PhysicsBridgeRunner::PlaceVehicleInsideS03Floor()
 		TEXT("CPhysicsUseOnlyDebugFloor"));
 	const bool bOnCollisionProxy = bGroundHit
 		&& GroundHit.GetActor() == CollisionProxy;
+	const bool bOnSimpleFloor = bGroundHit
+		&& GroundHit.GetActor() == SimpleFloor;
 	UE_LOG(LogV04PhysicsBridge, Display,
-		TEXT("S03_ACCEPTANCE_PLACEMENT: xyInside=%d groundHit=%d onCollisionProxy=%d groundZ=%.3f groundActor=%s probe=%s correctedVehicleBounds=%s"),
+		TEXT("S03_ACCEPTANCE_PLACEMENT: xyInside=%d groundHit=%d onCollisionProxy=%d onSimpleFloor=%d groundZ=%.3f groundActor=%s probe=%s correctedVehicleBounds=%s"),
 		bInsideFloorXY,
 		bGroundHit,
 		bOnCollisionProxy,
+		bOnSimpleFloor,
 		bGroundHit ? GroundHit.ImpactPoint.Z : 9999.0f,
 		*GetNameSafe(GroundHit.GetActor()),
 		*ProbeLocation.ToCompactString(),
 		*CorrectedVehicleBounds.ToString());
 
-	return bInsideFloorXY && (bIgnoreGroundProbe || bOnCollisionProxy);
+	return bInsideFloorXY
+		&& (bIgnoreGroundProbe || bOnCollisionProxy || bOnSimpleFloor);
 }
 
 void AVehicleV04PhysicsBridgeRunner::LogS03CollisionDiagnostics() const
@@ -811,7 +837,8 @@ void AVehicleV04PhysicsBridgeRunner::LogS03CollisionDiagnostics() const
 		return;
 	}
 
-	AStaticMeshActor* CollisionProxy = FindS03CollisionProxy(World);
+	AStaticMeshActor* CollisionProxy =
+		FindS03CollisionProxyPhysics(World);
 	if (!CollisionProxy)
 	{
 		UE_LOG(LogV04PhysicsBridge, Warning,

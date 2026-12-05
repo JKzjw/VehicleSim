@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "sourceBlend": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\03_场景资产\\S03_车辆展厅\\02_场景工程\\S03_Showroom.blend",
+  "outputFbx": "C:\\Users\\lhjnc\\Documents\\Codex\\2026-12-05\\b-s03-floor\\work\\VehicleSim_s03_floor\\Docs\\S03\\SM_S03_Collision_NoFloor.fbx",
+  "removedObject": "S03_COL_Floor",
+  "retainedObjects": [
+    "S03_COL_Wall_Back",
+    "S03_COL_Wall_Left",
+    "S03_COL_Wall_Right",
+    "S03_COL_Wall_Front_Left",
+    "S03_COL_Wall_Front_Right",
+    "S03_COL_EntranceColumn_01",
+    "S03_COL_EntranceColumn_02",
+    "S03_COL_Podium"
+  ],
+  "retainedObjectCount": 8,
+  "triangleCount": 96,
+  "axisConversion": "bake 100x UE unit scale, rotate -90 degrees around Blender Z"
+}

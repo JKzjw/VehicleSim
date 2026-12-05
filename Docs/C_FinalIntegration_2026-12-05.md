@@ -39,6 +39,19 @@ V04 cannot drive from the current S03 spawn when it contacts `S03_COL_Proxy` dir
 
 Failure evidence: `Saved/Physics/C_V04PhysicsBridge_S03_Final.json`.
 
+### 2026-12-05 B resolution
+
+B has replaced the complex floor with `S03_COL_SimpleFloorActor` and retained
+the 96-triangle complex proxy for walls, entrance columns, and podium. The
+ground probe now reports `onSimpleFloor=1`, four wheels contact the simple
+floor, and isolated drive/steer checks pass. The environment collision runner
+also passes wall and podium impacts with reset.
+
+The old five-second combined PhysicsBridge still hits the S03 end wall and
+returns FAIL after reversed speed and heading. Treat free driving and
+environment collision as separate acceptance stages; do not use that combined
+status as the only G1 result.
+
 ## Commands
 
 ### Clean-floor vehicle acceptance
