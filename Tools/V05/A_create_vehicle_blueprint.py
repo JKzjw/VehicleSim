@@ -274,9 +274,18 @@ def register_profile(profile):
     unreal.EditorAssetLibrary.save_loaded_asset(registry, False)
 
 
+def bind_profile_to_blueprint(blueprint, generated_class, profile):
+    cdo = unreal.get_default_object(generated_class)
+    cdo.set_editor_property("vehicle_profile", profile)
+    cdo.modify()
+    unreal.BlueprintEditorLibrary.compile_blueprint(blueprint)
+    unreal.EditorAssetLibrary.save_loaded_asset(blueprint, False)
+
+
 def main():
     blueprint, generated_class = create_blueprint()
     profile = create_profile(blueprint, generated_class)
+    bind_profile_to_blueprint(blueprint, generated_class, profile)
     register_profile(profile)
     unreal.log(
         "V05_A_INTEGRATION: "

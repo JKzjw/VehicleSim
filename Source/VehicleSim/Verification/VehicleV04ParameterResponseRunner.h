@@ -69,4 +69,8 @@ private:
 	float SuspensionHighMinZ = 0.0f;
 	float SuspensionLowFinalZ = 0.0f;
 	float SuspensionHighFinalZ = 0.0f;
+	float SuspensionLowPeakSpringForce = 0.0f;
+	float SuspensionHighPeakSpringForce = 0.0f;
+	float SuspensionLowMinLength = 1.0f;
+	float SuspensionHighMinLength = 1.0f;
 };

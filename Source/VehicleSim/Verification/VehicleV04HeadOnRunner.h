@@ -71,4 +71,6 @@ private:
 	float SpeedBeforeImpactB = 0.0f;
 	float SpeedAfterImpactA = 0.0f;
 	float SpeedAfterImpactB = 0.0f;
+	float ResetImmediateSpeedAKmh = 0.0f;
+	float ResetImmediateSpeedBKmh = 0.0f;
 };

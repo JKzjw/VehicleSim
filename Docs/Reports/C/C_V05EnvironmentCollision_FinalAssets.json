@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "testKind": "real_chaos_vehicle_environment_collision",
+  "vehicleId": "V05",
+  "vehicle": "BP_Vehicle_V05_C_1",
+  "forwardExtentCm": 398.434,
+  "impactLocalXLimit": 458.199,
+  "wall": {
+    "passed": true,
+    "hit": true,
+    "impactPoint": [500.000, 1122.500, 100.000],
+    "incomingDirection": [0.000, 1.000, 0.000],
+    "impactLocalX": 398.151,
+    "impulse": 2487249.250,
+    "speedBeforeKmh": 36.000,
+    "speedAfterKmh": 7.153,
+    "frontGapAfterCm": 438.132,
+    "visualDeformation": true,
+    "resetPassed": true,
+    "resetDelta": [-0.002, -0.090, 8.043]
+  },
+  "podium": {
+    "passed": true,
+    "hit": true,
+    "impactPoint": [-245.000, 0.000, 3.000],
+    "incomingDirection": [1.000, 0.000, 0.000],
+    "topZ": 28.000,
+    "impactLocalX": 217.103,
+    "impulse": 2238502.250,
+    "speedBeforeKmh": 36.000,
+    "speedAfterKmh": 0.000,
+    "frontGapAtStartCm": -142.903,
+    "frontGapAfterCm": 40.000,
+    "visualDeformation": true,
+    "resetPassed": true,
+    "resetDelta": [-0.001, -0.090, 8.044]
+  }
+}

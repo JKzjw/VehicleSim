@@ -25,6 +25,10 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Chassis", meta = (ClampMin = "1.0"))
 	float ChassisHeightCm = 155.0f;
 
+	/** Lower face of the main chassis proxy above the wheel contact plane. */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Chassis", meta = (ClampMin = "0.0"))
+	float ChassisFloorClearanceCm = 60.0f;
+
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Chassis")
 	TSoftObjectPtr<UStaticMesh> ChassisCollisionMesh;
 
@@ -66,6 +70,10 @@ public:
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Suspension", meta = (ClampMin = "0.0", ClampMax = "1.0"))
 	float RearSuspensionDamping = 0.66f;
+
+	/** Fraction of dynamic wheel-load transfer used by Chaos' force suspension. */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Suspension", meta = (ClampMin = "0.0", ClampMax = "1.0"))
+	float WheelLoadRatio = 0.5f;
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Steering", meta = (ClampMin = "0.1", ClampMax = "90.0"))
 	float MaxSteeringAngleDegrees = 35.0f;
