@@ -5,7 +5,9 @@
 #include "Data/VehicleProfileDataAsset.h"
 #include "Data/VehicleSceneRegistryDataAsset.h"
 #include "Engine/GameInstance.h"
+#include "Engine/StaticMeshActor.h"
 #include "Engine/World.h"
+#include "EngineUtils.h"
 #include "Kismet/GameplayStatics.h"
 #include "Misc/PackageName.h"
 #include "TimerManager.h"
@@ -322,6 +324,7 @@ UVehicleSceneManagerSubsystem::SpawnSceneVehicles(
 	}
 
 	ClearSpawnedVehicles();
+	RefreshRuntimeStaticCollision(World);
 
 	FActorSpawnParameters SpawnParameters;
 	SpawnParameters.SpawnCollisionHandlingOverride =
@@ -424,6 +427,48 @@ UVehicleSceneManagerSubsystem::SpawnSceneVehicles(
 		CurrentSceneId,
 		EVehicleSceneOperationResult::Success,
 		OutMessage);
+}
+
+void UVehicleSceneManagerSubsystem::RefreshRuntimeStaticCollision(
+	UWorld* World) const
+{
+	if (!World)
+	{
+		return;
+	}
+
+	for (TActorIterator<AStaticMeshActor> It(World); It; ++It)
+	{
+		const FString ActorName = It->GetActorNameOrLabel();
+		if (!ActorName.EndsWith(TEXT("_SimpleFloorActor"))
+			&& !ActorName.EndsWith(TEXT("_Showroom_Visual")))
+		{
+			continue;
+		}
+
+		UStaticMeshComponent* Component =
+			It->GetStaticMeshComponent();
+		if (!Component)
+		{
+			continue;
+		}
+
+		const bool bSimpleFloor =
+			ActorName.EndsWith(TEXT("_SimpleFloorActor"));
+		Component->SetCollisionProfileName(
+			bSimpleFloor ? TEXT("BlockAll") : TEXT("NoCollision"));
+		Component->SetCollisionEnabled(
+			bSimpleFloor
+				? ECollisionEnabled::QueryAndPhysics
+				: ECollisionEnabled::NoCollision);
+		Component->RecreatePhysicsState();
+		UE_LOG(LogVehicleSceneManager, Display,
+			TEXT("Refreshed runtime collision for %s profile=%s enabled=%d bounds=%s"),
+			*ActorName,
+			*Component->GetCollisionProfileName().ToString(),
+			static_cast<int32>(Component->GetCollisionEnabled()),
+			*Component->Bounds.ToString());
+	}
 }
 
 void UVehicleSceneManagerSubsystem::ClearSpawnedVehicles()

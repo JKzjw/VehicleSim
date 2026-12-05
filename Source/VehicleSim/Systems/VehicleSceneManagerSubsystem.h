@@ -105,6 +105,8 @@ private:
 		UWorld* World,
 		FString& OutMessage);
 
+	void RefreshRuntimeStaticCollision(UWorld* World) const;
+
 	void ClearSpawnedVehicles();
 
 	EVehicleSceneOperationResult Report(

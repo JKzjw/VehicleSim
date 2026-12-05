@@ -108,6 +108,25 @@ void AVehicleS03Stage5AcceptanceRunner::RunAcceptance()
 			== ECollisionEnabled::QueryAndPhysics
 		&& SimpleFloor->GetActorEnableCollision();
 
+	bool bVisualCollisionPassed = false;
+	for (TActorIterator<AStaticMeshActor> It(World); It; ++It)
+	{
+		if (!It->GetActorNameOrLabel().EndsWith(
+			TEXT("_Showroom_Visual")))
+		{
+			continue;
+		}
+		const UStaticMeshComponent* VisualComponent =
+			It->GetStaticMeshComponent();
+		bVisualCollisionPassed =
+			VisualComponent
+			&& VisualComponent->GetCollisionEnabled()
+				== ECollisionEnabled::NoCollision
+			&& VisualComponent->GetCollisionProfileName()
+				== FName(TEXT("NoCollision"));
+		break;
+	}
+
 	const TArray<FName> DefaultVehicleIds;
 	FString Message;
 	const EVehicleSceneOperationResult LoadResult =
@@ -130,6 +149,7 @@ void AVehicleS03Stage5AcceptanceRunner::RunAcceptance()
 		LoadResult == EVehicleSceneOperationResult::Success
 		&& bSpawnMarkersPassed
 		&& bSimpleFloorPassed
+		&& bVisualCollisionPassed
 		&& bDefaultV04Vehicles
 		&& Vehicles.Num() == 2
 		&& Vehicles[0]->GetActorLocation().Equals(
@@ -231,6 +251,7 @@ void AVehicleS03Stage5AcceptanceRunner::RunAcceptance()
 		TEXT("  \"sceneSpawn\": %s,\n")
 		TEXT("  \"spawnMarkers\": %s,\n")
 		TEXT("  \"simpleFloor\": %s,\n")
+		TEXT("  \"visualCollisionDisabled\": %s,\n")
 		TEXT("  \"defaultV04Vehicles\": %s,\n")
 		TEXT("  \"vehicleReset\": %s,\n")
 		TEXT("  \"collisionStateReset\": %s,\n")
@@ -243,6 +264,7 @@ void AVehicleS03Stage5AcceptanceRunner::RunAcceptance()
 		bSpawnPassed ? TEXT("true") : TEXT("false"),
 		bSpawnMarkersPassed ? TEXT("true") : TEXT("false"),
 		bSimpleFloorPassed ? TEXT("true") : TEXT("false"),
+		bVisualCollisionPassed ? TEXT("true") : TEXT("false"),
 		bDefaultV04Vehicles ? TEXT("true") : TEXT("false"),
 		bResetPassed ? TEXT("true") : TEXT("false"),
 		bCollisionStateReset ? TEXT("true") : TEXT("false"),
@@ -252,11 +274,12 @@ void AVehicleS03Stage5AcceptanceRunner::RunAcceptance()
 		*Message.Replace(TEXT("\""), TEXT("'")));
 	FFileHelper::SaveStringToFile(Report, *ReportPath);
 	UE_LOG(LogS03Stage5Acceptance, Display,
-		TEXT("S03_STAGE5_ACCEPTANCE: %s spawn=%d markers=%d floor=%d defaults=%d reset=%d collisionState=%d switch=%d sceneReset=%d report=%s message=%s"),
+		TEXT("S03_STAGE5_ACCEPTANCE: %s spawn=%d markers=%d floor=%d visualCollision=%d defaults=%d reset=%d collisionState=%d switch=%d sceneReset=%d report=%s message=%s"),
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
 		bSpawnPassed,
 		bSpawnMarkersPassed,
 		bSimpleFloorPassed,
+		bVisualCollisionPassed,
 		bDefaultV04Vehicles,
 		bResetPassed,
 		bCollisionStateReset,
@@ -269,6 +292,14 @@ void AVehicleS03Stage5AcceptanceRunner::RunAcceptance()
 		FCommandLine::Get(),
 		TEXT("ExitAfterS03Stage5Acceptance")))
 	{
-		FPlatformMisc::RequestExit(false);
+		FTimerHandle ExitTimerHandle;
+		World->GetTimerManager().SetTimer(
+			ExitTimerHandle,
+			FTimerDelegate::CreateLambda([]()
+			{
+				FPlatformMisc::RequestExit(false);
+			}),
+			1.0f,
+			false);
 	}
 }
