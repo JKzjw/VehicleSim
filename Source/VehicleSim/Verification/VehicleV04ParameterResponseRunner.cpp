@@ -36,7 +36,7 @@ namespace ParameterResponseValidation
 	constexpr float BrakeLaunchSpeedCmPerSecond = 1000.0f;
 	constexpr float LateralLaunchSpeedCmPerSecond = 500.0f;
 
-	bool IsS03EnvironmentActor(const AActor* Actor)
+	bool IsParameterResponseS03EnvironmentActor(const AActor* Actor)
 	{
 		const UStaticMeshComponent* MeshComponent = Actor
 			? Cast<UStaticMeshComponent>(Actor->GetRootComponent())
@@ -133,7 +133,7 @@ void AVehicleV04ParameterResponseRunner::PrepareTestSpace()
 
 	for (TActorIterator<AStaticMeshActor> It(World); It; ++It)
 	{
-		if (IsS03EnvironmentActor(*It))
+		if (IsParameterResponseS03EnvironmentActor(*It))
 		{
 			It->GetStaticMeshComponent()->SetCollisionEnabled(
 				ECollisionEnabled::NoCollision);

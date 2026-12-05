@@ -41,7 +41,7 @@ namespace PhysicsBridgeValidation
 	constexpr float MaxAllowedAngularSpeedDegreesPerSecond = 360.0f;
 	constexpr float DefaultDriveThrottleRampSeconds = 1.0f;
 
-	AStaticMeshActor* FindS03CollisionProxy(UWorld* World)
+	AStaticMeshActor* FindPhysicsBridgeS03CollisionProxy(UWorld* World)
 	{
 		if (!World)
 		{
@@ -61,9 +61,9 @@ namespace PhysicsBridgeValidation
 		return nullptr;
 	}
 
-	void EnsureS03CollisionProxyRuntimeShape(UWorld* World)
+	void EnsurePhysicsBridgeS03CollisionProxyRuntimeShape(UWorld* World)
 	{
-		AStaticMeshActor* CollisionProxy = FindS03CollisionProxy(World);
+		AStaticMeshActor* CollisionProxy = FindPhysicsBridgeS03CollisionProxy(World);
 		UStaticMeshComponent* Component = CollisionProxy
 			? CollisionProxy->GetStaticMeshComponent()
 			: nullptr;
@@ -156,7 +156,7 @@ void AVehicleV04PhysicsBridgeRunner::StartScene()
 		return;
 	}
 
-	EnsureS03CollisionProxyRuntimeShape(GetWorld());
+	EnsurePhysicsBridgeS03CollisionProxyRuntimeShape(GetWorld());
 	if (FParse::Param(
 		FCommandLine::Get(),
 		TEXT("CPhysicsUseOnlyDebugFloor")))
@@ -871,7 +871,7 @@ void AVehicleV04PhysicsBridgeRunner::SampleMotionEnvelope()
 
 bool AVehicleV04PhysicsBridgeRunner::PlaceVehicleInsideS03Floor()
 {
-	AStaticMeshActor* CollisionProxy = FindS03CollisionProxy(GetWorld());
+	AStaticMeshActor* CollisionProxy = FindPhysicsBridgeS03CollisionProxy(GetWorld());
 	UStaticMeshComponent* Component = CollisionProxy
 		? CollisionProxy->GetStaticMeshComponent()
 		: nullptr;
@@ -983,7 +983,7 @@ void AVehicleV04PhysicsBridgeRunner::LogS03CollisionDiagnostics() const
 		return;
 	}
 
-	AStaticMeshActor* CollisionProxy = FindS03CollisionProxy(World);
+	AStaticMeshActor* CollisionProxy = FindPhysicsBridgeS03CollisionProxy(World);
 	if (!CollisionProxy)
 	{
 		UE_LOG(LogV04PhysicsBridge, Warning,

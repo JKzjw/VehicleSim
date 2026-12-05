@@ -31,7 +31,7 @@ namespace EnvironmentValidation
 	constexpr float MinimumImpactSpeedKmh = 10.0f;
 	constexpr float WallPlaneToleranceCm = 20.0f;
 
-	AStaticMeshActor* FindS03CollisionProxy(UWorld* World)
+	AStaticMeshActor* FindEnvironmentS03CollisionProxy(UWorld* World)
 	{
 		if (!World)
 		{
@@ -51,9 +51,9 @@ namespace EnvironmentValidation
 		return nullptr;
 	}
 
-	void EnsureS03CollisionProxyRuntimeShape(UWorld* World)
+	void EnsureEnvironmentS03CollisionProxyRuntimeShape(UWorld* World)
 	{
-		AStaticMeshActor* CollisionProxy = FindS03CollisionProxy(World);
+		AStaticMeshActor* CollisionProxy = FindEnvironmentS03CollisionProxy(World);
 		UStaticMeshComponent* Component = CollisionProxy
 			? CollisionProxy->GetStaticMeshComponent()
 			: nullptr;
@@ -78,7 +78,7 @@ namespace EnvironmentValidation
 		}
 	}
 
-	bool IsS03EnvironmentActor(const AActor* Actor)
+	bool IsEnvironmentS03Actor(const AActor* Actor)
 	{
 		const UStaticMeshComponent* MeshComponent = Actor
 			? Cast<UStaticMeshComponent>(Actor->GetRootComponent())
@@ -116,7 +116,7 @@ namespace EnvironmentValidation
 					FVector(X, Y, -40.0f),
 					ECC_GameTraceChannel1,
 					QueryParams);
-				if (bHit && IsS03EnvironmentActor(Hit.GetActor()))
+				if (bHit && IsEnvironmentS03Actor(Hit.GetActor()))
 				{
 					UE_LOG(LogCV04Environment, Display,
 						TEXT("C_V04_ENV_GRID: x=%.1f y=%.1f z=%.3f normal=%s"),
@@ -129,7 +129,7 @@ namespace EnvironmentValidation
 		}
 	}
 
-	FBox GetVehicleCollisionBounds(AVehicleActor* Vehicle)
+	FBox GetEnvironmentVehicleCollisionBounds(AVehicleActor* Vehicle)
 	{
 		UStaticMeshComponent* Root = Vehicle
 			? Cast<UStaticMeshComponent>(Vehicle->GetRootComponent())
@@ -155,11 +155,11 @@ namespace EnvironmentValidation
 		return Root->Bounds.GetBox();
 	}
 
-	float ComputeForwardExtent(
+	float ComputeEnvironmentForwardExtent(
 		AVehicleActor* Vehicle,
 		const FVector& Direction)
 	{
-		const FBox Bounds = GetVehicleCollisionBounds(Vehicle);
+		const FBox Bounds = GetEnvironmentVehicleCollisionBounds(Vehicle);
 		const FVector Origin = Vehicle->GetActorLocation();
 		float ForwardExtent = 0.0f;
 		for (int32 X = 0; X < 2; ++X)
@@ -181,12 +181,12 @@ namespace EnvironmentValidation
 		return ForwardExtent;
 	}
 
-	float ComputeDistancePastPlane(
+	float ComputeEnvironmentDistancePastPlane(
 		AVehicleActor* Vehicle,
 		const FVector& PlanePoint,
 		const FVector& PlaneDirection)
 	{
-		const FBox Bounds = GetVehicleCollisionBounds(Vehicle);
+		const FBox Bounds = GetEnvironmentVehicleCollisionBounds(Vehicle);
 		float MostForward = -BIG_NUMBER;
 		for (int32 X = 0; X < 2; ++X)
 		{
@@ -265,10 +265,10 @@ void AVehicleV04EnvironmentRunner::StartScene()
 		return;
 	}
 
-	EnsureS03CollisionProxyRuntimeShape(World);
+	EnsureEnvironmentS03CollisionProxyRuntimeShape(World);
 	TestVehicle = Vehicles[0];
 	TestVehicle->EnsurePhysicsReadyForAcceptance();
-	AStaticMeshActor* CollisionProxy = FindS03CollisionProxy(World);
+	AStaticMeshActor* CollisionProxy = FindEnvironmentS03CollisionProxy(World);
 	CollisionProxyComponent = CollisionProxy
 		? CollisionProxy->GetStaticMeshComponent()
 		: nullptr;
@@ -302,7 +302,7 @@ void AVehicleV04EnvironmentRunner::StartScene()
 			this,
 			&AVehicleV04EnvironmentRunner::HandleVehicleHit);
 	}
-	WallFrontGapCm = -ComputeDistancePastPlane(
+	WallFrontGapCm = -ComputeEnvironmentDistancePastPlane(
 		TestVehicle,
 		WallImpactPoint,
 		WallIncomingDirection);
@@ -350,7 +350,7 @@ bool AVehicleV04EnvironmentRunner::FindWallAndPodium()
 		WallTraceEnd,
 		ECC_GameTraceChannel1,
 		QueryParams)
-		&& IsS03EnvironmentActor(WallTrace.GetActor()))
+		&& IsEnvironmentS03Actor(WallTrace.GetActor()))
 	{
 		WallImpactPoint = WallTrace.ImpactPoint;
 		WallIncomingDirection = FVector::RightVector;
@@ -442,7 +442,7 @@ bool AVehicleV04EnvironmentRunner::FindPodiumSide(
 				ECC_GameTraceChannel1,
 				QueryParams)
 				|| !SideHit.GetActor()
-				|| !IsS03EnvironmentActor(SideHit.GetActor()))
+				|| !IsEnvironmentS03Actor(SideHit.GetActor()))
 			{
 				continue;
 			}
@@ -462,7 +462,7 @@ bool AVehicleV04EnvironmentRunner::FindPodiumSide(
 				TopEnd,
 				ECC_GameTraceChannel1,
 				QueryParams)
-				&& IsS03EnvironmentActor(TopHit.GetActor())
+				&& IsEnvironmentS03Actor(TopHit.GetActor())
 				&& TopHit.ImpactPoint.Z > 1.0f
 				&& TopHit.ImpactPoint.Z < 120.0f
 				&& TopHit.ImpactPoint.Z > BestTopZ)
@@ -497,7 +497,7 @@ FTransform AVehicleV04EnvironmentRunner::BuildImpactStart(
 		false,
 		nullptr,
 		ETeleportType::TeleportPhysics);
-	const float ForwardExtent = ComputeForwardExtent(
+	const float ForwardExtent = ComputeEnvironmentForwardExtent(
 		TestVehicle,
 		IncomingDirection);
 	FVector Start = ImpactPoint
@@ -541,7 +541,7 @@ void AVehicleV04EnvironmentRunner::Tick(float DeltaSeconds)
 	{
 		WallSpeedAfterKmh = TestVehicle->GetVelocity().Size() * 0.036f;
 		bWallDeformation = TestVehicle->HasImpactDeformation();
-		WallFrontGapCm = -ComputeDistancePastPlane(
+		WallFrontGapCm = -ComputeEnvironmentDistancePastPlane(
 			TestVehicle,
 			WallImpactPoint,
 			WallIncomingDirection);
@@ -612,7 +612,7 @@ void AVehicleV04EnvironmentRunner::Tick(float DeltaSeconds)
 				this,
 				&AVehicleV04EnvironmentRunner::HandleVehicleHit);
 		}
-		PodiumFrontGapAfterCm = -ComputeDistancePastPlane(
+		PodiumFrontGapAfterCm = -ComputeEnvironmentDistancePastPlane(
 			TestVehicle,
 			PodiumImpactPoint,
 			PodiumIncomingDirection);
@@ -659,7 +659,7 @@ void AVehicleV04EnvironmentRunner::Tick(float DeltaSeconds)
 			*TestVehicle->GetActorLocation().ToCompactString(),
 			*TestVehicle->GetVelocity().ToCompactString(),
 			*TestVehicle->GetComponentsBoundingBox(true).ToString());
-		PodiumFrontGapCm = -ComputeDistancePastPlane(
+		PodiumFrontGapCm = -ComputeEnvironmentDistancePastPlane(
 			TestVehicle,
 			PodiumImpactPoint,
 			PodiumIncomingDirection);
@@ -721,7 +721,7 @@ void AVehicleV04EnvironmentRunner::HandleVehicleHit(
 {
 	if (!IsValid(TestVehicle)
 		|| !CollisionProxyComponent
-		|| !IsS03EnvironmentActor(OtherActor))
+		|| !IsEnvironmentS03Actor(OtherActor))
 	{
 		return;
 	}
@@ -781,7 +781,7 @@ void AVehicleV04EnvironmentRunner::FinishAcceptance()
 
 	const bool bVehicleValid = IsValid(TestVehicle);
 	const float ForwardExtent = bVehicleValid
-		? ComputeForwardExtent(TestVehicle, TestVehicle->GetActorForwardVector())
+		? ComputeEnvironmentForwardExtent(TestVehicle, TestVehicle->GetActorForwardVector())
 		: 0.0f;
 	const float ImpactLocalXLimit = FMath::Max(180.0f, ForwardExtent * 1.15f);
 	const bool bWallPassed =

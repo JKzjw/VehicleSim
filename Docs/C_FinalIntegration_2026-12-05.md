@@ -17,7 +17,7 @@
 | V05 参数 UI、五项下发、遥测和正式重置 | PASS | `Docs/Images/C/C_V05ParameterUI.png` |
 | V04 双车真实 Chaos 正碰 | PASS | 2 次车头事件、双方视觉变形、双方变形恢复和重置 PASS |
 | V05 双车真实 Chaos 正碰 | PASS | 连续两轮均 PASS；每轮 2 次车头事件，重置瞬时速度均为 0 |
-| V05 撞击 S03 墙体和展台 | PASS | 连续两轮均命中和变形；墙体冲量约 `2.46e6`，展台冲量约 `2.23e6-2.30e6` |
+| V05 撞击 S03 墙体和展台 | PASS | 最终复跑均命中和变形；墙体冲量约 `2.49e6`，展台冲量约 `2.24e6` |
 | V04 撞击 S03 墙体 | PASS | 车头命中、视觉变形和重置均通过 |
 | V05 参数行为 | PASS | 质量、扭矩、制动力、摩擦、悬挂五项均产生可测行为差异 |
 | V04 参数行为 | PASS | 五项均产生可测行为差异 |
@@ -41,6 +41,18 @@ V04 的物理底盘离地约 `60 cm`，S03 展台顶面高度为 `28 cm`。在�
 - V05 物理代理：`/Game/VehicleSim/Data/Collision/SM_V05_PhysicsProxy`
 
 ## 复现命令
+
+### Editor 编译
+
+```powershell
+& 'C:\Program Files\UE_5.8\Engine\Build\BatchFiles\Build.bat' `
+  VehicleSimEditor Win64 Development `
+  '-Project=C:\Users\mali\VehicleSim_G1_Fix\VehicleSim.uproject' `
+  -WaitMutex -FromMsBuild -ForceUnity -DisableAdaptiveUnity `
+  '-UBARootDir=C:\Users\mali\AppData\Local\Temp\UBA_VehicleSim'
+```
+
+本机 `C:\ProgramData\Epic\UnrealBuildAccelerator` 无写权限，因此显式指定用户可写的 UBA 根目录。
 
 ### V05 环境碰撞
 
