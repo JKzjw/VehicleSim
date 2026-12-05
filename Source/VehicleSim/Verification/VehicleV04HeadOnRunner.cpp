@@ -28,7 +28,7 @@ DEFINE_LOG_CATEGORY_STATIC(LogCV04HeadOn, Log, All);
 
 namespace
 {
-	AStaticMeshActor* FindS03CollisionProxy(UWorld* World)
+	AStaticMeshActor* FindS03CollisionProxyHeadOn(UWorld* World)
 	{
 		if (!World)
 		{
@@ -48,9 +48,10 @@ namespace
 		return nullptr;
 	}
 
-	void EnsureS03CollisionProxyRuntimeShape(UWorld* World)
+	void EnsureS03CollisionProxyRuntimeShapeHeadOn(UWorld* World)
 	{
-		AStaticMeshActor* CollisionProxy = FindS03CollisionProxy(World);
+		AStaticMeshActor* CollisionProxy =
+			FindS03CollisionProxyHeadOn(World);
 		UStaticMeshComponent* Component = CollisionProxy
 			? CollisionProxy->GetStaticMeshComponent()
 			: nullptr;
@@ -182,7 +183,7 @@ void AVehicleV04HeadOnRunner::StartScene()
 		return;
 	}
 
-	EnsureS03CollisionProxyRuntimeShape(World);
+	EnsureS03CollisionProxyRuntimeShapeHeadOn(World);
 	VehicleA = Vehicles[0];
 	VehicleB = Vehicles[1];
 	VehicleA->EnsurePhysicsReadyForAcceptance();

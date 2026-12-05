@@ -6,8 +6,16 @@ import unreal
 
 TASK_S03 = r"C:\Users\lhjnc\Desktop\游戏设计与开发实践任务B\03_场景资产\S03_车辆展厅"
 ROOM_FBX = os.path.join(TASK_S03, r"04_导出\UnrealScene\SM_S03_Showroom.fbx")
-COLLISION_FBX = os.path.join(
+LEGACY_COLLISION_FBX = os.path.join(
     TASK_S03, r"04_导出\UnrealScene\SM_S03_Collision.fbx"
+)
+NO_FLOOR_COLLISION_FBX = os.path.join(
+    unreal.Paths.project_dir(), r"Docs\S03\SM_S03_Collision_NoFloor.fbx"
+)
+COLLISION_FBX = (
+    NO_FLOOR_COLLISION_FBX
+    if os.path.isfile(NO_FLOOR_COLLISION_FBX)
+    else LEGACY_COLLISION_FBX
 )
 SOURCE_REPORT = os.path.join(TASK_S03, r"07_交接资料\场景最终检查.json")
 TASK_REPORT = os.path.join(TASK_S03, r"07_交接资料\UE场景导入.json")
@@ -252,18 +260,44 @@ collision_component.set_visibility(False, True)
 collision_component.set_hidden_in_game(True, True)
 collision_actor.set_actor_hidden_in_game(True)
 
+cube_mesh = unreal.load_asset("/Engine/BasicShapes/Cube.Cube")
+simple_floor_actor = actor_subsystem.spawn_actor_from_object(
+    cube_mesh,
+    unreal.Vector(0.0, 0.0, -100.0),
+    unreal.Rotator(0.0, 0.0, 0.0),
+)
+simple_floor_actor.set_actor_label("S03_COL_SimpleFloorActor")
+simple_floor_actor.set_actor_scale3d(
+    unreal.Vector(19.0, 23.15, 2.0)
+)
+simple_floor_component = simple_floor_actor.static_mesh_component
+simple_floor_component.set_mobility(unreal.ComponentMobility.MOVABLE)
+simple_floor_component.set_collision_profile_name("BlockAll")
+simple_floor_component.set_collision_enabled(
+    unreal.CollisionEnabled.QUERY_AND_PHYSICS
+)
+simple_floor_component.set_visibility(False, True)
+simple_floor_component.set_hidden_in_game(True, True)
+simple_floor_actor.set_actor_hidden_in_game(True)
+
 spawn_actors = {}
+spawn_overrides = {
+    "S03_Spawn_Vehicle_A": (-650.0, -850.0, 10.0, 90.0),
+    "S03_Spawn_Vehicle_B": (650.0, 850.0, 10.0, 270.0),
+}
 for spawn_name in ("S03_Spawn_Vehicle_A", "S03_Spawn_Vehicle_B"):
-    spawn_data = source["spawnPoints"][spawn_name]
-    location = blender_to_unreal_m(spawn_data["blenderLocation"])
+    override = spawn_overrides.get(spawn_name)
+    if override:
+        location = unreal.Vector(override[0], override[1], override[2])
+        yaw = override[3]
+    else:
+        spawn_data = source["spawnPoints"][spawn_name]
+        location = blender_to_unreal_m(spawn_data["blenderLocation"])
+        yaw = float(spawn_data["yawDegrees"])
     actor = actor_subsystem.spawn_actor_from_class(
         unreal.TargetPoint,
         location,
-        unreal.Rotator(
-            0.0,
-            0.0,
-            float(spawn_data["yawDegrees"]),
-        ),
+        unreal.Rotator(0.0, 0.0, yaw),
     )
     actor.set_actor_label(spawn_name)
     try:
@@ -380,6 +414,7 @@ report = {
     "levelPath": LEVEL_PATH,
     "roomMesh": room_mesh.get_path_name(),
     "collisionMesh": collision_mesh.get_path_name(),
+    "simpleFloorActor": simple_floor_actor.get_actor_label(),
     "sceneMaterials": [
         material.get_path_name() for material in scene_materials
     ],

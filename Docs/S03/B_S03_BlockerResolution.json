@@ -1,0 +1,55 @@
+{
+  "status": "PARTIAL_PASS",
+  "date": "2026-12-05",
+  "rootCause": "Original S03 complex collision combined floor, walls, entrance columns, and podium; V04 wheels reported contact but received unstable drive response.",
+  "collisionAsset": {
+    "path": "/Game/VehicleSim/Art/Scenes/S03_Showroom/Collision/SM_S03_Collision",
+    "triangles": 96,
+    "materialSlots": 1,
+    "boundsMinCm": [-952.5, -1167.5, 0.0],
+    "boundsMaxCm": [952.5, 1167.5, 450.0],
+    "retainedObjects": [
+      "S03_COL_Wall_Back",
+      "S03_COL_Wall_Left",
+      "S03_COL_Wall_Right",
+      "S03_COL_Wall_Front_Left",
+      "S03_COL_Wall_Front_Right",
+      "S03_COL_EntranceColumn_01",
+      "S03_COL_EntranceColumn_02",
+      "S03_COL_Podium"
+    ],
+    "removedObject": "S03_COL_Floor"
+  },
+  "simpleFloor": {
+    "actor": "S03_COL_SimpleFloorActor",
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "locationCm": [0.0, 0.0, -100.0],
+    "scale": [19.0, 23.15, 2.0],
+    "topZCm": 0.0,
+    "collisionProfile": "BlockAll",
+    "collisionEnabled": "QueryAndPhysics",
+    "hidden": true
+  },
+  "runtimeEvidence": {
+    "defaultUnityBuildPassed": true,
+    "groundTraceHit": true,
+    "groundTraceActor": "S03_COL_SimpleFloorActor",
+    "groundTraceZ": 0.0,
+    "fourWheelContact": true,
+    "driveBehavior": true,
+    "steerBehavior": true,
+    "environmentWallCollision": true,
+    "environmentPodiumCollision": true,
+    "environmentReset": true
+  },
+  "notClaimed": {
+    "legacyCombinedPhysicsBridgePass": false,
+    "reason": "The combined five-second test reaches an S03 end wall and then evaluates braking/reset against reversed speed and heading. It must not be used as a single G1 PASS."
+  },
+  "files": {
+    "import": "Docs/S03/CollisionNoFloorImport.json",
+    "floor": "Docs/S03/SimpleFloorCollision.json",
+    "environment": "Docs/S03/C_V04EnvironmentCollision.json",
+    "combinedPhysicsBridge": "Docs/S03/C_V04PhysicsBridge_S03_Isolated_Partial_FAIL.json"
+  }
+}
