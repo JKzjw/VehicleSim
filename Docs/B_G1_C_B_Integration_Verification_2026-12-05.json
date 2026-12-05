@@ -1,0 +1,37 @@
+{
+  "status": "PARTIAL_PASS",
+  "date": "2026-12-05",
+  "engineVersion": "5.8.4",
+  "mergeInputs": {
+    "g1": "d78f99303582b14c123065e54bd9e51c06f40ca7",
+    "c": "bc2d8df5e5bdb6bbb06be6111054318c552c159c",
+    "bS03": "543746f2dc48218cc4f7f74008979d4e08694b53",
+    "bV06": "7218adb409a249b2a2100af362c374e77061d89b"
+  },
+  "mergeCommits": {
+    "afterC": "cede02f",
+    "afterBS03": "ed78f2e",
+    "afterBV06": "c3e0df5"
+  },
+  "checks": {
+    "noTextConflicts": true,
+    "v05AssetsPresent": true,
+    "v06AssetsPresent": true,
+    "v07AssetsPresent": true,
+    "defaultUnityBuild": true,
+    "aStage5SceneReset": true,
+    "cEnvironmentCollision": true,
+    "cHeadOnCollision": true,
+    "cParameterBehavior": true,
+    "cParameterUI": true,
+    "cPhysicsDriveIsolated": true,
+    "cPhysicsSteerIsolated": true,
+    "legacyCombinedPhysicsBridge": false
+  },
+  "remainingWork": [
+    "A must create and register BP_Vehicle_V06.",
+    "C must add V06 physics, collision events, parameter UI, telemetry and reset.",
+    "A/C must run the final G1 functional matrix with free-driving and environment collision reported separately.",
+    "B must run final V06 scene visual, LOD, material and performance acceptance after A/C integration."
+  ]
+}
