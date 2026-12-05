@@ -14,6 +14,9 @@
    - 在编辑器会话内按 `unrealActorLocationCm` 验证装配边界。
 6. `render_v04_check.py`
    - 生成 UE 检查渲染。
+7. `inspect_v04_physics.py`
+   - 回读 Blueprint CDO、固定层级、轮心、轮径、碰撞设置和物理数据资产。
+   - 输出 `Saved/V04/A_V04PhysicsAudit.json`，供 Chaos 轮位和质心核对。
 
 `organize_v04_assets.py` 和 `remap_materials_v04.py` 是中间调试脚本，只保留用于追溯，最终流程以 `rebuild_materials_v04.py` 为准。
 

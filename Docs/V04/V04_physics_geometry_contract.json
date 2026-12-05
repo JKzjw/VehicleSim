@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "V04",
+  "coordinateSpace": "BP_Vehicle_V04 actor local space, Unreal axes, centimeters",
+  "sourceOfTruth": [
+    "Docs/V04/Unreal部件导出.json",
+    "Saved/V04/A_V04PhysicsAudit.json"
+  ],
+  "mass": {
+    "targetMassKg": 2400.0,
+    "basis": "Matches C's verified proxy vehicle mass and remains within the real pickup range.",
+    "targetFrontWeightRatio": 0.54,
+    "targetRearWeightRatio": 0.46
+  },
+  "centerOfMass": {
+    "locationCm": [-172.7, -0.23, 75.0],
+    "horizontalConstraint": "X and Y must lie strictly inside the four wheel-center X/Y coordinates.",
+    "currentRootIsNotCenterOfMass": true,
+    "why": "The actor root is between the front wheel contact points; using (0,0,0) puts the COM on the front axle boundary."
+  },
+  "wheels": {
+    "radiusCm": 47.686,
+    "frontLeft": [-0.246, -90.609, 47.686],
+    "frontRight": [-0.246, 90.609, 47.686],
+    "rearLeft": [-374.867, -90.633, 47.686],
+    "rearRight": [-375.315, 89.711, 47.686],
+    "wheelbaseCm": 374.845,
+    "frontTrackCm": 181.218,
+    "rearTrackCm": 180.344
+  },
+  "suspensionTargets": {
+    "targetRideFrequencyHz": 1.4,
+    "frontCornerSprungMassKg": 648.0,
+    "rearCornerSprungMassKg": 552.0,
+    "frontCornerStaticLoadN": 6354.7,
+    "rearCornerStaticLoadN": 5413.3,
+    "targetWheelRateNPerM": {
+      "front": 50141.0,
+      "rear": 42712.0
+    },
+    "targetDampingRatio": 0.35,
+    "targetStaticSagCm": 12.7,
+    "minimumSuspensionDropCm": 15.0,
+    "recommendedRaiseCm": 10.0,
+    "recommendedDropCm": 15.0,
+    "unitNote": "Chaos UChaosVehicleWheel exposes SpringRate/SpringPreload values transformed by MToCm. Use physical N, N/m and cm targets above instead of copying raw defaults between unit conventions."
+  },
+  "acceptance": {
+    "geometryAudit": "PASS",
+    "wheelRadiusMatchesWheelCenterHeight": true,
+    "allFourWheelCentersUnique": true,
+    "centerOfMassInsideSpringFootprintRequired": true,
+    "formalPhysicsRuntime": "PENDING_C_PHYSICS_COMPONENT"
+  }
+}
