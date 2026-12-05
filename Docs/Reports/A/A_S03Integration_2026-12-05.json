@@ -1,0 +1,68 @@
+{
+  "status": "BLOCKED",
+  "date": "2026-12-05",
+  "engineVersion": "5.8.4",
+  "branch": "feat/g1-v04-s03-integration",
+  "mergedInputs": {
+    "cPhysics": "bc2d8df5e5bdb6bbb06be6111054318c552c159c",
+    "bSimpleFloor": "543746f2dc48218cc4f7f74008979d4e08694b53"
+  },
+  "build": {
+    "target": "VehicleSimEditor Win64 Development",
+    "status": "PASS"
+  },
+  "s03SceneManagement": {
+    "status": "PASS",
+    "sceneLoad": true,
+    "twoV04DefaultVehicles": true,
+    "spawnA": true,
+    "spawnB": true,
+    "simpleFloor": true,
+    "vehicleReset": true,
+    "sceneSwitch": true,
+    "sceneReset": true
+  },
+  "s03EnvironmentCollision": {
+    "status": "PASS",
+    "wallHit": true,
+    "wallReset": true,
+    "podiumHit": true,
+    "podiumReset": true,
+    "visualDeformation": true
+  },
+  "s03DirectPhysics": {
+    "status": "FAIL",
+    "driveBehavior": false,
+    "steerBehavior": false,
+    "resetBehavior": false,
+    "brakeBehavior": true,
+    "groundContact": true,
+    "driveSpeedKmh": 0.018,
+    "startYawDegrees": 90.0,
+    "endYawDegrees": 90.011
+  },
+  "blockers": [
+    {
+      "owner": "B",
+      "id": "S03_Showroom_VisualCollisionEnabled",
+      "detail": "S03_Showroom_Visual is QueryAndPhysics with collision profile Custom; it must be NoCollision."
+    },
+    {
+      "owner": "C",
+      "id": "SpringConfigurationWarning",
+      "detail": "Spring configuration is invalid warnings persist even with CenterOfMass (-180, 0, 50)."
+    },
+    {
+      "owner": "C",
+      "id": "S03DirectDriveRegression",
+      "detail": "The current integrated branch reproduces 0.018 km/h rather than the previously reported 43.035 km/h."
+    }
+  ],
+  "visibleEditorEvidence": {
+    "editorOpened": true,
+    "level": "/Game/VehicleSim/Art/Scenes/S03_Showroom/L_S03_Showroom",
+    "screenshot": "Saved/Screenshots/WindowsEditor/HighresScreenshot00000.png",
+    "screenshotSha256": "1E0C70CD7DAA8EF963FA9BFD9596BDE36E6698E56EEBCCE794CA0E2E0CA370B5"
+  },
+  "g1Result": "NOT_PASSED"
+}

@@ -21,23 +21,56 @@ PROPERTY_NAMES = (
     "center_of_mass",
     "center_of_mass_offset",
     "center_of_mass_offset_cm",
+    "b_enable_center_of_mass_override",
+    "center_of_mass_override",
+    "chassis_width",
+    "chassis_height",
+    "chassis_width_cm",
+    "chassis_height_cm",
+    "chassis_collision_mesh",
     "suspension_stiffness_front",
     "suspension_stiffness_rear",
     "suspension_damping_front",
     "suspension_damping_rear",
+    "front_suspension_stiffness",
+    "rear_suspension_stiffness",
+    "front_suspension_damping",
+    "rear_suspension_damping",
     "suspension_travel_cm",
+    "spring_rate",
+    "spring_preload",
+    "suspension_max_raise",
+    "suspension_max_drop",
     "wheel_radius",
     "wheel_radius_meters",
+    "wheel_radius_cm",
+    "wheel_width_cm",
+    "wheel_mass_kg",
     "wheel_base",
     "wheelbase",
     "max_engine_torque_nm",
+    "max_engine_rpm",
+    "engine_idle_rpm",
     "max_brake_torque_nm",
+    "max_handbrake_torque_nm",
     "tire_friction_front",
     "tire_friction_rear",
+    "front_tire_friction",
+    "rear_tire_friction",
     "engine_torque",
+    "max_steering_angle_degrees",
     "max_front_wheel_steer_angle_degrees",
     "steering_wheel_rotation_multiplier",
     "wheel_spin_direction",
+    "drag_coefficient",
+    "downforce_coefficient",
+    "front_left_wheel_offset",
+    "front_right_wheel_offset",
+    "rear_left_wheel_offset",
+    "rear_right_wheel_offset",
+    "b_mechanical_sim_enabled",
+    "b_suspension_enabled",
+    "b_wheel_friction_enabled",
     "vehicle_profile",
     "vehicle_physics_component",
 )
@@ -190,9 +223,13 @@ def main():
         raise RuntimeError("V04 Blueprint has no generated class")
     cdo = unreal.get_default_object(generated_class)
 
+    component_objects = {}
+    for component_class in (unreal.SceneComponent, unreal.ActorComponent):
+        for component in cdo.get_components_by_class(component_class):
+            component_objects[component.get_name()] = component
     components = [
         component_record(component)
-        for component in cdo.get_components_by_class(unreal.SceneComponent)
+        for component in component_objects.values()
     ]
     component_by_name = {
         component["name"]: component
