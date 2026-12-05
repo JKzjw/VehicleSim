@@ -1,0 +1,785 @@
+{
+  "engineVersion": "5.8.4-58902052+++UE5+Release-5.8",
+  "baseAssets": {
+    "V07_Body": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Body.SM_V07_Body",
+      "triangles": 264347,
+      "vertices": 216960,
+      "boundsMin": [
+        -390.9812316894531,
+        -103.31253051757812,
+        15.54376220703125
+      ],
+      "boundsMax": [
+        85.13009643554688,
+        103.31250762939453,
+        144.32498168945312
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V07_CarPaint_X",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_CarPaint_X.V07_CarPaint_X"
+        },
+        {
+          "slot": 1,
+          "name": "V07_material",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_material.V07_material"
+        },
+        {
+          "slot": 2,
+          "name": "V07_CarPaint_2",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_CarPaint_2.V07_CarPaint_2"
+        },
+        {
+          "slot": 3,
+          "name": "V07_Glass_Light",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Glass_Light.V07_Glass_Light"
+        },
+        {
+          "slot": 4,
+          "name": "V07_Light_Map",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Light_Map.V07_Light_Map"
+        },
+        {
+          "slot": 5,
+          "name": "V07_Mirror",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Mirror.V07_Mirror"
+        },
+        {
+          "slot": 6,
+          "name": "V07_D_glass",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_D_glass.V07_D_glass"
+        },
+        {
+          "slot": 7,
+          "name": "V07_Int_Cab",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Int_Cab.V07_Int_Cab"
+        },
+        {
+          "slot": 8,
+          "name": "V07_INT_SH",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_INT_SH.V07_INT_SH"
+        },
+        {
+          "slot": 9,
+          "name": "V07_A_Engine",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_A_Engine.V07_A_Engine"
+        },
+        {
+          "slot": 10,
+          "name": "V07_material_10",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_material_10.V07_material_10"
+        },
+        {
+          "slot": 11,
+          "name": "V07_Eng_plas",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Eng_plas.V07_Eng_plas"
+        },
+        {
+          "slot": 12,
+          "name": "V07_Windoes",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Windoes.V07_Windoes"
+        },
+        {
+          "slot": 13,
+          "name": "V07_INT_L",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_INT_L.V07_INT_L"
+        },
+        {
+          "slot": 14,
+          "name": "V07_INT_N",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_INT_N.V07_INT_N"
+        },
+        {
+          "slot": 15,
+          "name": "V07_Int_L2",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Int_L2.V07_Int_L2"
+        },
+        {
+          "slot": 16,
+          "name": "V07_INT_Wood",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_INT_Wood.V07_INT_Wood"
+        },
+        {
+          "slot": 17,
+          "name": "V07_Dash",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Dash.V07_Dash"
+        },
+        {
+          "slot": 18,
+          "name": "V07_A_Cab",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_A_Cab.V07_A_Cab"
+        }
+      ]
+    },
+    "V07_Door_FL": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Door_FL.SM_V07_Door_FL",
+      "triangles": 12138,
+      "vertices": 8057,
+      "boundsMin": [
+        -124.07585144042969,
+        -17.10601806640625,
+        -55.30994415283203
+      ],
+      "boundsMax": [
+        -1.0039020708063617e-05,
+        17.10599136352539,
+        55.309932708740234
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V07_material",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_material.V07_material"
+        },
+        {
+          "slot": 1,
+          "name": "V07_CarPaint_X",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_CarPaint_X.V07_CarPaint_X"
+        },
+        {
+          "slot": 2,
+          "name": "V07_Int_Cab",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Int_Cab.V07_Int_Cab"
+        },
+        {
+          "slot": 3,
+          "name": "V07_INT_N",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_INT_N.V07_INT_N"
+        },
+        {
+          "slot": 4,
+          "name": "V07_INT_L",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_INT_L.V07_INT_L"
+        },
+        {
+          "slot": 5,
+          "name": "V07_A_Cab",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_A_Cab.V07_A_Cab"
+        },
+        {
+          "slot": 6,
+          "name": "V07_Windoes",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Windoes.V07_Windoes"
+        }
+      ]
+    },
+    "V07_Door_FR": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Door_FR.SM_V07_Door_FR",
+      "triangles": 10851,
+      "vertices": 7253,
+      "boundsMin": [
+        -124.0756607055664,
+        -17.10601806640625,
+        -55.310035705566406
+      ],
+      "boundsMax": [
+        -1.3802842659060843e-05,
+        17.10599136352539,
+        55.310035705566406
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V07_material",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_material.V07_material"
+        },
+        {
+          "slot": 1,
+          "name": "V07_CarPaint_X",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_CarPaint_X.V07_CarPaint_X"
+        },
+        {
+          "slot": 2,
+          "name": "V07_Int_Cab",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Int_Cab.V07_Int_Cab"
+        },
+        {
+          "slot": 3,
+          "name": "V07_INT_N",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_INT_N.V07_INT_N"
+        },
+        {
+          "slot": 4,
+          "name": "V07_INT_L",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_INT_L.V07_INT_L"
+        },
+        {
+          "slot": 5,
+          "name": "V07_A_Cab",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_A_Cab.V07_A_Cab"
+        },
+        {
+          "slot": 6,
+          "name": "V07_Windoes",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Windoes.V07_Windoes"
+        }
+      ]
+    },
+    "V07_Door_RL": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Door_RL.SM_V07_Door_RL",
+      "triangles": 9322,
+      "vertices": 6513,
+      "boundsMin": [
+        -104.70013427734375,
+        -17.804141998291016,
+        -54.42634201049805
+      ],
+      "boundsMax": [
+        -3.7344555039453553e-06,
+        17.804141998291016,
+        54.42636489868164
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V07_material",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_material.V07_material"
+        },
+        {
+          "slot": 1,
+          "name": "V07_CarPaint_X",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_CarPaint_X.V07_CarPaint_X"
+        },
+        {
+          "slot": 2,
+          "name": "V07_INT_N",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_INT_N.V07_INT_N"
+        },
+        {
+          "slot": 3,
+          "name": "V07_Int_Cab",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Int_Cab.V07_Int_Cab"
+        },
+        {
+          "slot": 4,
+          "name": "V07_INT_L",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_INT_L.V07_INT_L"
+        },
+        {
+          "slot": 5,
+          "name": "V07_A_Cab",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_A_Cab.V07_A_Cab"
+        },
+        {
+          "slot": 6,
+          "name": "V07_Windoes",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Windoes.V07_Windoes"
+        }
+      ]
+    },
+    "V07_Door_RR": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Door_RR.SM_V07_Door_RR",
+      "triangles": 9322,
+      "vertices": 6475,
+      "boundsMin": [
+        -104.70014953613281,
+        -17.804115295410156,
+        -54.42634201049805
+      ],
+      "boundsMax": [
+        -9.676586159912404e-06,
+        17.804105758666992,
+        54.42636489868164
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V07_material",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_material.V07_material"
+        },
+        {
+          "slot": 1,
+          "name": "V07_CarPaint_X",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_CarPaint_X.V07_CarPaint_X"
+        },
+        {
+          "slot": 2,
+          "name": "V07_Int_Cab",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Int_Cab.V07_Int_Cab"
+        },
+        {
+          "slot": 3,
+          "name": "V07_INT_N",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_INT_N.V07_INT_N"
+        },
+        {
+          "slot": 4,
+          "name": "V07_INT_L",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_INT_L.V07_INT_L"
+        },
+        {
+          "slot": 5,
+          "name": "V07_A_Cab",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_A_Cab.V07_A_Cab"
+        },
+        {
+          "slot": 6,
+          "name": "V07_Windoes",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Windoes.V07_Windoes"
+        }
+      ]
+    },
+    "V07_Hood": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Hood.SM_V07_Hood",
+      "triangles": 8656,
+      "vertices": 7314,
+      "boundsMin": [
+        -1.6049591067712754e-05,
+        -79.45540618896484,
+        -27.634525299072266
+      ],
+      "boundsMax": [
+        135.975341796875,
+        79.45541381835938,
+        -4.172325134277344e-05
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V07_CarPaint_X",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_CarPaint_X.V07_CarPaint_X"
+        },
+        {
+          "slot": 1,
+          "name": "V07_material_10",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_material_10.V07_material_10"
+        }
+      ]
+    },
+    "V07_Trunk": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Trunk.SM_V07_Trunk",
+      "triangles": 18405,
+      "vertices": 16010,
+      "boundsMin": [
+        -57.26651382446289,
+        -64.16390991210938,
+        -78.43830108642578
+      ],
+      "boundsMax": [
+        -2.3839536879677325e-05,
+        64.16390228271484,
+        1.1920928955078125e-05
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V07_CarPaint_X",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_CarPaint_X.V07_CarPaint_X"
+        },
+        {
+          "slot": 1,
+          "name": "V07_Windoes",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Windoes.V07_Windoes"
+        },
+        {
+          "slot": 2,
+          "name": "V07_Light_Map",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Light_Map.V07_Light_Map"
+        },
+        {
+          "slot": 3,
+          "name": "V07_Glass_Light",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Glass_Light.V07_Glass_Light"
+        },
+        {
+          "slot": 4,
+          "name": "V07_material",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_material.V07_material"
+        },
+        {
+          "slot": 5,
+          "name": "V07_INT_N",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_INT_N.V07_INT_N"
+        }
+      ]
+    },
+    "V07_SteeringWheel": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_SteeringWheel.SM_V07_SteeringWheel",
+      "triangles": 752,
+      "vertices": 1408,
+      "boundsMin": [
+        -6.783779144287109,
+        -20.200000762939453,
+        -19.511701583862305
+      ],
+      "boundsMax": [
+        6.783779144287109,
+        20.200000762939453,
+        19.511701583862305
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V07_Int_Cab",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Int_Cab.V07_Int_Cab"
+        },
+        {
+          "slot": 1,
+          "name": "V07_Mirror",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Mirror.V07_Mirror"
+        }
+      ]
+    },
+    "V07_Wheel_FL": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Wheel_FL.SM_V07_Wheel_FL",
+      "triangles": 16204,
+      "vertices": 13662,
+      "boundsMin": [
+        -33.40000534057617,
+        -12.538504600524902,
+        -33.400001525878906
+      ],
+      "boundsMax": [
+        33.40000534057617,
+        12.538501739501953,
+        33.400001525878906
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V07_Breaks",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Breaks.V07_Breaks"
+        },
+        {
+          "slot": 1,
+          "name": "V07_tire",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_tire.V07_tire"
+        },
+        {
+          "slot": 2,
+          "name": "V07_material_21",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_material_21.V07_material_21"
+        }
+      ]
+    },
+    "V07_Wheel_FR": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Wheel_FR.SM_V07_Wheel_FR",
+      "triangles": 16204,
+      "vertices": 13615,
+      "boundsMin": [
+        -33.40000534057617,
+        -12.521401405334473,
+        -33.400001525878906
+      ],
+      "boundsMax": [
+        33.40000534057617,
+        12.521405220031738,
+        33.400001525878906
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V07_Breaks",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Breaks.V07_Breaks"
+        },
+        {
+          "slot": 1,
+          "name": "V07_tire",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_tire.V07_tire"
+        },
+        {
+          "slot": 2,
+          "name": "V07_material_21",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_material_21.V07_material_21"
+        }
+      ]
+    },
+    "V07_Wheel_RL": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Wheel_RL.SM_V07_Wheel_RL",
+      "triangles": 15804,
+      "vertices": 12419,
+      "boundsMin": [
+        -33.40000534057617,
+        -12.552501678466797,
+        -33.400001525878906
+      ],
+      "boundsMax": [
+        33.40000534057617,
+        12.552504539489746,
+        33.400001525878906
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V07_tire",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_tire.V07_tire"
+        },
+        {
+          "slot": 1,
+          "name": "V07_material_21",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_material_21.V07_material_21"
+        },
+        {
+          "slot": 2,
+          "name": "V07_Breaks",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Breaks.V07_Breaks"
+        }
+      ]
+    },
+    "V07_Wheel_RR": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Wheel_RR.SM_V07_Wheel_RR",
+      "triangles": 15804,
+      "vertices": 12422,
+      "boundsMin": [
+        -33.40000534057617,
+        -12.4566011428833,
+        -33.400001525878906
+      ],
+      "boundsMax": [
+        33.40000534057617,
+        12.456604957580566,
+        33.400001525878906
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V07_Breaks",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Breaks.V07_Breaks"
+        },
+        {
+          "slot": 1,
+          "name": "V07_tire",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_tire.V07_tire"
+        },
+        {
+          "slot": 2,
+          "name": "V07_material_21",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_material_21.V07_material_21"
+        }
+      ]
+    }
+  },
+  "lods": {
+    "V07_Body": {
+      "LOD1": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Body_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Body_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "V07_Door_FL": {
+      "LOD1": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Door_FL_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Door_FL_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "V07_Door_FR": {
+      "LOD1": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Door_FR_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Door_FR_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "V07_Door_RL": {
+      "LOD1": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Door_RL_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Door_RL_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "V07_Door_RR": {
+      "LOD1": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Door_RR_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Door_RR_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "V07_Hood": {
+      "LOD1": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Hood_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Hood_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "V07_Trunk": {
+      "LOD1": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Trunk_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Trunk_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "V07_SteeringWheel": {
+      "LOD1": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_SteeringWheel_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_SteeringWheel_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "V07_Wheel_FL": {
+      "LOD1": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Wheel_FL_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Wheel_FL_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "V07_Wheel_FR": {
+      "LOD1": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Wheel_FR_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Wheel_FR_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "V07_Wheel_RL": {
+      "LOD1": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Wheel_RL_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Wheel_RL_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "V07_Wheel_RR": {
+      "LOD1": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Wheel_RR_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "sourceFile": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\04_导出\\UnrealParts\\SM_V07_Wheel_RR_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    }
+  },
+  "collisionAssets": [
+    {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Collision/SM_V07_Collision.SM_V07_Collision",
+      "triangles": 48,
+      "vertices": 96,
+      "boundsMin": [
+        -235.5000457763672,
+        -97.11376953125,
+        15.999996185302734
+      ],
+      "boundsMax": [
+        235.61122131347656,
+        97.11376953125,
+        139.0
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V07_CollisionPreview",
+          "path": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Collision/V07_CollisionPreview.V07_CollisionPreview"
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "contentAssets": [
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Collision/SM_V07_Collision.SM_V07_Collision",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Collision/V07_CollisionPreview.V07_CollisionPreview",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/A_Cab_baseColor.A_Cab_baseColor",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/A_Engine_baseColor.A_Engine_baseColor",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/A_Engine_normal.A_Engine_normal",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/A_Engine_normal_ncl1_1.A_Engine_normal_ncl1_1",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/A_Engine_normal_ncl1_2.A_Engine_normal_ncl1_2",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/Breaks_baseColor.Breaks_baseColor",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/Breaks_normal.Breaks_normal",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/CarPaint_2_baseColor.CarPaint_2_baseColor",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/Dash_baseColor.Dash_baseColor",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/Dash_emissive.Dash_emissive",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/Int_Cab_baseColor.Int_Cab_baseColor",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/Int_Cab_baseColor_ncl1_1.Int_Cab_baseColor_ncl1_1",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/Int_Cab_baseColor_ncl1_2.Int_Cab_baseColor_ncl1_2",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/Int_Cab_baseColor_ncl1_3.Int_Cab_baseColor_ncl1_3",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/Int_Cab_baseColor_ncl1_4.Int_Cab_baseColor_ncl1_4",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/Int_Cab_baseColor_ncl1_5.Int_Cab_baseColor_ncl1_5",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/Int_Cab_normal.Int_Cab_normal",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/INT_SH_normal.INT_SH_normal",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/INT_SH_normal_ncl1_1.INT_SH_normal_ncl1_1",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/INT_SH_normal_ncl1_2.INT_SH_normal_ncl1_2",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/INT_SH_normal_ncl1_3.INT_SH_normal_ncl1_3",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/INT_SH_normal_ncl1_4.INT_SH_normal_ncl1_4",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/INT_SH_normal_ncl1_5.INT_SH_normal_ncl1_5",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/Light_Map_baseColor.Light_Map_baseColor",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/Light_Map_emissive.Light_Map_emissive",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/Light_Map_normal.Light_Map_normal",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/material_10_baseColor.material_10_baseColor",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/material_10_baseColor_ncl1_1.material_10_baseColor_ncl1_1",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/material_21_baseColor.material_21_baseColor",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/material_21_normal.material_21_normal",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/material_baseColor.material_baseColor",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Body.SM_V07_Body",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Door_FL.SM_V07_Door_FL",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Door_FR.SM_V07_Door_FR",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Door_RL.SM_V07_Door_RL",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Door_RR.SM_V07_Door_RR",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Hood.SM_V07_Hood",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_SteeringWheel.SM_V07_SteeringWheel",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Trunk.SM_V07_Trunk",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Wheel_FL.SM_V07_Wheel_FL",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Wheel_FR.SM_V07_Wheel_FR",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Wheel_RL.SM_V07_Wheel_RL",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Wheel_RR.SM_V07_Wheel_RR",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/tire_baseColor.tire_baseColor",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/tire_normal.tire_normal",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_A_Cab.V07_A_Cab",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_A_Engine.V07_A_Engine",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Breaks.V07_Breaks",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_CarPaint_2.V07_CarPaint_2",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_CarPaint_X.V07_CarPaint_X",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_D_glass.V07_D_glass",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Dash.V07_Dash",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Eng_plas.V07_Eng_plas",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Glass_Light.V07_Glass_Light",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Int_Cab.V07_Int_Cab",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_INT_L.V07_INT_L",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Int_L2.V07_Int_L2",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_INT_N.V07_INT_N",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_INT_SH.V07_INT_SH",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_INT_Wood.V07_INT_Wood",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Light_Map.V07_Light_Map",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_material.V07_material",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_material_10.V07_material_10",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_material_21.V07_material_21",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Mirror.V07_Mirror",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_tire.V07_tire",
+    "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/V07_Windoes.V07_Windoes"
+  ],
+  "status": "PASS"
+}

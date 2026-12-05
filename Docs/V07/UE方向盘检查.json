@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "actor": "V07_SteeringWheel",
+  "materialRender": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\05_渲染\\方向盘占位检查\\V07_SteeringWheel_Material_2026-12-01.png",
+  "geometryRender": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V07_旅行车\\05_渲染\\方向盘占位检查\\V07_SteeringWheel_Geometry_2026-12-01.png",
+  "cameraLocation": [
+    -95.981,
+    -141.0,
+    114.0
+  ],
+  "cameraRotation": [
+    -9.66585772832905,
+    96.519801751657,
+    1.255365727912321e-07
+  ],
+  "lodCount": 3
+}

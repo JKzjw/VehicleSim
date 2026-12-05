@@ -298,6 +298,8 @@ def main():
         and dual_vehicle_report.get("status") == "PASS"
         and dual_vehicle_report.get("collisionObserved")
         and dual_vehicle_report.get("collisionEvents", 0) > 0
+        and dual_vehicle_report.get("headToHeadContact")
+        and dual_vehicle_report.get("frontPlaneSeparationCm", 999.0) <= 10.0
         and dual_vehicle_report.get("verticalMotionContained")
     )
     scene_reset_pass = bool(
@@ -364,6 +366,36 @@ def main():
             ),
             "gravityDisabled": (
                 dual_vehicle_report.get("gravityDisabled")
+                if dual_vehicle_report
+                else None
+            ),
+            "collisionMode": (
+                dual_vehicle_report.get("collisionMode")
+                if dual_vehicle_report
+                else None
+            ),
+            "headToHeadContact": (
+                dual_vehicle_report.get("headToHeadContact")
+                if dual_vehicle_report
+                else None
+            ),
+            "frontPlaneSeparationCm": (
+                dual_vehicle_report.get("frontPlaneSeparationCm")
+                if dual_vehicle_report
+                else None
+            ),
+            "initialClosingSpeedKmh": (
+                dual_vehicle_report.get("initialClosingSpeedKmh")
+                if dual_vehicle_report
+                else None
+            ),
+            "cosmeticDeformationAppliedA": (
+                dual_vehicle_report.get("cosmeticDeformationAppliedA")
+                if dual_vehicle_report
+                else None
+            ),
+            "cosmeticDeformationAppliedB": (
+                dual_vehicle_report.get("cosmeticDeformationAppliedB")
                 if dual_vehicle_report
                 else None
             ),
