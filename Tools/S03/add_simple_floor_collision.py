@@ -9,8 +9,8 @@ CUBE_PATH = "/Engine/BasicShapes/Cube.Cube"
 FLOOR_COMPONENT_NAME = "S03_COL_SimpleFloor"
 FLOOR_ACTOR_LABEL = "S03_COL_SimpleFloorActor"
 SPAWN_CONFIG = {
-    "S03_Spawn_Vehicle_A": (-650.0, -850.0, 10.0, 90.0),
-    "S03_Spawn_Vehicle_B": (650.0, 850.0, 10.0, 270.0),
+    "S03_Spawn_Vehicle_A": (-650.0, -580.0, 10.0, 90.0),
+    "S03_Spawn_Vehicle_B": (650.0, 580.0, 10.0, 270.0),
 }
 REPORT_PATH = os.path.join(
     unreal.Paths.project_dir(), "Saved", "S03", "SimpleFloorCollision.json"

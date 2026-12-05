@@ -33,8 +33,8 @@ The script imports the visual mesh and collision proxy, creates
 
 The current S03 spawns use:
 
-- `S03_Spawn_Vehicle_A`: `(-650, -850, 10)`, yaw `90`
-- `S03_Spawn_Vehicle_B`: `(650, 850, 10)`, yaw `270`
+- `S03_Spawn_Vehicle_A`: `(-650, -580, 10)`, yaw `90`
+- `S03_Spawn_Vehicle_B`: `(650, 580, 10)`, yaw `270`
 
 `export_collision_without_floor.py` regenerates the 96-triangle obstacle FBX
 from the Blender source by removing `S03_COL_Floor`.

@@ -282,8 +282,8 @@ simple_floor_actor.set_actor_hidden_in_game(True)
 
 spawn_actors = {}
 spawn_overrides = {
-    "S03_Spawn_Vehicle_A": (-650.0, -850.0, 10.0, 90.0),
-    "S03_Spawn_Vehicle_B": (650.0, 850.0, 10.0, 270.0),
+    "S03_Spawn_Vehicle_A": (-650.0, -580.0, 10.0, 90.0),
+    "S03_Spawn_Vehicle_B": (650.0, 580.0, 10.0, 270.0),
 }
 for spawn_name in ("S03_Spawn_Vehicle_A", "S03_Spawn_Vehicle_B"):
     override = spawn_overrides.get(spawn_name)
