@@ -1,5 +1,9 @@
 # A S03 Integration Result
 
+> Superseded by `Docs/A_G1_CandidateAcceptance_2026-12-05.md`. The later report
+> includes the B/C candidate merge, V06 Blueprint integration, runtime visual
+> collision ownership fix, and a full rerun of the C acceptance suite.
+
 Date: 2026-12-05
 Owner: A
 Engine: Unreal Engine 5.8.4

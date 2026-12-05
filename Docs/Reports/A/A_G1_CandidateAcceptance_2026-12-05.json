@@ -1,0 +1,152 @@
+{
+  "status": "BLOCKED",
+  "date": "2026-12-05",
+  "owner": "A",
+  "engineVersion": "5.8.4",
+  "branch": "feat/g1-v04-s03-integration",
+  "sourceIntegration": {
+    "branch": "feat/b-g1-c-b-s03-verify",
+    "commit": "bbd058676695f0fd40393b0c9153822c2c992f6c",
+    "baseline": "d78f993",
+    "mergedInputs": [
+      "feat/c-integration-s03@bc2d8df5e5bdb6bbb06be6111054318c552c159c",
+      "feat/b-s03-simple-floor@543746f2dc48218cc4f7f74008979d4e08694b53",
+      "feat/b-v06-integration@7218adb"
+    ]
+  },
+  "build": {
+    "target": "VehicleSimEditor Win64 Development",
+    "unityBuild": true,
+    "status": "PASS",
+    "log": "Saved/Logs/A_S03_VisualCollision_Build.log"
+  },
+  "sceneManagement": {
+    "status": "PASS",
+    "sceneSpawn": true,
+    "spawnMarkers": true,
+    "simpleFloor": true,
+    "visualCollisionDisabledAtRuntime": true,
+    "defaultV04Vehicles": true,
+    "vehicleReset": true,
+    "collisionStateReset": true,
+    "sceneSwitch": true,
+    "sceneReset": true
+  },
+  "cleanFloorPhysics": {
+    "status": "PASS",
+    "driveBehavior": true,
+    "brakeBehavior": true,
+    "steerBehavior": true,
+    "resetBehavior": true,
+    "groundContact": true,
+    "driveSpeedKmh": 35.99,
+    "startYawDegrees": 90.0,
+    "endYawDegrees": 141.312
+  },
+  "s03DirectPhysics": {
+    "status": "FAIL",
+    "chassisCollisionEnabled": {
+      "driveBehavior": false,
+      "driveSpeedKmh": 0.004,
+      "groundContact": true
+    },
+    "chassisCollisionDisabled": {
+      "driveBehavior": false,
+      "driveSpeedKmh": 0.015,
+      "groundContact": true
+    },
+    "proxyCollisionDisabledOnSimpleFloor": {
+      "driveBehavior": false,
+      "driveSpeedKmh": 0.015,
+      "groundContact": true
+    },
+    "steerBehavior": false,
+    "startYawDegrees": 90.0,
+    "endYawDegrees": 90.009,
+    "directChassisForceDiagnostic": {
+      "chassisMovedToEndWall": true,
+      "finalMeasuredForwardSpeedKmh": 0.141
+    },
+    "springWarning": "Spring configuration is invalid! Please make sure the center of mass is located inside the area covered by the springs."
+  },
+  "environmentCollision": {
+    "status": "FAIL",
+    "wall": {
+      "hit": true,
+      "impulse": 3174450.5,
+      "impactLocalXCm": 80.307,
+      "visualDeformation": true,
+      "resetPassed": false,
+      "resetDeltaCm": [-0.002, -3.826, -40.567]
+    },
+    "podium": {
+      "hit": true,
+      "impulse": 3409650.0,
+      "impactLocalXCm": 80.177,
+      "visualDeformation": true,
+      "resetPassed": true
+    }
+  },
+  "headOnCollision": {
+    "status": "PASS",
+    "collisionEvents": 2,
+    "closingSpeedKmh": 61.2,
+    "impactImpulseA": 1274222.125,
+    "impactImpulseB": 1274222.125,
+    "visualDeformationA": true,
+    "visualDeformationB": true,
+    "resetPassed": true
+  },
+  "parameterBehavior": {
+    "status": "PASS",
+    "mass": true,
+    "torque": true,
+    "brake": true,
+    "friction": true,
+    "suspension": true
+  },
+  "parameterUI": {
+    "status": "PASS",
+    "controls": 5,
+    "telemetryConfirmed": true,
+    "screenshot": "Docs/Images/A/C_V04ParameterUI_candidate_2026-12-05.png",
+    "screenshotSha256": "C338C71249851C81888C936476B43216D3E72C1ABE34E885DE8EFD71867C3E15"
+  },
+  "v06Blueprint": {
+    "status": "PASS",
+    "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V06",
+    "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V06",
+    "registry": "/Game/VehicleSim/Data/Systems/DA_VehicleSceneRegistry",
+    "partsMatched": 12,
+    "meshReferencesMatched": 12,
+    "hierarchyMatched": true,
+    "rearDoorMotion": "Slider_Y_Minus70Cm",
+    "wheelRadiusMeters": 0.37277039885520935,
+    "registeredVehicleProfiles": ["V04", "V05", "V06"],
+    "physicsProfile": null,
+    "pendingOwner": "C"
+  },
+  "blockers": [
+    {
+      "owner": "C",
+      "id": "S03WheelDriveForceTransfer",
+      "detail": "Four wheels contact the simple floor and receive drive torque, but the V04 chassis does not accelerate from rest in S03. Clean-floor driving and direct chassis-force movement both work."
+    },
+    {
+      "owner": "C",
+      "id": "SpringConfigurationInvalid",
+      "detail": "The center-of-mass/spring warning persists with CenterOfMass (-180, 0, 50) and must be resolved or proven irrelevant before G1 signoff."
+    },
+    {
+      "owner": "C",
+      "id": "EnvironmentWallResetTolerance",
+      "detail": "Wall impact succeeds, but the reset Z delta is -40.567 cm and exceeds the current acceptance tolerance."
+    }
+  ],
+  "g1Result": "NOT_PASSED",
+  "evidence": {
+    "reports": "Docs/Reports/A/G1_CandidateEvidence_2026-12-05",
+    "logs": "Saved/G1_A/2026-12-05/physics_runs",
+    "summary": "Docs/A_G1_CandidateAcceptance_2026-12-05.md"
+  }
+}

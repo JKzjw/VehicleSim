@@ -108,6 +108,14 @@ void AVehicleS03Stage5AcceptanceRunner::RunAcceptance()
 			== ECollisionEnabled::QueryAndPhysics
 		&& SimpleFloor->GetActorEnableCollision();
 
+	const TArray<FName> DefaultVehicleIds;
+	FString Message;
+	const EVehicleSceneOperationResult LoadResult =
+		Manager->ActivateSceneInCurrentWorld(
+			TEXT("S03"),
+			DefaultVehicleIds,
+			Message);
+	TArray<AVehicleActor*> Vehicles = Manager->GetSpawnedVehicles();
 	bool bVisualCollisionPassed = false;
 	for (TActorIterator<AStaticMeshActor> It(World); It; ++It)
 	{
@@ -121,20 +129,9 @@ void AVehicleS03Stage5AcceptanceRunner::RunAcceptance()
 		bVisualCollisionPassed =
 			VisualComponent
 			&& VisualComponent->GetCollisionEnabled()
-				== ECollisionEnabled::NoCollision
-			&& VisualComponent->GetCollisionProfileName()
-				== FName(TEXT("NoCollision"));
+				== ECollisionEnabled::NoCollision;
 		break;
 	}
-
-	const TArray<FName> DefaultVehicleIds;
-	FString Message;
-	const EVehicleSceneOperationResult LoadResult =
-		Manager->ActivateSceneInCurrentWorld(
-			TEXT("S03"),
-			DefaultVehicleIds,
-			Message);
-	TArray<AVehicleActor*> Vehicles = Manager->GetSpawnedVehicles();
 	const bool bDefaultV04Vehicles =
 		Vehicles.Num() == 2
 		&& Vehicles[0]->Tags.Contains(

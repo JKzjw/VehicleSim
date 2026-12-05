@@ -1,6 +1,7 @@
 {
   "status": "BLOCKED",
   "date": "2026-12-05",
+  "supersededBy": "Docs/Reports/A/A_G1_CandidateAcceptance_2026-12-05.json",
   "engineVersion": "5.8.4",
   "branch": "feat/g1-v04-s03-integration",
   "mergedInputs": {
