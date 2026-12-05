@@ -1,0 +1,635 @@
+{
+  "status": "PASS",
+  "fileCount": 37,
+  "files": [
+    {
+      "file": "SM_V07_Body.fbx",
+      "meshObjects": [
+        "SM_V07_Body"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 264349,
+      "expectedTriangles": 264349,
+      "triangleDelta": 0,
+      "materialCount": 19,
+      "dimensions": [
+        476.111328,
+        206.625061,
+        128.78125
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Body_LOD1.fbx",
+      "meshObjects": [
+        "SM_V07_Body_LOD1"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 92522,
+      "expectedTriangles": 92522,
+      "triangleDelta": 0,
+      "materialCount": 19,
+      "dimensions": [
+        476.170868,
+        206.693222,
+        128.807129
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Body_LOD2.fbx",
+      "meshObjects": [
+        "SM_V07_Body_LOD2"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 21147,
+      "expectedTriangles": 21147,
+      "triangleDelta": 0,
+      "materialCount": 19,
+      "dimensions": [
+        476.930511,
+        206.250671,
+        129.16449
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Collision.fbx",
+      "meshObjects": [
+        "SM_V07_Collision"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 48,
+      "expectedTriangles": 48,
+      "triangleDelta": 0,
+      "materialCount": 1,
+      "dimensions": [
+        471.111267,
+        194.22757,
+        123.000038
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Door_FL.fbx",
+      "meshObjects": [
+        "SM_V07_Door_FL"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 12138,
+      "expectedTriangles": 12138,
+      "triangleDelta": 0,
+      "materialCount": 7,
+      "dimensions": [
+        124.075844,
+        34.212029,
+        110.619888
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Door_FL_LOD1.fbx",
+      "meshObjects": [
+        "SM_V07_Door_FL_LOD1"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 4248,
+      "expectedTriangles": 4248,
+      "triangleDelta": 0,
+      "materialCount": 7,
+      "dimensions": [
+        124.077675,
+        34.26519,
+        110.622925
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Door_FL_LOD2.fbx",
+      "meshObjects": [
+        "SM_V07_Door_FL_LOD2"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 971,
+      "expectedTriangles": 971,
+      "triangleDelta": 0,
+      "materialCount": 7,
+      "dimensions": [
+        124.152458,
+        34.430626,
+        110.600189
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Door_FR.fbx",
+      "meshObjects": [
+        "SM_V07_Door_FR"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 10851,
+      "expectedTriangles": 10851,
+      "triangleDelta": 0,
+      "materialCount": 7,
+      "dimensions": [
+        124.075645,
+        34.212029,
+        110.620079
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Door_FR_LOD1.fbx",
+      "meshObjects": [
+        "SM_V07_Door_FR_LOD1"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 3796,
+      "expectedTriangles": 3796,
+      "triangleDelta": 0,
+      "materialCount": 7,
+      "dimensions": [
+        124.077484,
+        34.265106,
+        110.623047
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Door_FR_LOD2.fbx",
+      "meshObjects": [
+        "SM_V07_Door_FR_LOD2"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 868,
+      "expectedTriangles": 868,
+      "triangleDelta": 0,
+      "materialCount": 7,
+      "dimensions": [
+        124.141869,
+        34.438347,
+        110.600418
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Door_RL.fbx",
+      "meshObjects": [
+        "SM_V07_Door_RL"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 9322,
+      "expectedTriangles": 9322,
+      "triangleDelta": 0,
+      "materialCount": 7,
+      "dimensions": [
+        104.700134,
+        35.608303,
+        108.852715
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Door_RL_LOD1.fbx",
+      "meshObjects": [
+        "SM_V07_Door_RL_LOD1"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 3261,
+      "expectedTriangles": 3261,
+      "triangleDelta": 0,
+      "materialCount": 7,
+      "dimensions": [
+        104.700134,
+        35.649216,
+        108.874191
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Door_RL_LOD2.fbx",
+      "meshObjects": [
+        "SM_V07_Door_RL_LOD2"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 745,
+      "expectedTriangles": 745,
+      "triangleDelta": 0,
+      "materialCount": 7,
+      "dimensions": [
+        105.065582,
+        35.864113,
+        109.211166
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Door_RR.fbx",
+      "meshObjects": [
+        "SM_V07_Door_RR"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 9322,
+      "expectedTriangles": 9322,
+      "triangleDelta": 0,
+      "materialCount": 7,
+      "dimensions": [
+        104.700142,
+        35.608238,
+        108.852715
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Door_RR_LOD1.fbx",
+      "meshObjects": [
+        "SM_V07_Door_RR_LOD1"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 3261,
+      "expectedTriangles": 3261,
+      "triangleDelta": 0,
+      "materialCount": 7,
+      "dimensions": [
+        104.700142,
+        35.649132,
+        108.874237
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Door_RR_LOD2.fbx",
+      "meshObjects": [
+        "SM_V07_Door_RR_LOD2"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 745,
+      "expectedTriangles": 745,
+      "triangleDelta": 0,
+      "materialCount": 7,
+      "dimensions": [
+        105.065628,
+        35.864052,
+        109.211182
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Hood.fbx",
+      "meshObjects": [
+        "SM_V07_Hood"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 8656,
+      "expectedTriangles": 8656,
+      "triangleDelta": 0,
+      "materialCount": 2,
+      "dimensions": [
+        135.975357,
+        158.910828,
+        27.63451
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Hood_LOD1.fbx",
+      "meshObjects": [
+        "SM_V07_Hood_LOD1"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 3029,
+      "expectedTriangles": 3029,
+      "triangleDelta": 0,
+      "materialCount": 2,
+      "dimensions": [
+        136.037704,
+        158.7836,
+        27.615513
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Hood_LOD2.fbx",
+      "meshObjects": [
+        "SM_V07_Hood_LOD2"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 691,
+      "expectedTriangles": 691,
+      "triangleDelta": 0,
+      "materialCount": 2,
+      "dimensions": [
+        136.462769,
+        158.993774,
+        26.894823
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_SteeringWheel.fbx",
+      "meshObjects": [
+        "SM_V07_SteeringWheel"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 752,
+      "expectedTriangles": 752,
+      "triangleDelta": 0,
+      "materialCount": 2,
+      "dimensions": [
+        13.567558,
+        40.400009,
+        39.023411
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_SteeringWheel_LOD1.fbx",
+      "meshObjects": [
+        "SM_V07_SteeringWheel_LOD1"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 464,
+      "expectedTriangles": 464,
+      "triangleDelta": 0,
+      "materialCount": 2,
+      "dimensions": [
+        13.567558,
+        40.400009,
+        39.023411
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_SteeringWheel_LOD2.fbx",
+      "meshObjects": [
+        "SM_V07_SteeringWheel_LOD2"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 208,
+      "expectedTriangles": 208,
+      "triangleDelta": 0,
+      "materialCount": 2,
+      "dimensions": [
+        13.567558,
+        40.400009,
+        39.023411
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Trunk.fbx",
+      "meshObjects": [
+        "SM_V07_Trunk"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 18405,
+      "expectedTriangles": 18405,
+      "triangleDelta": 0,
+      "materialCount": 6,
+      "dimensions": [
+        57.266491,
+        128.32782,
+        78.438332
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Trunk_LOD1.fbx",
+      "meshObjects": [
+        "SM_V07_Trunk_LOD1"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 6441,
+      "expectedTriangles": 6441,
+      "triangleDelta": 0,
+      "materialCount": 6,
+      "dimensions": [
+        57.264965,
+        128.370758,
+        78.624855
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Trunk_LOD2.fbx",
+      "meshObjects": [
+        "SM_V07_Trunk_LOD2"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 1472,
+      "expectedTriangles": 1472,
+      "triangleDelta": 0,
+      "materialCount": 6,
+      "dimensions": [
+        57.723637,
+        129.575089,
+        78.362778
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Wheel_FL.fbx",
+      "meshObjects": [
+        "SM_V07_Wheel_FL"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 16204,
+      "expectedTriangles": 16204,
+      "triangleDelta": 0,
+      "materialCount": 3,
+      "dimensions": [
+        66.800011,
+        25.077019,
+        66.800011
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Wheel_FL_LOD1.fbx",
+      "meshObjects": [
+        "SM_V07_Wheel_FL_LOD1"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 5671,
+      "expectedTriangles": 5671,
+      "triangleDelta": 0,
+      "materialCount": 3,
+      "dimensions": [
+        66.758362,
+        25.082672,
+        66.815384
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Wheel_FL_LOD2.fbx",
+      "meshObjects": [
+        "SM_V07_Wheel_FL_LOD2"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 1296,
+      "expectedTriangles": 1296,
+      "triangleDelta": 0,
+      "materialCount": 3,
+      "dimensions": [
+        65.229187,
+        25.036049,
+        65.525604
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Wheel_FR.fbx",
+      "meshObjects": [
+        "SM_V07_Wheel_FR"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 16204,
+      "expectedTriangles": 16204,
+      "triangleDelta": 0,
+      "materialCount": 3,
+      "dimensions": [
+        66.800011,
+        25.042818,
+        66.800011
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Wheel_FR_LOD1.fbx",
+      "meshObjects": [
+        "SM_V07_Wheel_FR_LOD1"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 5671,
+      "expectedTriangles": 5671,
+      "triangleDelta": 0,
+      "materialCount": 3,
+      "dimensions": [
+        66.758362,
+        25.053164,
+        66.815392
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Wheel_FR_LOD2.fbx",
+      "meshObjects": [
+        "SM_V07_Wheel_FR_LOD2"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 1296,
+      "expectedTriangles": 1296,
+      "triangleDelta": 0,
+      "materialCount": 3,
+      "dimensions": [
+        65.180237,
+        25.042137,
+        65.528099
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Wheel_RL.fbx",
+      "meshObjects": [
+        "SM_V07_Wheel_RL"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 15804,
+      "expectedTriangles": 15804,
+      "triangleDelta": 0,
+      "materialCount": 3,
+      "dimensions": [
+        66.800011,
+        25.105019,
+        66.800011
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Wheel_RL_LOD1.fbx",
+      "meshObjects": [
+        "SM_V07_Wheel_RL_LOD1"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 5531,
+      "expectedTriangles": 5531,
+      "triangleDelta": 0,
+      "materialCount": 3,
+      "dimensions": [
+        66.553391,
+        25.111324,
+        66.713287
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Wheel_RL_LOD2.fbx",
+      "meshObjects": [
+        "SM_V07_Wheel_RL_LOD2"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 1264,
+      "expectedTriangles": 1264,
+      "triangleDelta": 0,
+      "materialCount": 3,
+      "dimensions": [
+        65.029625,
+        25.131413,
+        65.642868
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Wheel_RR.fbx",
+      "meshObjects": [
+        "SM_V07_Wheel_RR"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 15804,
+      "expectedTriangles": 15804,
+      "triangleDelta": 0,
+      "materialCount": 3,
+      "dimensions": [
+        66.800011,
+        24.913218,
+        66.800011
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Wheel_RR_LOD1.fbx",
+      "meshObjects": [
+        "SM_V07_Wheel_RR_LOD1"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 5531,
+      "expectedTriangles": 5531,
+      "triangleDelta": 0,
+      "materialCount": 3,
+      "dimensions": [
+        66.758362,
+        24.923565,
+        66.815392
+      ],
+      "pass": true
+    },
+    {
+      "file": "SM_V07_Wheel_RR_LOD2.fbx",
+      "meshObjects": [
+        "SM_V07_Wheel_RR_LOD2"
+      ],
+      "meshObjectCount": 1,
+      "triangles": 1263,
+      "expectedTriangles": 1263,
+      "triangleDelta": 0,
+      "materialCount": 3,
+      "dimensions": [
+        65.087006,
+        24.912632,
+        65.642883
+      ],
+      "pass": true
+    }
+  ]
+}

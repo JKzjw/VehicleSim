@@ -6,6 +6,7 @@
 #include "VehicleSimCollisionTestPawn.generated.h"
 
 class UBoxComponent;
+class UPhysicalMaterial;
 class UStaticMeshComponent;
 
 UCLASS()
@@ -39,7 +40,19 @@ public:
 
 	void SetInitialTransform(const FTransform& InTransform);
 	void SetPhysicsVelocity(const FVector& Velocity);
+	void SetVisualizationEnabled(const FColor& InDebugColor);
 	FVector GetPhysicsVelocity() const;
+	bool HasVehicleImpact() const { return bVehicleImpactRecorded; }
+	FVector GetFirstImpactPoint() const { return FirstImpactPoint; }
+	FVector GetFirstImpactNormal() const { return FirstImpactNormal; }
+	FVector GetFirstFrontCenterPoint() const { return FirstFrontCenterPoint; }
+	float GetFirstImpactLocalX() const { return FirstImpactLocalX; }
+	float GetFirstImpactImpulse() const { return FirstImpactImpulse; }
+	float GetCrashDeformationAlpha() const { return CrashDeformationAlpha; }
+	bool IsCosmeticDeformationApplied() const
+	{
+		return bCosmeticDeformationApplied;
+	}
 	class UBoxComponent* GetPhysicsBody() const { return PhysicsBody; }
 
 protected:
@@ -47,6 +60,10 @@ protected:
 	virtual void Tick(float DeltaSeconds) override;
 
 private:
+	void BuildVehicleVisuals();
+	void ApplyCosmeticCrashDeformation();
+	void RestoreVisualTransforms();
+
 	UFUNCTION()
 	void HandleHit(
 		UPrimitiveComponent* HitComponent,
@@ -58,8 +75,16 @@ private:
 	UPROPERTY(VisibleAnywhere, Category = "Physics")
 	TObjectPtr<UBoxComponent> PhysicsBody;
 
+	UPROPERTY()
+	TObjectPtr<UPhysicalMaterial> CollisionPhysicalMaterial;
+
 	UPROPERTY(VisibleAnywhere, Category = "Visual")
 	TObjectPtr<UStaticMeshComponent> CollisionPreview;
+
+	UPROPERTY()
+	TArray<TObjectPtr<UStaticMeshComponent>> VehicleVisualParts;
+
+	TMap<FName, FTransform> InitialVehiclePartTransforms;
 
 	FTransform InitialTransform;
 	float ThrottleInput = 0.0f;
@@ -68,4 +93,15 @@ private:
 	float LastImpactSpeedKmh = 0.0f;
 	float LastImpactImpulse = 0.0f;
 	TObjectPtr<AActor> LastImpactObject = nullptr;
+	FVector FirstImpactPoint = FVector::ZeroVector;
+	FVector FirstImpactNormal = FVector::ZeroVector;
+	FVector FirstFrontCenterPoint = FVector::ZeroVector;
+	float FirstImpactLocalX = 0.0f;
+	float FirstImpactImpulse = 0.0f;
+	float CrashDeformationAlpha = 0.0f;
+	FColor DebugColor = FColor::White;
+	bool bVisualizationEnabled = false;
+	bool bVehicleVisualsBuilt = false;
+	bool bVehicleImpactRecorded = false;
+	bool bCosmeticDeformationApplied = false;
 };

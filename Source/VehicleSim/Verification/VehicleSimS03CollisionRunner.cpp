@@ -1,14 +1,21 @@
 #include "Verification/VehicleSimS03CollisionRunner.h"
 
 #include "Components/BoxComponent.h"
+#include "Camera/CameraActor.h"
+#include "Camera/CameraComponent.h"
 #include "Engine/EngineTypes.h"
+#include "EngineUtils.h"
 #include "Engine/World.h"
+#include "GameFramework/PlayerController.h"
 #include "HAL/FileManager.h"
 #include "HAL/PlatformMisc.h"
+#include "Misc/CommandLine.h"
 #include "Misc/FileHelper.h"
+#include "Misc/Parse.h"
 #include "Misc/Paths.h"
 #include "Physics/VehicleSimCollisionTestPawn.h"
 #include "TimerManager.h"
+#include "UnrealClient.h"
 
 AVehicleSimS03CollisionRunner::AVehicleSimS03CollisionRunner()
 {
@@ -26,16 +33,20 @@ void AVehicleSimS03CollisionRunner::BeginPlay()
 		return;
 	}
 
+	bVisualizationMode = FParse::Param(
+		FCommandLine::Get(),
+		TEXT("VisualizeS03CollisionAcceptance"));
+
 	FActorSpawnParameters SpawnParameters;
 	SpawnParameters.SpawnCollisionHandlingOverride =
 		ESpawnActorCollisionHandlingMethod::AlwaysSpawn;
 
 	InitialA = FTransform(
-		FRotator(0.0f, 180.0f, 0.0f),
-		FVector(680.0f, 0.0f, 122.5f));
+		FRotator(0.0f, 0.0f, 0.0f),
+		FVector(-250.0f, 0.0f, 122.5f));
 	InitialB = FTransform(
 		FRotator(0.0f, 180.0f, 0.0f),
-		FVector(700.0f, 480.0f, 122.5f));
+		FVector(750.0f, 0.0f, 122.5f));
 
 	VehicleA = World->SpawnActor<AVehicleSimCollisionTestPawn>(
 		AVehicleSimCollisionTestPawn::StaticClass(),
@@ -54,13 +65,46 @@ void AVehicleSimS03CollisionRunner::BeginPlay()
 
 	VehicleA->SetInitialTransform(InitialA);
 	VehicleB->SetInitialTransform(InitialB);
+	if (bVisualizationMode)
+	{
+		VehicleA->SetVisualizationEnabled(FColor::Green);
+		VehicleB->SetVisualizationEnabled(FColor::Red);
+
+		if (APlayerController* PlayerController = World->GetFirstPlayerController())
+		{
+			const FVector CameraLocation(250.0f, -1500.0f, 340.0f);
+			const FRotator CameraRotation = (
+				FVector(250.0f, 0.0f, 115.0f) - CameraLocation).Rotation();
+			ACameraActor* VisualCamera = World->SpawnActor<ACameraActor>(
+				ACameraActor::StaticClass(),
+				CameraLocation,
+				CameraRotation,
+				SpawnParameters);
+			if (VisualCamera)
+			{
+				VisualCamera->GetCameraComponent()->SetFieldOfView(68.0f);
+				PlayerController->SetViewTargetWithBlend(VisualCamera, 0.0f);
+			}
+			else
+			{
+				for (TActorIterator<ACameraActor> It(World); It; ++It)
+				{
+					if (It->GetActorNameOrLabel() == TEXT("S03_Camera_CollisionTest"))
+					{
+						PlayerController->SetViewTargetWithBlend(*It, 0.0f);
+						break;
+					}
+				}
+			}
+		}
+	}
 	VehicleA->GetPhysicsBody()->OnComponentHit.AddDynamic(
 		this, &AVehicleSimS03CollisionRunner::HandleVehicleAHit);
 	VehicleB->GetPhysicsBody()->OnComponentHit.AddDynamic(
 		this, &AVehicleSimS03CollisionRunner::HandleVehicleBHit);
 
-	VehicleA->SetPhysicsVelocity(FVector(0.0f, 200.0f, 0.0f));
-	VehicleB->SetPhysicsVelocity(FVector(0.0f, -200.0f, 0.0f));
+	VehicleA->SetPhysicsVelocity(FVector(700.0f, 0.0f, 0.0f));
+	VehicleB->SetPhysicsVelocity(FVector(-700.0f, 0.0f, 0.0f));
 
 	World->GetTimerManager().SetTimer(
 		AcceptanceTimer,
@@ -80,6 +124,14 @@ void AVehicleSimS03CollisionRunner::HandleVehicleAHit(
 	if (OtherActor == VehicleB)
 	{
 		++CollisionEvents;
+		if (bVisualizationMode && !bImpactScreenshotRequested)
+		{
+			bImpactScreenshotRequested = true;
+			FScreenshotRequest::RequestScreenshot(
+				TEXT("S03_CollisionImpact"),
+				false,
+				false);
+		}
 	}
 }
 
@@ -93,6 +145,14 @@ void AVehicleSimS03CollisionRunner::HandleVehicleBHit(
 	if (OtherActor == VehicleA)
 	{
 		++CollisionEvents;
+		if (bVisualizationMode && !bImpactScreenshotRequested)
+		{
+			bImpactScreenshotRequested = true;
+			FScreenshotRequest::RequestScreenshot(
+				TEXT("S03_CollisionImpact"),
+				false,
+				false);
+		}
 	}
 }
 
@@ -108,6 +168,38 @@ void AVehicleSimS03CollisionRunner::FinishAcceptance()
 	const FVector PositionBBeforeReset = VehicleB->GetActorLocation();
 	const float SpeedABeforeReset = VehicleA->GetPhysicsVelocity().Size() * 0.036f;
 	const float SpeedBBeforeReset = VehicleB->GetPhysicsVelocity().Size() * 0.036f;
+	const float FrontExtentX = VehicleA->GetPhysicsBody()
+		->GetScaledBoxExtent().X;
+	const float FrontContactThreshold = FrontExtentX * 0.75f;
+	const float AFirstImpactLocalX = VehicleA->GetFirstImpactLocalX();
+	const float BFirstImpactLocalX = VehicleB->GetFirstImpactLocalX();
+	const FVector AFirstImpactPoint = VehicleA->GetFirstImpactPoint();
+	const FVector BFirstImpactPoint = VehicleB->GetFirstImpactPoint();
+	const FVector AFirstFrontCenterPoint =
+		VehicleA->GetFirstFrontCenterPoint();
+	const FVector BFirstFrontCenterPoint =
+		VehicleB->GetFirstFrontCenterPoint();
+	const float FrontPlaneSeparationCm = FMath::Abs(
+		AFirstFrontCenterPoint.X - BFirstFrontCenterPoint.X);
+	const float AFirstImpactImpulse = VehicleA->GetFirstImpactImpulse();
+	const float BFirstImpactImpulse = VehicleB->GetFirstImpactImpulse();
+	const float ACrashDeformationAlpha =
+		VehicleA->GetCrashDeformationAlpha();
+	const float BCrashDeformationAlpha =
+		VehicleB->GetCrashDeformationAlpha();
+	const bool bCosmeticDeformationAppliedA =
+		VehicleA->IsCosmeticDeformationApplied();
+	const bool bCosmeticDeformationAppliedB =
+		VehicleB->IsCosmeticDeformationApplied();
+	const bool bAHeadOnContact =
+		VehicleA->HasVehicleImpact()
+		&& AFirstImpactLocalX >= FrontContactThreshold
+		&& FrontPlaneSeparationCm <= 10.0f;
+	const bool bBHeadOnContact =
+		VehicleB->HasVehicleImpact()
+		&& BFirstImpactLocalX >= FrontContactThreshold
+		&& FrontPlaneSeparationCm <= 10.0f;
+	const bool bHeadToHeadContact = bAHeadOnContact && bBHeadOnContact;
 	const float VerticalDriftCm = FMath::Max(
 		FMath::Abs(PositionABeforeReset.Z - InitialA.GetLocation().Z),
 		FMath::Abs(PositionBBeforeReset.Z - InitialB.GetLocation().Z));
@@ -126,6 +218,7 @@ void AVehicleSimS03CollisionRunner::FinishAcceptance()
 	const bool bVerticalMotionContained = VerticalDriftCm <= 50.0f;
 	const bool bPassed =
 		CollisionEvents > 0
+		&& bHeadToHeadContact
 		&& bVerticalMotionContained
 		&& bResetPositionsValid
 		&& bResetVelocitiesValid;
@@ -141,10 +234,34 @@ void AVehicleSimS03CollisionRunner::FinishAcceptance()
 		TEXT("  \"status\": \"%s\",\n")
 		TEXT("  \"testKind\": \"isolated_rigid_body_proxy\",\n")
 		TEXT("  \"gravityDisabled\": true,\n")
-		TEXT("  \"initialSpeedKmh\": 7.200,\n")
+		TEXT("  \"collisionMode\": \"head_to_head_longitudinal\",\n")
+		TEXT("  \"physicsBackend\": \"Chaos\",\n")
+		TEXT("  \"substepHz\": 240,\n")
+		TEXT("  \"contactGeometry\": \"full_vehicle_box\",\n")
+		TEXT("  \"staticWorldIgnoredForIsolatedVehicleContact\": true,\n")
+		TEXT("  \"massKg\": 2700.000,\n")
+		TEXT("  \"restitution\": 0.050,\n")
+		TEXT("  \"initialSpeedPerVehicleKmh\": 25.200,\n")
+		TEXT("  \"initialClosingSpeedKmh\": 50.400,\n")
 		TEXT("  \"testPawns\": [\"%s\", \"%s\"],\n")
 		TEXT("  \"collisionObserved\": %s,\n")
 		TEXT("  \"collisionEvents\": %d,\n")
+		TEXT("  \"headToHeadContact\": %s,\n")
+		TEXT("  \"aFirstImpactLocalX\": %.3f,\n")
+		TEXT("  \"bFirstImpactLocalX\": %.3f,\n")
+		TEXT("  \"frontContactThresholdCm\": %.3f,\n")
+		TEXT("  \"aFirstImpactPoint\": [%.3f, %.3f, %.3f],\n")
+		TEXT("  \"bFirstImpactPoint\": [%.3f, %.3f, %.3f],\n")
+		TEXT("  \"aFirstImpactImpulse\": %.3f,\n")
+		TEXT("  \"bFirstImpactImpulse\": %.3f,\n")
+		TEXT("  \"aFirstFrontCenterPoint\": [%.3f, %.3f, %.3f],\n")
+		TEXT("  \"bFirstFrontCenterPoint\": [%.3f, %.3f, %.3f],\n")
+		TEXT("  \"frontPlaneSeparationCm\": %.3f,\n")
+		TEXT("  \"aCrashDeformationAlpha\": %.3f,\n")
+		TEXT("  \"bCrashDeformationAlpha\": %.3f,\n")
+		TEXT("  \"cosmeticDeformationAppliedA\": %s,\n")
+		TEXT("  \"cosmeticDeformationAppliedB\": %s,\n")
+		TEXT("  \"deformationMode\": \"cosmetic_part_transform_prototype\",\n")
 		TEXT("  \"positionABeforeReset\": [%.3f, %.3f, %.3f],\n")
 		TEXT("  \"positionBBeforeReset\": [%.3f, %.3f, %.3f],\n")
 		TEXT("  \"speedABeforeResetKmh\": %.3f,\n")
@@ -159,6 +276,29 @@ void AVehicleSimS03CollisionRunner::FinishAcceptance()
 		*VehicleB->GetName(),
 		CollisionEvents > 0 ? TEXT("true") : TEXT("false"),
 		CollisionEvents,
+		bHeadToHeadContact ? TEXT("true") : TEXT("false"),
+		AFirstImpactLocalX,
+		BFirstImpactLocalX,
+		FrontContactThreshold,
+		AFirstImpactPoint.X,
+		AFirstImpactPoint.Y,
+		AFirstImpactPoint.Z,
+		BFirstImpactPoint.X,
+		BFirstImpactPoint.Y,
+		BFirstImpactPoint.Z,
+		AFirstImpactImpulse,
+		BFirstImpactImpulse,
+		AFirstFrontCenterPoint.X,
+		AFirstFrontCenterPoint.Y,
+		AFirstFrontCenterPoint.Z,
+		BFirstFrontCenterPoint.X,
+		BFirstFrontCenterPoint.Y,
+		BFirstFrontCenterPoint.Z,
+		FrontPlaneSeparationCm,
+		ACrashDeformationAlpha,
+		BCrashDeformationAlpha,
+		bCosmeticDeformationAppliedA ? TEXT("true") : TEXT("false"),
+		bCosmeticDeformationAppliedB ? TEXT("true") : TEXT("false"),
 		PositionABeforeReset.X,
 		PositionABeforeReset.Y,
 		PositionABeforeReset.Z,
@@ -174,5 +314,20 @@ void AVehicleSimS03CollisionRunner::FinishAcceptance()
 
 	FFileHelper::SaveStringToFile(Report, *ReportPath);
 	UE_LOG(LogTemp, Display, TEXT("S03_DUAL_VEHICLE_ACCEPTANCE=%s"), *ReportPath);
+
+	if (bVisualizationMode)
+	{
+		CollisionEvents = 0;
+		VehicleA->SetPhysicsVelocity(FVector(700.0f, 0.0f, 0.0f));
+		VehicleB->SetPhysicsVelocity(FVector(-700.0f, 0.0f, 0.0f));
+		GetWorld()->GetTimerManager().SetTimer(
+			AcceptanceTimer,
+			this,
+			&AVehicleSimS03CollisionRunner::FinishAcceptance,
+			3.0f,
+			false);
+		return;
+	}
+
 	FPlatformMisc::RequestExitWithStatus(false, bPassed ? 0 : 5);
 }

@@ -5,8 +5,16 @@
 #include "Components/SceneComponent.h"
 #include "Components/StaticMeshComponent.h"
 #include "Core/Interfaces/VehiclePhysicsProviderInterface.h"
+#include "Data/VehiclePhysicsProfileDataAsset.h"
 #include "Data/VehicleProfileDataAsset.h"
 #include "Engine/World.h"
+#include "Engine/StaticMesh.h"
+#include "PhysicsEngine/BodyInstance.h"
+#include "PhysicsEngine/BodySetup.h"
+#include "PhysicsEngine/BoxElem.h"
+#include "PhysicsEngine/ConvexElem.h"
+#include "UObject/ConstructorHelpers.h"
+#include "Vehicles/VehicleChaosPhysicsComponent.h"
 #include "Vehicles/VehiclePartController.h"
 
 DEFINE_LOG_CATEGORY_STATIC(LogVehicleActor, Log, All);
@@ -62,9 +70,24 @@ AVehicleActor::AVehicleActor()
 {
 	PrimaryActorTick.bCanEverTick = true;
 
-	VehicleRoot = CreateDefaultSubobject<USceneComponent>(TEXT("VehicleRoot"));
+	VehicleRoot = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("VehicleRoot"));
 	VehicleRoot->SetMobility(EComponentMobility::Movable);
+	VehicleRoot->SetCollisionEnabled(ECollisionEnabled::QueryAndPhysics);
+	VehicleRoot->SetCollisionObjectType(ECC_Vehicle);
+	VehicleRoot->SetCollisionResponseToAllChannels(ECR_Block);
+	VehicleRoot->SetGenerateOverlapEvents(false);
+	VehicleRoot->SetSimulatePhysics(true);
+	VehicleRoot->SetEnableGravity(true);
+	VehicleRoot->SetUseCCD(true);
+	VehicleRoot->SetNotifyRigidBodyCollision(true);
 	SetRootComponent(VehicleRoot);
+
+	static ConstructorHelpers::FObjectFinder<UStaticMesh> DefaultCollisionMesh(
+		TEXT("/Game/VehicleSim/Data/Collision/SM_V04_PhysicsProxy.SM_V04_PhysicsProxy"));
+	if (DefaultCollisionMesh.Succeeded())
+	{
+		VehicleRoot->SetStaticMesh(DefaultCollisionMesh.Object);
+	}
 
 	VisualRoot = AddSceneChild(this, TEXT("VisualRoot"), VehicleRoot);
 	PhysicsRoot = AddSceneChild(this, TEXT("PhysicsRoot"), VehicleRoot);
@@ -108,12 +131,45 @@ AVehicleActor::AVehicleActor()
 	VehiclePartController =
 		CreateDefaultSubobject<UVehiclePartController>(
 			TEXT("VehiclePartController"));
+
+	ChaosVehicleMovement =
+		CreateDefaultSubobject<UVehicleChaosPhysicsComponent>(
+			TEXT("ChaosVehicleMovement"));
+}
+
+void AVehicleActor::BeginPlay()
+{
+	Super::BeginPlay();
+	if (VehicleRoot)
+	{
+		VehicleRoot->OnComponentHit.AddDynamic(
+			this,
+			&AVehicleActor::HandleRootHit);
+	}
+	GetWorld()->GetTimerManager().SetTimerForNextTick(
+		this,
+		&AVehicleActor::EnsureRootPhysicsState);
+}
+
+void AVehicleActor::EnsurePhysicsReadyForAcceptance()
+{
+	FlushAsyncLoading();
+	if (VehicleRoot->IsPhysicsStateCreated())
+	{
+		return;
+	}
+
+	// Only build the root body before Chaos has created its vehicle state.
+	// Recreating an initialized Chaos body detaches the wheel simulation and
+	// leaves the vehicle unable to transmit drive torque.
+	VehicleRoot->RecreatePhysicsState();
 }
 
 void AVehicleActor::PostInitializeComponents()
 {
 	Super::PostInitializeComponents();
 
+	ConfigureChaosPhysics();
 	RefreshVehiclePhysicsComponent();
 	VehiclePartController->OnPartChanged.AddDynamic(
 		this,
@@ -130,6 +186,355 @@ void AVehicleActor::PostInitializeComponents()
 			UE_LOG(LogVehicleActor, Error, TEXT("%s"), *Error);
 		}
 	}
+}
+
+void AVehicleActor::ConfigureChaosPhysics()
+{
+	if (!ChaosVehicleMovement)
+	{
+		return;
+	}
+
+	const UVehiclePhysicsProfileDataAsset* Profile = nullptr;
+	if (VehicleProfile && !VehicleProfile->PhysicsProfile.IsNull())
+	{
+		Profile = Cast<UVehiclePhysicsProfileDataAsset>(
+			VehicleProfile->PhysicsProfile.LoadSynchronous());
+	}
+	if (!Profile)
+	{
+		const FSoftObjectPath DefaultProfilePath(
+			TEXT("/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V04.DA_VehiclePhysics_V04"));
+		Profile = Cast<UVehiclePhysicsProfileDataAsset>(
+			DefaultProfilePath.TryLoad());
+	}
+	if (Profile)
+	{
+		ChaosVehicleMovement->ApplyVehicleProfile(Profile);
+		if (UStaticMesh* CollisionMesh = Profile->ChassisCollisionMesh.LoadSynchronous())
+		{
+			// The root starts without a mesh so its Chaos body must be rebuilt
+			// after the profile supplies the simple-collision static mesh.
+			VehicleRoot->SetSimulatePhysics(false);
+			VehicleRoot->SetStaticMesh(CollisionMesh);
+			VehicleRoot->SetCollisionEnabled(ECollisionEnabled::QueryAndPhysics);
+			VehicleRoot->SetCollisionObjectType(ECC_Vehicle);
+			VehicleRoot->SetCollisionResponseToAllChannels(ECR_Block);
+
+			// V04's imported proxy box reaches below the wheel contact plane.
+			// Adjust the simple collision before Chaos builds its vehicle body;
+			// changing BodySetup after Chaos initialization leaves the active
+			// rigid body on the old sled-like shape.
+			if (UBodySetup* BodySetup = CollisionMesh->GetBodySetup())
+			{
+				constexpr float MinimumChassisFloorClearance = 60.0f;
+				FKBoxElem* ChassisBox = nullptr;
+				float LargestFootprint = 0.0f;
+				for (FKBoxElem& Box : BodySetup->AggGeom.BoxElems)
+				{
+					const float Footprint = Box.X * Box.Y;
+					if (Footprint > LargestFootprint)
+					{
+						LargestFootprint = Footprint;
+						ChassisBox = &Box;
+					}
+				}
+
+				if (ChassisBox)
+				{
+					const float BoxTop =
+						ChassisBox->Center.Z + ChassisBox->Z * 0.5f;
+					const float BoxBottom =
+						ChassisBox->Center.Z - ChassisBox->Z * 0.5f;
+					if (BoxBottom < MinimumChassisFloorClearance)
+					{
+						const float AdjustedBottom = FMath::Min(
+							BoxTop - 1.0f,
+							MinimumChassisFloorClearance);
+						ChassisBox->Center.Z =
+							(BoxTop + AdjustedBottom) * 0.5f;
+						ChassisBox->Z = BoxTop - AdjustedBottom;
+						BodySetup->InvalidatePhysicsData();
+						BodySetup->CreatePhysicsMeshes();
+						VehicleRoot->RecreatePhysicsState();
+						UE_LOG(LogVehicleActor, Display,
+							TEXT("VehicleRoot collision prepared before Chaos: boxBottom=%.3f boxTop=%.3f mesh=%s"),
+							AdjustedBottom,
+							BoxTop,
+							*CollisionMesh->GetPathName());
+					}
+				}
+			}
+		}
+	}
+
+	ChaosVehicleMovement->SetUpdatedComponent(VehicleRoot);
+	VehiclePhysicsComponent = ChaosVehicleMovement;
+}
+
+void AVehicleActor::EnsureRootPhysicsState()
+{
+	float MinimumChassisFloorClearance = 30.0f;
+	if (FParse::Param(
+		FCommandLine::Get(),
+		TEXT("CPhysicsLegacyV07ChassisHeight")))
+	{
+		MinimumChassisFloorClearance = 59.125f;
+	}
+
+	if (!VehicleRoot || !VehicleRoot->GetStaticMesh())
+	{
+		UE_LOG(LogVehicleActor, Warning,
+			TEXT("VehicleRoot has no static mesh when physics initialization runs."));
+		return;
+	}
+	if (ChaosVehicleMovement && ChaosVehicleMovement->HasValidPhysicsState())
+	{
+		// ConfigureChaosPhysics briefly disables simulation while the
+		// collision mesh is swapped. Chaos can complete initialization before
+		// this deferred callback, so re-enable the existing body here without
+		// rebuilding or mutating its active physics state.
+		VehicleRoot->SetSimulatePhysics(true);
+		if (FBodyInstance* ActiveBodyInstance = VehicleRoot->GetBodyInstance())
+		{
+			ActiveBodyInstance->WakeInstance();
+		}
+		UE_LOG(LogVehicleActor, Display,
+			TEXT("VehicleRoot physics preparation skipped because Chaos vehicle is already initialized."));
+		return;
+	}
+
+	VehicleRoot->SetCollisionEnabled(ECollisionEnabled::QueryAndPhysics);
+	VehicleRoot->SetCollisionObjectType(ECC_Vehicle);
+	VehicleRoot->SetCollisionResponseToAllChannels(ECR_Block);
+
+	FBodyInstance* BodyInstance = VehicleRoot->GetBodyInstance();
+	UBodySetup* BodySetup = BodyInstance
+		? BodyInstance->GetBodySetup()
+		: nullptr;
+	if (BodySetup)
+	{
+		if (BodySetup->AggGeom.GetElementCount() == 0)
+		{
+			FBox MeshBounds = VehicleRoot->GetStaticMesh()->GetBoundingBox();
+			if (MeshBounds.IsValid)
+			{
+				// Some imported proxies retain render geometry but lose their
+				// simple collision dependency. Rebuild a deterministic box so
+				// Chaos has a simulated chassis even when the source asset is
+				// temporarily incomplete. Keep the proxy's own local bounds:
+				// the body mesh may use a different origin and shifting the
+				// chassis by that origin breaks the suspension load path.
+				FVector BoxCenter = MeshBounds.GetCenter();
+				FVector BoxExtent = MeshBounds.GetExtent();
+				const float BoxTop = BoxCenter.Z + BoxExtent.Z;
+				const float BoxBottom = FMath::Max(
+					BoxCenter.Z - BoxExtent.Z,
+					MinimumChassisFloorClearance);
+				BoxCenter.Z = (BoxTop + BoxBottom) * 0.5f;
+				BoxExtent.Z = FMath::Max((BoxTop - BoxBottom) * 0.5f, 0.5f);
+
+				FKBoxElem ChassisBox;
+				ChassisBox.Center = BoxCenter;
+				ChassisBox.X = BoxExtent.X * 2.0f;
+				ChassisBox.Y = BoxExtent.Y * 2.0f;
+				ChassisBox.Z = BoxExtent.Z * 2.0f;
+				ChassisBox.SetCollisionEnabled(
+					ECollisionEnabled::QueryAndPhysics);
+				ChassisBox.SetContributeToMass(true);
+				BodySetup->AggGeom.BoxElems.Add(ChassisBox);
+				BodySetup->CollisionTraceFlag =
+					ECollisionTraceFlag::CTF_UseSimpleAndComplex;
+				BodySetup->InvalidatePhysicsData();
+				BodySetup->CreatePhysicsMeshes();
+				UE_LOG(LogVehicleActor, Warning,
+					TEXT("VehicleRoot rebuilt missing simple collision from mesh bounds center=%s extent=(%.3f,%.3f,%.3f) mesh=%s"),
+					*BoxCenter.ToCompactString(),
+					BoxExtent.X,
+					BoxExtent.Y,
+					BoxExtent.Z,
+					*VehicleRoot->GetStaticMesh()->GetPathName());
+			}
+			else
+			{
+				UE_LOG(LogVehicleActor, Error,
+					TEXT("VehicleRoot has no simple collision and its static mesh bounds are invalid. mesh=%s"),
+					*VehicleRoot->GetStaticMesh()->GetPathName());
+			}
+		}
+
+		// The imported proxy included the underbody in its axis-aligned box.
+		// With wheels on Z=0 the box bottom reached about Z=-22 cm, leaving the
+		// chassis embedded in the floor. Keep the box's upper silhouette but
+		// move its lower face above the wheel contact plane.
+		bool bAdjustedChassisBox = false;
+		const bool bUseLegacyV04ChassisGeometry = FParse::Param(
+			FCommandLine::Get(),
+			TEXT("CPhysicsLegacyV04ChassisGeometry"));
+		if (bUseLegacyV04ChassisGeometry)
+		{
+			constexpr float LegacyMinimumChassisFloorClearance = 12.0f;
+			for (FKBoxElem& Box : BodySetup->AggGeom.BoxElems)
+			{
+				const float BoxTop = Box.Center.Z + Box.Z;
+				const float BoxBottom = Box.Center.Z - Box.Z;
+				if (BoxBottom >= LegacyMinimumChassisFloorClearance)
+				{
+					continue;
+				}
+
+				const float AdjustedBottom = FMath::Min(
+					BoxTop - 1.0f,
+					LegacyMinimumChassisFloorClearance);
+				Box.Center.Z = (BoxTop + AdjustedBottom) * 0.5f;
+				Box.Z = (BoxTop - AdjustedBottom) * 0.5f;
+				bAdjustedChassisBox = true;
+			}
+		}
+		else
+		{
+			FKBoxElem* ChassisBox = nullptr;
+			float LargestFootprint = 0.0f;
+			for (FKBoxElem& Box : BodySetup->AggGeom.BoxElems)
+			{
+				const float Footprint = Box.X * Box.Y;
+				if (Footprint > LargestFootprint)
+				{
+					LargestFootprint = Footprint;
+					ChassisBox = &Box;
+				}
+			}
+			if (ChassisBox)
+			{
+				if (FParse::Param(
+					FCommandLine::Get(),
+					TEXT("CPhysicsLegacyV07ChassisHeight")))
+				{
+					ChassisBox->Center.Z = 106.25f;
+					ChassisBox->Z = 94.25f;
+					bAdjustedChassisBox = true;
+				}
+				// FKBoxElem stores full side lengths; convert to half extents when
+				// comparing the lower face with the wheel contact plane. The
+				// imported V07 proxy can have a lower face above this target even
+				// though its visual bumper reaches lower, so clamp in both
+				// directions while preserving the upper silhouette.
+				const float BoxTop = ChassisBox->Center.Z + ChassisBox->Z * 0.5f;
+				const float BoxBottom = ChassisBox->Center.Z - ChassisBox->Z * 0.5f;
+
+				if (!FParse::Param(
+					FCommandLine::Get(),
+					TEXT("CPhysicsLegacyV07ChassisHeight"))
+					&& !FMath::IsNearlyEqual(
+					BoxBottom,
+					MinimumChassisFloorClearance,
+					0.1f))
+				{
+					const float AdjustedBottom = FMath::Min(
+						BoxTop - 1.0f,
+						MinimumChassisFloorClearance);
+					ChassisBox->Center.Z = (BoxTop + AdjustedBottom) * 0.5f;
+					ChassisBox->Z = BoxTop - AdjustedBottom;
+					bAdjustedChassisBox = true;
+				}
+			}
+		}
+		if (bAdjustedChassisBox)
+		{
+			BodySetup->InvalidatePhysicsData();
+			BodySetup->CreatePhysicsMeshes();
+		}
+
+		const FBox LocalShapeBounds = BodySetup->AggGeom.CalcAABB(
+			FTransform::Identity);
+		UE_LOG(LogVehicleActor, Display,
+			TEXT("VehicleRoot simple geometry localBounds=%s boxes=%d convex=%d spheres=%d capsules=%d"),
+			*LocalShapeBounds.ToString(),
+			BodySetup->AggGeom.BoxElems.Num(),
+			BodySetup->AggGeom.ConvexElems.Num(),
+			BodySetup->AggGeom.SphereElems.Num(),
+			BodySetup->AggGeom.SphylElems.Num());
+
+		for (int32 BoxIndex = 0;
+			BoxIndex < BodySetup->AggGeom.BoxElems.Num();
+			++BoxIndex)
+		{
+			const FKBoxElem& Box = BodySetup->AggGeom.BoxElems[BoxIndex];
+			UE_LOG(LogVehicleActor, Display,
+				TEXT("VehicleRoot box[%d] name=%s center=%s extent=(%.3f,%.3f,%.3f) rotation=%s collisionEnabled=%d contributeToMass=%d"),
+				BoxIndex,
+				*Box.GetName().ToString(),
+				*Box.Center.ToCompactString(),
+				Box.X,
+				Box.Y,
+				Box.Z,
+				*Box.Rotation.ToString(),
+				static_cast<int32>(Box.GetCollisionEnabled()),
+				Box.GetContributeToMass());
+		}
+
+		if (bAdjustedChassisBox)
+		{
+			UE_LOG(LogVehicleActor, Display,
+				TEXT("VehicleRoot chassis box lower face raised to %.3f cm above wheel contact."),
+				MinimumChassisFloorClearance);
+		}
+
+		for (int32 ConvexIndex = 0;
+			ConvexIndex < BodySetup->AggGeom.ConvexElems.Num();
+			++ConvexIndex)
+		{
+			const FKConvexElem& Convex =
+				BodySetup->AggGeom.ConvexElems[ConvexIndex];
+			const FVector ConvexCenter = Convex.ElemBox.GetCenter();
+			const FVector ConvexExtent = Convex.ElemBox.GetExtent();
+			UE_LOG(LogVehicleActor, Display,
+				TEXT("VehicleRoot convex[%d] name=%s center=%s extent=(%.3f,%.3f,%.3f) vertices=%d collisionEnabled=%d contributeToMass=%d"),
+				ConvexIndex,
+				*Convex.GetName().ToString(),
+				*ConvexCenter.ToCompactString(),
+				ConvexExtent.X,
+				ConvexExtent.Y,
+				ConvexExtent.Z,
+				Convex.VertexData.Num(),
+				static_cast<int32>(Convex.GetCollisionEnabled()),
+				Convex.GetContributeToMass());
+		}
+	}
+	VehicleRoot->SetSimulatePhysics(true);
+	const bool bVehiclePhysicsReady =
+		ChaosVehicleMovement
+		&& ChaosVehicleMovement->HasValidPhysicsState();
+	if (!bVehiclePhysicsReady)
+	{
+		VehicleRoot->RecreatePhysicsState();
+	}
+	else
+	{
+		UE_LOG(LogVehicleActor, Display,
+			TEXT("VehicleRoot physics state preserved because Chaos vehicle is already initialized."));
+	}
+	if (BodyInstance)
+	{
+		BodyInstance->WakeInstance();
+	}
+	UE_LOG(LogVehicleActor, Display,
+		TEXT("VehicleRoot collision profile=%s enabled=%d simulating=%d bodyEnabled=%d worldStaticResponse=%d bodySetup=%s simpleElements=%d mass=%.3f scale=%s mesh=%s"),
+		*VehicleRoot->GetCollisionProfileName().ToString(),
+		static_cast<int32>(VehicleRoot->GetCollisionEnabled()),
+		VehicleRoot->IsSimulatingPhysics(),
+		BodyInstance
+			? static_cast<int32>(BodyInstance->GetCollisionEnabled())
+			: -1,
+		BodyInstance
+			? static_cast<int32>(
+				BodyInstance->GetResponseToChannel(ECC_WorldStatic))
+			: -1,
+		*GetNameSafe(BodySetup),
+		BodySetup ? BodySetup->AggGeom.GetElementCount() : 0,
+		BodyInstance ? BodyInstance->GetBodyMass() : 0.0f,
+		*VehicleRoot->GetComponentScale().ToCompactString(),
+		*VehicleRoot->GetStaticMesh()->GetPathName());
 }
 
 void AVehicleActor::RefreshVehiclePhysicsComponent()
@@ -171,6 +576,18 @@ void AVehicleActor::SetVehiclePhysicsComponent(
 UActorComponent* AVehicleActor::GetVehiclePhysicsComponent() const
 {
 	return VehiclePhysicsComponent;
+}
+
+bool AVehicleActor::HasImpactDeformation() const
+{
+	return bImpactDeformationApplied;
+}
+
+void AVehicleActor::ApplyCollisionDamage(
+	float ImpactSpeedKmh,
+	float ImpactImpulseNs)
+{
+	ApplyImpactDeformation(ImpactSpeedKmh, ImpactImpulseNs);
 }
 
 void AVehicleActor::RefreshPartBindings()
@@ -373,6 +790,14 @@ void AVehicleActor::SetDriveInput_Implementation(
 	BrakeInput = FMath::Clamp(Brake, 0.0f, 1.0f);
 	SteeringInput = FMath::Clamp(Steering, -1.0f, 1.0f);
 	bHandbrakeInput = bHandbrake;
+	if (ChaosVehicleMovement)
+	{
+		ChaosVehicleMovement->ApplyDriveInput(
+			ThrottleInput,
+			BrakeInput,
+			SteeringInput,
+			bHandbrakeInput);
+	}
 }
 
 void AVehicleActor::Tick(float DeltaSeconds)
@@ -451,6 +876,47 @@ void AVehicleActor::NotifyHit(
 		ImpactSpeedKmh,
 		ImpactImpulseNewtonSeconds,
 		HitLocation);
+	ApplyImpactDeformation(ImpactSpeedKmh, ImpactImpulseNewtonSeconds);
+}
+
+void AVehicleActor::HandleRootHit(
+	UPrimitiveComponent* HitComponent,
+	AActor* OtherActor,
+	UPrimitiveComponent* OtherComponent,
+	FVector NormalImpulse,
+	const FHitResult& Hit)
+{
+	if (!OtherActor || OtherActor == this || OtherActor->IsAttachedTo(this))
+	{
+		return;
+	}
+
+	const double CurrentTime = GetWorld() ? GetWorld()->GetTimeSeconds() : 0.0;
+	if (LastImpactActor == OtherActor
+		&& CurrentTime - LastImpactEventTime < ImpactEventCooldownSeconds)
+	{
+		return;
+	}
+
+	const float ImpulseNs = static_cast<float>(NormalImpulse.Size()) * 0.01f;
+	const float RelativeSpeedKmh = static_cast<float>(
+		(GetVelocity() - OtherActor->GetVelocity()).Size()) * 0.036f;
+	float BodyMassKg = 2700.0f;
+	if (const UPrimitiveComponent* Root = Cast<UPrimitiveComponent>(GetRootComponent()))
+	{
+		if (const FBodyInstance* BodyInstance = Root->GetBodyInstance())
+		{
+			BodyMassKg = FMath::Max(BodyInstance->GetBodyMass(), 1.0f);
+		}
+	}
+	const float ImpulseDerivedSpeedKmh =
+		ImpulseNs / BodyMassKg * 3.6f;
+	const float EffectiveImpactSpeedKmh =
+		FMath::Max(RelativeSpeedKmh, ImpulseDerivedSpeedKmh);
+
+	LastImpactActor = OtherActor;
+	LastImpactEventTime = CurrentTime;
+	ApplyImpactDeformation(EffectiveImpactSpeedKmh, ImpulseNs);
 }
 
 void AVehicleActor::CacheDriveRestTransforms()
@@ -471,6 +937,74 @@ void AVehicleActor::CacheDriveRestTransforms()
 	CaptureRestTransform(WheelRL_Spin, WheelRLSpinRestTransform);
 	CaptureRestTransform(WheelRR_Spin, WheelRRSpinRestTransform);
 	CaptureRestTransform(SteeringWheelPivot, SteeringWheelRestTransform);
+	CaptureRestTransform(Body, BodyImpactRestTransform);
+	CaptureRestTransform(Hinge_Hood, HoodHingeImpactRestTransform);
+}
+
+void AVehicleActor::ApplyImpactDeformation(
+	float ImpactSpeedKmh,
+	float ImpactImpulseNs)
+{
+	if (ImpactSpeedKmh < VisualDeformationMinSpeedKmh
+		|| ImpactImpulseNs < VisualDeformationMinImpulseNs)
+	{
+		return;
+	}
+
+	const float SpeedAlpha = FMath::Clamp(
+		ImpactSpeedKmh / 30.0f,
+		0.0f,
+		1.0f);
+	const float ImpulseAlpha = FMath::Clamp(
+		(ImpactImpulseNs - VisualDeformationMinImpulseNs)
+			/ FMath::Max(VisualDeformationMinImpulseNs * 4.0f, 1.0f),
+		0.0f,
+		1.0f);
+	const float Alpha = FMath::Max(
+		ImpactDeformationAlpha,
+		SpeedAlpha * ImpulseAlpha);
+	if (Alpha <= KINDA_SMALL_NUMBER)
+	{
+		return;
+	}
+
+	ImpactDeformationAlpha = Alpha;
+	bImpactDeformationApplied = true;
+	if (Body)
+	{
+		Body->SetRelativeLocation(
+			BodyImpactRestTransform.GetLocation()
+			+ FVector(
+				-VisualCrushDepthCm * Alpha,
+				0.0f,
+				VisualCrushLiftCm * Alpha));
+	}
+	if (Hinge_Hood)
+	{
+		Hinge_Hood->SetRelativeRotation(
+			HoodHingeImpactRestTransform.Rotator()
+			+ FRotator(-VisualHoodLiftDegrees * Alpha, 0.0f, 0.0f));
+	}
+
+	UE_LOG(LogVehicleActor, Display,
+		TEXT("Applied cosmetic impact deformation alpha=%.3f speed=%.3f km/h impulse=%.3f N*s"),
+		Alpha,
+		ImpactSpeedKmh,
+		ImpactImpulseNs);
+}
+
+void AVehicleActor::RestoreImpactDeformation()
+{
+	if (Body)
+	{
+		Body->SetRelativeTransform(BodyImpactRestTransform);
+	}
+	if (Hinge_Hood)
+	{
+		Hinge_Hood->SetRelativeTransform(HoodHingeImpactRestTransform);
+	}
+	ImpactDeformationAlpha = 0.0f;
+	bImpactDeformationApplied = false;
 }
 
 void AVehicleActor::ApplyDriveVisuals(float DeltaSeconds)
@@ -595,6 +1129,10 @@ void AVehicleActor::ResetVehicle_Implementation(
 	const FTransform& WorldTransform)
 {
 	SetActorTransform(WorldTransform, false, nullptr, ETeleportType::TeleportPhysics);
+	if (ChaosVehicleMovement)
+	{
+		ChaosVehicleMovement->ResetVehiclePhysics();
+	}
 	if (USceneComponent* Root = GetRootComponent())
 	{
 		Root->ComponentVelocity = FVector::ZeroVector;
@@ -607,6 +1145,7 @@ void AVehicleActor::ResetVehicle_Implementation(
 	VehiclePartController->ResetAllParts();
 	SetDriveInput_Implementation(0.0f, 0.0f, 0.0f, false);
 	ResetDriveVisuals();
+	RestoreImpactDeformation();
 	LastImpactActor = nullptr;
 	LastImpactSpeedKmh = 0.0f;
 	LastImpactImpulseNewtonSeconds = 0.0f;
