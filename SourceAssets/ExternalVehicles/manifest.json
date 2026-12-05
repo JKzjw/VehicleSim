@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "repository": "https://github.com/JKzjw/VehicleSim",
+  "collection": "external-vehicle-assets",
+  "privateUseOnly": true,
+  "sceneSources": [],
+  "notes": [
+    "The duplicate VW Transporter T6 URL supplied by the user was deduplicated.",
+    "No separate scene URLs were supplied.",
+    "Third-party licenses must be reviewed before public redistribution."
+  ],
+  "assets": [
+    {
+      "id": "volkswagen-beetle",
+      "title": "Volkswagen Beetle",
+      "site": "GrabCAD",
+      "sourceUrl": "https://grabcad.com/library/volkswagen-beetle",
+      "author": "David Thomas",
+      "createdAt": "2011-08-17T16:47:37Z",
+      "formats": [
+        "STEP",
+        "STL",
+        "WRL",
+        "X_B",
+        "ZIP",
+        "Rendering"
+      ],
+      "declaredFiles": [
+        "VW Beetle v2.STEP",
+        "vw beetle v2.wrl",
+        "VW Beetle v2.x_b",
+        "VW Beetle v2.STL",
+        "VW Beetle v2.zip",
+        "Renderings"
+      ],
+      "downloadStatus": "login_required",
+      "downloadEvidence": "GrabCAD file endpoint returned HTTP 401 for an unauthenticated session.",
+      "licenseStatus": "unverified",
+      "localPath": null
+    },
+    {
+      "id": "vw-transporter-t6",
+      "title": "VW transpoter t6",
+      "site": "GrabCAD",
+      "sourceUrl": "https://grabcad.com/library/vw-transpoter-t6-1",
+      "author": "Krystian Oziebly",
+      "createdAt": "2019-03-24T19:14:14Z",
+      "formats": [
+        "SOLIDWORKS",
+        "STEP",
+        "Rendering"
+      ],
+      "declaredFiles": [
+        "OZIEBLY_SOLIDEXPERT.SLDPRT",
+        "WV_TRANSPORTER_T6_V_1.STEP",
+        "dsgfd 3.jpg",
+        "Nowy_VW 2.jpg",
+        "Nowy_VW.jpg",
+        "WV 2.jpg"
+      ],
+      "downloadStatus": "login_required",
+      "downloadEvidence": "The page exposes only a logged-in download flow.",
+      "licenseStatus": "unverified",
+      "localPath": null
+    },
+    {
+      "id": "mercedes-benz-560-sel",
+      "title": "Low Poly Mercedes Benz 560 SEL",
+      "site": "CGTrader",
+      "sourceUrl": "https://www.cgtrader.com/free-3d-models/car/car/low-poly-mercedes-benz-560-sel",
+      "author": null,
+      "formats": [
+        "Blender"
+      ],
+      "downloadStatus": "downloaded",
+      "downloadEvidence": "Local archive was downloaded before this task and was verified by opening the extracted Blender file.",
+      "licenseStatus": "unverified",
+      "localPath": "CGTrader/MercedesBenz560SEL",
+      "archiveSha256": "A922C57709C6EA018F54DC298B96AFFBF801252FBA2C5090A22CFF1336B8F116",
+      "blendSha256": "C821EF6E8B86B6E13CA759601BAA083DFC1BCAE9BE781A63516201F97068E235",
+      "verification": {
+        "blenderVersion": "4.2.23 LTS",
+        "objects": 38,
+        "meshes": 25,
+        "materials": 30,
+        "images": 22,
+        "collections": 1
+      },
+      "preview": "CGTrader/MercedesBenz560SEL/preview.png"
+    },
+    {
+      "id": "old-rusty-car",
+      "title": "Old Rusty Car",
+      "site": "CGTrader",
+      "sourceUrl": "https://www.cgtrader.com/free-3d-models/vehicle/other/old-rusty-car-1b46a157-4dce-4b72-8758-bc977c785752",
+      "author": null,
+      "formats": [],
+      "downloadStatus": "blocked_waf",
+      "downloadEvidence": "CGTrader returned AWS WAF challenge and then HTTP 403 from the available network.",
+      "licenseStatus": "unverified",
+      "localPath": null
+    },
+    {
+      "id": "police-car",
+      "title": "Police Car",
+      "site": "CGTrader",
+      "sourceUrl": "https://www.cgtrader.com/free-3d-models/vehicle/other/police-car-672ab175-5714-4a26-9f26-bdcc5d59c8b6",
+      "author": null,
+      "formats": [],
+      "downloadStatus": "blocked_waf",
+      "downloadEvidence": "CGTrader returned AWS WAF challenge and then HTTP 403 from the available network.",
+      "licenseStatus": "unverified",
+      "localPath": null
+    }
+  ]
+}
