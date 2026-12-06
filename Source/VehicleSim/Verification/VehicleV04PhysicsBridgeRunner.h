@@ -27,6 +27,8 @@ private:
 	void SetDriveInput(float Throttle, float Brake, float Steering, bool bHandbrake);
 	bool ApplyProviderParameter(FName ParameterId, float Value);
 	float GetForwardSpeedKmh() const;
+	int32 GetGroundedWheelCount() const;
+	void SampleMotionEnvelope();
 	bool PlaceVehicleInsideS03Floor();
 	void LogS03CollisionDiagnostics() const;
 	void LogVehiclePhysicsDiagnostics(const TCHAR* Stage);
@@ -44,7 +46,9 @@ private:
 	FName TargetVehicleId = NAME_None;
 	double PhaseElapsedSeconds = 0.0;
 	double TotalElapsedSeconds = 0.0;
+	double NextDriveTraceSeconds = 0.0;
 	bool bCompleted = false;
+	bool bTraceDriveSamples = false;
 
 	bool bSceneSpawned = false;
 	bool bSpawnInsideSceneBounds = false;
@@ -59,6 +63,8 @@ private:
 	bool bSteerPassed = false;
 	bool bResetPassed = false;
 	bool bGroundContactPassed = false;
+	bool bPoseStabilityPassed = false;
+	bool bInitialGroundContactPassed = false;
 	bool bControlCubeSpawned = false;
 	bool bControlCubeLanded = false;
 
@@ -80,4 +86,10 @@ private:
 	FVector ResetLocationDelta = FVector::ZeroVector;
 	float StartYawDegrees = 0.0f;
 	float EndYawDegrees = 0.0f;
+	int32 InitialGroundedWheels = 0;
+	int32 MinimumGroundedWheels = 4;
+	float MaximumBodyPitchDegrees = 0.0f;
+	float MaximumBodyRollDegrees = 0.0f;
+	float MaximumVerticalDriftCm = 0.0f;
+	float MaximumAngularSpeedDegreesPerSecond = 0.0f;
 };

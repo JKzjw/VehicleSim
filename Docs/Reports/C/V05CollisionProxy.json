@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "source": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Collision/SM_V05_Collision",
+  "proxy": "/Game/VehicleSim/Data/Collision/SM_V05_PhysicsProxy.SM_V05_PhysicsProxy",
+  "collisionAuthoredBy": "BodySetup.AggGeom",
+  "simpleCollisionCount": 4,
+  "boxCount": 4,
+  "convexCount": 0,
+  "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_SIMPLE_AS_COMPLEX: 2>",
+  "triangles": 48,
+  "boundsCm": {
+    "min": [
+      -231.161376953125,
+      -100.65985870361328,
+      12.000003814697266
+    ],
+    "max": [
+      230.16136169433594,
+      100.65988159179688,
+      102.0
+    ]
+  }
+}

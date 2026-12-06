@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V05.DA_VehiclePhysics_V05",
+  "vehicleProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V05.DA_VehicleProfile_V05",
+  "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V05.BP_Vehicle_V05",
+  "collisionMesh": "/Game/VehicleSim/Data/Collision/SM_V05_PhysicsProxy.SM_V05_PhysicsProxy",
+  "collisionTriangles": 48,
+  "simpleCollisionCount": 4,
+  "simpleCollisionBoxCount": 4,
+  "simpleCollisionConvexCount": 0,
+  "values": {
+    "massKg": 1995.0,
+    "centerOfMass": [
+      20.0,
+      0.0,
+      25.0
+    ],
+    "chassisWidthCm": 214.16990661621094,
+    "chassisHeightCm": 115.7406997680664,
+    "chassisFloorClearanceCm": 12.0,
+    "frontLeftWheelOffset": [
+      140.365,
+      -85.677,
+      33.689
+    ],
+    "frontRightWheelOffset": [
+      140.365,
+      85.677,
+      33.689
+    ],
+    "rearLeftWheelOffset": [
+      -125.71,
+      -81.994,
+      35.109
+    ],
+    "rearRightWheelOffset": [
+      -125.71,
+      81.994,
+      35.109
+    ],
+    "wheelRadiusCm": 34.39899826049805,
+    "wheelWidthCm": 28.0,
+    "maxEngineTorqueNm": 900.0,
+    "maxBrakeTorqueNm": 4800.0,
+    "frontTireFriction": 1.2000000476837158,
+    "rearTireFriction": 1.399999976158142,
+    "wheelLoadRatio": 0.5,
+    "maxSteeringAngleDegrees": 18.0
+  },
+  "checks": {
+    "profileClass": true,
+    "profileBoundToVehicle": true,
+    "blueprintBoundToVehicleProfile": true,
+    "collisionMeshIsV05": true,
+    "collisionMeshIsCPhysicsProxy": true,
+    "collisionTriangles48": true,
+    "simpleCollisionAtLeast4": true,
+    "floorClearance12Cm": true,
+    "mass1995Kg": true,
+    "wheelLoadRatio05": true,
+    "torqueCalibrated900Nm": true,
+    "frontFrictionCalibrated12": true,
+    "rearFrictionCalibrated14": true,
+    "centerOfMassX20Cm": true,
+    "centerOfMassZ25Cm": true,
+    "steeringCalibrated18Deg": true
+  }
+}

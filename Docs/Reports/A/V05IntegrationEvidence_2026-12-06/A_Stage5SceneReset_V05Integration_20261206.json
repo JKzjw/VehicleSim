@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "sceneSpawn": true,
+  "spawnMarkers": true,
+  "simpleFloor": true,
+  "visualCollisionDisabled": true,
+  "defaultV04Vehicles": true,
+  "vehicleReset": true,
+  "collisionStateReset": true,
+  "sceneSwitch": true,
+  "sceneReset": true,
+  "spawnedVehicles": 2,
+  "message": "Loaded scene S03 with 2 vehicle(s)."
+}

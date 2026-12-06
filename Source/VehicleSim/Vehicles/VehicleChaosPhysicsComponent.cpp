@@ -129,6 +129,13 @@ void UVehicleChaosPhysicsComponent::BeginPlay()
 	Super::BeginPlay();
 	ApplyVehicleProfile(PhysicsProfile);
 	ApplyWheelDimensions();
+	if (HasValidPhysicsState())
+	{
+		// Chaos can create its first vehicle state before the actor applies the
+		// profile. Recreate it once so the runtime wheel layout and tuning match
+		// the profile instead of the component's placeholder defaults.
+		ResetVehicle();
+	}
 	SetSleeping(false);
 	const bool bLegacyWheelTuning = FParse::Param(
 		FCommandLine::Get(),
@@ -262,6 +269,14 @@ void UVehicleChaosPhysicsComponent::ApplyVehicleProfile(
 	PhysicsProfile = const_cast<UVehiclePhysicsProfileDataAsset*>(Profile);
 	Mass = FMath::Max(Profile->MassKg, 1.0f);
 	CenterOfMassOverride = Profile->CenterOfMass;
+	int32 CenterOfMassZOverrideCm = 0;
+	if (FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CPhysicsCenterOfMassZCm="),
+		CenterOfMassZOverrideCm))
+	{
+		CenterOfMassOverride.Z = static_cast<float>(CenterOfMassZOverrideCm);
+	}
 	ChassisWidth = FMath::Max(Profile->ChassisWidthCm, 1.0f);
 	ChassisHeight = FMath::Max(Profile->ChassisHeightCm, 1.0f);
 	DragCoefficient = FMath::Max(Profile->DragCoefficient, 0.0f);
@@ -281,6 +296,17 @@ void UVehicleChaosPhysicsComponent::ApplyVehicleProfile(
 	FrontSuspensionDamping = FMath::Clamp(Profile->FrontSuspensionDamping, 0.0f, 1.0f);
 	RearSuspensionDamping = FMath::Clamp(Profile->RearSuspensionDamping, 0.0f, 1.0f);
 	WheelLoadRatio = FMath::Clamp(Profile->WheelLoadRatio, 0.0f, 1.0f);
+	int32 WheelLoadRatioPermille = 0;
+	if (FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CPhysicsWheelLoadRatioPermille="),
+		WheelLoadRatioPermille))
+	{
+		WheelLoadRatio = FMath::Clamp(
+			static_cast<float>(WheelLoadRatioPermille) / 1000.0f,
+			0.0f,
+			1.0f);
+	}
 	const bool bLegacyWheelTuning = FParse::Param(
 		FCommandLine::Get(),
 		TEXT("CPhysicsLegacyWheelTuning"));
@@ -746,6 +772,29 @@ bool UVehicleChaosPhysicsComponent::SetPhysicsParameter_Implementation(
 	{
 		RearSuspensionDamping = FMath::Clamp(Value, 0.0f, 1.0f);
 		return SetWheelParameterByAxle(ParameterId, Value, false);
+	}
+	if (ParameterId == TEXT("wheel_load_ratio"))
+	{
+		if (Value < 0.0f || Value > 1.0f)
+		{
+			return false;
+		}
+		WheelLoadRatio = Value;
+		for (int32 WheelIndex = 0; WheelIndex < Wheels.Num(); ++WheelIndex)
+		{
+			const bool bFront =
+				WheelIndex == FrontLeftWheel
+				|| WheelIndex == FrontRightWheel;
+			ApplyWheelSuspension(
+				WheelIndex,
+				bFront ? FrontSuspensionStiffness : RearSuspensionStiffness,
+				bFront ? FrontSuspensionDamping : RearSuspensionDamping,
+				WheelLoadRatio,
+				DefaultSuspensionPreload,
+				DefaultSuspensionMaxRaise,
+				DefaultSuspensionMaxDrop);
+		}
+		return true;
 	}
 	if (ParameterId == TEXT("max_steering_angle_deg"))
 	{

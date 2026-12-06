@@ -1,0 +1,53 @@
+{
+  "status": "BLOCKED",
+  "date": "2026-12-06",
+  "owner": "A",
+  "engineVersion": "5.8.4",
+  "branch": "feat/g1-c-v05-integration",
+  "mergeCommit": "257eff857acd64660ad1bc1805b72ceb0379b6d8",
+  "mergeParents": {
+    "a": "b17c0e116e42dc74eadbb85181c676b84b357e9b",
+    "c": "7892a6c0c8cc51e4da9ed154aa582be5a3dbdbab"
+  },
+  "registryResolution": {
+    "selected": "A",
+    "vehicleProfiles": ["V04", "V05", "V06"],
+    "sceneProfiles": ["S03"],
+    "discardedCValues": ["None", "duplicate V05 entries"]
+  },
+  "build": {
+    "target": "VehicleSimEditor Win64 Development",
+    "unityBuild": true,
+    "status": "PASS"
+  },
+  "v05": {
+    "environmentCollision": "PASS",
+    "headOnCollision": "PASS",
+    "parameterBehavior": "PASS",
+    "parameterUI": "PASS"
+  },
+  "v04G1": {
+    "sceneLoadAndDualSpawn": "PASS",
+    "sceneSwitchVehicleResetSceneReset": "PASS",
+    "s03DirectDrive": "FAIL",
+    "s03Steering": "FAIL",
+    "brakeInterface": "PASS",
+    "realHeadOnCollision": "PASS",
+    "wallCollision": "PASS",
+    "podiumCollision": "PASS",
+    "isolatedProxyCollision": "PASS",
+    "parameterBehavior": "PASS",
+    "parameterUI": "PASS",
+    "driveSpeedKmh": 0.007,
+    "groundedWheels": 4,
+    "spawnInsideSceneBounds": false,
+    "resetBehavior": false
+  },
+  "springWarningPresent": true,
+  "g1Result": "NOT_PASSED",
+  "evidence": {
+    "summary": "Docs/A_G1_C_V05Integration_2026-12-06.md",
+    "reports": "Docs/Reports/A/V05IntegrationEvidence_2026-12-06",
+    "buildLog": "Saved/Logs/A_V05Integration_Build_20261206.log"
+  }
+}
