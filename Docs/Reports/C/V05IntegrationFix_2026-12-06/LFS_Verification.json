@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "branch": "codex/g1-c-v05-v04-final",
+  "commit": "481828256e56dd5cd00b6a38f1f3bc634c12106e",
+  "method": "git lfs fetch --refetch with isolated temporary lfs.storage",
+  "remote": "origin",
+  "objects": [
+    {
+      "path": "Content/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V05.uasset",
+      "oid": "f2679e9abb705e24eaabc67800869b47d17ff447ce629ad8345feccc422df13a",
+      "bytes": 42093
+    },
+    {
+      "path": "Content/VehicleSim/Data/Collision/SM_V05_PhysicsProxy.uasset",
+      "oid": "0124f12b2f4f6fd122c82b6cc9b2d2b059b6c7381e7e4ca20c1209f2f97a9392",
+      "bytes": 18497
+    },
+    {
+      "path": "Content/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V05.uasset",
+      "oid": "8e535585541f2ec8061a1a94fa45f7ef85bcc8a820b72811ed5e212f7de15b30",
+      "bytes": 3352
+    },
+    {
+      "path": "Content/VehicleSim/Data/Vehicles/DA_VehicleProfile_V05.uasset",
+      "oid": "fd25a78d0a749ebb681e4208480644afc6c5bfc1887fbdba088df48c174a7ad2",
+      "bytes": 7679
+    }
+  ]
+}

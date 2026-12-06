@@ -74,6 +74,20 @@ The final V04/V05 logs no longer contain:
 Spring configuration is invalid
 ```
 
+## LFS Verification
+
+The branch was pushed with all referenced LFS objects. A separate clean LFS
+storage successfully fetched the four V05 key objects directly from GitHub:
+
+- V05 Blueprint: `f2679e9...`
+- V05 collision proxy: `0124f12...`
+- V05 physics profile: `8e53558...`
+- V05 vehicle profile: `fd25a78...`
+
+The sizes match the local verified assets. See:
+
+- `Docs/Reports/C/V05IntegrationFix_2026-12-06/LFS_Verification.json`
+
 ## Evidence
 
 - `Docs/Reports/C/V05IntegrationFix_2026-12-06/`
