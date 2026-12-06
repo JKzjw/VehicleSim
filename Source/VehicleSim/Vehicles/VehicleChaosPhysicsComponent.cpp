@@ -128,7 +128,6 @@ void UVehicleChaosPhysicsComponent::BeginPlay()
 	}
 	Super::BeginPlay();
 	ApplyVehicleProfile(PhysicsProfile);
-	ApplyWheelDimensions();
 	if (HasValidPhysicsState())
 	{
 		// Chaos can create its first vehicle state before the actor applies the
@@ -136,6 +135,7 @@ void UVehicleChaosPhysicsComponent::BeginPlay()
 		// the profile instead of the component's placeholder defaults.
 		ResetVehicle();
 	}
+	ApplyWheelDimensions();
 	SetSleeping(false);
 	const bool bLegacyWheelTuning = FParse::Param(
 		FCommandLine::Get(),

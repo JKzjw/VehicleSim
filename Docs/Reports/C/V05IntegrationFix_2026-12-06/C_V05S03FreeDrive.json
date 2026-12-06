@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "testKind": "real_chaos_vehicle_s03_free_drive",
+  "vehicleId": "V05",
+  "peakSpeedKmh": 13.188,
+  "distanceCm": 321.619,
+  "groundContact": true,
+  "scope": "stops before the S03 end wall"
+}

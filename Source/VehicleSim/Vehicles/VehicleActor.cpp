@@ -81,6 +81,8 @@ AVehicleActor::AVehicleActor()
 	VehicleRoot->SetEnableGravity(true);
 	VehicleRoot->SetUseCCD(true);
 	VehicleRoot->SetNotifyRigidBodyCollision(true);
+	VehicleRoot->SetVisibility(false, true);
+	VehicleRoot->SetHiddenInGame(true, true);
 	SetRootComponent(VehicleRoot);
 
 	static ConstructorHelpers::FObjectFinder<UStaticMesh> DefaultCollisionMesh(
@@ -138,6 +140,17 @@ AVehicleActor::AVehicleActor()
 			TEXT("ChaosVehicleMovement"));
 }
 
+void AVehicleActor::OnConstruction(const FTransform& Transform)
+{
+	Super::OnConstruction(Transform);
+
+	// Chaos creates its wheel and suspension simulation during construction.
+	// Configure the profile before that state is created.
+	bChaosPhysicsPrepared = false;
+	ConfigureChaosPhysics();
+	bChaosPhysicsPrepared = true;
+}
+
 void AVehicleActor::BeginPlay()
 {
 	Super::BeginPlay();
@@ -170,7 +183,11 @@ void AVehicleActor::PostInitializeComponents()
 {
 	Super::PostInitializeComponents();
 
-	ConfigureChaosPhysics();
+	if (!bChaosPhysicsPrepared)
+	{
+		ConfigureChaosPhysics();
+		bChaosPhysicsPrepared = true;
+	}
 	RefreshVehiclePhysicsComponent();
 	VehiclePartController->OnPartChanged.AddDynamic(
 		this,

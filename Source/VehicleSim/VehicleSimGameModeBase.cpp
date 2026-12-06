@@ -138,8 +138,7 @@ void AVehicleSimGameModeBase::ShowPhysicsPanel()
 		Camera->SetActorLabel(TEXT("C_PhysicsUI_Camera"));
 		UCameraComponent* CameraComponent = Camera->GetCameraComponent();
 		CameraComponent->SetFieldOfView(58.0f);
-		FPostProcessSettings& PostProcess =
-			CameraComponent->PostProcessSettings;
+		FPostProcessSettings& PostProcess = CameraComponent->PostProcessSettings;
 		PostProcess.bOverride_AutoExposureBias = true;
 		PostProcess.AutoExposureBias = -3.0f;
 		PostProcess.bOverride_MotionBlurAmount = true;

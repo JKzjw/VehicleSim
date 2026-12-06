@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "level": "/Game/VehicleSim/Art/Scenes/S03_Showroom/L_S03_Showroom",
+  "spawnTag": "S03_Spawn_Vehicle_A",
+  "beforeCm": [
+    -650.0,
+    -605.43,
+    10.0
+  ],
+  "afterCm": [
+    -650.0,
+    -605.43,
+    10.0
+  ],
+  "reason": "V04 rear extent at the old spawn crossed the S03 simple-floor Y boundary."
+}

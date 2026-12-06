@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "registry": "/Game/VehicleSim/Data/Systems/DA_VehicleSceneRegistry.DA_VehicleSceneRegistry",
+  "vehicles": [
+    "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V04.DA_VehicleProfile_V04",
+    "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V05.DA_VehicleProfile_V05",
+    "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V06.DA_VehicleProfile_V06"
+  ],
+  "scenes": [
+    "/Game/VehicleSim/Data/Scenes/DA_SceneProfile_S03.DA_SceneProfile_S03"
+  ],
+  "removedVehicles": [
+    "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V06.DA_VehicleProfile_V06"
+  ],
+  "removedScenes": [],
+  "checks": {
+    "vehiclesUnique": true,
+    "scenesUnique": true,
+    "hasV04": true,
+    "hasV05": true,
+    "hasV06": true,
+    "hasS03": true,
+    "vehicleCountThree": true,
+    "sceneCountOne": true
+  }
+}

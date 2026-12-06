@@ -555,12 +555,53 @@ void AVehicleV04EnvironmentRunner::Tick(float DeltaSeconds)
 			&& TestVehicle->GetVelocity().Size() <= 20.0f
 			&& !TestVehicle->HasImpactDeformation();
 
-		TestVehicle->SetActorTransform(
-			PodiumStart,
-			false,
-			nullptr,
-			ETeleportType::TeleportPhysics);
+		// Use a fresh Chaos vehicle for the orthogonal podium run. Reusing the
+		// wall-impact vehicle can retain wheel and suspension constraint state.
+		UGameInstance* GameInstance = GetGameInstance();
+		UVehicleSceneManagerSubsystem* Manager = GameInstance
+			? GameInstance->GetSubsystem<UVehicleSceneManagerSubsystem>()
+			: nullptr;
+		if (!Manager)
+		{
+			UE_LOG(LogCV04Environment, Error,
+				TEXT("C_V04_ENV: FAIL unable to respawn vehicle for podium."));
+			FinishAcceptance();
+			return;
+		}
+		FString RespawnMessage;
+		const TArray<FName> VehicleIds = { TargetVehicleId };
+		const EVehicleSceneOperationResult RespawnResult =
+			Manager->ActivateSceneInCurrentWorld(
+				TEXT("S03"),
+				VehicleIds,
+				RespawnMessage);
+		const TArray<AVehicleActor*> RespawnedVehicles =
+			Manager->GetSpawnedVehicles();
+		if (RespawnResult != EVehicleSceneOperationResult::Success
+			|| RespawnedVehicles.Num() != 1
+			|| !IsValid(RespawnedVehicles[0]))
+		{
+			UE_LOG(LogCV04Environment, Error,
+				TEXT("C_V04_ENV: FAIL podium scene respawn message=%s"),
+				*RespawnMessage);
+			FinishAcceptance();
+			return;
+		}
+		TestVehicle = RespawnedVehicles[0];
+		TestVehicle->EnsurePhysicsReadyForAcceptance();
+		PodiumStart = BuildImpactStart(
+			PodiumImpactPoint,
+			PodiumIncomingDirection,
+			ImpactGapCm);
+		IVehicleControlInterface::Execute_ResetVehicle(TestVehicle, PodiumStart);
 		StopVehicle();
+		if (UPrimitiveComponent* Root = Cast<UPrimitiveComponent>(
+			TestVehicle->GetRootComponent()))
+		{
+			Root->OnComponentHit.AddDynamic(
+				this,
+				&AVehicleV04EnvironmentRunner::HandleVehicleHit);
+		}
 		PodiumFrontGapAfterCm = -ComputeDistancePastPlane(
 			TestVehicle,
 			PodiumImpactPoint,
@@ -576,8 +617,14 @@ void AVehicleV04EnvironmentRunner::Tick(float DeltaSeconds)
 		return;
 	}
 
-	if (Phase == 4 && PhaseElapsedSeconds >= 1.0)
+	if (Phase == 4 && PhaseElapsedSeconds >= 0.65)
 	{
+		TestVehicle->SetActorTransform(
+			PodiumStart,
+			false,
+			nullptr,
+			ETeleportType::TeleportPhysics);
+		StopVehicle();
 		LaunchVehicle(ImpactSpeedCmPerSecond);
 		PodiumSpeedBeforeKmh = TestVehicle->GetVelocity().Size() * 0.036f;
 		UE_LOG(LogCV04Environment, Display,
@@ -604,7 +651,7 @@ void AVehicleV04EnvironmentRunner::Tick(float DeltaSeconds)
 			PodiumImpactPoint,
 			PodiumIncomingDirection);
 		StopVehicle();
-		IVehicleControlInterface::Execute_ResetVehicle(TestVehicle, PodiumStart);
+		IVehicleControlInterface::Execute_ResetVehicle(TestVehicle, WallStart);
 		Phase = 6;
 		PhaseElapsedSeconds = 0.0;
 		return;
@@ -613,9 +660,9 @@ void AVehicleV04EnvironmentRunner::Tick(float DeltaSeconds)
 	if (Phase == 6 && PhaseElapsedSeconds >= 1.0)
 	{
 		PodiumResetDelta =
-			TestVehicle->GetActorLocation() - PodiumStart.GetLocation();
+			TestVehicle->GetActorLocation() - WallStart.GetLocation();
 		bPodiumResetPassed =
-			FVector::Dist2D(TestVehicle->GetActorLocation(), PodiumStart.GetLocation()) <= 5.0f
+			FVector::Dist2D(TestVehicle->GetActorLocation(), WallStart.GetLocation()) <= 5.0f
 			&& FMath::Abs(PodiumResetDelta.Z) <= 40.0f
 			&& TestVehicle->GetVelocity().Size() <= 20.0f
 			&& !TestVehicle->HasImpactDeformation();

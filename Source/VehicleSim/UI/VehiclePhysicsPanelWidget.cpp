@@ -62,7 +62,7 @@ void UVehiclePhysicsPanelWidget::SetVehicle(AVehicleActor* InVehicle)
 	Vehicle = InVehicle;
 	if (IsValid(Vehicle))
 	{
-		InitialVehicleTransform = Vehicle->GetActorTransform();
+		AcceptanceVehicleTransform = Vehicle->GetActorTransform();
 	}
 	RefreshVehicleIdentity();
 }
@@ -424,7 +424,7 @@ void UVehiclePhysicsPanelWidget::HandleResetClicked()
 	}
 	IVehicleControlInterface::Execute_ResetVehicle(
 		Vehicle,
-		InitialVehicleTransform);
+		AcceptanceVehicleTransform);
 	if (StatusText)
 	{
 		StatusText->SetText(FText::FromString(TEXT("Vehicle reset")));

@@ -28,6 +28,8 @@ class VEHICLESIM_API AVehicleActor : public APawn, public IVehicleControlInterfa
 public:
 	AVehicleActor();
 
+	virtual void OnConstruction(const FTransform& Transform) override;
+
 	void EnsurePhysicsReadyForAcceptance();
 
 	UFUNCTION(BlueprintCallable, Category = "Vehicle|Hierarchy")
@@ -289,6 +291,7 @@ private:
 	float ImpactDeformationAlpha = 0.0f;
 	bool bImpactDeformationApplied = false;
 	float PreparedChassisFloorClearanceCm = 30.0f;
+	bool bChaosPhysicsPrepared = false;
 	bool bResetCorrectionPending = false;
 	FTimerHandle ResetCorrectionTimer;
 	FTransform PendingResetTransform = FTransform::Identity;
