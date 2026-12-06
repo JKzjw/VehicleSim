@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "testKind": "real_chaos_vehicle_s03_end_wall",
+  "vehicleId": "V05",
+  "hit": true,
+  "impactLocalX": 398.200,
+  "impulse": 2475250.250,
+  "speedBeforeKmh": 36.000,
+  "speedAfterKmh": 6.733,
+  "frontGapAfterCm": 429.401,
+  "visualDeformation": true
+}

@@ -23,6 +23,7 @@ private:
 	FName GetTargetVehicleId() const;
 	void StartScene();
 	void FinishAcceptance();
+	void SaveStageReports();
 	void SetDriveInput(float Throttle, float Brake, float Steering, bool bHandbrake);
 	bool ApplyProviderParameter(FName ParameterId, float Value);
 	float GetForwardSpeedKmh() const;
@@ -75,6 +76,14 @@ private:
 	float DriveSpeedKmh = 0.0f;
 	float SpeedBeforeBrakeKmh = 0.0f;
 	float SpeedAfterBrakeKmh = 0.0f;
+	float PeakDriveSpeedKmh = 0.0f;
+	float DriveDistanceCm = 0.0f;
+	float ResetGroundZ = 0.0f;
+	float ResetMaxContactDeltaZ = 0.0f;
+	float ResetYawErrorDeg = 0.0f;
+	float ResetSpeedKmh = 0.0f;
+	int32 ResetGroundedWheels = 0;
+	FVector ResetLocationDelta = FVector::ZeroVector;
 	float StartYawDegrees = 0.0f;
 	float EndYawDegrees = 0.0f;
 	int32 InitialGroundedWheels = 0;

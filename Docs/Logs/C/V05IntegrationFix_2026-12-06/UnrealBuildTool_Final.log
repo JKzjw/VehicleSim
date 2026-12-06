@@ -1,0 +1,110 @@
+Log started at 12/06/2026 19:22:20 (2026-12-06T11:22:20Z)
+Resolved project argument C:\Users\mali\VehicleSim_C_V05_Final\VehicleSim.uproject to C:\Users\mali\VehicleSim_C_V05_Final\VehicleSim.uproject
+No config file at C:\ProgramData\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\Users\mali\AppData\Local\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\Users\mali\Documents\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Configuration will be read from:
+  C:\Users\mali\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (C:\Users\mali\VehicleSim_C_V05_Final\Intermediate\Build\XmlConfigCache.bin): C:\Users\mali\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (C:\Users\mali\VehicleSim_C_V05_Final\Intermediate\Build\XmlConfigCache.bin): C:\Users\mali\VehicleSim_C_V05_Final\Saved\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (C:\Users\mali\VehicleSim_C_V05_Final\Intermediate\Build\XmlConfigCache.bin): C:\Users\mali\AppData\Local\UnrealEngine\Intermediate\Build\UnrealBuildTool.Env.BuildConfiguration.xml
+Setting temp directory to 'C:\Users\mali\AppData\Local\Temp\UnrealBuildTool\d4c603e9'
+    Registering build platform: UnrealBuildTool.AndroidPlatformFactory
+    Registering build platform: UnrealBuildTool.IOSPlatformFactory
+    Registering build platform: UnrealBuildTool.LinuxPlatformFactory
+    Registering build platform: UnrealBuildTool.MacPlatformFactory
+    Registering build platform: UnrealBuildTool.TVOSPlatformFactory
+    Registering build platform: UnrealBuildTool.WindowsPlatformFactory
+Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (1)
+Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (2)
+Found Windows 10 SDK version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
+Found Universal CRT version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
+Win64 Installed SDK(s): MinVersion_Sdk=10.0.19041.0, MaxVersion_Sdk=10.9.99999.0, CurrentVersion_Sdk=10.0.26100.0, Version_AutoSdk=10.0.22621.0, CurrentVersion_AutoSdk=
+        Registering build platform: Win64 - buildable: True
+    Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
+Command line: "C:\Program Files\UE_5.8\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" VehicleSimEditor Win64 Development -Project=C:\Users\mali\VehicleSim_C_V05_Final\VehicleSim.uproject -WaitMutex -FromMsBuild -ForceUnity -DisableAdaptiveUnity -NoUBA -UBARootDir=C:\Users\mali\AppData\Local\Temp\UBA_VehicleSim_C_V05_Final
+Log file: C:\Users\mali\AppData\Local\UnrealBuildTool\Log.txt
+Deleting old log file: C:\Users\mali\AppData\Local\UnrealBuildTool\Log-backup-2026.11.26-01.47.33.txt
+Deleting old log file: C:\Users\mali\AppData\Local\UnrealBuildTool\Log-backup-2026.11.26-01.47.33.json
+
+Determining max actions to execute in parallel (16 physical cores, 32 logical cores)
+  Executing up to 16 processes, one per physical core
+Using 'git status' to determine working set for adaptive non-unity build (C:\Users\mali\VehicleSim_C_V05_Final).
+UbaSessionServer - Disable remote execution (remote sessions will finish current processes)
+Skipping C:\Program Files\UE_5.8\Engine\Intermediate\Build\BuildRules\UE5Rules.dll: File is installed
+Skipping C:\Program Files\UE_5.8\Engine\Intermediate\Build\BuildRules\UE5ProgramRules.dll: File is installed
+Building UnrealEditor - VehicleSimEditor - Win64 - Development
+Generated code is up to date.
+Checking for live coding mutex: Global\LiveCoding_C++Program Files+UE_5.8+Engine+Binaries+Win64+UnrealEditor.exe
+Deleting outdated item: C:\Users\mali\VehicleSim_C_V05_Final\Binaries\Win64\UnrealEditor-VehicleSim.pdb
+Deleting outdated item: C:\Users\mali\VehicleSim_C_V05_Final\Intermediate\Build\Win64\x64\UnrealEditor\Development\VehicleSim\UnrealEditor-VehicleSim.lib
+Building VehicleSimEditor...
+===== Toolchain Information =====
+Using ISPC compiler (C:\Program Files\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.50.35728 toolchain (C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 4 action(s)
+  CPU 16 physical cores, 32 logical cores
+  Memory 31.05 GB physical, 26.93 GB/63.05 GB committed
+  UBA Storage capacity 40 GB
+  UBA RootDir C:\Users\mali\AppData\Local\Temp\UBA_VehicleSim_C_V05_Final
+Cache bucket 493170263 used. Action: Compile [x64] Module.VehicleSim.cpp ()
+Cache bucket 416513229 used. Action: Link [x64] UnrealEditor-VehicleSim.dll ()
+All processes queued
+[1/4] Compile [x64] Module.VehicleSim.cpp [NoUba]
+[2/4] Link [x64] UnrealEditor-VehicleSim.lib [NoUba]
+  ￕ�ￔￚﾴﾴﾽﾨ﾿￢ C:/Users/mali/VehicleSim_C_V05_Final/Intermediate/Build/Win64/x64/UnrealEditor/Development/VehicleSim/UnrealEditor-VehicleSim.lib ﾺￍﾶￔￏ￳ C:/Users/mali/VehicleSim_C_V05_Final/Intermediate/Build/Win64/x64/UnrealEditor/Development/VehicleSim/UnrealEditor-VehicleSim.exp
+[3/4] Link [x64] UnrealEditor-VehicleSim.dll [NoUba]
+[4/4] WriteMetadata VehicleSimEditor.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 19.26 seconds
+Output binary: C:\Program Files\UE_5.8\Engine\Binaries\Win64\UnrealEditor.exe
+WriteFileIfChanged() wrote 0 changed files of 1 requested writes.
+
+Timeline:
+[  0.000]  +0.553 Main
+   0.027          [  0.027]  +0.140 Apply XmlConfig
+   0.171          [  0.171]  +0.155 AddTelemetry
+   0.358          [  0.358]  +0.194 RegisterPlatforms
+[  0.553]  +0.480 <unknown>
+[  1.034]  +0.069 ParseCommandLine
+[  1.103]  +0.827 <unknown>
+[  1.931]  +0.372 LoadMakefile
+[  2.332]  +0.026 FindPlugins
+   2.356          [  0.023]  +0.061 EngineRulesPlugins
+   2.369             0.037          [  0.013]  +0.044 MakefileValid
+[  2.422]  +0.028 EngineRulesFetchDirs
+[  2.461]  +0.013 EngineRulesAssembly
+[  2.475]  +0.001 ProgramRulesAssembly
+[  2.477]  +0.005 ProjectRulesAssembly
+[  2.482]  +0.491 CreateTargetRules
+[  3.086]  +0.005 CppDependencyCache
+[  3.114]  +0.147 VehicleSimEditor Win64 Development
+[  3.263]  +0.034 UHTWait
+   3.266          [  0.002]  +0.029 UHTManifest
+   3.295          [  0.032]  +0.023 UHTTimestamps
+[  3.326]  +0.006 CppDependencyCache
+[  3.333]  +0.093 Preparing ActionGraph
+   3.357          [  0.024]  +0.006 LinkActions
+   3.363             0.030          [  0.005]  +0.000 DetectActionGraphCycles
+   3.364          [  0.030]  +0.000 GatherPrerequisiteActions
+   3.366          [  0.032]  +0.000 CppDependencyCacheWait
+   3.367          [  0.033]  +0.033 GatherOutdatedActions
+   3.404          [  0.071]  +0.009 LinkActions
+   3.404             0.071          [  0.000]  +0.000 DetectActionGraphCycles
+   3.416          [  0.083]  +0.008 DeleteOutdatedProducedItems
+   3.424          [  0.091]  +0.001 SaveActionHistory
+   3.426          [  0.093]  +0.000 CreateDirectoriesForProducedItems
+[  3.443]  +0.122 GarbageCollect
+[  3.566] +19.144 <unknown>
+[ 22.710]  +0.000 Deploying targets
+[ 22.714]  +0.000 GitWait
+[ 22.716]  +0.000 DisconnectCache
+[ 22.721]  +0.001 SaveCasTable
+[ 22.727]  +0.100 Saving caches
+[ 22.830]  +0.005 TelemetryService.FlushEvents
+[ 22.837]
+
+Result: Succeeded
+Total execution time: 22.84 seconds

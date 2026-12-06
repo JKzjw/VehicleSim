@@ -135,6 +135,7 @@ void UVehicleChaosPhysicsComponent::BeginPlay()
 		// the profile instead of the component's placeholder defaults.
 		ResetVehicle();
 	}
+	ApplyWheelDimensions();
 	SetSleeping(false);
 	const bool bLegacyWheelTuning = FParse::Param(
 		FCommandLine::Get(),
@@ -197,6 +198,64 @@ void UVehicleChaosPhysicsComponent::ConfigureWheelSetups()
 		PhysicsProfile
 			? PhysicsProfile->RearRightWheelOffset
 			: FVector(-374.867f, 90.623f, 47.686f));
+}
+
+void UVehicleChaosPhysicsComponent::CreateVehicle()
+{
+	// Chaos computes sprung masses as if the supplied spring positions are
+	// relative to the center of mass, but the same positions initialize the
+	// runtime suspension traces. Feed COM-relative positions during setup so
+	// the mass distribution is valid, then restore body-local positions for
+	// the actual wheel/ground contact path.
+	bUsingWheelPositionsRelativeToCOM = true;
+	Super::CreateVehicle();
+	bUsingWheelPositionsRelativeToCOM = false;
+
+	if (!VehicleSimulationPT.IsValid()
+		|| !VehicleSimulationPT->PVehicle)
+	{
+		return;
+	}
+
+	Chaos::FSimpleWheeledVehicle& Vehicle =
+		*VehicleSimulationPT->PVehicle;
+	const int32 SuspensionCount = FMath::Min(
+		WheelSetups.Num(),
+		Vehicle.Suspension.Num());
+	for (int32 WheelIndex = 0;
+		WheelIndex < SuspensionCount;
+		++WheelIndex)
+	{
+		const FVector BodyLocalPosition =
+			Super::GetWheelRestingPosition(WheelSetups[WheelIndex]);
+		Vehicle.Suspension[WheelIndex].SetLocalRestingPosition(
+			BodyLocalPosition);
+	}
+	ApplyWheelDimensions();
+}
+
+void UVehicleChaosPhysicsComponent::ApplyWheelDimensions()
+{
+	if (!PhysicsProfile || Wheels.IsEmpty())
+	{
+		return;
+	}
+
+	for (int32 WheelIndex = 0; WheelIndex < Wheels.Num(); ++WheelIndex)
+	{
+		if (UChaosVehicleWheel* Wheel = Wheels[WheelIndex])
+		{
+			Wheel->WheelRadius =
+				FMath::Max(PhysicsProfile->WheelRadiusCm, 1.0f);
+			Wheel->WheelWidth =
+				FMath::Max(PhysicsProfile->WheelWidthCm, 1.0f);
+			Wheel->WheelMass =
+				FMath::Max(PhysicsProfile->WheelMassKg, 1.0f);
+		}
+		SetWheelRadius(
+			WheelIndex,
+			FMath::Max(PhysicsProfile->WheelRadiusCm, 1.0f));
+	}
 }
 
 void UVehicleChaosPhysicsComponent::ApplyVehicleProfile(
@@ -397,7 +456,7 @@ void UVehicleChaosPhysicsComponent::ApplyWheelSuspension(
 	int32 WheelIndex,
 	float Stiffness,
 	float Damping,
-		float LoadRatio,
+	float LoadRatio,
 	float Preload,
 	float MaxRaise,
 	float MaxDrop)
@@ -443,10 +502,13 @@ void UVehicleChaosPhysicsComponent::ApplyWheelSteeringAngle(
 FVector UVehicleChaosPhysicsComponent::GetWheelRestingPosition(
 	const FChaosWheelSetup& WheelSetup)
 {
-	// This value drives both spring-mass distribution and the physical wheel
-	// constraints. Keep the actual body-local wheel position here; shifting it
-	// into COM space moves the wheel bodies away from the visual chassis.
-	return Super::GetWheelRestingPosition(WheelSetup);
+	const FVector BodyLocalPosition =
+		Super::GetWheelRestingPosition(WheelSetup);
+	if (bUsingWheelPositionsRelativeToCOM)
+	{
+		return BodyLocalPosition - CenterOfMassOverride;
+	}
+	return BodyLocalPosition;
 }
 
 void UVehicleChaosPhysicsComponent::ApplyDriveInput(
@@ -557,9 +619,9 @@ void UVehicleChaosPhysicsComponent::ResetVehiclePhysics(
 		ResetVehicle();
 	}
 	SetSleeping(false);
-	// ResetVehicle recreates the simulation and forces neutral, so engage the
-	// forward gear only after the reset has completed.
-	EnsureDriveGearEngaged();
+	// Keep the transmission neutral after a reset. Engaging first gear here
+	// makes the idle engine creep the vehicle during stationary acceptance.
+	// ApplyDriveInput re-engages first gear as soon as throttle is requested.
 
 	if (UPrimitiveComponent* Primitive = GetOwner()
 		? Cast<UPrimitiveComponent>(GetOwner()->GetRootComponent())

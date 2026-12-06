@@ -82,7 +82,9 @@ public:
 	float MaxBrakeTorqueNm = 2200.0f;
 
 private:
+	virtual void CreateVehicle() override;
 	void ConfigureWheelSetups();
+	void ApplyWheelDimensions();
 	void ConfigureEngineTorqueCurve();
 	void EnsureDriveGearEngaged();
 	bool ApplyRuntimeWheelTuning();
@@ -103,5 +105,6 @@ private:
 	virtual FVector GetWheelRestingPosition(
 		const FChaosWheelSetup& WheelSetup) override;
 
+	bool bUsingWheelPositionsRelativeToCOM = false;
 	int32 RuntimeWheelTuningAttempts = 0;
 };

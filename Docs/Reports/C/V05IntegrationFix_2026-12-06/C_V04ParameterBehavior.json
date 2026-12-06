@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "testKind": "real_vehicle_parameter_behavior",
+  "vehicleId": "V04",
+  "mass": {"passed": true, "low1400ImpulseSpeedKmh": 4.616, "high2800ImpulseSpeedKmh": 2.308},
+  "torque": {"passed": true, "low120SpeedKmh": 12.564, "high900SpeedKmh": 51.554},
+  "brake": {"passed": true, "low10EntryKmh": 35.886, "low10RemainingKmh": 31.474, "high8000EntryKmh": 35.891, "high8000RemainingKmh": 0.353},
+  "friction": {"passed": true, "low015LateralRemainingKmh": 13.204, "high30LateralRemainingKmh": 0.099},
+  "suspension": {"passed": true, "lowMinZ": -24.986, "lowFinalZ": -23.986, "lowPeakSpringForce": 4610311.000, "lowMinLength": 0.0000, "highMinZ": -24.999, "highFinalZ": 3.206, "highPeakSpringForce": 5709018.500, "highMinLength": 0.0000}
+}

@@ -12,6 +12,7 @@
 #include "Systems/VehicleSceneManagerSubsystem.h"
 #include "TimerManager.h"
 #include "UI/VehiclePhysicsPanelWidget.h"
+#include "Vehicles/VehicleActor.h"
 #include "Verification/VehicleS03Stage5AcceptanceRunner.h"
 #include "Verification/VehicleV04HeadOnRunner.h"
 #include "Verification/VehicleV04EnvironmentRunner.h"
@@ -98,13 +99,40 @@ void AVehicleSimGameModeBase::ShowPhysicsPanel()
 	FActorSpawnParameters CameraSpawnParameters;
 	CameraSpawnParameters.SpawnCollisionHandlingOverride =
 		ESpawnActorCollisionHandlingMethod::AlwaysSpawn;
-	const FVector CameraLocation(1100.0f, -700.0f, 360.0f);
-	const FRotator CameraRotation =
-		(FVector(620.0f, 0.0f, 80.0f) - CameraLocation).Rotation();
+	FVector CameraTarget(620.0f, 0.0f, 80.0f);
+	float CameraDistance = 1500.0f;
+	if (UGameInstance* GameInstance = GetGameInstance())
+	{
+		if (UVehicleSceneManagerSubsystem* Manager =
+			GameInstance->GetSubsystem<UVehicleSceneManagerSubsystem>())
+		{
+			const TArray<AVehicleActor*> Vehicles =
+				Manager->GetSpawnedVehicles();
+			if (Vehicles.Num() > 0 && IsValid(Vehicles[0]))
+			{
+				CameraTarget =
+					Vehicles[0]->GetActorLocation()
+					+ FVector(0.0f, 0.0f, 80.0f);
+				const FBox Bounds =
+					Vehicles[0]->GetComponentsBoundingBox(true);
+				if (Bounds.IsValid)
+				{
+					CameraDistance = FMath::Max(
+						static_cast<float>(
+							Bounds.GetExtent().Size()) * 2.5f,
+						1000.0f);
+				}
+			}
+		}
+	}
+	const FVector CameraDirection =
+		FVector(0.8f, 0.8f, 0.35f).GetSafeNormal();
+	const FVector CameraLocation =
+		CameraTarget + CameraDirection * CameraDistance;
 	if (ACameraActor* Camera = GetWorld()->SpawnActor<ACameraActor>(
 		ACameraActor::StaticClass(),
 		CameraLocation,
-		CameraRotation,
+		(CameraTarget - CameraLocation).Rotation(),
 		CameraSpawnParameters))
 	{
 		Camera->SetActorLabel(TEXT("C_PhysicsUI_Camera"));

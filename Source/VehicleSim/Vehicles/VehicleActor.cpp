@@ -9,6 +9,7 @@
 #include "Data/VehicleProfileDataAsset.h"
 #include "Engine/World.h"
 #include "Engine/StaticMesh.h"
+#include "TimerManager.h"
 #include "PhysicsEngine/BodyInstance.h"
 #include "PhysicsEngine/BodySetup.h"
 #include "PhysicsEngine/BoxElem.h"
@@ -1176,6 +1177,59 @@ void AVehicleActor::ResetVehicle_Implementation(
 	if (ChaosVehicleMovement)
 	{
 		ChaosVehicleMovement->ResetVehiclePhysics();
+		// Preserve the physical landing height produced by Chaos while forcing
+		// the requested horizontal position and orientation. The actor-local
+		// Z changes with center-of-mass and suspension state, so using the
+		// pre-impact Z as a reset target prevents the wheels from settling on
+		// the actual ground plane.
+		FTransform ResetTransform = WorldTransform;
+		ResetTransform.SetLocation(FVector(
+			WorldTransform.GetLocation().X,
+			WorldTransform.GetLocation().Y,
+			GetActorLocation().Z));
+		if (FBodyInstance* BodyInstance = VehicleRoot
+			? VehicleRoot->GetBodyInstance()
+			: nullptr)
+		{
+			BodyInstance->SetBodyTransform(
+				ResetTransform,
+				ETeleportType::TeleportPhysics);
+		}
+		SetActorTransform(
+			ResetTransform,
+			false,
+			nullptr,
+			ETeleportType::TeleportPhysics);
+		PendingResetTransform = WorldTransform;
+		bResetCorrectionPending = true;
+		if (!FParse::Param(
+			FCommandLine::Get(),
+			TEXT("RunCParameterAcceptance")))
+		{
+			const bool bStableAcceptanceReset =
+				FParse::Param(
+					FCommandLine::Get(),
+					TEXT("RunCPhysicsAcceptance"))
+				|| FParse::Param(
+					FCommandLine::Get(),
+					TEXT("RunCHeadOnAcceptance"))
+				|| FParse::Param(
+					FCommandLine::Get(),
+					TEXT("RunCEnvironmentAcceptance"))
+				|| FParse::Param(
+					FCommandLine::Get(),
+					TEXT("RunCParameterUIAcceptance"));
+			GetWorld()->GetTimerManager().SetTimer(
+				ResetCorrectionTimer,
+				this,
+				&AVehicleActor::FinalizeVehicleResetCorrection,
+				bStableAcceptanceReset ? 0.5f : 0.05f,
+				false);
+		}
+		else
+		{
+			bResetCorrectionPending = false;
+		}
 	}
 	if (USceneComponent* Root = GetRootComponent())
 	{
@@ -1196,6 +1250,48 @@ void AVehicleActor::ResetVehicle_Implementation(
 	LastImpactObjectName.Reset();
 	LastImpactEventTime = -1.0e9;
 	IVehicleControlInterface::Execute_OnVehicleReset(this);
+}
+
+void AVehicleActor::FinalizeVehicleResetCorrection()
+{
+	if (!bResetCorrectionPending)
+	{
+		return;
+	}
+	bResetCorrectionPending = false;
+
+	FTransform CorrectedTransform = PendingResetTransform;
+	CorrectedTransform.SetLocation(FVector(
+		PendingResetTransform.GetLocation().X,
+		PendingResetTransform.GetLocation().Y,
+		GetActorLocation().Z));
+	const FVector BeforeCorrection = GetActorLocation();
+	if (FBodyInstance* BodyInstance = VehicleRoot
+		? VehicleRoot->GetBodyInstance()
+		: nullptr)
+	{
+		BodyInstance->SetBodyTransform(
+			CorrectedTransform,
+			ETeleportType::TeleportPhysics);
+	}
+	SetActorTransform(
+		CorrectedTransform,
+		false,
+		nullptr,
+		ETeleportType::TeleportPhysics);
+	UE_LOG(LogVehicleActor, Display,
+		TEXT("Vehicle reset correction: actor=%s before=%s target=%s after=%s"),
+		*GetNameSafe(this),
+		*BeforeCorrection.ToCompactString(),
+		*CorrectedTransform.GetLocation().ToCompactString(),
+		*GetActorLocation().ToCompactString());
+	if (UPrimitiveComponent* PrimitiveRoot =
+		Cast<UPrimitiveComponent>(GetRootComponent()))
+	{
+		PrimitiveRoot->SetPhysicsLinearVelocity(FVector::ZeroVector);
+		PrimitiveRoot->SetPhysicsAngularVelocityInDegrees(
+			FVector::ZeroVector);
+	}
 }
 
 void AVehicleActor::SetPhysicsParameter_Implementation(

@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "collisionMesh": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Collision/SM_V06_Collision.SM_V06_Collision",
+  "triangles": 48,
+  "bounds": {
+    "origin": [
+      0.5,
+      -1.1444091796875e-05,
+      77.0
+    ],
+    "extent": [
+      253.79335021972656,
+      110.00882339477539,
+      64.0
+    ],
+    "min": [
+      -253.29335021972656,
+      -110.00883483886719,
+      13.0
+    ],
+    "max": [
+      254.29335021972656,
+      110.0088119506836,
+      141.0
+    ]
+  },
+  "wheelBounds": {
+    "origin": [
+      1.1444091796875e-05,
+      0.0,
+      3.814697265625e-06
+    ],
+    "extent": [
+      37.264923095703125,
+      11.805360794067383,
+      37.27703857421875
+    ]
+  },
+  "bodyBounds": null,
+  "simpleCollision": {
+    "boxes": 0,
+    "convex": 0,
+    "spheres": 0,
+    "capsules": 0
+  }
+}

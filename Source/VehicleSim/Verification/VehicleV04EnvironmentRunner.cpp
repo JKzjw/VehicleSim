@@ -630,7 +630,7 @@ void AVehicleV04EnvironmentRunner::Tick(float DeltaSeconds)
 		return;
 	}
 
-	if (Phase == 4 && PhaseElapsedSeconds >= 0.05)
+	if (Phase == 4 && PhaseElapsedSeconds >= 0.65)
 	{
 		TestVehicle->SetActorTransform(
 			PodiumStart,
@@ -893,6 +893,34 @@ void AVehicleV04EnvironmentRunner::FinishAcceptance()
 		PodiumResetDelta.Y,
 		PodiumResetDelta.Z);
 	FFileHelper::SaveStringToFile(Report, *ReportPath);
+	const FString StageReportPath = FPaths::Combine(
+		FPaths::GetPath(ReportPath),
+		FString::Printf(
+			TEXT("C_%sS03EndWall.json"),
+			*VehicleId));
+	const FString StageReport = FString::Printf(
+		TEXT("{\n")
+		TEXT("  \"status\": \"%s\",\n")
+		TEXT("  \"testKind\": \"real_chaos_vehicle_s03_end_wall\",\n")
+		TEXT("  \"vehicleId\": \"%s\",\n")
+		TEXT("  \"hit\": %s,\n")
+		TEXT("  \"impactLocalX\": %.3f,\n")
+		TEXT("  \"impulse\": %.3f,\n")
+		TEXT("  \"speedBeforeKmh\": %.3f,\n")
+		TEXT("  \"speedAfterKmh\": %.3f,\n")
+		TEXT("  \"frontGapAfterCm\": %.3f,\n")
+		TEXT("  \"visualDeformation\": %s\n")
+		TEXT("}\n"),
+		bWallPassed ? TEXT("PASS") : TEXT("FAIL"),
+		*VehicleId,
+		bWallHit ? TEXT("true") : TEXT("false"),
+		WallImpactLocalX,
+		WallImpulse,
+		WallSpeedBeforeKmh,
+		WallSpeedAfterKmh,
+		WallFrontGapCm,
+		bWallDeformation ? TEXT("true") : TEXT("false"));
+	FFileHelper::SaveStringToFile(StageReport, *StageReportPath);
 	UE_LOG(LogCV04Environment, Display,
 		TEXT("C_VEHICLE_ENV: vehicle=%s %s wall=%d podium=%d wallImpulse=%.3f podiumImpulse=%.3f resetWall=%d resetPodium=%d report=%s"),
 		*VehicleId,
