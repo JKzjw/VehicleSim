@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "levelPath": "/Game/VehicleSim/Art/Scenes/S03_Showroom/L_S03_Showroom",
+  "visualActor": "S03_Showroom_Visual",
+  "visualCollisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+  "visualCollisionProfile": "NoCollision",
+  "floorActor": "S03_COL_SimpleFloorActor",
+  "floorCollisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+  "floorCollisionProfile": "BlockAll",
+  "spawns": {
+    "S03_Spawn_Vehicle_A": {
+      "locationCm": [
+        -650.0,
+        -580.0,
+        10.0
+      ],
+      "yawDegrees": 90.0
+    },
+    "S03_Spawn_Vehicle_B": {
+      "locationCm": [
+        650.0,
+        580.0,
+        10.0
+      ],
+      "yawDegrees": -90.0
+    }
+  }
+}

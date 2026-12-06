@@ -1,0 +1,243 @@
+LogInit: Display: Running engine for game: VehicleSim
+LogCore: Warning: UTS: Timed out waiting for the Unreal Trace Server process to start
+LogCore: Display: Requested channels: 'cpu,gpu,frame,log,bookmark,screenshot,region'
+LogTrace: Display: Control listening on port 1985
+LogCsvProfiler: Display: Metadata set : platform="Windows"
+LogCsvProfiler: Display: Metadata set : config="Development"
+LogCsvProfiler: Display: Metadata set : buildversion="++UE5+Release-5.8-CL-58902052"
+LogCsvProfiler: Display: Metadata set : engineversion="5.8.4-58902052+++UE5+Release-5.8"
+LogCsvProfiler: Display: Metadata set : enginereleaseversion="5.8.4"
+LogCsvProfiler: Display: Metadata set : os="Windows 11 (26H2) [10.0.26300.9974] "
+LogCsvProfiler: Display: Metadata set : cpu="GenuineIntel|Intel(R) Core(TM) i9-14900HX"
+LogCsvProfiler: Display: Metadata set : pgoenabled="0"
+LogCsvProfiler: Display: Metadata set : pgoprofilingenabled="0"
+LogCsvProfiler: Display: Metadata set : ltoenabled="0"
+LogCsvProfiler: Display: Metadata set : asan="0"
+LogCsvProfiler: Display: Metadata set : mergedmodules="0"
+LogCsvProfiler: Display: Metadata set : compacttset="0"
+LogCsvProfiler: Display: Metadata set : commandline="" -Project=C:\Users\lhjnc\Documents\Codex\2026-12-05\g1-c-b-s03-verify\work\VehicleSim_merge_meta\VehicleSim.uproject /Game/VehicleSim/Art/Scenes/S03_Showroom/L_S03_Showroom -game -NullRHI -CVehicleId=V04 -RunCPhysicsAcceptance -ExitAfterCPhysicsAcceptance -CPhysicsSkipParameterMutations -CPhysicsDisableChassisCollisionDuringDrive -unattended -nosplash -nop4 -NoSound -NoSDKValidation -SkipZenStore -stdout""
+LogCsvProfiler: Display: Metadata set : loginid="bb4b56ec40efcee4a0d32681bb33991a"
+LogCsvProfiler: Display: Metadata set : llm="0"
+LogCsvProfiler: Display: Metadata set : zenstreaming="0"
+LogCsvProfiler: Display: Metadata set : systemresolution.resx="1280"
+LogCsvProfiler: Display: Metadata set : systemresolution.resy="720"
+LogAudio: Display: Audio Device Manager not initializing due to all audio being disabled. If this is not intentional, please check command line arguments for "-nosound".
+LogConfig: Display: Loading Android ini files took 0.11 seconds
+LogConfig: Display: Loading Mac ini files took 0.11 seconds
+LogConfig: Display: Loading IOS ini files took 0.11 seconds
+LogConfig: Display: Loading VulkanPC ini files took 0.12 seconds
+LogConfig: Display: Loading VisionOS ini files took 0.13 seconds
+LogConfig: Display: Loading TVOS ini files took 0.13 seconds
+LogConfig: Display: Loading Windows ini files took 0.13 seconds
+LogConfig: Display: Loading Unix ini files took 0.14 seconds
+LogConfig: Display: Loading Linux ini files took 0.15 seconds
+LogAnalytics: Display: Provider StudioTelemetry.Provider.Log is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.CSV is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.Horde is disabled for this application
+LogAsyncCompilation: Display: MemorySharingInfo: UsedMemory=310MiB, MaxMemoryAvailable=49804MiB
+RenderDocPlugin: Display: RenderDoc plugin will not be loaded. Use '-AttachRenderDoc' on the cmd line or enable 'renderdoc.AutoAttach' in the plugin settings.
+LogStreaming: Display: AsyncLoading2 - Created: Async Loading Thread: false, Async Post Load: false, Multithreaded: false
+[2026.12.05-14.17.45:218][  0]LogCsvProfiler: Display: Metadata set : systemresolution.resx="1707"
+[2026.12.05-14.17.45:218][  0]LogCsvProfiler: Display: Metadata set : systemresolution.resy="1067"
+[2026.12.05-14.17.45:220][  0]LogHAL: Display: Platform has ~ 32 GB [33970458624 / 34359738368 / 32], which maps to Largest [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2026.12.05-14.17.45:240][  0]LogCsvProfiler: Display: Metadata set : extradevelopmentmemorymb="0"
+[2026.12.05-14.17.45:241][  0]LogObj: Display: Attempting to load config data for Default__DownlinkBandwidthManagerConfig before the Class has been constructed/registered/linked (likely during module loading or early startup). This will result in the load silently failing and should be fixed.
+[2026.12.05-14.17.45:775][  0]LogWindowsTouchpad: Display: CacheForceMaxTouchpadSensitivityMode SetMaxTouchpadSensitivity
+[2026.12.05-14.17.45:780][  0]LogObj: Display: Attempting to load config data for Default__SlateThemeManager before the Class has been constructed/registered/linked (likely during module loading or early startup). This will result in the load silently failing and should be fixed.
+[2026.12.05-14.17.45:841][  0]LogCsvProfiler: Display: Metadata set : verbatimrhiname="Null"
+[2026.12.05-14.17.45:841][  0]LogCsvProfiler: Display: Metadata set : rhiname="Null"
+[2026.12.05-14.17.45:841][  0]LogCsvProfiler: Display: Metadata set : rhifeaturelevel="SM6"
+[2026.12.05-14.17.45:842][  0]LogCsvProfiler: Display: Metadata set : shaderplatform="PCD3D_SM6"
+[2026.12.05-14.17.45:842][  0]LogCsvProfiler: Display: Metadata set : gpu=""
+[2026.12.05-14.17.45:842][  0]LogCsvProfiler: Display: Metadata set : gpudriver=""
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" -Mode=ValidatePlatforms -OutputSDKs  -AllPlatforms  -project="C:/Users/lhjnc/Documents/Codex/2026-12-05/g1-c-b-s03-verify/work/VehicleSim_merge_meta/VehicleSim.uproject" -log="C:/Users/lhjnc/Documents/Codex/2026-12-05/g1-c-b-s03-verify/work/VehicleSim_merge_meta/Saved/Logs/AutoSDKInfo.txt" -verbose -timestamps
+Log file: C:\Users\lhjnc\Documents\Codex\2026-12-05\g1-c-b-s03-verify\work\VehicleSim_merge_meta\Saved\Logs\AutoSDKInfo.txt
+##PlatformValidate: Win64 VALID 10.0.22621.0
+##PlatformValidate: Mac INVALID 26.1.1
+##PlatformValidate: IOS INVALID 26.1.1
+##PlatformValidate: Android INVALID r27c
+##PlatformValidate: Linux INVALID v26_clang-20.1.8-rockylinux8
+##PlatformValidate: LinuxArm64 INVALID <UNKNOWN>
+##PlatformValidate: TVOS INVALID 26.1.1
+##PlatformValidate: VisionOS INVALID <UNKNOWN>
+Unable to find required SDK version 'MainVersion' for platform LinuxArm64. Check your SDK.json files
+Unable to find required SDK version 'MainVersion' for platform VisionOS. Check your SDK.json files
+Trace written to file C:\Users\lhjnc\Documents\Codex\w\ue\AppData\Local\UnrealBuildTool\Trace.uba with size 310b
+[2026.12.05-14.17.46:570][  0]LogTextureFormatASTC: Display: ASTCEnc version 5.0.1 library loaded
+[2026.12.05-14.17.46:570][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatASTC
+[2026.12.05-14.17.46:570][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatDXT
+[2026.12.05-14.17.46:570][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatETC2
+[2026.12.05-14.17.46:570][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatIntelISPCTexComp
+[2026.12.05-14.17.46:570][  0]LogTextureFormatOodle: Display: Oodle Texture TFO init; latest sdk version = 2.9.16
+[2026.12.05-14.17.46:570][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.16.dll
+[2026.12.05-14.17.46:571][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatOodle
+[2026.12.05-14.17.46:571][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatUncompressed
+[2026.12.05-14.17.46:613][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+[2026.12.05-14.17.46:613][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsEditor'
+[2026.12.05-14.17.46:613][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+[2026.12.05-14.17.46:613][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+[2026.12.05-14.17.46:613][  0]LogTargetPlatformManager: Display: Building Assets For WindowsEditor
+[2026.12.05-14.17.46:618][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2026.12.05-14.17.47:020][  0]LogDerivedDataCache: Display: ../../../Engine/DerivedDataCache/Compressed.ddp: Opened pak cache for reading. (1666 MiB)
+[2026.12.05-14.17.47:022][  0]LogZenServiceInstance: Display: Launching zen utility 'E:/UE_5.8/Engine/Binaries/Win64/zen.exe service status'.
+[2026.12.05-14.17.47:239][  0]LogZenServiceInstance: Display: Writing plugin version info to 'C:/Users/lhjnc/Documents/Codex/w/ue/AppData/Local/UnrealEngine/Common/Zen/Install/zen_plugin_versions.json'
+[2026.12.05-14.17.47:240][  0]LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/lhjnc/Documents/Codex/w/ue/AppData/Local/UnrealEngine/5.8/Saved/Zen/zen.version', version: '5.8.13-202605190912-windows-x64-release-094f62c2'
+[2026.12.05-14.17.47:240][  0]LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/lhjnc/Documents/Codex/w/ue/AppData/Local/UnrealEngine/Common/Zen/Install/zen.version', version: '5.8.13-202605190912-windows-x64-release-094f62c2'
+[2026.12.05-14.17.47:240][  0]LogZenServiceInstance: Display: Installed service at 'C:/Users/lhjnc/Documents/Codex/w/ue/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe' is up to date
+[2026.12.05-14.17.47:241][  0]LogZenServiceInstance: Display: Launching executable 'C:/Users/lhjnc/Documents/Codex/w/ue/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe', working dir 'C:/Users/lhjnc/Documents/Codex/w/ue/AppData/Local/UnrealEngine/Common/Zen/Install', data dir 'C:/Users/lhjnc/Documents/Codex/w/ue/AppData/Local/UnrealEngine/Common/Zen/Data', args '--port 8558 --data-dir C:\Users\lhjnc\Documents\Codex\w\ue\AppData\Local\UnrealEngine\Common\Zen\Data --http asio --gc-cache-duration-seconds 1209600 --gc-interval-seconds 21600 --gc-low-diskspace-threshold 2147483648 --cache-bucket-limit-overwrites --quiet --restrict-content-types --allow-external-oidctoken-exe=false --plugins-config "C:/Users/lhjnc/Documents/Codex/w/ue/AppData/Local/UnrealEngine/Common/Zen/Install/zen_plugins_v1.json" --security-config-path "C:/Users/lhjnc/Documents/Codex/w/ue/AppData/Local/UnrealEngine/Common/Zen/Install/security-config.json" --owner-pid 41196  --child-id Zen_41196_Startup'
+[2026.12.05-14.17.49:633][  0]LogZenServiceInstance: Display: Unreal Zen Storage Server HTTP service at http://[::1]:8558 status: OK!.
+[2026.12.05-14.17.49:637][  0]LogDerivedDataCache: Display: ZenLocal: Using ZenServer HTTP service at [::1] with namespace ue.ddc. Status: OK!.
+[2026.12.05-14.17.49:648][  0]LogDerivedDataCache: Display: C:/Users/lhjnc/Documents/Codex/w/ue/AppData/Local/UnrealEngine/Common/DerivedDataCache: Performance: Latency=0.06ms. RandomReadSpeed=615.89MBs, RandomWriteSpeed=117.41MBs. Assigned SpeedClass 'Local'
+[2026.12.05-14.17.49:651][  0]LogShaderCompilers: Display: No distributed shader compiler controller found
+[2026.12.05-14.17.49:651][  0]LogShaderCompilers: Display: Using 16 local workers for shader compilation
+[2026.12.05-14.17.49:665][  0]LogShaderCompilers: Display: Compiling shader autogen file: C:/Users/lhjnc/Documents/Codex/2026-12-05/g1-c-b-s03-verify/work/VehicleSim_merge_meta/Intermediate/ShaderAutogen/PCD3D_SM6/AutogenShaderHeaders.ush
+[2026.12.05-14.17.49:665][  0]LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+[2026.12.05-14.17.51:140][  0]LogDeviceProfileManager: Display: Deviceprofile LinuxArm64Editor not found.
+[2026.12.05-14.17.51:141][  0]LogDeviceProfileManager: Display: Deviceprofile LinuxArm64 not found.
+[2026.12.05-14.17.51:224][  0]LogCsvProfiler: Display: Metadata set : deviceprofile="WindowsEditor"
+[2026.12.05-14.17.51:229][  0]LogStreaming: Display: FlushAsyncLoading(1): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.05-14.17.51:277][  0]LogTextureEncodingSettings: Display: Texture Encode Speed: Final (cook).
+[2026.12.05-14.17.51:277][  0]LogTextureEncodingSettings: Display: Oodle Texture Encode Speed settings: Fast: RDO Off Lambda=0, Effort=Normal Final: RDO Off Lambda=0, Effort=Normal
+[2026.12.05-14.17.51:277][  0]LogTextureEncodingSettings: Display: Shared linear texture encoding: Disabled
+[2026.12.05-14.17.51:301][  0]LogMeshReduction: Display: Using QuadricMeshReduction for automatic static mesh reduction
+[2026.12.05-14.17.51:301][  0]LogMeshReduction: Display: Using SkeletalMeshReduction for automatic skeletal mesh reduction
+[2026.12.05-14.17.51:301][  0]LogMeshReduction: Display: Using ProxyLODMeshReduction for automatic mesh merging
+[2026.12.05-14.17.51:301][  0]LogMeshReduction: Display: No distributed automatic mesh merging module available
+[2026.12.05-14.17.51:559][  0]LogShaderCompilers: Display: Compiling shader autogen file: C:/Users/lhjnc/Documents/Codex/2026-12-05/g1-c-b-s03-verify/work/VehicleSim_merge_meta/Intermediate/ShaderAutogen/PCD3D_SM5/AutogenShaderHeaders.ush
+[2026.12.05-14.17.51:560][  0]LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+[2026.12.05-14.17.51:560][  0]LogVirtualization: Display: VirtualizationSystem name found in ini file: None
+[2026.12.05-14.17.51:560][  0]LogVirtualization: Display: FNullVirtualizationSystem mounted, virtualization will be disabled
+[2026.12.05-14.17.51:649][  0]LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize started...
+[2026.12.05-14.17.51:653][  0]LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize took 3.810 ms
+[2026.12.05-14.17.52:014][  0]LogMetaSound: Display: MetaSound Page Target Initialized to 'Default'
+[2026.12.05-14.17.52:019][  0]LogAudio: Display: Registering Engine Module Parameter Interfaces...
+[2026.12.05-14.17.52:431][  0]LogPhysics: Error: FBodyInstance::GetSimplePhysicalMaterial : GEngine not initialized! Cannot call this during native CDO construction, wrap with if(!HasAnyFlags(RF_ClassDefaultObject)) or move out of constructor, material parameters will not be correct.
+[2026.12.05-14.17.52:687][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.12.05-14.17.52:687][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.12.05-14.17.53:166][  0]LogCsvProfiler: Display: Metadata set : largeworldcoordinates="1"
+[2026.12.05-14.17.53:177][  0]LogInit: Display: Game Engine Initialized.
+[2026.12.05-14.17.53:237][  0]LogPython: Display: No pip-enabled plugins with python dependencies found, skipping
+[2026.12.05-14.17.53:831][  0]LogCsvProfiler: Display: Metadata set : raytracing="0"
+[2026.12.05-14.17.53:872][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'ActorLayersWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:872][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AlertWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:872][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AlertHeaderWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:872][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'UObjectLabelWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:873][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'FolderCompatibilityWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:873][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DiskSizeWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:873][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetDataItemTypeWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:873][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetDataLabelWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:873][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetDataVirtualPathWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:873][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetNameWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:873][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:873][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:873][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:873][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:873][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:873][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'StaticMeshTrianglesWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:874][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'OutlinerUnsavedWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:874][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'OutlinerUnsavedHeaderConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:874][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'SocketWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:874][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'TypeInfoWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:874][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'VisibilityWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.05-14.17.53:875][  0]LogInit: Display: Starting Game.
+[2026.12.05-14.17.53:936][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Engine/BasicShapes/Cube.Cube being ready before playing
+[2026.12.05-14.17.53:936][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/VehicleSim/Art/Scenes/S03_Showroom/Collision/SM_S03_Collision.SM_S03_Collision being ready before playing
+[2026.12.05-14.17.53:936][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/VehicleSim/Art/Scenes/S03_Showroom/Meshes/SM_S03_Showroom.SM_S03_Showroom being ready before playing
+[2026.12.05-14.17.54:024][  0]LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PreLoad): 1 .ref files found, 1 referenced binaries
+[2026.12.05-14.17.54:025][  0]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+[2026.12.05-14.17.54:025][  0]LogAssetRegistry: Display: FindShardedCacheFiles: 1 via .ref, 0 via migration fallback, 1 total
+[2026.12.05-14.17.54:025][  0]LogAssetRegistry: Display: LoadCacheFiles: loading 1 cache files, memory-mapping=enabled
+[2026.12.05-14.17.54:184][  0]LogAssetRegistry: Display: Asset registry cache read as 119.1 MiB from C:/Users/lhjnc/Documents/Codex/2026-12-05/g1-c-b-s03-verify/work/VehicleSim_merge_meta/Intermediate/CachedAssetRegistry/CachedAssetRegistry_0_8AE4C124492D09DE3B7DA1AFCDADE97D.bin (memory-mapped=yes)
+[2026.12.05-14.17.54:185][  0]LogAssetRegistry: Display: AssetDataGatherer spent 0.161s loading caches from C:/Users/lhjnc/Documents/Codex/2026-12-05/g1-c-b-s03-verify/work/VehicleSim_merge_meta/Intermediate/CachedAssetRegistry.
+[2026.12.05-14.17.54:201][  0]LogAssetRegistry: Error: Package is unloadable: C:/Users/lhjnc/Documents/Codex/2026-12-05/g1-c-b-s03-verify/work/VehicleSim_merge_meta/Content/VehicleSim/Data/Vehicles/DA_VehicleProfile_V06.uasset. Reason: Invalid value for PACKAGE_FILE_TAG at start of file.
+[2026.12.05-14.17.54:201][  0]LogAssetRegistry: Error: Package is unloadable: C:/Users/lhjnc/Documents/Codex/2026-12-05/g1-c-b-s03-verify/work/VehicleSim_merge_meta/Content/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V06.uasset. Reason: Invalid value for PACKAGE_FILE_TAG at start of file.
+[2026.12.05-14.17.54:332][  0]LogAssetRegistry: Display: Starting OnFilesLoaded.Broadcast
+[2026.12.05-14.17.54:338][  0]LogAssetRegistry: Display: Completed OnFilesLoaded.Broadcast: 0.006s
+[2026.12.05-14.17.54:474][  0]LogInit: Display: Engine is initialized. Leaving FEngineLoop::Init()
+[2026.12.05-14.17.54:478][  0]LogVehicleSceneManager: Display: Refreshed runtime collision for S03_Showroom_Visual profile=NoCollision enabled=0 bounds=Origin=X=0.000 Y=0.000 Z=231.000, BoxExtent=(X=950.000 Y=1157.500 Z=231.500), SphereRadius=(1515.146006)
+[2026.12.05-14.17.54:478][  0]LogVehicleSceneManager: Display: Refreshed runtime collision for S03_COL_SimpleFloorActor profile=BlockAll enabled=3 bounds=Origin=X=0.000 Y=0.000 Z=-100.000, BoxExtent=(X=950.000 Y=1157.500 Z=100.000), SphereRadius=(1500.768553)
+[2026.12.05-14.17.54:682][  0]LogVehicleUtility: Warning: Spring configuration is invalid! Please make sure the center of mass is located inside the area covered by the springs.
+[2026.12.05-14.17.54:683][  0]LogVehicleActor: Display: VehicleRoot collision prepared before Chaos: boxBottom=60.000 boxTop=137.500 mesh=/Game/VehicleSim/Data/Collision/SM_V04_PhysicsProxy.SM_V04_PhysicsProxy
+[2026.12.05-14.17.54:683][  0]LogVehicleSceneManager: Display: Loaded scene S03 with 1 vehicle(s).
+[2026.12.05-14.17.54:684][  0]LogVehicleSceneManager: Display: Loaded scene S03 with 1 vehicle(s).
+[2026.12.05-14.17.54:684][  0]LogV04PhysicsBridge: Warning: S03_COLLISION_DIAGNOSTICS: enabled temporary complex-as-simple collision for S03_COL_Proxy because the saved proxy has no simple geometry.
+[2026.12.05-14.17.54:684][  0]LogV04PhysicsBridge: Display: S03_ACCEPTANCE_PLACEMENT: original spawn fits collision floor location=V(X=-650.00, Y=-580.00, Z=10.00) vehicleBounds=IsValid=true, Min=(X=-773.317 Y=-1092.068 Z=10.000), Max=(X=-527.533 Y=-480.733 Z=235.819) floorBounds=IsValid=true, Min=(X=-902.500 Y=-1117.500 Z=50.000), Max=(X=902.500 Y=1117.500 Z=400.000)
+[2026.12.05-14.17.54:684][  0]LogV04PhysicsBridge: Display: S03_ACCEPTANCE_PLACEMENT: xyInside=1 groundHit=1 onCollisionProxy=0 onSimpleFloor=1 groundZ=0.000 groundActor=StaticMeshActor_0 probe=V(X=-650.00, Y=-580.00, Z=10.00) correctedVehicleBounds=IsValid=true, Min=(X=-773.317 Y=-1092.068 Z=10.000), Max=(X=-527.533 Y=-480.733 Z=235.819)
+[2026.12.05-14.17.54:684][  0]LogV04PhysicsBridge: Display: S03_COLLISION_DIAGNOSTICS: actor=S03_COL_Proxy actorCollision=1 hidden=1 componentCollision=3 profile=BlockAll simulate=0 physicsCreated=1 bodyValid=1 worldStaticResponse=2 vehicleResponse=2 simpleElements=0 complexAsSimple=3 bounds=V(X=952.50, Y=1167.50, Z=225.00)
+[2026.12.05-14.17.54:684][  0]LogV04PhysicsBridge: Display: S03_SIMPLE_FLOOR_DIAGNOSTICS: actor=S03_COL_SimpleFloorActor actorCollision=1 hidden=1 componentCollision=3 profile=BlockAll simulate=0 physicsCreated=1 bodyValid=1 simpleElements=1 bounds=V(X=950.00, Y=1157.50, Z=100.00)
+[2026.12.05-14.17.54:684][  0]LogV04PhysicsBridge: Display: S03_COLLISION_DIAGNOSTICS: floorTrace environmentHit=1 environmentActor=StaticMeshActor_0 environmentZ=0.000 vehicleChannelHit=1 vehicleActor=StaticMeshActor_0 vehicleZ=0.000
+[2026.12.05-14.17.54:694][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Body.SM_V04_Body being ready before playing
+[2026.12.05-14.17.54:695][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Door_FL.SM_V04_Door_FL being ready before playing
+[2026.12.05-14.17.54:695][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Door_FR.SM_V04_Door_FR being ready before playing
+[2026.12.05-14.17.54:695][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Door_RL.SM_V04_Door_RL being ready before playing
+[2026.12.05-14.17.54:695][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Door_RR.SM_V04_Door_RR being ready before playing
+[2026.12.05-14.17.54:695][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Hood.SM_V04_Hood being ready before playing
+[2026.12.05-14.17.54:695][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_SteeringWheel.SM_V04_SteeringWheel being ready before playing
+[2026.12.05-14.17.54:695][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Trunk.SM_V04_Trunk being ready before playing
+[2026.12.05-14.17.54:695][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Wheel_FL.SM_V04_Wheel_FL being ready before playing
+[2026.12.05-14.17.54:695][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Wheel_FR.SM_V04_Wheel_FR being ready before playing
+[2026.12.05-14.17.54:695][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Wheel_RL.SM_V04_Wheel_RL being ready before playing
+[2026.12.05-14.17.54:695][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Wheel_RR.SM_V04_Wheel_RR being ready before playing
+[2026.12.05-14.17.54:711][  0]LogStaticMesh: Display: Waiting for static meshes to be ready 0/12 (/Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Body) ...
+[2026.12.05-14.17.54:822][  0]LogPython: Display: Running start-up script E:/UE_5.8/Engine/Plugins/Animation/IKRig/Content/Python/init_unreal.py... started...
+[2026.12.05-14.17.54:836][  0]LogPython: Display: Running start-up script E:/UE_5.8/Engine/Plugins/Animation/IKRig/Content/Python/init_unreal.py... took 13.893 ms
+[2026.12.05-14.17.54:836][  0]LogPython: Display: Running start-up script E:/UE_5.8/Engine/Plugins/Animation/ControlRig/Content/Python/init_unreal.py... started...
+[2026.12.05-14.17.54:859][  0]LogPython: Display: Running start-up script E:/UE_5.8/Engine/Plugins/Animation/ControlRig/Content/Python/init_unreal.py... took 22.530 ms (total: 36.424 ms)
+[2026.12.05-14.17.54:862][  1]LogVehicleActor: Display: VehicleRoot physics preparation skipped because Chaos vehicle is already initialized.
+[2026.12.05-14.17.57:472][866]LogTemp: Display: CHAOS_WHEEL_INTERNAL: stage=ready index=0 setupOffset=V(X=-0.25, Y=-90.61, Z=47.69) objectRadius=47.686 effectiveRadius=47.686 contact=1 load=680000.000 surfaceFriction=0.700 driveTorque=0.000 brakeTorque=22450000.000 angularVelocity=0.00510 roadSpeed=0.24341 wheelSpeed=0.24341 slip=0.00000 frictionForce=V(X=-95441.08)
+[2026.12.05-14.17.57:472][866]LogTemp: Display: CHAOS_WHEEL_INTERNAL: stage=ready index=1 setupOffset=V(X=-0.25, Y=90.61, Z=47.69) objectRadius=47.686 effectiveRadius=47.686 contact=1 load=680000.000 surfaceFriction=0.700 driveTorque=0.000 brakeTorque=22450000.000 angularVelocity=0.00510 roadSpeed=0.24343 wheelSpeed=0.24343 slip=0.00000 frictionForce=V(X=-95449.16)
+[2026.12.05-14.17.57:472][866]LogTemp: Display: CHAOS_WHEEL_INTERNAL: stage=ready index=2 setupOffset=V(X=-374.87, Y=-90.63, Z=47.69) objectRadius=47.686 effectiveRadius=47.686 contact=1 load=618889.750 surfaceFriction=0.700 driveTorque=0.000 brakeTorque=22450000.000 angularVelocity=0.00510 roadSpeed=0.24341 wheelSpeed=0.24341 slip=0.00000 frictionForce=V(X=-95441.08)
+[2026.12.05-14.17.57:472][866]LogTemp: Display: CHAOS_WHEEL_INTERNAL: stage=ready index=3 setupOffset=V(X=-374.87, Y=90.62, Z=47.69) objectRadius=47.686 effectiveRadius=47.686 contact=1 load=619020.062 surfaceFriction=0.700 driveTorque=0.000 brakeTorque=22450000.000 angularVelocity=0.00510 roadSpeed=0.24343 wheelSpeed=0.24343 slip=0.00000 frictionForce=V(X=-95449.16)
+[2026.12.05-14.17.57:472][866]LogV04PhysicsBridge: Display: V04_PHYSICS_DIAGNOSTICS: stage=ready rpm=900.0 gear=1 targetGear=1 forwardSpeed=0.000 throttle=0.000 brake=0.000 steering=0.000 wheels=4 engineTorque=0.000 transmissionTorque=2057.212 outputRPM=900.0
+[2026.12.05-14.17.57:472][866]LogV04PhysicsBridge: Display: V04_VISUAL_WHEEL_DIAGNOSTICS: stage=ready fl=V(X=-0.25, Y=-90.61, Z=47.69) fr=V(X=-0.25, Y=90.61, Z=47.69) rl=V(X=-374.87, Y=-90.63, Z=47.69) rr=V(X=-375.31, Y=89.71, Z=47.69)
+[2026.12.05-14.17.57:472][866]LogV04PhysicsBridge: Display: V04_WHEEL_DIAGNOSTICS: stage=ready index=0 contact=1 suspension=0.000 springForce=680000.000 driveTorque=0.000 brakeTorque=2245.000 hit=V(X=-559.38, Y=-582.28, Z=-0.00) angularVelocity=0.005 slipAngle=0.000 slipMagnitude=0.000 radius=47.686 suspensionOffset=10.000
+[2026.12.05-14.17.57:472][866]LogV04PhysicsBridge: Display: V04_WHEEL_GROUND_DIAGNOSTICS: stage=ready index=0 hit=1 actor=S03_COL_SimpleFloorActor component=StaticMeshComponent0 location=V(X=-559.38, Y=-582.35) normal=V(Z=1.00)
+[2026.12.05-14.17.57:472][866]LogV04PhysicsBridge: Display: V04_WHEEL_DIAGNOSTICS: stage=ready index=1 contact=1 suspension=0.000 springForce=680000.000 driveTorque=0.000 brakeTorque=2245.000 hit=V(X=-740.60, Y=-582.28, Z=-0.00) angularVelocity=0.005 slipAngle=0.000 slipMagnitude=-0.000 radius=47.686 suspensionOffset=10.000
+[2026.12.05-14.17.57:472][866]LogV04PhysicsBridge: Display: V04_WHEEL_GROUND_DIAGNOSTICS: stage=ready index=1 hit=1 actor=S03_COL_SimpleFloorActor component=StaticMeshComponent0 location=V(X=-740.60, Y=-582.34) normal=V(Z=1.00)
+[2026.12.05-14.17.57:472][866]LogV04PhysicsBridge: Display: V04_WHEEL_DIAGNOSTICS: stage=ready index=2 contact=1 suspension=0.151 springForce=618889.750 driveTorque=0.000 brakeTorque=2245.000 hit=V(X=-559.36, Y=-959.17, Z=0.00) angularVelocity=0.005 slipAngle=0.000 slipMagnitude=0.000 radius=47.686 suspensionOffset=6.973
+[2026.12.05-14.17.57:472][866]LogV04PhysicsBridge: Display: V04_WHEEL_GROUND_DIAGNOSTICS: stage=ready index=2 hit=1 actor=S03_COL_SimpleFloorActor component=StaticMeshComponent0 location=V(X=-559.36, Y=-954.71) normal=V(Z=1.00)
+[2026.12.05-14.17.57:472][866]LogV04PhysicsBridge: Display: V04_WHEEL_DIAGNOSTICS: stage=ready index=3 contact=1 suspension=0.152 springForce=619020.062 driveTorque=0.000 brakeTorque=2245.000 hit=V(X=-740.62, Y=-959.17, Z=0.00) angularVelocity=0.005 slipAngle=0.000 slipMagnitude=-0.000 radius=47.686 suspensionOffset=6.963
+[2026.12.05-14.17.57:472][866]LogV04PhysicsBridge: Display: V04_WHEEL_GROUND_DIAGNOSTICS: stage=ready index=3 hit=1 actor=S03_COL_SimpleFloorActor component=StaticMeshComponent0 location=V(X=-739.70, Y=-955.15) normal=V(Z=1.00)
+[2026.12.05-14.17.57:473][866]LogV04PhysicsBridge: Display: V04_PHYSICS_BRIDGE_TRACE: ready location=V(X=-649.99, Y=-587.33, Z=-48.04) velocity=V(0) rootMesh=SM_V04_PhysicsProxy bodyMesh=SM_V04_Body
+[2026.12.05-14.17.57:473][867]LogV04PhysicsBridge: Warning: V04_PHYSICS_BRIDGE_DIAGNOSTIC: chassis collision disabled for drive isolation
+[2026.12.05-14.18.02:474][636]LogTemp: Display: CHAOS_WHEEL_INTERNAL: stage=drive index=0 setupOffset=V(X=-0.25, Y=-90.61, Z=47.69) objectRadius=47.686 effectiveRadius=47.686 contact=0 load=0.000 surfaceFriction=0.700 driveTorque=5671417.000 brakeTorque=0.000 angularVelocity=30.05811 roadSpeed=0.00000 wheelSpeed=1433.35120 slip=0.00000 frictionForce=V(0)
+[2026.12.05-14.18.02:474][636]LogTemp: Display: CHAOS_WHEEL_INTERNAL: stage=drive index=1 setupOffset=V(X=-0.25, Y=90.61, Z=47.69) objectRadius=47.686 effectiveRadius=47.686 contact=0 load=0.000 surfaceFriction=0.700 driveTorque=5671417.000 brakeTorque=0.000 angularVelocity=30.05798 roadSpeed=0.00000 wheelSpeed=1433.34497 slip=0.00000 frictionForce=V(0)
+[2026.12.05-14.18.02:474][636]LogTemp: Display: CHAOS_WHEEL_INTERNAL: stage=drive index=2 setupOffset=V(X=-374.87, Y=-90.63, Z=47.69) objectRadius=47.686 effectiveRadius=47.686 contact=0 load=0.000 surfaceFriction=0.700 driveTorque=4640250.000 brakeTorque=0.000 angularVelocity=30.06843 roadSpeed=0.00000 wheelSpeed=1433.84338 slip=0.00000 frictionForce=V(0)
+[2026.12.05-14.18.02:474][636]LogTemp: Display: CHAOS_WHEEL_INTERNAL: stage=drive index=3 setupOffset=V(X=-374.87, Y=90.62, Z=47.69) objectRadius=47.686 effectiveRadius=47.686 contact=0 load=0.000 surfaceFriction=0.700 driveTorque=4640250.000 brakeTorque=0.000 angularVelocity=30.06913 roadSpeed=0.00000 wheelSpeed=1433.87659 slip=0.00000 frictionForce=V(0)
+[2026.12.05-14.18.02:474][636]LogV04PhysicsBridge: Display: V04_PHYSICS_DIAGNOSTICS: stage=drive rpm=2483.6 gear=1 targetGear=1 forwardSpeed=1169.807 throttle=0.800 brake=0.000 steering=0.000 wheels=4 engineTorque=261.044 transmissionTorque=3222.338 outputRPM=2483.6
+[2026.12.05-14.18.02:474][636]LogV04PhysicsBridge: Display: V04_VISUAL_WHEEL_DIAGNOSTICS: stage=drive fl=V(X=-0.25, Y=-90.61, Z=47.69) fr=V(X=-0.25, Y=90.61, Z=47.69) rl=V(X=-374.87, Y=-90.63, Z=47.69) rr=V(X=-375.32, Y=89.71, Z=47.69)
+[2026.12.05-14.18.02:474][636]LogV04PhysicsBridge: Display: V04_WHEEL_DIAGNOSTICS: stage=drive index=0 contact=0 suspension=1.000 springForce=680000.000 driveTorque=567.131 brakeTorque=0.000 hit=V(0) angularVelocity=30.058 slipAngle=0.000 slipMagnitude=1433.351 radius=47.686 suspensionOffset=-10.000
+[2026.12.05-14.18.02:474][636]LogV04PhysicsBridge: Display: V04_WHEEL_DIAGNOSTICS: stage=drive index=1 contact=0 suspension=1.000 springForce=680000.000 driveTorque=567.131 brakeTorque=0.000 hit=V(0) angularVelocity=30.058 slipAngle=0.000 slipMagnitude=1433.345 radius=47.686 suspensionOffset=-10.000
+[2026.12.05-14.18.02:474][636]LogV04PhysicsBridge: Display: V04_WHEEL_DIAGNOSTICS: stage=drive index=2 contact=0 suspension=1.000 springForce=-10797768.000 driveTorque=464.017 brakeTorque=0.000 hit=V(0) angularVelocity=30.068 slipAngle=0.000 slipMagnitude=1433.843 radius=47.686 suspensionOffset=-10.000
+[2026.12.05-14.18.02:474][636]LogV04PhysicsBridge: Display: V04_WHEEL_DIAGNOSTICS: stage=drive index=3 contact=0 suspension=1.000 springForce=-10807610.000 driveTorque=464.017 brakeTorque=0.000 hit=V(0) angularVelocity=30.069 slipAngle=0.000 slipMagnitude=1433.877 radius=47.686 suspensionOffset=-10.000
+[2026.12.05-14.18.02:474][636]LogV04PhysicsBridge: Display: V04_PHYSICS_BRIDGE_TRACE: drive location=V(X=-650.87, Y=2238.10, Z=-846.24) velocity=V(X=-0.07, Y=1180.50, Z=-1077.25) speed=42.481
+[2026.12.05-14.18.03:974][120]LogTemp: Display: CHAOS_WHEEL_INTERNAL: stage=steer index=0 setupOffset=V(X=-0.25, Y=-90.61, Z=47.69) objectRadius=47.686 effectiveRadius=47.686 contact=0 load=0.000 surfaceFriction=0.700 driveTorque=1803514.125 brakeTorque=0.000 angularVelocity=30.05811 roadSpeed=0.00000 wheelSpeed=1433.35120 slip=0.00000 frictionForce=V(0)
+[2026.12.05-14.18.03:974][120]LogTemp: Display: CHAOS_WHEEL_INTERNAL: stage=steer index=1 setupOffset=V(X=-0.25, Y=90.61, Z=47.69) objectRadius=47.686 effectiveRadius=47.686 contact=0 load=0.000 surfaceFriction=0.700 driveTorque=1803514.125 brakeTorque=0.000 angularVelocity=30.05798 roadSpeed=0.00000 wheelSpeed=1433.34497 slip=0.00000 frictionForce=V(0)
+[2026.12.05-14.18.03:974][120]LogTemp: Display: CHAOS_WHEEL_INTERNAL: stage=steer index=2 setupOffset=V(X=-374.87, Y=-90.63, Z=47.69) objectRadius=47.686 effectiveRadius=47.686 contact=0 load=0.000 surfaceFriction=0.700 driveTorque=1475602.375 brakeTorque=0.000 angularVelocity=30.06843 roadSpeed=0.00000 wheelSpeed=1433.84338 slip=0.00000 frictionForce=V(0)
+[2026.12.05-14.18.03:974][120]LogTemp: Display: CHAOS_WHEEL_INTERNAL: stage=steer index=3 setupOffset=V(X=-374.87, Y=90.62, Z=47.69) objectRadius=47.686 effectiveRadius=47.686 contact=0 load=0.000 surfaceFriction=0.700 driveTorque=1475602.375 brakeTorque=0.000 angularVelocity=30.06913 roadSpeed=0.00000 wheelSpeed=1433.87659 slip=0.00000 frictionForce=V(0)
+[2026.12.05-14.18.03:974][120]LogV04PhysicsBridge: Display: V04_PHYSICS_DIAGNOSTICS: stage=steer rpm=2520.4 gear=1 targetGear=1 forwardSpeed=-180.945 throttle=0.450 brake=0.000 steering=0.900 wheels=4 engineTorque=83.014 transmissionTorque=3238.634 outputRPM=2520.4
+[2026.12.05-14.18.03:974][120]LogV04PhysicsBridge: Display: V04_VISUAL_WHEEL_DIAGNOSTICS: stage=steer fl=V(X=-0.25, Y=-90.61, Z=47.69) fr=V(X=-0.25, Y=90.61, Z=47.69) rl=V(X=-374.87, Y=-90.63, Z=47.69) rr=V(X=-375.32, Y=89.71, Z=47.69)
+[2026.12.05-14.18.03:974][120]LogV04PhysicsBridge: Display: V04_WHEEL_DIAGNOSTICS: stage=steer index=0 contact=0 suspension=1.000 springForce=680000.000 driveTorque=180.351 brakeTorque=0.000 hit=V(0) angularVelocity=30.058 slipAngle=0.000 slipMagnitude=1433.351 radius=47.686 suspensionOffset=-10.000
+[2026.12.05-14.18.03:974][120]LogV04PhysicsBridge: Display: V04_WHEEL_DIAGNOSTICS: stage=steer index=1 contact=0 suspension=1.000 springForce=680000.000 driveTorque=180.351 brakeTorque=0.000 hit=V(0) angularVelocity=30.058 slipAngle=0.000 slipMagnitude=1433.345 radius=47.686 suspensionOffset=-10.000
+[2026.12.05-14.18.03:974][120]LogV04PhysicsBridge: Display: V04_WHEEL_DIAGNOSTICS: stage=steer index=2 contact=0 suspension=1.000 springForce=-10797768.000 driveTorque=147.560 brakeTorque=0.000 hit=V(0) angularVelocity=30.068 slipAngle=0.000 slipMagnitude=1433.843 radius=47.686 suspensionOffset=-10.000
+[2026.12.05-14.18.03:974][120]LogV04PhysicsBridge: Display: V04_WHEEL_DIAGNOSTICS: stage=steer index=3 contact=0 suspension=1.000 springForce=-10807610.000 driveTorque=147.560 brakeTorque=0.000 hit=V(0) angularVelocity=30.069 slipAngle=0.000 slipMagnitude=1433.877 radius=47.686 suspensionOffset=-10.000
+[2026.12.05-14.18.03:974][120]LogV04PhysicsBridge: Display: V04_PHYSICS_BRIDGE_TRACE: steer location=V(X=-653.53, Y=3844.64, Z=-3378.79) velocity=V(X=-0.06, Y=1163.03, Z=-2517.07) yaw=-90.949
+[2026.12.05-14.18.05:975][ 78]LogTemp: Display: CHAOS_WHEEL_INTERNAL: stage=brake index=0 setupOffset=V(X=-0.25, Y=-90.61, Z=47.69) objectRadius=47.686 effectiveRadius=47.686 contact=0 load=0.000 surfaceFriction=0.700 driveTorque=0.000 brakeTorque=23260244.000 angularVelocity=30.05811 roadSpeed=0.00000 wheelSpeed=1433.35120 slip=0.00000 frictionForce=V(0)
+[2026.12.05-14.18.05:975][ 78]LogTemp: Display: CHAOS_WHEEL_INTERNAL: stage=brake index=1 setupOffset=V(X=-0.25, Y=90.61, Z=47.69) objectRadius=47.686 effectiveRadius=47.686 contact=0 load=0.000 surfaceFriction=0.700 driveTorque=0.000 brakeTorque=23260244.000 angularVelocity=30.05798 roadSpeed=0.00000 wheelSpeed=1433.34497 slip=0.00000 frictionForce=V(0)
+[2026.12.05-14.18.05:975][ 78]LogTemp: Display: CHAOS_WHEEL_INTERNAL: stage=brake index=2 setupOffset=V(X=-374.87, Y=-90.63, Z=47.69) objectRadius=47.686 effectiveRadius=47.686 contact=0 load=0.000 surfaceFriction=0.700 driveTorque=0.000 brakeTorque=23260244.000 angularVelocity=30.06843 roadSpeed=0.00000 wheelSpeed=1433.84338 slip=0.00000 frictionForce=V(0)
+[2026.12.05-14.18.05:975][ 78]LogTemp: Display: CHAOS_WHEEL_INTERNAL: stage=brake index=3 setupOffset=V(X=-374.87, Y=90.62, Z=47.69) objectRadius=47.686 effectiveRadius=47.686 contact=0 load=0.000 surfaceFriction=0.700 driveTorque=0.000 brakeTorque=23260244.000 angularVelocity=30.06913 roadSpeed=0.00000 wheelSpeed=1433.87659 slip=0.00000 frictionForce=V(0)
+[2026.12.05-14.18.05:975][ 78]LogV04PhysicsBridge: Display: V04_PHYSICS_DIAGNOSTICS: stage=brake rpm=2520.5 gear=1 targetGear=1 forwardSpeed=-4515.155 throttle=0.000 brake=1.000 steering=0.000 wheels=4 engineTorque=0.000 transmissionTorque=3238.666 outputRPM=2520.5
+[2026.12.05-14.18.05:975][ 78]LogV04PhysicsBridge: Display: V04_VISUAL_WHEEL_DIAGNOSTICS: stage=brake fl=V(X=-0.25, Y=-90.61, Z=47.69) fr=V(X=-0.25, Y=90.61, Z=47.69) rl=V(X=-374.87, Y=-90.63, Z=47.69) rr=V(X=-375.32, Y=89.71, Z=47.69)
+[2026.12.05-14.18.05:975][ 78]LogV04PhysicsBridge: Display: V04_WHEEL_DIAGNOSTICS: stage=brake index=0 contact=0 suspension=1.000 springForce=680000.000 driveTorque=0.000 brakeTorque=2326.024 hit=V(0) angularVelocity=30.058 slipAngle=0.000 slipMagnitude=1433.351 radius=47.686 suspensionOffset=-10.000
+[2026.12.05-14.18.05:975][ 78]LogV04PhysicsBridge: Display: V04_WHEEL_DIAGNOSTICS: stage=brake index=1 contact=0 suspension=1.000 springForce=680000.000 driveTorque=0.000 brakeTorque=2326.024 hit=V(0) angularVelocity=30.058 slipAngle=0.000 slipMagnitude=1433.345 radius=47.686 suspensionOffset=-10.000
+[2026.12.05-14.18.05:975][ 78]LogV04PhysicsBridge: Display: V04_WHEEL_DIAGNOSTICS: stage=brake index=2 contact=0 suspension=1.000 springForce=-10797768.000 driveTorque=0.000 brakeTorque=2326.024 hit=V(0) angularVelocity=30.068 slipAngle=0.000 slipMagnitude=1433.843 radius=47.686 suspensionOffset=-10.000
+[2026.12.05-14.18.05:975][ 78]LogV04PhysicsBridge: Display: V04_WHEEL_DIAGNOSTICS: stage=brake index=3 contact=0 suspension=1.000 springForce=-10807610.000 driveTorque=0.000 brakeTorque=2326.024 hit=V(0) angularVelocity=30.069 slipAngle=0.000 slipMagnitude=1433.877 radius=47.686 suspensionOffset=-10.000
+[2026.12.05-14.18.05:975][ 78]LogV04PhysicsBridge: Display: V04_PHYSICS_BRIDGE_TRACE: brake location=V(X=-654.47, Y=6319.30, Z=-10097.02) velocity=V(X=-1.09, Y=1102.84, Z=-4381.38) speed=-39.512
+[2026.12.05-14.18.06:474][549]LogVehicleUtility: Warning: Spring configuration is invalid! Please make sure the center of mass is located inside the area covered by the springs.
+[2026.12.05-14.18.07:475][429]LogV04PhysicsBridge: Display: V04_PHYSICS_BRIDGE_TRACE: reset location=V(X=-649.98, Y=-579.33, Z=-13.58) velocity=V(X=0.00, Y=0.02, Z=-9.12) yaw=90.000 delta=V(X=0.01, Y=8.00, Z=34.47) yawDelta=0.000 speed=0.001
+[2026.12.05-14.18.07:476][429]LogV04PhysicsBridge: Display: VEHICLE_PHYSICS_BRIDGE: vehicle=V04 FAIL spawn=1 spawnInside=1 ready=1 mass=1 friction=1 torque=1 brake=1 suspension=1 drive=1 brakeBehavior=0 steer=1 reset=0 ground=1 controlCube=0 speedDrive=42.481 speedBrake=-39.512 yawDelta=179.051 report=C:/Users/lhjnc/Documents/Codex/2026-12-05/g1-c-b-s03-verify/work/VehicleSim_merge_meta/Saved/Physics/C_V04PhysicsBridge.json
+[2026.12.05-14.18.07:478][430]LogInit: Display: PreExit Game.
+[2026.12.05-14.18.08:281][430]LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+[2026.12.05-14.18.08:281][430]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+[2026.12.05-14.18.08:444][430]LogShaderCompilers: Display: Exiting ShaderCompilingThread

@@ -64,12 +64,12 @@
   "spawnPoints": {
     "S03_Spawn_Vehicle_A": {
       "role": "primary",
-      "unrealLocationCm": [-650.0, -850.0, 10.0],
+      "unrealLocationCm": [-650.0, -580.0, 10.0],
       "yawDegrees": 90.0
     },
     "S03_Spawn_Vehicle_B": {
       "role": "secondary_collision_test",
-      "unrealLocationCm": [650.0, 850.0, 10.0],
+      "unrealLocationCm": [650.0, 580.0, 10.0],
       "yawDegrees": 270.0
     }
   },
