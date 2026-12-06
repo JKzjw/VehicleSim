@@ -416,6 +416,12 @@ void AVehicleV04ParameterResponseRunner::Tick(float DeltaSeconds)
 
 	if (Stage == 10 || Stage == 11)
 	{
+		float& StagePeakSpringForce = Stage == 10
+			? SuspensionLowPeakSpringForce
+			: SuspensionHighPeakSpringForce;
+		float& StageMinSuspensionLength = Stage == 10
+			? SuspensionLowMinLength
+			: SuspensionHighMinLength;
 		if (!bActionStarted && StageElapsedSeconds >= StageSettleSeconds)
 		{
 			TestVehicle->SetActorLocation(
@@ -426,6 +432,8 @@ void AVehicleV04ParameterResponseRunner::Tick(float DeltaSeconds)
 			Root->SetPhysicsLinearVelocity(FVector::ZeroVector);
 			Root->SetPhysicsAngularVelocityInDegrees(FVector::ZeroVector);
 			MinVehicleZAfterDrop = TestVehicle->GetActorLocation().Z;
+			StagePeakSpringForce = 0.0f;
+			StageMinSuspensionLength = 1.0f;
 			bActionStarted = true;
 			ActionElapsedSeconds = 0.0;
 		}
@@ -435,8 +443,34 @@ void AVehicleV04ParameterResponseRunner::Tick(float DeltaSeconds)
 			MinVehicleZAfterDrop = FMath::Min(
 				MinVehicleZAfterDrop,
 				static_cast<float>(TestVehicle->GetActorLocation().Z));
+			if (const UVehicleChaosPhysicsComponent* Chaos = Cast<
+				UVehicleChaosPhysicsComponent>(
+					TestVehicle->GetVehiclePhysicsComponent()))
+			{
+				for (int32 WheelIndex = 0; WheelIndex < 4; ++WheelIndex)
+				{
+					const FWheelsOutput* Wheel = Chaos->GetWheelOutput(WheelIndex);
+					if (!Wheel)
+					{
+						continue;
+					}
+					StagePeakSpringForce = FMath::Max(
+						StagePeakSpringForce,
+						Wheel->SpringForce);
+					StageMinSuspensionLength = FMath::Min(
+						StageMinSuspensionLength,
+						Wheel->NormalizedSuspensionLength);
+				}
+			}
 			if (ActionElapsedSeconds >= 1.5)
 			{
+				UE_LOG(LogCV04ParameterResponse, Display,
+					TEXT("C_VEHICLE_PARAM_SUSPENSION: stage=%d minZ=%.3f finalZ=%.3f peakSpringForce=%.3f minLength=%.4f"),
+					Stage,
+					MinVehicleZAfterDrop,
+					TestVehicle->GetActorLocation().Z,
+					StagePeakSpringForce,
+					StageMinSuspensionLength);
 				if (Stage == 10)
 				{
 					SuspensionLowMinZ = MinVehicleZAfterDrop;
