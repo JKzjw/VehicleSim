@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "physicsProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V06.DA_VehiclePhysics_V06",
+  "vehicleProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V06.DA_VehicleProfile_V06",
+  "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V06.BP_Vehicle_V06",
+  "collisionMesh": "/Game/VehicleSim/Data/Collision/SM_V06_PhysicsProxy.SM_V06_PhysicsProxy",
+  "collisionTriangles": 48,
+  "simpleCollisionBoxCount": 4,
+  "values": {
+    "massKg": 2100.0,
+    "centerOfMass": [
+      13.579,
+      0.0,
+      45.0
+    ],
+    "chassisFloorClearanceCm": 13.0,
+    "wheelRadiusCm": 37.277,
+    "frontWheelX": 163.579,
+    "rearWheelX": -136.421,
+    "maxEngineTorqueNm": 700.0,
+    "maxBrakeTorqueNm": 4200.0
+  }
+}

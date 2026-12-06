@@ -71,7 +71,7 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Suspension", meta = (ClampMin = "0.0", ClampMax = "1.0"))
 	float RearSuspensionDamping = 0.66f;
 
-	/** Fraction of dynamic wheel-load transfer used by Chaos' force suspension. */
+	/** Fraction of dynamic wheel-load transfer used by Chaos suspension. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Suspension", meta = (ClampMin = "0.0", ClampMax = "1.0"))
 	float WheelLoadRatio = 0.5f;
 
