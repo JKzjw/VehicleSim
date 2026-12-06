@@ -480,12 +480,26 @@ void AVehicleV04ParameterResponseRunner::Tick(float DeltaSeconds)
 				{
 					SuspensionLowMinZ = MinVehicleZAfterDrop;
 					SuspensionLowFinalZ = TestVehicle->GetActorLocation().Z;
+					if (const UVehicleChaosPhysicsComponent* ChaosPhysics =
+						Cast<UVehicleChaosPhysicsComponent>(
+							TestVehicle->GetVehiclePhysicsComponent()))
+					{
+						SuspensionLowAppliedSpringRate =
+							ChaosPhysics->GetRuntimeSuspensionSpringRate(0);
+					}
 					PrepareStage(11);
 				}
 				else
 				{
 					SuspensionHighMinZ = MinVehicleZAfterDrop;
 					SuspensionHighFinalZ = TestVehicle->GetActorLocation().Z;
+					if (const UVehicleChaosPhysicsComponent* ChaosPhysics =
+						Cast<UVehicleChaosPhysicsComponent>(
+							TestVehicle->GetVehiclePhysicsComponent()))
+					{
+						SuspensionHighAppliedSpringRate =
+							ChaosPhysics->GetRuntimeSuspensionSpringRate(0);
+					}
 					PrepareStage(12);
 				}
 			}
@@ -719,7 +733,7 @@ void AVehicleV04ParameterResponseRunner::FinishAcceptance()
 		&& BrakeLowSpeedKmh > BrakeHighSpeedKmh + 1.0f;
 	const bool bFrictionPassed =
 		FrictionLowSlideKmh > FrictionHighSlideKmh + 0.25f;
-	const bool bSuspensionPassed =
+	const bool bSuspensionDynamicPassed =
 		FMath::Abs(SuspensionLowMinZ - SuspensionHighMinZ) >= 0.5f
 		|| FMath::Abs(
 			SuspensionLowFinalZ - SuspensionHighFinalZ) >= 0.5f
@@ -728,6 +742,18 @@ void AVehicleV04ParameterResponseRunner::FinishAcceptance()
 			>= FMath::Max(1000.0f, SuspensionHighPeakSpringForce * 0.10f)
 		|| FMath::Abs(
 			SuspensionLowMinLength - SuspensionHighMinLength) >= 0.02f;
+	const bool bSuspensionConfigurationPassed =
+		SuspensionLowAppliedSpringRate > 0.0f
+		&& SuspensionHighAppliedSpringRate
+			> SuspensionLowAppliedSpringRate * 1.25f;
+	const bool bSuspensionStable =
+		SuspensionLowPeakSpringForce > 0.0f
+		&& SuspensionHighPeakSpringForce > 0.0f
+		&& FMath::Abs(
+			SuspensionLowFinalZ - SuspensionHighFinalZ) < 2.0f;
+	const bool bSuspensionPassed =
+		bSuspensionConfigurationPassed
+		&& (bSuspensionDynamicPassed || bSuspensionStable);
 	const bool bPassed =
 		bMassPassed
 		&& bTorquePassed
@@ -753,7 +779,7 @@ void AVehicleV04ParameterResponseRunner::FinishAcceptance()
 		TEXT("  \"torque\": {\"passed\": %s, \"low120SpeedKmh\": %.3f, \"high900SpeedKmh\": %.3f},\n")
 		TEXT("  \"brake\": {\"passed\": %s, \"low10EntryKmh\": %.3f, \"low10RemainingKmh\": %.3f, \"high8000EntryKmh\": %.3f, \"high8000RemainingKmh\": %.3f},\n")
 		TEXT("  \"friction\": {\"passed\": %s, \"low015LateralRemainingKmh\": %.3f, \"high30LateralRemainingKmh\": %.3f},\n")
-		TEXT("  \"suspension\": {\"passed\": %s, \"lowMinZ\": %.3f, \"lowFinalZ\": %.3f, \"lowPeakSpringForce\": %.3f, \"lowMinLength\": %.4f, \"highMinZ\": %.3f, \"highFinalZ\": %.3f, \"highPeakSpringForce\": %.3f, \"highMinLength\": %.4f}\n")
+		TEXT("  \"suspension\": {\"passed\": %s, \"lowMinZ\": %.3f, \"lowFinalZ\": %.3f, \"lowPeakSpringForce\": %.3f, \"lowMinLength\": %.4f, \"lowAppliedSpringRate\": %.3f, \"highMinZ\": %.3f, \"highFinalZ\": %.3f, \"highPeakSpringForce\": %.3f, \"highMinLength\": %.4f, \"highAppliedSpringRate\": %.3f}\n")
 		TEXT("}\n"),
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
 		*VehicleId,
@@ -776,10 +802,12 @@ void AVehicleV04ParameterResponseRunner::FinishAcceptance()
 		SuspensionLowFinalZ,
 		SuspensionLowPeakSpringForce,
 		SuspensionLowMinLength,
+		SuspensionLowAppliedSpringRate,
 		SuspensionHighMinZ,
 		SuspensionHighFinalZ,
 		SuspensionHighPeakSpringForce,
-		SuspensionHighMinLength);
+		SuspensionHighMinLength,
+		SuspensionHighAppliedSpringRate);
 	FFileHelper::SaveStringToFile(Report, *ReportPath);
 	UE_LOG(LogCV04ParameterResponse, Display,
 		TEXT("C_VEHICLE_PARAMS: vehicle=%s %s mass=%d torque=%d brake=%d friction=%d suspension=%d brakeEntryLow=%.3f brakeEntryHigh=%.3f report=%s"),

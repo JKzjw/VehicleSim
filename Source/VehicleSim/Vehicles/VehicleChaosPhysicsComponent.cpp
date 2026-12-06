@@ -566,6 +566,24 @@ const FWheelsOutput* UVehicleChaosPhysicsComponent::GetWheelOutput(
 		: nullptr;
 }
 
+float UVehicleChaosPhysicsComponent::GetRuntimeSuspensionSpringRate(
+	int32 WheelIndex) const
+{
+	if (!VehicleSimulationPT
+		|| !VehicleSimulationPT->PVehicle
+		|| !VehicleSimulationPT->PVehicle->Suspension.IsValidIndex(
+			WheelIndex))
+	{
+		return 0.0f;
+	}
+	const Chaos::FSimpleSuspensionConfig* Setup =
+		VehicleSimulationPT
+			->PVehicle
+			->Suspension[WheelIndex]
+			.SetupPtr;
+	return Setup ? Setup->SpringRate : 0.0f;
+}
+
 void UVehicleChaosPhysicsComponent::LogRuntimeWheelDynamics(
 	const TCHAR* Stage) const
 {

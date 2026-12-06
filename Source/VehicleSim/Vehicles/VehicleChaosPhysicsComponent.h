@@ -48,6 +48,7 @@ public:
 		float& OutEngineRpm) const;
 	const FWheelsOutput* GetWheelOutput(int32 WheelIndex) const;
 	void LogRuntimeWheelDynamics(const TCHAR* Stage) const;
+	float GetRuntimeSuspensionSpringRate(int32 WheelIndex) const;
 
 	virtual FVehiclePhysicsTelemetry GetPhysicsTelemetry_Implementation() override;
 	virtual bool SetPhysicsParameter_Implementation(

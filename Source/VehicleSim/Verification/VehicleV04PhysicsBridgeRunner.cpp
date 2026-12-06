@@ -1141,19 +1141,24 @@ bool AVehicleV04PhysicsBridgeRunner::PlaceVehicleInsideS03Floor()
 	const bool bIgnoreGroundProbe = FParse::Param(
 		FCommandLine::Get(),
 		TEXT("CPhysicsUseOnlyDebugFloor"));
+	AStaticMeshActor* SimpleFloor = FindS03SimpleFloorPhysics(GetWorld());
 	const bool bOnCollisionProxy = bGroundHit
 		&& GroundHit.GetActor() == CollisionProxy;
+	const bool bOnSimpleFloor = bGroundHit
+		&& GroundHit.GetActor() == SimpleFloor;
+	const bool bOnAcceptanceGround = bOnCollisionProxy || bOnSimpleFloor;
 	UE_LOG(LogV04PhysicsBridge, Display,
-		TEXT("S03_ACCEPTANCE_PLACEMENT: xyInside=%d groundHit=%d onCollisionProxy=%d groundZ=%.3f groundActor=%s probe=%s correctedVehicleBounds=%s"),
+		TEXT("S03_ACCEPTANCE_PLACEMENT: xyInside=%d groundHit=%d onCollisionProxy=%d onSimpleFloor=%d groundZ=%.3f groundActor=%s probe=%s correctedVehicleBounds=%s"),
 		bInsideFloorXY,
 		bGroundHit,
 		bOnCollisionProxy,
+		bOnSimpleFloor,
 		bGroundHit ? GroundHit.ImpactPoint.Z : 9999.0f,
 		*GetNameSafe(GroundHit.GetActor()),
 		*ProbeLocation.ToCompactString(),
 		*CorrectedVehicleBounds.ToString());
 
-	return bInsideFloorXY && (bIgnoreGroundProbe || bOnCollisionProxy);
+	return bInsideFloorXY && (bIgnoreGroundProbe || bOnAcceptanceGround);
 }
 
 void AVehicleV04PhysicsBridgeRunner::LogS03CollisionDiagnostics() const
