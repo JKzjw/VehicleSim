@@ -253,6 +253,7 @@ void UVehiclePhysicsPanelWidget::ResolveVehicle()
 		{
 			Vehicle = Vehicles[0];
 			InitialVehicleTransform = Vehicle->GetActorTransform();
+			AcceptanceVehicleTransform = InitialVehicleTransform;
 			RefreshVehicleIdentity();
 		}
 	}
@@ -462,7 +463,7 @@ void UVehiclePhysicsPanelWidget::RunAutomatedAcceptance(float DeltaSeconds)
 		{
 			IVehicleControlInterface::Execute_ResetVehicle(
 				Vehicle,
-				InitialVehicleTransform);
+				AcceptanceVehicleTransform);
 			bAcceptanceVehicleReset = true;
 		}
 		if (ScreenshotCountdown <= 0.0f)
@@ -515,6 +516,9 @@ void UVehiclePhysicsPanelWidget::SaveAcceptanceReport(bool bPassed)
 		TEXT("UI"),
 		Filename + TEXT(".json"));
 	IFileManager::Get().MakeDirectory(*FPaths::GetPath(ReportPath), true);
+	const FVehicleTelemetry Telemetry = IsValid(Vehicle)
+		? IVehicleControlInterface::Execute_GetVehicleTelemetry(Vehicle)
+		: FVehicleTelemetry();
 	const FString Report = FString::Printf(
 		TEXT("{\n")
 		TEXT("  \"status\": \"%s\",\n")
@@ -523,6 +527,8 @@ void UVehiclePhysicsPanelWidget::SaveAcceptanceReport(bool bPassed)
 		TEXT("  \"controls\": 5,\n")
 		TEXT("  \"applied\": {\"massKg\": 2100, \"engineTorqueNm\": 550, \"brakeTorqueNm\": 3200, \"tireFriction\": 2.2, \"suspensionStiffness\": 480},\n")
 		TEXT("  \"telemetryConfirmed\": %s,\n")
+		TEXT("  \"telemetryMassKg\": %.1f,\n")
+		TEXT("  \"telemetryFriction\": %.3f,\n")
 		TEXT("  \"vehicleResetBeforeCapture\": %s,\n")
 		TEXT("  \"screenshot\": \"%s.png\",\n")
 		TEXT("  \"screenshotRequested\": true\n")
@@ -531,6 +537,8 @@ void UVehiclePhysicsPanelWidget::SaveAcceptanceReport(bool bPassed)
 		*VehicleId.ToLower(),
 		*VehicleId,
 		bPassed ? TEXT("true") : TEXT("false"),
+		Telemetry.MassKg,
+		Telemetry.CurrentFriction,
 		bAcceptanceVehicleReset ? TEXT("true") : TEXT("false"),
 		*Filename);
 	FFileHelper::SaveStringToFile(Report, *ReportPath);

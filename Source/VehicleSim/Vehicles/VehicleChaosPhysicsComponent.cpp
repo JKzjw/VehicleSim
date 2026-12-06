@@ -129,6 +129,13 @@ void UVehicleChaosPhysicsComponent::BeginPlay()
 	Super::BeginPlay();
 	ApplyVehicleProfile(PhysicsProfile);
 	ApplyWheelDimensions();
+	if (HasValidPhysicsState())
+	{
+		// Chaos can create its first vehicle state before the actor applies the
+		// profile. Recreate it once so the runtime wheel layout and tuning match
+		// the profile instead of the component's placeholder defaults.
+		ResetVehicle();
+	}
 	SetSleeping(false);
 	const bool bLegacyWheelTuning = FParse::Param(
 		FCommandLine::Get(),
@@ -281,6 +288,17 @@ void UVehicleChaosPhysicsComponent::ApplyVehicleProfile(
 	FrontSuspensionDamping = FMath::Clamp(Profile->FrontSuspensionDamping, 0.0f, 1.0f);
 	RearSuspensionDamping = FMath::Clamp(Profile->RearSuspensionDamping, 0.0f, 1.0f);
 	WheelLoadRatio = FMath::Clamp(Profile->WheelLoadRatio, 0.0f, 1.0f);
+	int32 WheelLoadRatioPermille = 0;
+	if (FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CPhysicsWheelLoadRatioPermille="),
+		WheelLoadRatioPermille))
+	{
+		WheelLoadRatio = FMath::Clamp(
+			static_cast<float>(WheelLoadRatioPermille) / 1000.0f,
+			0.0f,
+			1.0f);
+	}
 	const bool bLegacyWheelTuning = FParse::Param(
 		FCommandLine::Get(),
 		TEXT("CPhysicsLegacyWheelTuning"));
@@ -538,6 +556,24 @@ const FWheelsOutput* UVehicleChaosPhysicsComponent::GetWheelOutput(
 		&& PVehicleOutput->Wheels.IsValidIndex(WheelIndex)
 		? &PVehicleOutput->Wheels[WheelIndex]
 		: nullptr;
+}
+
+float UVehicleChaosPhysicsComponent::GetRuntimeSuspensionSpringRate(
+	int32 WheelIndex) const
+{
+	if (!VehicleSimulationPT
+		|| !VehicleSimulationPT->PVehicle
+		|| !VehicleSimulationPT->PVehicle->Suspension.IsValidIndex(
+			WheelIndex))
+	{
+		return 0.0f;
+	}
+	const Chaos::FSimpleSuspensionConfig* Setup =
+		VehicleSimulationPT
+			->PVehicle
+			->Suspension[WheelIndex]
+			.SetupPtr;
+	return Setup ? Setup->SpringRate : 0.0f;
 }
 
 void UVehicleChaosPhysicsComponent::LogRuntimeWheelDynamics(

@@ -100,4 +100,5 @@ private:
 	bool bAcceptanceVehicleReset = false;
 	bool bReportSaved = false;
 	FTransform InitialVehicleTransform = FTransform::Identity;
+	FTransform AcceptanceVehicleTransform = FTransform::Identity;
 };

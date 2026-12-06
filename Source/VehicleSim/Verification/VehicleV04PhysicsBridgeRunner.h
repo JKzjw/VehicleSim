@@ -72,6 +72,8 @@ private:
 	float SpeedAfterBrakeKmh = 0.0f;
 	float PeakDriveSpeedKmh = 0.0f;
 	float DriveDistanceCm = 0.0f;
+	double NextDriveTraceSeconds = 0.0;
+	bool bTraceDriveSamples = false;
 	float ResetGroundZ = 0.0f;
 	float ResetMaxContactDeltaZ = 0.0f;
 	float ResetYawErrorDeg = 0.0f;

@@ -32,6 +32,12 @@ namespace
 	constexpr float DriveMeasureSeconds = 2.5f;
 	constexpr float ResetCalibrationSeconds = 4.0f;
 	constexpr float ResetSettleSeconds = 2.0f;
+	constexpr int32 RequiredGroundedWheels = 4;
+	constexpr float MaxAllowedVerticalDriftCm = 50.0f;
+	constexpr float MaxAllowedBodyPitchDegrees = 15.0f;
+	constexpr float MaxAllowedBodyRollDegrees = 15.0f;
+	constexpr float MaxAllowedAngularSpeedDegreesPerSecond = 360.0f;
+	constexpr float DefaultDriveThrottleRampSeconds = 1.0f;
 
 	AStaticMeshActor* FindS03CollisionProxyPhysics(UWorld* World)
 	{
@@ -71,7 +77,7 @@ namespace
 		return nullptr;
 	}
 
-	void EnsureS03CollisionProxyRuntimeShapePhysics(UWorld* World)
+	void EnsurePhysicsBridgeS03CollisionProxyRuntimeShape(UWorld* World)
 	{
 		AStaticMeshActor* CollisionProxy =
 			FindS03CollisionProxyPhysics(World);
@@ -104,6 +110,7 @@ namespace
 		}
 	}
 }
+
 AVehicleV04PhysicsBridgeRunner::AVehicleV04PhysicsBridgeRunner()
 {
 	PrimaryActorTick.bCanEverTick = true;
@@ -163,7 +170,7 @@ void AVehicleV04PhysicsBridgeRunner::StartScene()
 		return;
 	}
 
-	EnsureS03CollisionProxyRuntimeShapePhysics(GetWorld());
+	EnsurePhysicsBridgeS03CollisionProxyRuntimeShape(GetWorld());
 	if (FParse::Param(
 		FCommandLine::Get(),
 		TEXT("CPhysicsDisableS03CollisionProxy"))
@@ -529,6 +536,10 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 		PhaseElapsedSeconds = 0.0;
 		PeakDriveSpeedKmh = 0.0f;
 		DriveDistanceCm = 0.0f;
+		NextDriveTraceSeconds = 0.0;
+		bTraceDriveSamples = FParse::Param(
+			FCommandLine::Get(),
+			TEXT("CPhysicsTraceDrive"));
 		return;
 	}
 
@@ -972,6 +983,7 @@ bool AVehicleV04PhysicsBridgeRunner::PlaceVehicleInsideS03Floor()
 		&& GroundHit.GetActor() == CollisionProxy;
 	const bool bOnSimpleFloor = bGroundHit
 		&& GroundHit.GetActor() == SimpleFloor;
+	const bool bOnAcceptanceGround = bOnCollisionProxy || bOnSimpleFloor;
 	UE_LOG(LogV04PhysicsBridge, Display,
 		TEXT("S03_ACCEPTANCE_PLACEMENT: xyInside=%d groundHit=%d onCollisionProxy=%d onSimpleFloor=%d groundZ=%.3f groundActor=%s probe=%s correctedVehicleBounds=%s"),
 		bInsideFloorXY,
@@ -983,8 +995,7 @@ bool AVehicleV04PhysicsBridgeRunner::PlaceVehicleInsideS03Floor()
 		*ProbeLocation.ToCompactString(),
 		*CorrectedVehicleBounds.ToString());
 
-	return bInsideFloorXY
-		&& (bIgnoreGroundProbe || bOnCollisionProxy || bOnSimpleFloor);
+	return bInsideFloorXY && (bIgnoreGroundProbe || bOnAcceptanceGround);
 }
 
 void AVehicleV04PhysicsBridgeRunner::LogS03CollisionDiagnostics() const
