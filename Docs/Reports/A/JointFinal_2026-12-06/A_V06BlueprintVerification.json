@@ -1,0 +1,173 @@
+{
+  "status": "PASS",
+  "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V06.BP_Vehicle_V06",
+  "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V06.DA_VehicleProfile_V06",
+  "wheelRadiusMeters": 0.3727700114250183,
+  "registry": [
+    "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V04.DA_VehicleProfile_V04",
+    "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V05.DA_VehicleProfile_V05",
+    "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V06.DA_VehicleProfile_V06",
+    "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V01.DA_VehicleProfile_V01"
+  ],
+  "componentResults": {
+    "Body": {
+      "parent": "VisualRoot",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Meshes/SM_V06_Body.SM_V06_Body",
+      "parentOk": true,
+      "meshOk": true
+    },
+    "Door_FL": {
+      "parent": "Hinge_Door_FL",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Meshes/SM_V06_Door_FL.SM_V06_Door_FL",
+      "parentOk": true,
+      "meshOk": true
+    },
+    "Door_FR": {
+      "parent": "Hinge_Door_FR",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Meshes/SM_V06_Door_FR.SM_V06_Door_FR",
+      "parentOk": true,
+      "meshOk": true
+    },
+    "Door_RL": {
+      "parent": "Hinge_Door_RL",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Meshes/SM_V06_Door_RL.SM_V06_Door_RL",
+      "parentOk": true,
+      "meshOk": true
+    },
+    "Door_RR": {
+      "parent": "Hinge_Door_RR",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Meshes/SM_V06_Door_RR.SM_V06_Door_RR",
+      "parentOk": true,
+      "meshOk": true
+    },
+    "Hood": {
+      "parent": "Hinge_Hood",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Meshes/SM_V06_Hood.SM_V06_Hood",
+      "parentOk": true,
+      "meshOk": true
+    },
+    "Trunk": {
+      "parent": "Hinge_Trunk",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Meshes/SM_V06_Trunk.SM_V06_Trunk",
+      "parentOk": true,
+      "meshOk": true
+    },
+    "SteeringWheel": {
+      "parent": "SteeringWheelPivot",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Meshes/SM_V06_SteeringWheel.SM_V06_SteeringWheel",
+      "parentOk": true,
+      "meshOk": true
+    },
+    "Wheel_FL": {
+      "parent": "WheelFL_Spin",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Meshes/SM_V06_Wheel_FL.SM_V06_Wheel_FL",
+      "parentOk": true,
+      "meshOk": true
+    },
+    "Wheel_FR": {
+      "parent": "WheelFR_Spin",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Meshes/SM_V06_Wheel_FR.SM_V06_Wheel_FR",
+      "parentOk": true,
+      "meshOk": true
+    },
+    "Wheel_RL": {
+      "parent": "WheelRL_Spin",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Meshes/SM_V06_Wheel_RL.SM_V06_Wheel_RL",
+      "parentOk": true,
+      "meshOk": true
+    },
+    "Wheel_RR": {
+      "parent": "WheelRR_Spin",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V06_MPV/Meshes/SM_V06_Wheel_RR.SM_V06_Wheel_RR",
+      "parentOk": true,
+      "meshOk": true
+    }
+  },
+  "partDefinitions": {
+    "BODY": {
+      "componentName": "Body",
+      "motionType": "STATIC",
+      "axis": "Z",
+      "maxValue": 0.0,
+      "enabled": true
+    },
+    "DOOR_FL": {
+      "componentName": "Door_FL",
+      "motionType": "HINGE",
+      "axis": "Z",
+      "maxValue": -70.0,
+      "enabled": true
+    },
+    "DOOR_FR": {
+      "componentName": "Door_FR",
+      "motionType": "HINGE",
+      "axis": "Z",
+      "maxValue": 70.0,
+      "enabled": true
+    },
+    "DOOR_RL": {
+      "componentName": "Door_RL",
+      "motionType": "SLIDER",
+      "axis": "Y",
+      "maxValue": -70.0,
+      "enabled": true
+    },
+    "DOOR_RR": {
+      "componentName": "Door_RR",
+      "motionType": "SLIDER",
+      "axis": "Y",
+      "maxValue": -70.0,
+      "enabled": true
+    },
+    "HOOD": {
+      "componentName": "Hood",
+      "motionType": "HINGE",
+      "axis": "X",
+      "maxValue": 55.0,
+      "enabled": true
+    },
+    "TRUNK": {
+      "componentName": "Trunk",
+      "motionType": "HINGE",
+      "axis": "X",
+      "maxValue": 80.0,
+      "enabled": true
+    },
+    "WHEEL_FL": {
+      "componentName": "Wheel_FL",
+      "motionType": "STEER_SPIN",
+      "axis": "Y",
+      "maxValue": 0.0,
+      "enabled": true
+    },
+    "WHEEL_FR": {
+      "componentName": "Wheel_FR",
+      "motionType": "STEER_SPIN",
+      "axis": "Y",
+      "maxValue": 0.0,
+      "enabled": true
+    },
+    "WHEEL_RL": {
+      "componentName": "Wheel_RL",
+      "motionType": "SPIN",
+      "axis": "Y",
+      "maxValue": 0.0,
+      "enabled": true
+    },
+    "WHEEL_RR": {
+      "componentName": "Wheel_RR",
+      "motionType": "SPIN",
+      "axis": "Y",
+      "maxValue": 0.0,
+      "enabled": true
+    },
+    "STEERING_WHEEL": {
+      "componentName": "SteeringWheel",
+      "motionType": "ROTATE",
+      "axis": "X",
+      "maxValue": 180.0,
+      "enabled": true
+    }
+  },
+  "failures": []
+}

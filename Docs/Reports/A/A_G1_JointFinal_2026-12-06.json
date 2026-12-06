@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "date": "2026-12-06",
+  "owner": "A",
+  "engineVersion": "5.8.4",
+  "branch": "feat/g1-final-integration",
+  "inputs": {
+    "aBaseline": "1fa166793717f72324d9568b4ed617b9b01fc86a",
+    "cCommit": "a29833ec639edacbd7a7060772ac67b520df1b40",
+    "bOfficialLevel": "4cf8abdc7802c17d89a01de2b75d4025208d165f",
+    "jointVerification": "6d4178d4c5cdd83e98012b5128774431219a0a39"
+  },
+  "codeMergeCommit": "d617477c7e6ffcffc7141e106413ec42e084fc67",
+  "build": {
+    "jointReportedUnityBuild": "PASS",
+    "aDefaultUbt": "ENVIRONMENT_BLOCKED_BEFORE_COMPILE",
+    "aDefaultUbtBlocker": "ACL denied AppData/Local/UnrealBuildTool",
+    "aUnityCompile": "PASS",
+    "aDllLink": "PASS",
+    "dllBytes": 888320,
+    "dllSha256": "ab98ba1107ab4fb640b0dd3c2320a0e12f0da9c467eb96275f7b23ececdc98b0"
+  },
+  "stage5": {
+    "status": "PASS",
+    "sceneSpawn": true,
+    "spawnMarkers": true,
+    "simpleFloor": true,
+    "visualCollisionDisabled": true,
+    "defaultV04Vehicles": true,
+    "vehicleReset": true,
+    "collisionStateReset": true,
+    "sceneSwitch": true,
+    "sceneReset": true,
+    "spawnedVehicles": 2
+  },
+  "v04": {
+    "status": "PASS",
+    "drivePeakKmh": 13.541,
+    "driveDistanceCm": 476.197,
+    "yawDeltaDegrees": 18.836,
+    "brakeBehavior": true,
+    "steerBehavior": true,
+    "resetBehavior": true,
+    "resetGroundedWheels": 4,
+    "resetGroundZ": 0.0,
+    "resetMaxContactDeltaZ": 0.0
+  },
+  "v06": {
+    "status": "PASS",
+    "drivePeakKmh": 10.507,
+    "yawDeltaDegrees": 21.006,
+    "brakeBehavior": true,
+    "steerBehavior": true,
+    "resetBehavior": true,
+    "resetGroundedWheels": 4,
+    "resetGroundZ": 0.0,
+    "resetMaxContactDeltaZ": 0.0
+  },
+  "v06VisualBlueprint": {
+    "status": "PASS",
+    "componentsValid": 12,
+    "componentsTotal": 12,
+    "registryContainsV06": true,
+    "failures": []
+  },
+  "springConfigurationWarningCount": 0,
+  "evidence": {
+    "summary": "Docs/A_G1_JointFinal_2026-12-06.md",
+    "reports": "Docs/Reports/A/JointFinal_2026-12-06",
+    "logs": "Docs/Logs/A/JointFinal_2026-12-06"
+  }
+}

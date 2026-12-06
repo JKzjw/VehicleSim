@@ -1,0 +1,21 @@
+Date: 2026-12-06
+Engine: Unreal Engine 5.8.4
+Project: VehicleSim_G1_Acceptance
+Code merge: d617477c7e6ffcffc7141e106413ec42e084fc67
+
+Default UnrealBuildTool:
+ENVIRONMENT_BLOCKED_BEFORE_COMPILE
+Blocked path: C:\Users\zhujingwen\AppData\Local\UnrealBuildTool
+The failure is an ACL/environment error, not a source compilation error.
+
+Equivalent generated Unity compile:
+Module.VehicleSim.cpp
+COMPILE_EXIT=0
+
+DLL link:
+LINK_EXIT=0
+
+Output:
+Binaries/Win64/UnrealEditor-VehicleSim.dll
+Bytes: 888320
+SHA-256: ab98ba1107ab4fb640b0dd3c2320a0e12f0da9c467eb96275f7b23ececdc98b0
