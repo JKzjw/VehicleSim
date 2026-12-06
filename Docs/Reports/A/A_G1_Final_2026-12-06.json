@@ -1,0 +1,55 @@
+{
+  "status": "PASS_WITH_OUT_OF_SCOPE_REGRESSIONS",
+  "date": "2026-12-06",
+  "owner": "A",
+  "engineVersion": "5.8.4",
+  "branch": "feat/g1-final-integration",
+  "cCommit": "a29833ec639edacbd7a7060772ac67b520df1b40",
+  "mergeCommit": "74cad3fb86247de7d521795b66a0b2b7c234f579",
+  "build": {
+    "cUbtUnityBuild": "PASS",
+    "aGeneratedUnityCompile": "PASS",
+    "aLink": "PASS"
+  },
+  "g1V04S03": {
+    "status": "PASS",
+    "sceneLoadAndDualV04Spawn": "PASS",
+    "sceneSwitchVehicleResetSceneReset": "PASS",
+    "freeDrive": "PASS",
+    "peakDriveSpeedKmh": 13.897,
+    "driveDistanceCm": 500.89,
+    "steering": "PASS",
+    "braking": "PASS",
+    "partMotionAndReset": "PASS",
+    "wallAndPodiumCollision": "PASS",
+    "headOnCollision": "PASS",
+    "parameterBehavior": "PASS",
+    "parameterUI": "PASS",
+    "groundedResetWheels": 4,
+    "resetGroundZ": 0.0,
+    "resetMaxContactDeltaZ": 0.0,
+    "springWarningCount": 0
+  },
+  "v05": {
+    "spawnPhysicsParametersReset": "PASS",
+    "s03FreeDrive": "FAIL",
+    "peakDriveSpeedKmh": 0.031,
+    "scopeImpact": "Outside official V04 S03 G1"
+  },
+  "v06": {
+    "profileValuesMatchC": true,
+    "environmentCollision": "PASS",
+    "reset": "PASS",
+    "s03ProxyEnabledFreeDrive": "FAIL",
+    "s03ProxyEnabledPeakSpeedKmh": 0.028,
+    "s03ProxyDisabledFreeDrive": "PASS",
+    "s03ProxyDisabledPeakSpeedKmh": 15.88,
+    "scopeImpact": "V06 final acceptance blocker, outside official V04 S03 G1"
+  },
+  "evidence": {
+    "summary": "Docs/A_G1_Final_2026-12-06.md",
+    "reports": "Docs/Reports/A/Final_G1_2026-12-06",
+    "screenshot": "Docs/Images/A/C_V04ParameterUI_Final_G1_2026-12-06.png",
+    "screenshotSha256": "A2E19C6108B3858DD7786D0964674821C3FC5590783F5D325F22F56C0DDB1CAE"
+  }
+}

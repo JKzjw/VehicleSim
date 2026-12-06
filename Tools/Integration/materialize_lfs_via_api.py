@@ -1,12 +1,14 @@
 """Materialize staged LFS pointers through GitHub's Contents API."""
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import hashlib
 import json
 import os
 from pathlib import Path
 import subprocess
 import tempfile
+import time
 import urllib.parse
 import urllib.request
 
@@ -33,6 +35,9 @@ def run_git(*arguments):
 
 
 def github_credential():
+    supplied_token = os.environ.get("VEHICLESIM_GH_TOKEN")
+    if supplied_token:
+        return supplied_token
     request = (
         "protocol=https\n"
         "host=github.com\n"
@@ -144,16 +149,25 @@ def materialize(token, path, ref, oid, expected_size):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--ref", required=True)
+    parser.add_argument("--root", action="append", default=[])
+    parser.add_argument("--workers", type=int, default=8)
     parser.add_argument("paths", nargs="*")
     arguments = parser.parse_args()
 
     paths = [Path(path) for path in arguments.paths]
+    if not paths and arguments.root:
+        for root_name in arguments.root:
+            root = PROJECT_ROOT / root_name
+            if not root.exists():
+                continue
+            for candidate in root.rglob("*"):
+                if candidate.is_file() and pointer_info(candidate) is not None:
+                    paths.append(candidate.relative_to(PROJECT_ROOT))
     if not paths:
         paths = staged_paths()
 
     token = github_credential()
-    count = 0
-    total_bytes = 0
+    pending = []
     skipped = 0
     for relative_path in paths:
         full_path = PROJECT_ROOT / relative_path
@@ -164,16 +178,52 @@ def main():
             skipped += 1
             continue
         oid, expected_size = info
-        materialize(
-            token,
-            relative_path,
-            arguments.ref,
-            oid,
-            expected_size,
-        )
-        count += 1
-        total_bytes += expected_size
-        print(f"materialized={relative_path} bytes={expected_size}", flush=True)
+        pending.append((relative_path, oid, expected_size))
+
+    count = 0
+    total_bytes = 0
+    def materialize_with_retry(relative_path, oid, expected_size):
+        last_error = None
+        for attempt in range(1, 4):
+            try:
+                materialize(
+                    token,
+                    relative_path,
+                    arguments.ref,
+                    oid,
+                    expected_size,
+                )
+                return
+            except Exception as error:
+                last_error = error
+                print(
+                    f"retry={attempt} path={relative_path} error={error}",
+                    flush=True,
+                )
+                time.sleep(attempt * 2)
+        raise last_error
+
+    with ThreadPoolExecutor(max_workers=max(1, arguments.workers)) as executor:
+        futures = {
+            executor.submit(
+                materialize_with_retry,
+                relative_path,
+                oid,
+                expected_size,
+            ): (relative_path, expected_size)
+            for relative_path, oid, expected_size in pending
+        }
+        for future in as_completed(futures):
+            relative_path, expected_size = futures[future]
+            future.result()
+            count += 1
+            total_bytes += expected_size
+            if count % 20 == 0 or count == len(pending):
+                print(
+                    f"materialized={count}/{len(pending)} "
+                    f"last={relative_path} bytes={total_bytes}",
+                    flush=True,
+                )
     print(
         f"LFS_API_MATERIALIZED count={count} bytes={total_bytes} "
         f"nonPointers={skipped}",
