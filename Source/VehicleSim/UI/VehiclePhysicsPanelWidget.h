@@ -97,5 +97,7 @@ private:
 	float ScreenshotCountdown = -1.0f;
 	bool bAutomatedAcceptance = false;
 	bool bAcceptanceStarted = false;
+	bool bAcceptanceVehicleReset = false;
 	bool bReportSaved = false;
+	FTransform InitialVehicleTransform = FTransform::Identity;
 };

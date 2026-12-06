@@ -60,6 +60,10 @@ namespace
 void UVehiclePhysicsPanelWidget::SetVehicle(AVehicleActor* InVehicle)
 {
 	Vehicle = InVehicle;
+	if (IsValid(Vehicle))
+	{
+		InitialVehicleTransform = Vehicle->GetActorTransform();
+	}
 	RefreshVehicleIdentity();
 }
 
@@ -248,6 +252,7 @@ void UVehiclePhysicsPanelWidget::ResolveVehicle()
 		if (Vehicles.Num() > 0 && IsValid(Vehicles[0]))
 		{
 			Vehicle = Vehicles[0];
+			InitialVehicleTransform = Vehicle->GetActorTransform();
 			RefreshVehicleIdentity();
 		}
 	}
@@ -418,7 +423,7 @@ void UVehiclePhysicsPanelWidget::HandleResetClicked()
 	}
 	IVehicleControlInterface::Execute_ResetVehicle(
 		Vehicle,
-		Vehicle->GetActorTransform());
+		InitialVehicleTransform);
 	if (StatusText)
 	{
 		StatusText->SetText(FText::FromString(TEXT("Vehicle reset")));
@@ -447,12 +452,19 @@ void UVehiclePhysicsPanelWidget::RunAutomatedAcceptance(float DeltaSeconds)
 		HandleSuspensionChanged(480.0f);
 		RefreshTelemetry();
 		RefreshValueLabels();
-		ScreenshotCountdown = 1.0f;
+		ScreenshotCountdown = 4.0f;
 	}
 
 	if (bAcceptanceStarted && ScreenshotCountdown > 0.0f)
 	{
 		ScreenshotCountdown -= DeltaSeconds;
+		if (!bAcceptanceVehicleReset && ScreenshotCountdown <= 0.1f)
+		{
+			IVehicleControlInterface::Execute_ResetVehicle(
+				Vehicle,
+				InitialVehicleTransform);
+			bAcceptanceVehicleReset = true;
+		}
 		if (ScreenshotCountdown <= 0.0f)
 		{
 			const FString VehicleId = GetVehicleAssetId().IsEmpty()
@@ -511,6 +523,7 @@ void UVehiclePhysicsPanelWidget::SaveAcceptanceReport(bool bPassed)
 		TEXT("  \"controls\": 5,\n")
 		TEXT("  \"applied\": {\"massKg\": 2100, \"engineTorqueNm\": 550, \"brakeTorqueNm\": 3200, \"tireFriction\": 2.2, \"suspensionStiffness\": 480},\n")
 		TEXT("  \"telemetryConfirmed\": %s,\n")
+		TEXT("  \"vehicleResetBeforeCapture\": %s,\n")
 		TEXT("  \"screenshot\": \"%s.png\",\n")
 		TEXT("  \"screenshotRequested\": true\n")
 		TEXT("}\n"),
@@ -518,6 +531,7 @@ void UVehiclePhysicsPanelWidget::SaveAcceptanceReport(bool bPassed)
 		*VehicleId.ToLower(),
 		*VehicleId,
 		bPassed ? TEXT("true") : TEXT("false"),
+		bAcceptanceVehicleReset ? TEXT("true") : TEXT("false"),
 		*Filename);
 	FFileHelper::SaveStringToFile(Report, *ReportPath);
 	UE_LOG(LogCVehiclePhysicsUI, Display,

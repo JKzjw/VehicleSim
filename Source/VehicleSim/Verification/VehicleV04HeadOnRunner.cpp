@@ -316,9 +316,9 @@ void AVehicleV04HeadOnRunner::HandleVehicleAHit(
 		return;
 	}
 
-	++CollisionEvents;
 	if (!bVehicleANotified)
 	{
+		++CollisionEvents;
 		bVehicleANotified = true;
 		ImpactLocalXA = static_cast<float>(
 			VehicleA->GetActorTransform().InverseTransformPosition(Hit.ImpactPoint).X);
@@ -356,9 +356,9 @@ void AVehicleV04HeadOnRunner::HandleVehicleBHit(
 		return;
 	}
 
-	++CollisionEvents;
 	if (!bVehicleBNotified)
 	{
+		++CollisionEvents;
 		bVehicleBNotified = true;
 		ImpactLocalXB = static_cast<float>(
 			VehicleB->GetActorTransform().InverseTransformPosition(Hit.ImpactPoint).X);

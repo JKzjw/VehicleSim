@@ -69,6 +69,9 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Vehicle|Physics", meta = (ClampMin = "0.0", ClampMax = "1.0"))
 	float RearSuspensionDamping = 0.66f;
 
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Vehicle|Physics", meta = (ClampMin = "0.0", ClampMax = "1.0"))
+	float WheelLoadRatio = 0.5f;
+
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Vehicle|Physics", meta = (ClampMin = "0.0"))
 	float FrontTireFriction = 1.8f;
 
@@ -79,7 +82,9 @@ public:
 	float MaxBrakeTorqueNm = 2200.0f;
 
 private:
+	virtual void CreateVehicle() override;
 	void ConfigureWheelSetups();
+	void ApplyWheelDimensions();
 	void ConfigureEngineTorqueCurve();
 	void EnsureDriveGearEngaged();
 	bool ApplyRuntimeWheelTuning();
@@ -91,6 +96,7 @@ private:
 		int32 WheelIndex,
 		float Stiffness,
 		float Damping,
+		float LoadRatio,
 		float Preload,
 		float MaxRaise,
 		float MaxDrop);
@@ -99,5 +105,6 @@ private:
 	virtual FVector GetWheelRestingPosition(
 		const FChaosWheelSetup& WheelSetup) override;
 
+	bool bUsingWheelPositionsRelativeToCOM = false;
 	int32 RuntimeWheelTuningAttempts = 0;
 };

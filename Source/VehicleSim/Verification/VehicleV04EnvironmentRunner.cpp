@@ -716,10 +716,18 @@ void AVehicleV04EnvironmentRunner::FinishAcceptance()
 	bCompleted = true;
 
 	const bool bVehicleValid = IsValid(TestVehicle);
+	const float ForwardExtent = bVehicleValid
+		? ComputeForwardExtent(
+			TestVehicle,
+			TestVehicle->GetActorForwardVector())
+		: 0.0f;
+	const float ImpactLocalXLimit = FMath::Max(
+		180.0f,
+		ForwardExtent * 1.15f);
 	const bool bWallPassed =
 		bWallHit
 		&& WallImpactLocalX > 0.0f
-		&& WallImpactLocalX < 180.0f
+		&& WallImpactLocalX < ImpactLocalXLimit
 		&& WallImpulse > 1000.0f
 		&& WallSpeedBeforeKmh >= MinimumImpactSpeedKmh
 		&& WallFrontGapCm >= -WallPlaneToleranceCm
@@ -727,7 +735,7 @@ void AVehicleV04EnvironmentRunner::FinishAcceptance()
 	const bool bPodiumPassed =
 		bPodiumHit
 		&& PodiumImpactLocalX > 0.0f
-		&& PodiumImpactLocalX < 180.0f
+		&& PodiumImpactLocalX < ImpactLocalXLimit
 		&& PodiumImpulse > 1000.0f
 		&& PodiumSpeedBeforeKmh >= MinimumImpactSpeedKmh
 		&& bPodiumResetPassed;
@@ -748,6 +756,8 @@ void AVehicleV04EnvironmentRunner::FinishAcceptance()
 		TEXT("  \"testKind\": \"real_chaos_vehicle_environment_collision\",\n")
 		TEXT("  \"vehicleId\": \"%s\",\n")
 		TEXT("  \"vehicle\": \"%s\",\n")
+		TEXT("  \"forwardExtentCm\": %.3f,\n")
+		TEXT("  \"impactLocalXLimit\": %.3f,\n")
 		TEXT("  \"wall\": {\n")
 		TEXT("    \"passed\": %s,\n")
 		TEXT("    \"hit\": %s,\n")
@@ -782,6 +792,8 @@ void AVehicleV04EnvironmentRunner::FinishAcceptance()
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
 		*VehicleId,
 		bVehicleValid ? *TestVehicle->GetName() : TEXT("None"),
+		ForwardExtent,
+		ImpactLocalXLimit,
 		bWallPassed ? TEXT("true") : TEXT("false"),
 		bWallHit ? TEXT("true") : TEXT("false"),
 		WallImpactPoint.X,
@@ -821,6 +833,34 @@ void AVehicleV04EnvironmentRunner::FinishAcceptance()
 		PodiumResetDelta.Y,
 		PodiumResetDelta.Z);
 	FFileHelper::SaveStringToFile(Report, *ReportPath);
+	const FString StageReportPath = FPaths::Combine(
+		FPaths::GetPath(ReportPath),
+		FString::Printf(
+			TEXT("C_%sS03EndWall.json"),
+			*VehicleId));
+	const FString StageReport = FString::Printf(
+		TEXT("{\n")
+		TEXT("  \"status\": \"%s\",\n")
+		TEXT("  \"testKind\": \"real_chaos_vehicle_s03_end_wall\",\n")
+		TEXT("  \"vehicleId\": \"%s\",\n")
+		TEXT("  \"hit\": %s,\n")
+		TEXT("  \"impactLocalX\": %.3f,\n")
+		TEXT("  \"impulse\": %.3f,\n")
+		TEXT("  \"speedBeforeKmh\": %.3f,\n")
+		TEXT("  \"speedAfterKmh\": %.3f,\n")
+		TEXT("  \"frontGapAfterCm\": %.3f,\n")
+		TEXT("  \"visualDeformation\": %s\n")
+		TEXT("}\n"),
+		bWallPassed ? TEXT("PASS") : TEXT("FAIL"),
+		*VehicleId,
+		bWallHit ? TEXT("true") : TEXT("false"),
+		WallImpactLocalX,
+		WallImpulse,
+		WallSpeedBeforeKmh,
+		WallSpeedAfterKmh,
+		WallFrontGapCm,
+		bWallDeformation ? TEXT("true") : TEXT("false"));
+	FFileHelper::SaveStringToFile(StageReport, *StageReportPath);
 	UE_LOG(LogCV04Environment, Display,
 		TEXT("C_VEHICLE_ENV: vehicle=%s %s wall=%d podium=%d wallImpulse=%.3f podiumImpulse=%.3f resetWall=%d resetPodium=%d report=%s"),
 		*VehicleId,

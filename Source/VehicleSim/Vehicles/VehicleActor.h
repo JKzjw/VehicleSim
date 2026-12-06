@@ -267,6 +267,7 @@ private:
 		float AngleDegrees);
 	void ApplyImpactDeformation(float ImpactSpeedKmh, float ImpactImpulseNs);
 	void RestoreImpactDeformation();
+	void FinalizeVehicleResetCorrection();
 
 	float ThrottleInput = 0.0f;
 	float BrakeInput = 0.0f;
@@ -287,6 +288,10 @@ private:
 	FTransform HoodHingeImpactRestTransform = FTransform::Identity;
 	float ImpactDeformationAlpha = 0.0f;
 	bool bImpactDeformationApplied = false;
+	float PreparedChassisFloorClearanceCm = 30.0f;
+	bool bResetCorrectionPending = false;
+	FTimerHandle ResetCorrectionTimer;
+	FTransform PendingResetTransform = FTransform::Identity;
 
 	UPROPERTY(Transient)
 	TObjectPtr<AActor> LastImpactActor;

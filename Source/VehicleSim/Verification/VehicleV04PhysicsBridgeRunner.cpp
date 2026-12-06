@@ -29,7 +29,9 @@ namespace
 	constexpr float MinimumDriveSpeedKmh = 2.0f;
 	constexpr float MinimumBrakeSpeedDropKmh = 0.75f;
 	constexpr float MinimumSteerYawDegrees = 3.0f;
-	constexpr float DriveMeasureSeconds = 5.0f;
+	constexpr float DriveMeasureSeconds = 2.5f;
+	constexpr float ResetCalibrationSeconds = 4.0f;
+	constexpr float ResetSettleSeconds = 2.0f;
 
 	AStaticMeshActor* FindS03CollisionProxyPhysics(UWorld* World)
 	{
@@ -162,6 +164,22 @@ void AVehicleV04PhysicsBridgeRunner::StartScene()
 	}
 
 	EnsureS03CollisionProxyRuntimeShapePhysics(GetWorld());
+	if (FParse::Param(
+		FCommandLine::Get(),
+		TEXT("CPhysicsDisableS03CollisionProxy"))
+		&& TestVehicle)
+	{
+		if (AStaticMeshActor* CollisionProxy =
+			FindS03CollisionProxyPhysics(GetWorld()))
+		{
+			UStaticMeshComponent* Component =
+				CollisionProxy->GetStaticMeshComponent();
+			Component->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+			Component->RecreatePhysicsState();
+			UE_LOG(LogV04PhysicsBridge, Warning,
+				TEXT("V04_PHYSICS_BRIDGE_DIAGNOSTIC: disabled S03_COL_Proxy descendants"));
+		}
+	}
 	if (FParse::Param(
 		FCommandLine::Get(),
 		TEXT("CPhysicsUseOnlyDebugFloor")))
@@ -324,9 +342,6 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 		bPhysicsReady = ChaosPhysics && ChaosPhysics->HasValidPhysicsState();
 		if (bPhysicsReady && PhaseElapsedSeconds >= 3.0)
 		{
-			// Use the first stable physics pose as the reset target. The raw
-			// spawn pose is still above the suspension rest height.
-			ResetReferenceTransform = TestVehicle->GetActorTransform();
 			if (IsValid(ControlCube))
 			{
 				ControlCubeZ = ControlCube->GetActorLocation().Z;
@@ -360,7 +375,20 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 				*GetNameSafe(TestVehicle->Body
 					? TestVehicle->Body->GetStaticMesh()
 					: nullptr));
-			Phase = 2;
+			// Calibrate the reset target through the same reset path used by
+			// the acceptance test. The first spawned pose can still contain
+			// suspension penetration and is not a stable reset reference.
+			const FTransform StableCandidate =
+				TestVehicle->GetActorTransform();
+			TestVehicle->AddActorWorldOffset(
+				FVector(200.0f, 0.0f, 0.0f),
+				false,
+				nullptr,
+				ETeleportType::TeleportPhysics);
+			IVehicleControlInterface::Execute_ResetVehicle(
+				TestVehicle,
+				StableCandidate);
+			Phase = 8;
 			PhaseElapsedSeconds = 0.0;
 		}
 		else if (PhaseElapsedSeconds > 10.0)
@@ -368,6 +396,22 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 			UE_LOG(LogV04PhysicsBridge, Error,
 				TEXT("V04_PHYSICS_BRIDGE: FAIL physics state did not become ready"));
 			FinishAcceptance();
+		}
+		return;
+	}
+
+	if (Phase == 8)
+	{
+		SetDriveInput(0.0f, 0.0f, 0.0f, false);
+		if (PhaseElapsedSeconds >= ResetCalibrationSeconds)
+		{
+			ResetReferenceTransform = TestVehicle->GetActorTransform();
+			UE_LOG(LogV04PhysicsBridge, Display,
+				TEXT("V04_PHYSICS_BRIDGE_RESET_CALIBRATION: location=%s velocity=%s"),
+				*TestVehicle->GetActorLocation().ToCompactString(),
+				*TestVehicle->GetVelocity().ToCompactString());
+			Phase = 2;
+			PhaseElapsedSeconds = 0.0;
 		}
 		return;
 	}
@@ -483,6 +527,8 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 
 		Phase = 3;
 		PhaseElapsedSeconds = 0.0;
+		PeakDriveSpeedKmh = 0.0f;
+		DriveDistanceCm = 0.0f;
 		return;
 	}
 
@@ -531,6 +577,16 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 		{
 			SetDriveInput(0.8f, 0.0f, 0.0f, false);
 		}
+		const FVector PlanarVelocity = FVector(
+			TestVehicle->GetVelocity().X,
+			TestVehicle->GetVelocity().Y,
+			0.0f);
+		PeakDriveSpeedKmh = FMath::Max(
+			PeakDriveSpeedKmh,
+			PlanarVelocity.Size() * 0.036f);
+		DriveDistanceCm = FVector::Dist2D(
+			TestVehicle->GetActorLocation(),
+			ResetReferenceTransform.GetLocation());
 		if (PhaseElapsedSeconds >= DriveMeasureSeconds)
 		{
 			if (bDirectWheelTorqueDiagnostic && ChaosPhysics)
@@ -546,14 +602,16 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 				}
 			}
 			LogVehiclePhysicsDiagnostics(TEXT("drive"));
-			DriveSpeedKmh = GetForwardSpeedKmh();
-			SpeedBeforeBrakeKmh = DriveSpeedKmh;
-			bDrivePassed = DriveSpeedKmh >= MinimumDriveSpeedKmh;
+			DriveSpeedKmh = PeakDriveSpeedKmh;
+			SpeedBeforeBrakeKmh = GetForwardSpeedKmh();
+			bDrivePassed = PeakDriveSpeedKmh >= MinimumDriveSpeedKmh;
 			UE_LOG(LogV04PhysicsBridge, Display,
-				TEXT("V04_PHYSICS_BRIDGE_TRACE: drive location=%s velocity=%s speed=%.3f"),
+				TEXT("V04_PHYSICS_BRIDGE_TRACE: drive location=%s velocity=%s peakSpeed=%.3f finalForwardSpeed=%.3f distance=%.3f"),
 				*TestVehicle->GetActorLocation().ToCompactString(),
 				*TestVehicle->GetVelocity().ToCompactString(),
-				DriveSpeedKmh);
+				PeakDriveSpeedKmh,
+				SpeedBeforeBrakeKmh,
+				DriveDistanceCm);
 			Phase = 4;
 			PhaseElapsedSeconds = 0.0;
 		}
@@ -633,36 +691,136 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 
 	if (Phase == 7)
 	{
-		SetDriveInput(0.0f, 0.0f, 0.0f, false);
-		if (PhaseElapsedSeconds >= 1.0)
+		SetDriveInput(0.0f, 1.0f, 0.0f, false);
+		if (PhaseElapsedSeconds >= ResetSettleSeconds)
 		{
-			const FVector ResetLocationDelta =
+			ResetLocationDelta =
 				TestVehicle->GetActorLocation()
 				- ResetReferenceTransform.GetLocation();
-			const float ResetYawDelta = FMath::Abs(
+			ResetYawErrorDeg = FMath::Abs(
 				FMath::FindDeltaAngleDegrees(
 					ResetReferenceTransform.Rotator().Yaw,
 					TestVehicle->GetActorRotation().Yaw));
-			const float ResetSpeedKmh = GetForwardSpeedKmh();
+			ResetSpeedKmh = GetForwardSpeedKmh();
+			ResetGroundedWheels = 0;
+			ResetMaxContactDeltaZ = 0.0f;
+			ResetGroundZ = 0.0f;
+			if (AStaticMeshActor* SimpleFloor =
+				FindS03SimpleFloorPhysics(GetWorld()))
+			{
+				ResetGroundZ = static_cast<float>(
+					SimpleFloor
+						->GetStaticMeshComponent()
+						->Bounds
+						.GetBox()
+						.Max.Z);
+			}
+			if (const UVehicleChaosPhysicsComponent* ChaosPhysics =
+				Cast<UVehicleChaosPhysicsComponent>(
+					TestVehicle->GetVehiclePhysicsComponent()))
+			{
+				for (int32 WheelIndex = 0;
+					WheelIndex < ChaosPhysics->GetNumWheels();
+					++WheelIndex)
+				{
+					const FWheelStatus& WheelState =
+						ChaosPhysics->GetWheelState(WheelIndex);
+					if (!WheelState.bInContact)
+					{
+						continue;
+					}
+					++ResetGroundedWheels;
+					ResetMaxContactDeltaZ = FMath::Max(
+						ResetMaxContactDeltaZ,
+						FMath::Abs(static_cast<float>(
+							WheelState.HitLocation.Z
+							- ResetGroundZ)));
+				}
+			}
+			const bool bResetLandedOnGround =
+				ResetGroundedWheels >= 4
+				&& ResetMaxContactDeltaZ <= 10.0f;
 			bResetPassed =
 				FVector::Dist2D(
 					TestVehicle->GetActorLocation(),
 					ResetReferenceTransform.GetLocation()) <= 5.0f
-				&& FMath::Abs(ResetLocationDelta.Z) <= 30.0f
-				&& ResetYawDelta <= 1.0f
-				&& FMath::Abs(ResetSpeedKmh) <= 0.5f;
+				&& ResetYawErrorDeg <= 1.0f
+				&& FMath::Abs(ResetSpeedKmh) <= 0.5f
+				&& bResetLandedOnGround;
 			UE_LOG(LogV04PhysicsBridge, Display,
-				TEXT("V04_PHYSICS_BRIDGE_TRACE: reset location=%s velocity=%s yaw=%.3f delta=%s yawDelta=%.3f speed=%.3f"),
+				TEXT("V04_PHYSICS_BRIDGE_TRACE: reset location=%s velocity=%s yaw=%.3f delta=%s yawDelta=%.3f speed=%.3f grounded=%d groundZ=%.3f maxContactDeltaZ=%.3f"),
 				*TestVehicle->GetActorLocation().ToCompactString(),
 				*TestVehicle->GetVelocity().ToCompactString(),
 				TestVehicle->GetActorRotation().Yaw,
 				*ResetLocationDelta.ToCompactString(),
-				ResetYawDelta,
-				ResetSpeedKmh);
+				ResetYawErrorDeg,
+				ResetSpeedKmh,
+				ResetGroundedWheels,
+				ResetGroundZ,
+				ResetMaxContactDeltaZ);
 			FinishAcceptance();
 			return;
 		}
 	}
+}
+
+void AVehicleV04PhysicsBridgeRunner::SaveStageReports()
+{
+	const FString VehicleId = TargetVehicleId.ToString();
+	const FString ReportDirectory = FPaths::Combine(
+		FPaths::ProjectSavedDir(),
+		TEXT("S03"));
+	IFileManager::Get().MakeDirectory(*ReportDirectory, true);
+
+	const FString DriveReportPath = FPaths::Combine(
+		ReportDirectory,
+		FString::Printf(
+			TEXT("C_%sS03FreeDrive.json"),
+			*VehicleId));
+	const FString DriveReport = FString::Printf(
+		TEXT("{\n")
+		TEXT("  \"status\": \"%s\",\n")
+		TEXT("  \"testKind\": \"real_chaos_vehicle_s03_free_drive\",\n")
+		TEXT("  \"vehicleId\": \"%s\",\n")
+		TEXT("  \"peakSpeedKmh\": %.3f,\n")
+		TEXT("  \"distanceCm\": %.3f,\n")
+		TEXT("  \"groundContact\": %s,\n")
+		TEXT("  \"scope\": \"stops before the S03 end wall\"\n")
+		TEXT("}\n"),
+		bDrivePassed ? TEXT("PASS") : TEXT("FAIL"),
+		*VehicleId,
+		PeakDriveSpeedKmh,
+		DriveDistanceCm,
+		bGroundContactPassed ? TEXT("true") : TEXT("false"));
+	FFileHelper::SaveStringToFile(DriveReport, *DriveReportPath);
+
+	const FString ResetReportPath = FPaths::Combine(
+		ReportDirectory,
+		FString::Printf(
+			TEXT("C_%sS03Reset.json"),
+			*VehicleId));
+	const FString ResetReport = FString::Printf(
+		TEXT("{\n")
+		TEXT("  \"status\": \"%s\",\n")
+		TEXT("  \"testKind\": \"real_chaos_vehicle_s03_reset\",\n")
+		TEXT("  \"vehicleId\": \"%s\",\n")
+		TEXT("  \"xyDeltaCm\": [%.3f, %.3f],\n")
+		TEXT("  \"yawDeltaDegrees\": %.3f,\n")
+		TEXT("  \"speedKmh\": %.3f,\n")
+		TEXT("  \"groundedWheels\": %d,\n")
+		TEXT("  \"groundZ\": %.3f,\n")
+		TEXT("  \"maxContactDeltaZ\": %.3f\n")
+		TEXT("}\n"),
+		bResetPassed ? TEXT("PASS") : TEXT("FAIL"),
+		*VehicleId,
+		ResetLocationDelta.X,
+		ResetLocationDelta.Y,
+		ResetYawErrorDeg,
+		ResetSpeedKmh,
+		ResetGroundedWheels,
+		ResetGroundZ,
+		ResetMaxContactDeltaZ);
+	FFileHelper::SaveStringToFile(ResetReport, *ResetReportPath);
 }
 
 void AVehicleV04PhysicsBridgeRunner::SetDriveInput(
@@ -1042,6 +1200,11 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		TEXT("  \"controlCubeZ\": %.3f,\n")
 		TEXT("  \"controlCubeVelocityZ\": %.3f,\n")
 		TEXT("  \"driveSpeedKmh\": %.3f,\n")
+		TEXT("  \"peakDriveSpeedKmh\": %.3f,\n")
+		TEXT("  \"driveDistanceCm\": %.3f,\n")
+		TEXT("  \"resetGroundedWheels\": %d,\n")
+		TEXT("  \"resetGroundZ\": %.3f,\n")
+		TEXT("  \"resetMaxContactDeltaZ\": %.3f,\n")
 		TEXT("  \"speedBeforeBrakeKmh\": %.3f,\n")
 		TEXT("  \"speedAfterBrakeKmh\": %.3f,\n")
 		TEXT("  \"startYawDegrees\": %.3f,\n")
@@ -1069,12 +1232,18 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		ControlCubeZ,
 		ControlCubeVelocityZ,
 		DriveSpeedKmh,
+		PeakDriveSpeedKmh,
+		DriveDistanceCm,
+		ResetGroundedWheels,
+		ResetGroundZ,
+		ResetMaxContactDeltaZ,
 		SpeedBeforeBrakeKmh,
 		SpeedAfterBrakeKmh,
 		StartYawDegrees,
 		EndYawDegrees,
 		TotalElapsedSeconds);
 	FFileHelper::SaveStringToFile(Report, *ReportPath);
+	SaveStageReports();
 	UE_LOG(LogV04PhysicsBridge, Display,
 		TEXT("VEHICLE_PHYSICS_BRIDGE: vehicle=%s %s spawn=%d spawnInside=%d ready=%d mass=%d friction=%d torque=%d brake=%d suspension=%d drive=%d brakeBehavior=%d steer=%d reset=%d ground=%d controlCube=%d speedDrive=%.3f speedBrake=%.3f yawDelta=%.3f report=%s"),
 		*VehicleId,

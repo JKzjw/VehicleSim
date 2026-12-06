@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "testKind": "v06_parameter_ui",
+  "vehicleId": "V06",
+  "controls": 5,
+  "applied": {"massKg": 2100, "engineTorqueNm": 550, "brakeTorqueNm": 3200, "tireFriction": 2.2, "suspensionStiffness": 480},
+  "telemetryConfirmed": true,
+  "vehicleResetBeforeCapture": true,
+  "screenshot": "C_V06ParameterUI.png",
+  "screenshotRequested": true
+}
