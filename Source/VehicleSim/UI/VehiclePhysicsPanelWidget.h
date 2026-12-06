@@ -9,7 +9,6 @@ class UButton;
 class USlider;
 class UTextBlock;
 class UVerticalBox;
-struct FVehicleTelemetry;
 
 /** Runtime C-owned parameter and telemetry panel for the active vehicle. */
 UCLASS()
@@ -46,9 +45,7 @@ private:
 	void RefreshValueLabels();
 	void ApplyParameter(FName ParameterId, float Value, const FString& Label);
 	void RunAutomatedAcceptance(float DeltaSeconds);
-	void SaveAcceptanceReport(
-		bool bPassed,
-		const FVehicleTelemetry& Telemetry);
+	void SaveAcceptanceReport(bool bPassed);
 
 	UFUNCTION()
 	void HandleMassChanged(float Value);
@@ -98,7 +95,6 @@ private:
 	float TelemetryRefreshSeconds = 0.0f;
 	float AcceptanceElapsedSeconds = 0.0f;
 	float ScreenshotCountdown = -1.0f;
-	FTransform AcceptanceVehicleTransform = FTransform::Identity;
 	bool bAutomatedAcceptance = false;
 	bool bAcceptanceStarted = false;
 	bool bAcceptanceVehicleReset = false;

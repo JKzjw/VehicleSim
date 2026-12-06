@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "1.1",
+  "assetId": "V01",
+  "assetType": "vehicle",
+  "displayName": "Sedan",
+  "owner": "A",
+  "status": "PENDING_REVIEW",
+  "aSideStatus": "PASS",
+  "engine": {
+    "name": "Unreal Engine",
+    "version": "5.8.4"
+  },
+  "dcc": {
+    "name": "Blender",
+    "version": "4.2.23 LTS"
+  },
+  "source": {
+    "title": "Tozzo '98 - Low poly model",
+    "author": "Daniel Zhabotinsky",
+    "license": "CC-BY-4.0",
+    "licenseFile": "../../../08_资料与素材/许可证/CC_BY_4.0/LICENSE-CC-BY-4.0.txt",
+    "sourceUrl": "https://sketchfab.com/3d-models/tozzo-98-low-poly-model-d43bb748da364af2b3f0a9348365f0fb",
+    "acquiredDate": "2026-12-03",
+    "archiveSha256": "A85ACEA91619217F06FA309E99FE675A722326F8846814677D5C304C04770910"
+  },
+  "units": "m",
+  "axes": {
+    "forward": "X",
+    "right": "Y",
+    "up": "Z"
+  },
+  "dimensionsM": {
+    "length": 4.409036,
+    "width": 1.866664,
+    "height": 1.377394
+  },
+  "rootOrigin": "ground_center_between_front_wheels",
+  "exports": {
+    "sourceBlend": "04_加工模型/UnrealParts/V01_Sedan_processed.blend",
+    "unrealParts": "04_加工模型/UnrealParts",
+    "lods": "04_加工模型/UnrealLODs",
+    "textures": "04_加工模型/Textures",
+    "checkRenderClosed": "03_预览图/V01_processed_closed.png",
+    "checkRenderOpen": "03_预览图/V01_processed_open.png"
+  },
+  "unrealContent": {
+    "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V01",
+    "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V01",
+    "physicsProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V01",
+    "meshes": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Meshes",
+    "materials": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials",
+    "textures": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures",
+    "previewLevel": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/L_V01_SedanPreview"
+  },
+  "parts": [
+    {"partId": "body", "objectName": "SM_V01_Body", "motion": "static"},
+    {"partId": "door_fl", "objectName": "SM_V01_Door_FL", "motion": "hinge", "pivotMeters": [1.123621, -0.700000, 0.820000]},
+    {"partId": "door_fr", "objectName": "SM_V01_Door_FR", "motion": "hinge", "pivotMeters": [1.123622, 0.700000, 0.820000]},
+    {"partId": "door_rl", "objectName": "SM_V01_Door_RL", "motion": "hinge", "pivotMeters": [-1.194536, -0.700000, 0.820000]},
+    {"partId": "door_rr", "objectName": "SM_V01_Door_RR", "motion": "hinge", "pivotMeters": [-1.194536, 0.700000, 0.820000]},
+    {"partId": "hood", "objectName": "SM_V01_Hood", "motion": "hinge", "pivotMeters": [0.738304, -0.000176, 0.820000]},
+    {"partId": "trunk", "objectName": "SM_V01_Trunk", "motion": "hinge", "pivotMeters": [-0.845691, -0.000176, 0.820000]},
+    {"partId": "wheel_fl", "objectName": "SM_V01_Wheel_FL", "motion": "steer_spin", "pivotMeters": [1.294496, -0.719176, 0.305644]},
+    {"partId": "wheel_fr", "objectName": "SM_V01_Wheel_FR", "motion": "steer_spin", "pivotMeters": [1.294496, 0.719176, 0.305644]},
+    {"partId": "wheel_rl", "objectName": "SM_V01_Wheel_RL", "motion": "spin", "pivotMeters": [-1.294496, -0.719176, 0.305644]},
+    {"partId": "wheel_rr", "objectName": "SM_V01_Wheel_RR", "motion": "spin", "pivotMeters": [-1.294496, 0.719176, 0.305644]},
+    {"partId": "steering_wheel", "objectName": "SM_V01_SteeringWheel", "motion": "rotate", "axis": "X", "maxValue": 180.0, "pivotMeters": [0.345315, 0.348219, 0.760995]}
+  ],
+  "lods": {
+    "levelCount": 3,
+    "lod0Triangles": 16399,
+    "lod1Triangles": 6551,
+    "lod2Triangles": 1642,
+    "lod1Ratio": 0.3995,
+    "lod2Ratio": 0.1001,
+    "exception": "Steering wheel LOD2 is 34 triangles and 15.18% of its 224-triangle LOD0 because Blender collapse reached the connected-component floor."
+  },
+  "collision": {
+    "proxy": "SM_V01_Collision",
+    "simpleCollisionCount": 1,
+    "sizeMeters": [3.950000, 1.700000, 1.080000],
+    "floorClearanceMeters": 0.290000
+  },
+  "materials": {
+    "masterMaterials": [
+      "MM_VehiclePaint",
+      "MM_VehicleGlass",
+      "MM_VehicleMetal",
+      "MM_VehicleRubber",
+      "MM_VehicleInterior",
+      "MM_VehicleLights"
+    ],
+    "materialInstances": [
+      "MI_V01_BodyPaint",
+      "MI_V01_Interior",
+      "MI_V01_Glass",
+      "MI_V01_Lights",
+      "MI_V01_Trim",
+      "MI_V01_Numberplate",
+      "MI_V01_Badge",
+      "MI_V01_Tire"
+    ],
+    "textureSet": "BaseColor + Normal + packed ORM"
+  },
+  "checks": {
+    "sourceAndLicensePassed": true,
+    "scaleAndAxesPassed": true,
+    "partsAndPivotsPassed": true,
+    "blueprintHierarchyPassed": true,
+    "pbrMaterialsPassed": true,
+    "lodsPassed": true,
+    "collisionPassed": true,
+    "registryPassed": true,
+    "partControlPassed": true,
+    "processedRenderPassed": true,
+    "unrealSceneCapturePassed": false
+  },
+  "knownIssues": [
+    "The bundled source lacks a normal map and one original reflection environment texture; normals were derived from height maps, and the missing environment reflection is replaced by material defaults.",
+    "Unreal SceneCapture2D produced black frames in this unattended workflow; Blender processed closed/open renders are the valid visual check.",
+    "B visual review and C final physics review are still required."
+  ]
+}

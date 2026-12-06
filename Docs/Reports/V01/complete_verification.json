@@ -1,0 +1,146 @@
+{
+  "status": "A_SIDE_PASS",
+  "failures": [],
+  "engineVersion": "5.8.4-58902052+++UE5+Release-5.8",
+  "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V01",
+  "profile": {
+    "assetId": "V01",
+    "status": "<VehicleAssetStatus.PENDING_REVIEW: 1>",
+    "partCount": 12,
+    "physicsProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V01.DA_VehiclePhysics_V01",
+    "bodyMesh": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Meshes/SM_V01_Body.SM_V01_Body",
+    "thumbnail": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_V01_Sedan_studio_hero.T_V01_V01_Sedan_studio_hero"
+  },
+  "physicsCollision": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Meshes/SM_V01_Collision.SM_V01_Collision",
+  "collisionSimpleCount": 1,
+  "registryVehicles": [
+    "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V04.DA_VehicleProfile_V04",
+    "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V05.DA_VehicleProfile_V05",
+    "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V06.DA_VehicleProfile_V06",
+    "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V01.DA_VehicleProfile_V01"
+  ],
+  "meshes": {
+    "Body": {
+      "lodCount": 3,
+      "materialCount": 8
+    },
+    "Door_FL": {
+      "lodCount": 3,
+      "materialCount": 2
+    },
+    "Door_FR": {
+      "lodCount": 3,
+      "materialCount": 2
+    },
+    "Door_RL": {
+      "lodCount": 3,
+      "materialCount": 2
+    },
+    "Door_RR": {
+      "lodCount": 3,
+      "materialCount": 2
+    },
+    "Hood": {
+      "lodCount": 3,
+      "materialCount": 1
+    },
+    "Trunk": {
+      "lodCount": 3,
+      "materialCount": 2
+    },
+    "SteeringWheel": {
+      "lodCount": 3,
+      "materialCount": 1
+    },
+    "Wheel_FL": {
+      "lodCount": 3,
+      "materialCount": 1
+    },
+    "Wheel_FR": {
+      "lodCount": 3,
+      "materialCount": 1
+    },
+    "Wheel_RL": {
+      "lodCount": 3,
+      "materialCount": 1
+    },
+    "Wheel_RR": {
+      "lodCount": 3,
+      "materialCount": 1
+    }
+  },
+  "materials": {
+    "MI_V01_BodyPaint": {
+      "parent": "MM_VehiclePaint"
+    },
+    "MI_V01_Interior": {
+      "parent": "MM_VehicleInterior"
+    },
+    "MI_V01_Glass": {
+      "parent": "MM_VehicleGlass"
+    },
+    "MI_V01_Lights": {
+      "parent": "MM_VehicleLights"
+    },
+    "MI_V01_Trim": {
+      "parent": "MM_VehicleMetal"
+    },
+    "MI_V01_Numberplate": {
+      "parent": "MM_VehicleMetal"
+    },
+    "MI_V01_Badge": {
+      "parent": "MM_VehicleMetal"
+    },
+    "MI_V01_Tire": {
+      "parent": "MM_VehicleRubber"
+    }
+  },
+  "textures": {
+    "Body": {
+      "baseColor": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Body_BaseColor.T_V01_Body_BaseColor",
+      "normal": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Body_Normal.T_V01_Body_Normal",
+      "orm": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Body_ORM.T_V01_Body_ORM"
+    },
+    "Interior": {
+      "baseColor": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Interior_BaseColor.T_V01_Interior_BaseColor",
+      "normal": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Interior_Normal.T_V01_Interior_Normal",
+      "orm": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Interior_ORM.T_V01_Interior_ORM"
+    },
+    "Glass": {
+      "baseColor": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Glass_BaseColor.T_V01_Glass_BaseColor",
+      "normal": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Glass_Normal.T_V01_Glass_Normal",
+      "orm": null
+    },
+    "Lights": {
+      "baseColor": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Lights_BaseColor.T_V01_Lights_BaseColor",
+      "normal": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Lights_Normal.T_V01_Lights_Normal",
+      "orm": null
+    },
+    "Trim": {
+      "baseColor": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Trim_BaseColor.T_V01_Trim_BaseColor",
+      "normal": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Trim_Normal.T_V01_Trim_Normal",
+      "orm": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Trim_ORM.T_V01_Trim_ORM"
+    },
+    "Numberplate": {
+      "baseColor": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Numberplate_BaseColor.T_V01_Numberplate_BaseColor",
+      "normal": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Numberplate_Normal.T_V01_Numberplate_Normal",
+      "orm": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Numberplate_ORM.T_V01_Numberplate_ORM"
+    },
+    "Badge": {
+      "baseColor": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Badge_BaseColor.T_V01_Badge_BaseColor",
+      "normal": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Badge_Normal.T_V01_Badge_Normal",
+      "orm": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Badge_ORM.T_V01_Badge_ORM"
+    },
+    "Tire": {
+      "baseColor": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Tire_BaseColor.T_V01_Tire_BaseColor",
+      "normal": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Tire_Normal.T_V01_Tire_Normal",
+      "orm": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Tire_ORM.T_V01_Tire_ORM"
+    }
+  },
+  "renderHashes": {
+    "closed": "e7fd0ba8d70d8489dfb74536a0578911acc603fdf0af1772f371bfa534f6adca",
+    "open": "f5db4032c6cc534a511d480aa808315355dfe1e93e4c1c8f55dc39c43bcc170c"
+  },
+  "assetStatus": "PENDING_REVIEW",
+  "reviewBoundary": "A-side functional integration passed; B visual review and C final physics review remain required."
+}

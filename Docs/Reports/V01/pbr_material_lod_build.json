@@ -1,0 +1,531 @@
+{
+  "status": "PASS",
+  "assetId": "V01",
+  "textureCount": 22,
+  "textures": [
+    {
+      "materialKey": "Body",
+      "role": "base_color",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Body_BaseColor",
+      "srgb": true,
+      "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+    },
+    {
+      "materialKey": "Body",
+      "role": "normal",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Body_Normal",
+      "srgb": false,
+      "compression": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+    },
+    {
+      "materialKey": "Body",
+      "role": "orm",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Body_ORM",
+      "srgb": false,
+      "compression": "<TextureCompressionSettings.TC_MASKS: 2>"
+    },
+    {
+      "materialKey": "Interior",
+      "role": "base_color",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Interior_BaseColor",
+      "srgb": true,
+      "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+    },
+    {
+      "materialKey": "Interior",
+      "role": "normal",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Interior_Normal",
+      "srgb": false,
+      "compression": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+    },
+    {
+      "materialKey": "Interior",
+      "role": "orm",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Interior_ORM",
+      "srgb": false,
+      "compression": "<TextureCompressionSettings.TC_MASKS: 2>"
+    },
+    {
+      "materialKey": "Glass",
+      "role": "base_color",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Glass_BaseColor",
+      "srgb": true,
+      "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+    },
+    {
+      "materialKey": "Glass",
+      "role": "normal",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Glass_Normal",
+      "srgb": false,
+      "compression": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+    },
+    {
+      "materialKey": "Lights",
+      "role": "base_color",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Lights_BaseColor",
+      "srgb": true,
+      "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+    },
+    {
+      "materialKey": "Lights",
+      "role": "normal",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Lights_Normal",
+      "srgb": false,
+      "compression": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+    },
+    {
+      "materialKey": "Trim",
+      "role": "base_color",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Trim_BaseColor",
+      "srgb": true,
+      "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+    },
+    {
+      "materialKey": "Trim",
+      "role": "normal",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Trim_Normal",
+      "srgb": false,
+      "compression": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+    },
+    {
+      "materialKey": "Trim",
+      "role": "orm",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Trim_ORM",
+      "srgb": false,
+      "compression": "<TextureCompressionSettings.TC_MASKS: 2>"
+    },
+    {
+      "materialKey": "Numberplate",
+      "role": "base_color",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Numberplate_BaseColor",
+      "srgb": true,
+      "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+    },
+    {
+      "materialKey": "Numberplate",
+      "role": "normal",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Numberplate_Normal",
+      "srgb": false,
+      "compression": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+    },
+    {
+      "materialKey": "Numberplate",
+      "role": "orm",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Numberplate_ORM",
+      "srgb": false,
+      "compression": "<TextureCompressionSettings.TC_MASKS: 2>"
+    },
+    {
+      "materialKey": "Badge",
+      "role": "base_color",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Badge_BaseColor",
+      "srgb": true,
+      "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+    },
+    {
+      "materialKey": "Badge",
+      "role": "normal",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Badge_Normal",
+      "srgb": false,
+      "compression": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+    },
+    {
+      "materialKey": "Badge",
+      "role": "orm",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Badge_ORM",
+      "srgb": false,
+      "compression": "<TextureCompressionSettings.TC_MASKS: 2>"
+    },
+    {
+      "materialKey": "Tire",
+      "role": "base_color",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Tire_BaseColor",
+      "srgb": true,
+      "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+    },
+    {
+      "materialKey": "Tire",
+      "role": "normal",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Tire_Normal",
+      "srgb": false,
+      "compression": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+    },
+    {
+      "materialKey": "Tire",
+      "role": "orm",
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Textures/T_V01_Tire_ORM",
+      "srgb": false,
+      "compression": "<TextureCompressionSettings.TC_MASKS: 2>"
+    }
+  ],
+  "materials": {
+    "Tozzo98_Bodymat": {
+      "asset": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_BodyPaint.MI_V01_BodyPaint",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "materialKey": "Body"
+    },
+    "UCB_Interiors_2": {
+      "asset": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Interior.MI_V01_Interior",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "materialKey": "Interior"
+    },
+    "UCB_Lights_and_Glass_Transperent": {
+      "asset": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Glass.MI_V01_Glass",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "materialKey": "Glass"
+    },
+    "UCB_Lights_and_Glass": {
+      "asset": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Lights.MI_V01_Lights",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleLights.MM_VehicleLights",
+      "materialKey": "Lights"
+    },
+    "UCB_BOTTOM_LT": {
+      "asset": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Trim.MI_V01_Trim",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "materialKey": "Trim"
+    },
+    "Numberplates_Misk_U": {
+      "asset": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Numberplate.MI_V01_Numberplate",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "materialKey": "Numberplate"
+    },
+    "Carbadges_misc_U": {
+      "asset": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Badge.MI_V01_Badge",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "materialKey": "Badge"
+    },
+    "RB1c_Tire_1k": {
+      "asset": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Tire.MI_V01_Tire",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleRubber.MM_VehicleRubber",
+      "materialKey": "Tire"
+    }
+  },
+  "assignments": {
+    "Body": [
+      {
+        "slot": 0,
+        "sourceSlot": "Tozzo98_Bodymat",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_BodyPaint.MI_V01_BodyPaint"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "UCB_Interiors_2",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Interior.MI_V01_Interior"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "UCB_Lights_and_Glass_Transperent",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Glass.MI_V01_Glass"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "UCB_Lights_and_Glass",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Lights.MI_V01_Lights"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "UCB_BOTTOM_LT",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Trim.MI_V01_Trim"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "Numberplates_Misk_U",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Numberplate.MI_V01_Numberplate"
+      },
+      {
+        "slot": 6,
+        "sourceSlot": "Carbadges_misc_U",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Badge.MI_V01_Badge"
+      },
+      {
+        "slot": 7,
+        "sourceSlot": "RB1c_Tire_1k",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Tire.MI_V01_Tire"
+      }
+    ],
+    "Door_FL": [
+      {
+        "slot": 0,
+        "sourceSlot": "Tozzo98_Bodymat",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_BodyPaint.MI_V01_BodyPaint"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "UCB_BOTTOM_LT",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Trim.MI_V01_Trim"
+      }
+    ],
+    "Door_FR": [
+      {
+        "slot": 0,
+        "sourceSlot": "Tozzo98_Bodymat",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_BodyPaint.MI_V01_BodyPaint"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "UCB_BOTTOM_LT",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Trim.MI_V01_Trim"
+      }
+    ],
+    "Door_RL": [
+      {
+        "slot": 0,
+        "sourceSlot": "Tozzo98_Bodymat",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_BodyPaint.MI_V01_BodyPaint"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "UCB_BOTTOM_LT",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Trim.MI_V01_Trim"
+      }
+    ],
+    "Door_RR": [
+      {
+        "slot": 0,
+        "sourceSlot": "Tozzo98_Bodymat",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_BodyPaint.MI_V01_BodyPaint"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "UCB_BOTTOM_LT",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Trim.MI_V01_Trim"
+      }
+    ],
+    "Hood": [
+      {
+        "slot": 0,
+        "sourceSlot": "Tozzo98_Bodymat",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_BodyPaint.MI_V01_BodyPaint"
+      }
+    ],
+    "Trunk": [
+      {
+        "slot": 0,
+        "sourceSlot": "Tozzo98_Bodymat",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_BodyPaint.MI_V01_BodyPaint"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "UCB_BOTTOM_LT",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Trim.MI_V01_Trim"
+      }
+    ],
+    "SteeringWheel": [
+      {
+        "slot": 0,
+        "sourceSlot": "UCB_Interiors_2",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Interior.MI_V01_Interior"
+      }
+    ],
+    "Wheel_FL": [
+      {
+        "slot": 0,
+        "sourceSlot": "RB1c_Tire_1k",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Tire.MI_V01_Tire"
+      }
+    ],
+    "Wheel_FR": [
+      {
+        "slot": 0,
+        "sourceSlot": "RB1c_Tire_1k",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Tire.MI_V01_Tire"
+      }
+    ],
+    "Wheel_RL": [
+      {
+        "slot": 0,
+        "sourceSlot": "RB1c_Tire_1k",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Tire.MI_V01_Tire"
+      }
+    ],
+    "Wheel_RR": [
+      {
+        "slot": 0,
+        "sourceSlot": "RB1c_Tire_1k",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/MI_V01_Tire.MI_V01_Tire"
+      }
+    ]
+  },
+  "lods": {
+    "Body": {
+      "lodCount": 3,
+      "imports": {
+        "LOD1": {
+          "requestedIndex": 1,
+          "result": 1,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Body_LOD1.fbx"
+        },
+        "LOD2": {
+          "requestedIndex": 2,
+          "result": 2,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Body_LOD2.fbx"
+        }
+      }
+    },
+    "Door_FL": {
+      "lodCount": 3,
+      "imports": {
+        "LOD1": {
+          "requestedIndex": 1,
+          "result": 1,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Door_FL_LOD1.fbx"
+        },
+        "LOD2": {
+          "requestedIndex": 2,
+          "result": 2,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Door_FL_LOD2.fbx"
+        }
+      }
+    },
+    "Door_FR": {
+      "lodCount": 3,
+      "imports": {
+        "LOD1": {
+          "requestedIndex": 1,
+          "result": 1,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Door_FR_LOD1.fbx"
+        },
+        "LOD2": {
+          "requestedIndex": 2,
+          "result": 2,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Door_FR_LOD2.fbx"
+        }
+      }
+    },
+    "Door_RL": {
+      "lodCount": 3,
+      "imports": {
+        "LOD1": {
+          "requestedIndex": 1,
+          "result": 1,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Door_RL_LOD1.fbx"
+        },
+        "LOD2": {
+          "requestedIndex": 2,
+          "result": 2,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Door_RL_LOD2.fbx"
+        }
+      }
+    },
+    "Door_RR": {
+      "lodCount": 3,
+      "imports": {
+        "LOD1": {
+          "requestedIndex": 1,
+          "result": 1,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Door_RR_LOD1.fbx"
+        },
+        "LOD2": {
+          "requestedIndex": 2,
+          "result": 2,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Door_RR_LOD2.fbx"
+        }
+      }
+    },
+    "Hood": {
+      "lodCount": 3,
+      "imports": {
+        "LOD1": {
+          "requestedIndex": 1,
+          "result": 1,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Hood_LOD1.fbx"
+        },
+        "LOD2": {
+          "requestedIndex": 2,
+          "result": 2,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Hood_LOD2.fbx"
+        }
+      }
+    },
+    "Trunk": {
+      "lodCount": 3,
+      "imports": {
+        "LOD1": {
+          "requestedIndex": 1,
+          "result": 1,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Trunk_LOD1.fbx"
+        },
+        "LOD2": {
+          "requestedIndex": 2,
+          "result": 2,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Trunk_LOD2.fbx"
+        }
+      }
+    },
+    "SteeringWheel": {
+      "lodCount": 3,
+      "imports": {
+        "LOD1": {
+          "requestedIndex": 1,
+          "result": 1,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_SteeringWheel_LOD1.fbx"
+        },
+        "LOD2": {
+          "requestedIndex": 2,
+          "result": 2,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_SteeringWheel_LOD2.fbx"
+        }
+      }
+    },
+    "Wheel_FL": {
+      "lodCount": 3,
+      "imports": {
+        "LOD1": {
+          "requestedIndex": 1,
+          "result": 1,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Wheel_FL_LOD1.fbx"
+        },
+        "LOD2": {
+          "requestedIndex": 2,
+          "result": 2,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Wheel_FL_LOD2.fbx"
+        }
+      }
+    },
+    "Wheel_FR": {
+      "lodCount": 3,
+      "imports": {
+        "LOD1": {
+          "requestedIndex": 1,
+          "result": 1,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Wheel_FR_LOD1.fbx"
+        },
+        "LOD2": {
+          "requestedIndex": 2,
+          "result": 2,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Wheel_FR_LOD2.fbx"
+        }
+      }
+    },
+    "Wheel_RL": {
+      "lodCount": 3,
+      "imports": {
+        "LOD1": {
+          "requestedIndex": 1,
+          "result": 1,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Wheel_RL_LOD1.fbx"
+        },
+        "LOD2": {
+          "requestedIndex": 2,
+          "result": 2,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Wheel_RL_LOD2.fbx"
+        }
+      }
+    },
+    "Wheel_RR": {
+      "lodCount": 3,
+      "imports": {
+        "LOD1": {
+          "requestedIndex": 1,
+          "result": 1,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Wheel_RR_LOD1.fbx"
+        },
+        "LOD2": {
+          "requestedIndex": 2,
+          "result": 2,
+          "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Wheel_RR_LOD2.fbx"
+        }
+      }
+    }
+  }
+}

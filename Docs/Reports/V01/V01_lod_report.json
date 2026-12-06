@@ -1,0 +1,923 @@
+{
+  "status": "PASS",
+  "assetId": "V01",
+  "sourceBlend": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealParts\\V01_Sedan_processed.blend",
+  "ratioTargets": {
+    "LOD1": 0.4,
+    "LOD2": 0.1
+  },
+  "parts": {
+    "SM_V01_Body": {
+      "lod0Triangles": 7629,
+      "lod0Bounds": {
+        "min": [
+          -2.317257,
+          -0.84558,
+          0.155528
+        ],
+        "max": [
+          2.091084,
+          0.845226,
+          1.377394
+        ],
+        "size": [
+          4.408341,
+          1.690806,
+          1.221866
+        ]
+      },
+      "lods": {
+        "LOD1": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Body_LOD1.fbx",
+          "triangles": 3051,
+          "bounds": {
+            "min": [
+              -231.223724,
+              -84.634468,
+              15.489939
+            ],
+            "max": [
+              209.255341,
+              84.830109,
+              137.578934
+            ],
+            "size": [
+              440.479065,
+              169.464569,
+              122.088997
+            ]
+          },
+          "materials": [
+            "Tozzo98_Bodymat",
+            "UCB_Interiors_2",
+            "UCB_Lights_and_Glass_Transperent",
+            "UCB_Lights_and_Glass",
+            "UCB_BOTTOM_LT",
+            "Numberplates_Misk_U",
+            "Carbadges_misc_U",
+            "RB1c_Tire_1k"
+          ],
+          "ratio": 0.4,
+          "fractionOfLod0": 0.399921
+        },
+        "LOD2": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Body_LOD2.fbx",
+          "triangles": 761,
+          "bounds": {
+            "min": [
+              -233.186462,
+              -85.146584,
+              13.507793
+            ],
+            "max": [
+              211.034698,
+              84.801277,
+              135.059875
+            ],
+            "size": [
+              444.221161,
+              169.947861,
+              121.552078
+            ]
+          },
+          "materials": [
+            "Tozzo98_Bodymat",
+            "UCB_Interiors_2",
+            "UCB_Lights_and_Glass_Transperent",
+            "UCB_Lights_and_Glass",
+            "UCB_BOTTOM_LT",
+            "Numberplates_Misk_U",
+            "Carbadges_misc_U",
+            "RB1c_Tire_1k"
+          ],
+          "ratio": 0.1,
+          "fractionOfLod0": 0.099751
+        }
+      }
+    },
+    "SM_V01_Door_FL": {
+      "lod0Triangles": 558,
+      "lod0Bounds": {
+        "min": [
+          0.077263,
+          -0.933508,
+          0.169867
+        ],
+        "max": [
+          1.123621,
+          -0.50879,
+          1.228802
+        ],
+        "size": [
+          1.046358,
+          0.424718,
+          1.058936
+        ]
+      },
+      "lods": {
+        "LOD1": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Door_FL_LOD1.fbx",
+          "triangles": 223,
+          "bounds": {
+            "min": [
+              -104.635796,
+              -23.350828,
+              -65.067986
+            ],
+            "max": [
+              0.0,
+              19.120949,
+              40.880245
+            ],
+            "size": [
+              104.635796,
+              42.471779,
+              105.948227
+            ]
+          },
+          "materials": [
+            "Tozzo98_Bodymat",
+            "UCB_BOTTOM_LT"
+          ],
+          "ratio": 0.4,
+          "fractionOfLod0": 0.399642
+        },
+        "LOD2": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Door_FL_LOD2.fbx",
+          "triangles": 55,
+          "bounds": {
+            "min": [
+              -104.589287,
+              -23.323072,
+              -66.06852
+            ],
+            "max": [
+              0.0,
+              19.120949,
+              34.176846
+            ],
+            "size": [
+              104.589287,
+              42.444023,
+              100.245361
+            ]
+          },
+          "materials": [
+            "Tozzo98_Bodymat",
+            "UCB_BOTTOM_LT"
+          ],
+          "ratio": 0.1,
+          "fractionOfLod0": 0.098566
+        }
+      }
+    },
+    "SM_V01_Door_FR": {
+      "lod0Triangles": 558,
+      "lod0Bounds": {
+        "min": [
+          -0.845691,
+          0.508437,
+          0.169867
+        ],
+        "max": [
+          1.123622,
+          0.933155,
+          1.228802
+        ],
+        "size": [
+          1.969312,
+          0.424718,
+          1.058936
+        ]
+      },
+      "lods": {
+        "LOD1": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Door_FR_LOD1.fbx",
+          "triangles": 222,
+          "bounds": {
+            "min": [
+              -196.931213,
+              -19.156296,
+              -65.060875
+            ],
+            "max": [
+              0.0,
+              23.315531,
+              40.880245
+            ],
+            "size": [
+              196.931213,
+              42.471825,
+              105.941116
+            ]
+          },
+          "materials": [
+            "Tozzo98_Bodymat",
+            "UCB_BOTTOM_LT"
+          ],
+          "ratio": 0.4,
+          "fractionOfLod0": 0.397849
+        },
+        "LOD2": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Door_FR_LOD2.fbx",
+          "triangles": 55,
+          "bounds": {
+            "min": [
+              -196.931213,
+              -19.156296,
+              -66.254677
+            ],
+            "max": [
+              0.0,
+              23.594849,
+              34.176834
+            ],
+            "size": [
+              196.931213,
+              42.751144,
+              100.431511
+            ]
+          },
+          "materials": [
+            "Tozzo98_Bodymat",
+            "UCB_BOTTOM_LT"
+          ],
+          "ratio": 0.1,
+          "fractionOfLod0": 0.098566
+        }
+      }
+    },
+    "SM_V01_Door_RL": {
+      "lod0Triangles": 460,
+      "lod0Bounds": {
+        "min": [
+          -1.194536,
+          -0.837463,
+          0.169867
+        ],
+        "max": [
+          0.222748,
+          -0.50879,
+          1.227062
+        ],
+        "size": [
+          1.417284,
+          0.328672,
+          1.057195
+        ]
+      },
+      "lods": {
+        "LOD1": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Door_RL_LOD1.fbx",
+          "triangles": 184,
+          "bounds": {
+            "min": [
+              0.0,
+              -13.757525,
+              -65.020203
+            ],
+            "max": [
+              141.728424,
+              19.120974,
+              40.70615
+            ],
+            "size": [
+              141.728424,
+              32.878498,
+              105.726349
+            ]
+          },
+          "materials": [
+            "Tozzo98_Bodymat",
+            "UCB_BOTTOM_LT"
+          ],
+          "ratio": 0.4,
+          "fractionOfLod0": 0.4
+        },
+        "LOD2": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Door_RL_LOD2.fbx",
+          "triangles": 46,
+          "bounds": {
+            "min": [
+              0.0,
+              -13.218503,
+              -65.401047
+            ],
+            "max": [
+              141.728424,
+              19.14945,
+              38.490902
+            ],
+            "size": [
+              141.728424,
+              32.367954,
+              103.891953
+            ]
+          },
+          "materials": [
+            "Tozzo98_Bodymat",
+            "UCB_BOTTOM_LT"
+          ],
+          "ratio": 0.1,
+          "fractionOfLod0": 0.1
+        }
+      }
+    },
+    "SM_V01_Door_RR": {
+      "lod0Triangles": 460,
+      "lod0Bounds": {
+        "min": [
+          -1.194536,
+          0.508437,
+          0.169867
+        ],
+        "max": [
+          0.222748,
+          0.837109,
+          1.227061
+        ],
+        "size": [
+          1.417284,
+          0.328672,
+          1.057194
+        ]
+      },
+      "lods": {
+        "LOD1": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Door_RR_LOD1.fbx",
+          "triangles": 184,
+          "bounds": {
+            "min": [
+              0.0,
+              -19.156282,
+              -65.124168
+            ],
+            "max": [
+              141.728394,
+              13.722313,
+              40.706139
+            ],
+            "size": [
+              141.728394,
+              32.878593,
+              105.830307
+            ]
+          },
+          "materials": [
+            "Tozzo98_Bodymat",
+            "UCB_BOTTOM_LT"
+          ],
+          "ratio": 0.4,
+          "fractionOfLod0": 0.4
+        },
+        "LOD2": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Door_RR_LOD2.fbx",
+          "triangles": 46,
+          "bounds": {
+            "min": [
+              0.0,
+              -19.184736,
+              -65.308189
+            ],
+            "max": [
+              141.728394,
+              13.173805,
+              38.490902
+            ],
+            "size": [
+              141.728394,
+              32.358543,
+              103.799088
+            ]
+          },
+          "materials": [
+            "Tozzo98_Bodymat",
+            "UCB_BOTTOM_LT"
+          ],
+          "ratio": 0.1,
+          "fractionOfLod0": 0.1
+        }
+      }
+    },
+    "SM_V01_Hood": {
+      "lod0Triangles": 714,
+      "lod0Bounds": {
+        "min": [
+          0.738304,
+          -0.726177,
+          0.620613
+        ],
+        "max": [
+          1.98424,
+          0.725824,
+          0.934772
+        ],
+        "size": [
+          1.245936,
+          1.452,
+          0.314159
+        ]
+      },
+      "lods": {
+        "LOD1": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Hood_LOD1.fbx",
+          "triangles": 285,
+          "bounds": {
+            "min": [
+              0.0,
+              -72.560806,
+              -20.088745
+            ],
+            "max": [
+              124.615776,
+              72.560814,
+              11.38436
+            ],
+            "size": [
+              124.615776,
+              145.121613,
+              31.473106
+            ]
+          },
+          "materials": [
+            "Tozzo98_Bodymat"
+          ],
+          "ratio": 0.4,
+          "fractionOfLod0": 0.39916
+        },
+        "LOD2": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Hood_LOD2.fbx",
+          "triangles": 71,
+          "bounds": {
+            "min": [
+              1.598775,
+              -72.251213,
+              -20.302513
+            ],
+            "max": [
+              125.261673,
+              72.478325,
+              11.442581
+            ],
+            "size": [
+              123.662895,
+              144.729538,
+              31.745094
+            ]
+          },
+          "materials": [
+            "Tozzo98_Bodymat"
+          ],
+          "ratio": 0.1,
+          "fractionOfLod0": 0.09944
+        }
+      }
+    },
+    "SM_V01_Trunk": {
+      "lod0Triangles": 960,
+      "lod0Bounds": {
+        "min": [
+          -2.229755,
+          -0.830755,
+          0.386469
+        ],
+        "max": [
+          -0.845691,
+          0.830403,
+          1.038614
+        ],
+        "size": [
+          1.384064,
+          1.661158,
+          0.652145
+        ]
+      },
+      "lods": {
+        "LOD1": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Trunk_LOD1.fbx",
+          "triangles": 384,
+          "bounds": {
+            "min": [
+              -138.387878,
+              -83.057899,
+              -43.353077
+            ],
+            "max": [
+              0.0,
+              83.057899,
+              21.861427
+            ],
+            "size": [
+              138.387878,
+              166.115799,
+              65.214508
+            ]
+          },
+          "materials": [
+            "Tozzo98_Bodymat",
+            "UCB_BOTTOM_LT"
+          ],
+          "ratio": 0.4,
+          "fractionOfLod0": 0.4
+        },
+        "LOD2": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Trunk_LOD2.fbx",
+          "triangles": 96,
+          "bounds": {
+            "min": [
+              -137.738449,
+              -82.821449,
+              -43.353077
+            ],
+            "max": [
+              0.0,
+              82.851349,
+              21.861427
+            ],
+            "size": [
+              137.738449,
+              165.672791,
+              65.214508
+            ]
+          },
+          "materials": [
+            "Tozzo98_Bodymat",
+            "UCB_BOTTOM_LT"
+          ],
+          "ratio": 0.1,
+          "fractionOfLod0": 0.1
+        }
+      }
+    },
+    "SM_V01_SteeringWheel": {
+      "lod0Triangles": 224,
+      "lod0Bounds": {
+        "min": [
+          0.28374,
+          0.168466,
+          0.584578
+        ],
+        "max": [
+          0.406889,
+          0.527971,
+          0.937412
+        ],
+        "size": [
+          0.123149,
+          0.359505,
+          0.352834
+        ]
+      },
+      "lods": {
+        "LOD1": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_SteeringWheel_LOD1.fbx",
+          "triangles": 88,
+          "bounds": {
+            "min": [
+              -6.111358,
+              -18.489658,
+              -16.718882
+            ],
+            "max": [
+              6.777016,
+              17.18441,
+              16.521532
+            ],
+            "size": [
+              12.888374,
+              35.674068,
+              33.240414
+            ]
+          },
+          "materials": [
+            "UCB_Interiors_2"
+          ],
+          "ratio": 0.4,
+          "fractionOfLod0": 0.392857
+        },
+        "LOD2": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_SteeringWheel_LOD2.fbx",
+          "triangles": 34,
+          "bounds": {
+            "min": [
+              -5.756874,
+              -19.003485,
+              -21.737825
+            ],
+            "max": [
+              2.432149,
+              16.256334,
+              17.235638
+            ],
+            "size": [
+              8.189023,
+              35.259819,
+              38.973465
+            ]
+          },
+          "materials": [
+            "UCB_Interiors_2"
+          ],
+          "ratio": 0.01,
+          "fractionOfLod0": 0.151786
+        }
+      }
+    },
+    "SM_V01_Wheel_FL": {
+      "lod0Triangles": 1209,
+      "lod0Bounds": {
+        "min": [
+          0.988853,
+          -0.83199,
+          0.0
+        ],
+        "max": [
+          1.60014,
+          -0.606363,
+          0.611287
+        ],
+        "size": [
+          0.611287,
+          0.225627,
+          0.611287
+        ]
+      },
+      "lods": {
+        "LOD1": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Wheel_FL_LOD1.fbx",
+          "triangles": 483,
+          "bounds": {
+            "min": [
+              -30.541292,
+              -11.412948,
+              -30.563009
+            ],
+            "max": [
+              30.563011,
+              11.281365,
+              30.563005
+            ],
+            "size": [
+              61.104301,
+              22.694313,
+              61.126015
+            ]
+          },
+          "materials": [
+            "RB1c_Tire_1k"
+          ],
+          "ratio": 0.4,
+          "fractionOfLod0": 0.399504
+        },
+        "LOD2": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Wheel_FL_LOD2.fbx",
+          "triangles": 120,
+          "bounds": {
+            "min": [
+              -29.216063,
+              -11.144901,
+              -29.732552
+            ],
+            "max": [
+              30.440321,
+              11.305239,
+              31.05822
+            ],
+            "size": [
+              59.656384,
+              22.45014,
+              60.790771
+            ]
+          },
+          "materials": [
+            "RB1c_Tire_1k"
+          ],
+          "ratio": 0.1,
+          "fractionOfLod0": 0.099256
+        }
+      }
+    },
+    "SM_V01_Wheel_FR": {
+      "lod0Triangles": 1209,
+      "lod0Bounds": {
+        "min": [
+          0.988853,
+          0.606362,
+          0.0
+        ],
+        "max": [
+          1.60014,
+          0.83199,
+          0.611287
+        ],
+        "size": [
+          0.611287,
+          0.225627,
+          0.611287
+        ]
+      },
+      "lods": {
+        "LOD1": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Wheel_FR_LOD1.fbx",
+          "triangles": 482,
+          "bounds": {
+            "min": [
+              -30.541304,
+              -11.281371,
+              -30.563
+            ],
+            "max": [
+              30.563,
+              11.41295,
+              30.563009
+            ],
+            "size": [
+              61.104301,
+              22.694321,
+              61.126007
+            ]
+          },
+          "materials": [
+            "RB1c_Tire_1k"
+          ],
+          "ratio": 0.4,
+          "fractionOfLod0": 0.398677
+        },
+        "LOD2": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Wheel_FR_LOD2.fbx",
+          "triangles": 119,
+          "bounds": {
+            "min": [
+              -30.822199,
+              -11.305236,
+              -31.882896
+            ],
+            "max": [
+              30.79034,
+              11.144908,
+              30.215866
+            ],
+            "size": [
+              61.612541,
+              22.450144,
+              62.098763
+            ]
+          },
+          "materials": [
+            "RB1c_Tire_1k"
+          ],
+          "ratio": 0.1,
+          "fractionOfLod0": 0.098428
+        }
+      }
+    },
+    "SM_V01_Wheel_RL": {
+      "lod0Triangles": 1209,
+      "lod0Bounds": {
+        "min": [
+          -1.60014,
+          -0.83199,
+          0.0
+        ],
+        "max": [
+          -0.988853,
+          -0.606363,
+          0.611287
+        ],
+        "size": [
+          0.611287,
+          0.225627,
+          0.611287
+        ]
+      },
+      "lods": {
+        "LOD1": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Wheel_RL_LOD1.fbx",
+          "triangles": 482,
+          "bounds": {
+            "min": [
+              -30.235485,
+              -11.41295,
+              -30.563005
+            ],
+            "max": [
+              30.541298,
+              11.281371,
+              30.275286
+            ],
+            "size": [
+              60.776783,
+              22.694321,
+              60.838291
+            ]
+          },
+          "materials": [
+            "RB1c_Tire_1k"
+          ],
+          "ratio": 0.4,
+          "fractionOfLod0": 0.398677
+        },
+        "LOD2": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Wheel_RL_LOD2.fbx",
+          "triangles": 120,
+          "bounds": {
+            "min": [
+              -31.767967,
+              -11.144903,
+              -29.319725
+            ],
+            "max": [
+              31.552094,
+              11.305242,
+              29.939157
+            ],
+            "size": [
+              63.320061,
+              22.450146,
+              59.258881
+            ]
+          },
+          "materials": [
+            "RB1c_Tire_1k"
+          ],
+          "ratio": 0.1,
+          "fractionOfLod0": 0.099256
+        }
+      }
+    },
+    "SM_V01_Wheel_RR": {
+      "lod0Triangles": 1209,
+      "lod0Bounds": {
+        "min": [
+          -1.60014,
+          0.606363,
+          0.0
+        ],
+        "max": [
+          -0.988853,
+          0.83199,
+          0.611287
+        ],
+        "size": [
+          0.611287,
+          0.225627,
+          0.611287
+        ]
+      },
+      "lods": {
+        "LOD1": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Wheel_RR_LOD1.fbx",
+          "triangles": 483,
+          "bounds": {
+            "min": [
+              -30.563,
+              -11.281365,
+              -30.563011
+            ],
+            "max": [
+              30.541302,
+              11.412947,
+              30.563
+            ],
+            "size": [
+              61.104301,
+              22.694313,
+              61.126011
+            ]
+          },
+          "materials": [
+            "RB1c_Tire_1k"
+          ],
+          "ratio": 0.4,
+          "fractionOfLod0": 0.399504
+        },
+        "LOD2": {
+          "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealLODs\\SM_V01_Wheel_RR_LOD2.fbx",
+          "triangles": 119,
+          "bounds": {
+            "min": [
+              -30.411997,
+              -11.305242,
+              -30.727255
+            ],
+            "max": [
+              31.443497,
+              11.1449,
+              30.73163
+            ],
+            "size": [
+              61.855492,
+              22.450142,
+              61.458885
+            ]
+          },
+          "materials": [
+            "RB1c_Tire_1k"
+          ],
+          "ratio": 0.1,
+          "fractionOfLod0": 0.098428
+        }
+      }
+    }
+  }
+}

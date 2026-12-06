@@ -28,11 +28,7 @@ DEFINE_LOG_CATEGORY_STATIC(LogCV04HeadOn, Log, All);
 
 namespace
 {
-namespace HeadOnValidation
-{
-	constexpr float HeadOnLaneY = -600.0f;
-
-	AStaticMeshActor* FindHeadOnS03CollisionProxy(UWorld* World)
+	AStaticMeshActor* FindS03CollisionProxyHeadOn(UWorld* World)
 	{
 		if (!World)
 		{
@@ -52,9 +48,10 @@ namespace HeadOnValidation
 		return nullptr;
 	}
 
-	void EnsureHeadOnS03CollisionProxyRuntimeShape(UWorld* World)
+	void EnsureS03CollisionProxyRuntimeShapeHeadOn(UWorld* World)
 	{
-		AStaticMeshActor* CollisionProxy = FindHeadOnS03CollisionProxy(World);
+		AStaticMeshActor* CollisionProxy =
+			FindS03CollisionProxyHeadOn(World);
 		UStaticMeshComponent* Component = CollisionProxy
 			? CollisionProxy->GetStaticMeshComponent()
 			: nullptr;
@@ -79,7 +76,7 @@ namespace HeadOnValidation
 		}
 	}
 
-	void StopHeadOnVehicle(AVehicleActor* Vehicle)
+	void StopVehicle(AVehicleActor* Vehicle)
 	{
 		if (!Vehicle)
 		{
@@ -94,71 +91,7 @@ namespace HeadOnValidation
 			Root->WakeAllRigidBodies();
 		}
 	}
-
-	float ComputeHeadOnForwardExtent(
-		AVehicleActor* Vehicle,
-		const FVector& Direction)
-	{
-		UPrimitiveComponent* Root = Vehicle
-			? Cast<UPrimitiveComponent>(Vehicle->GetRootComponent())
-			: nullptr;
-		if (!Root)
-		{
-			return 180.0f;
-		}
-
-		FBox LocalBounds(ForceInit);
-		if (const FBodyInstance* BodyInstance = Root->GetBodyInstance())
-		{
-			if (const UBodySetup* BodySetup = BodyInstance->GetBodySetup())
-			{
-				LocalBounds = BodySetup->AggGeom.CalcAABB(FTransform::Identity);
-			}
-		}
-		if (!LocalBounds.IsValid)
-		{
-			LocalBounds = Root->Bounds.GetBox();
-		}
-
-		const FBox WorldBounds = LocalBounds.TransformBy(
-			Root->GetComponentTransform());
-		const FVector Origin = Vehicle->GetActorLocation();
-		float ForwardExtent = 0.0f;
-		for (int32 X = 0; X < 2; ++X)
-		{
-			for (int32 Y = 0; Y < 2; ++Y)
-			{
-				for (int32 Z = 0; Z < 2; ++Z)
-				{
-					const FVector Corner(
-						X ? WorldBounds.Max.X : WorldBounds.Min.X,
-						Y ? WorldBounds.Max.Y : WorldBounds.Min.Y,
-						Z ? WorldBounds.Max.Z : WorldBounds.Min.Z);
-					ForwardExtent = FMath::Max(
-						ForwardExtent,
-						FVector::DotProduct(Corner - Origin, Direction));
-				}
-			}
-		}
-		return ForwardExtent;
-	}
-
-	float GetHeadOnForwardImpactLimit(const AVehicleActor* Vehicle)
-	{
-		if (!Vehicle)
-		{
-			return 180.0f;
-		}
-		return FMath::Max(
-			180.0f,
-			ComputeHeadOnForwardExtent(
-				const_cast<AVehicleActor*>(Vehicle),
-				Vehicle->GetActorForwardVector()) * 1.15f);
-	}
 }
-}
-
-using namespace HeadOnValidation;
 
 AVehicleV04HeadOnRunner::AVehicleV04HeadOnRunner()
 {
@@ -250,43 +183,27 @@ void AVehicleV04HeadOnRunner::StartScene()
 		return;
 	}
 
-	EnsureHeadOnS03CollisionProxyRuntimeShape(World);
+	EnsureS03CollisionProxyRuntimeShapeHeadOn(World);
 	VehicleA = Vehicles[0];
 	VehicleB = Vehicles[1];
 	VehicleA->EnsurePhysicsReadyForAcceptance();
 	VehicleB->EnsurePhysicsReadyForAcceptance();
 
-	constexpr float InitialFaceGapCm = 200.0f;
-	VehicleA->SetActorRotation(FRotator::ZeroRotator);
-	VehicleA->SetActorLocation(FVector::ZeroVector);
-	const float ForwardExtentA = ComputeHeadOnForwardExtent(
-		VehicleA,
-		FVector::ForwardVector);
-	VehicleB->SetActorRotation(FRotator(0.0f, 180.0f, 0.0f));
-	VehicleB->SetActorLocation(FVector::ZeroVector);
-	const float ForwardExtentB = ComputeHeadOnForwardExtent(
-		VehicleB,
-		FVector::BackwardVector);
-	const float CenterOffset =
-		(ForwardExtentA + ForwardExtentB + InitialFaceGapCm) * 0.5f;
-
-	InitialA = FTransform(
-		FRotator::ZeroRotator,
-		FVector(-CenterOffset, HeadOnLaneY, 10.0f));
-	InitialB = FTransform(
-		FRotator(0.0f, 180.0f, 0.0f),
-		FVector(CenterOffset, HeadOnLaneY, 10.0f));
-	IVehicleControlInterface::Execute_ResetVehicle(VehicleA, InitialA);
-	IVehicleControlInterface::Execute_ResetVehicle(VehicleB, InitialB);
+	InitialA = FTransform(FRotator::ZeroRotator, FVector(-250.0f, 0.0f, 10.0f));
+	InitialB = FTransform(FRotator(0.0f, 180.0f, 0.0f), FVector(250.0f, 0.0f, 10.0f));
+	VehicleA->SetActorTransform(InitialA, false, nullptr, ETeleportType::TeleportPhysics);
+	VehicleB->SetActorTransform(InitialB, false, nullptr, ETeleportType::TeleportPhysics);
+	StopVehicle(VehicleA);
+	StopVehicle(VehicleB);
 
 	if (bVisualizationMode)
 	{
 		FActorSpawnParameters CameraSpawnParameters;
 		CameraSpawnParameters.SpawnCollisionHandlingOverride =
 			ESpawnActorCollisionHandlingMethod::AlwaysSpawn;
-		const FVector CameraLocation(0.0f, HeadOnLaneY - 900.0f, 360.0f);
+		const FVector CameraLocation(0.0f, -900.0f, 360.0f);
 		const FRotator CameraRotation =
-			(FVector(0.0f, HeadOnLaneY, 75.0f) - CameraLocation).Rotation();
+			(FVector(0.0f, 0.0f, 75.0f) - CameraLocation).Rotation();
 		ACameraActor* VisualCamera = World->SpawnActor<ACameraActor>(
 			ACameraActor::StaticClass(),
 			CameraLocation,
@@ -327,16 +244,13 @@ void AVehicleV04HeadOnRunner::StartScene()
 	Phase = 1;
 	PhaseElapsedSeconds = 0.0;
 	UE_LOG(LogCV04HeadOn, Display,
-		TEXT("C_V04_HEAD_ON: scene spawned ids=%s,%s A=%s B=%s initialA=%s initialB=%s forwardA=%.3f forwardB=%.3f faceGap=%.3f"),
+		TEXT("C_V04_HEAD_ON: scene spawned ids=%s,%s A=%s B=%s initialA=%s initialB=%s"),
 		*TargetVehicleIdA.ToString(),
 		*TargetVehicleIdB.ToString(),
 		*VehicleA->GetName(),
 		*VehicleB->GetName(),
 		*InitialA.GetLocation().ToCompactString(),
-		*InitialB.GetLocation().ToCompactString(),
-		ForwardExtentA,
-		ForwardExtentB,
-		InitialFaceGapCm);
+		*InitialB.GetLocation().ToCompactString());
 }
 
 void AVehicleV04HeadOnRunner::Tick(float DeltaSeconds)
@@ -375,12 +289,10 @@ void AVehicleV04HeadOnRunner::Tick(float DeltaSeconds)
 	{
 		bVisualDeformationA = VehicleA->HasImpactDeformation();
 		bVisualDeformationB = VehicleB->HasImpactDeformation();
-		StopHeadOnVehicle(VehicleA);
-		StopHeadOnVehicle(VehicleB);
+		StopVehicle(VehicleA);
+		StopVehicle(VehicleB);
 		IVehicleControlInterface::Execute_ResetVehicle(VehicleA, InitialA);
 		IVehicleControlInterface::Execute_ResetVehicle(VehicleB, InitialB);
-		ResetImmediateSpeedAKmh = VehicleA->GetVelocity().Size() * 0.036f;
-		ResetImmediateSpeedBKmh = VehicleB->GetVelocity().Size() * 0.036f;
 		Phase = 3;
 		PhaseElapsedSeconds = 0.0;
 		return;
@@ -424,11 +336,8 @@ void AVehicleV04HeadOnRunner::HandleVehicleAHit(
 		if (bVisualizationMode && !bScreenshotRequested)
 		{
 			bScreenshotRequested = true;
-			const FString ScreenshotName = FString::Printf(
-				TEXT("C_%sHeadOn_Impact"),
-				*TargetVehicleIdA.ToString());
 			FScreenshotRequest::RequestScreenshot(
-				ScreenshotName,
+				TEXT("C_V04HeadOn_Impact"),
 				false,
 				false);
 		}
@@ -467,11 +376,8 @@ void AVehicleV04HeadOnRunner::HandleVehicleBHit(
 		if (bVisualizationMode && !bScreenshotRequested)
 		{
 			bScreenshotRequested = true;
-			const FString ScreenshotName = FString::Printf(
-				TEXT("C_%sHeadOn_Impact"),
-				*TargetVehicleIdA.ToString());
 			FScreenshotRequest::RequestScreenshot(
-				ScreenshotName,
+				TEXT("C_V04HeadOn_Impact"),
 				false,
 				false);
 		}
@@ -488,13 +394,11 @@ void AVehicleV04HeadOnRunner::FinishAcceptance()
 
 	const bool bVehiclesValid = IsValid(VehicleA) && IsValid(VehicleB);
 	const bool bCollisionObserved = bVehicleANotified && bVehicleBNotified;
-	const float ImpactLimitA = GetHeadOnForwardImpactLimit(VehicleA);
-	const float ImpactLimitB = GetHeadOnForwardImpactLimit(VehicleB);
 	const bool bHeadToHeadContact =
 		ImpactLocalXA > 0.0f
 		&& ImpactLocalXB > 0.0f
-		&& ImpactLocalXA < ImpactLimitA
-		&& ImpactLocalXB < ImpactLimitB;
+		&& ImpactLocalXA < 180.0f
+		&& ImpactLocalXB < 180.0f;
 	const bool bImpulseObserved = ImpactImpulseA > 1000.0f || ImpactImpulseB > 1000.0f;
 	const FVector DeltaA = bVehiclesValid
 		? VehicleA->GetActorLocation() - InitialA.GetLocation()
@@ -513,10 +417,10 @@ void AVehicleV04HeadOnRunner::FinishAcceptance()
 			VehicleB->GetActorRotation().Yaw))
 		: 180.0f;
 	const float SpeedAfterResetA = bVehiclesValid
-		? ResetImmediateSpeedAKmh
+		? VehicleA->GetVelocity().Size() * 0.036f
 		: 999.0f;
 	const float SpeedAfterResetB = bVehiclesValid
-		? ResetImmediateSpeedBKmh
+		? VehicleB->GetVelocity().Size() * 0.036f
 		: 999.0f;
 	const bool bResetPassed =
 		FVector::Dist2D(VehicleA->GetActorLocation(), InitialA.GetLocation()) <= 5.0f
@@ -554,8 +458,6 @@ void AVehicleV04HeadOnRunner::FinishAcceptance()
 		TEXT("  \"headToHeadContact\": %s,\n")
 		TEXT("  \"impactLocalXA\": %.3f,\n")
 		TEXT("  \"impactLocalXB\": %.3f,\n")
-		TEXT("  \"impactLimitA\": %.3f,\n")
-		TEXT("  \"impactLimitB\": %.3f,\n")
 		TEXT("  \"impactImpulseA\": %.3f,\n")
 		TEXT("  \"impactImpulseB\": %.3f,\n")
 		TEXT("  \"speedBeforeImpactAKmh\": %.3f,\n")
@@ -582,8 +484,6 @@ void AVehicleV04HeadOnRunner::FinishAcceptance()
 		bHeadToHeadContact ? TEXT("true") : TEXT("false"),
 		ImpactLocalXA,
 		ImpactLocalXB,
-		ImpactLimitA,
-		ImpactLimitB,
 		ImpactImpulseA,
 		ImpactImpulseB,
 		SpeedBeforeImpactA,

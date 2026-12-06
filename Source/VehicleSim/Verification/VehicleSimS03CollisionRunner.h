@@ -35,7 +35,6 @@ private:
 		const FHitResult& Hit);
 
 	void FinishAcceptance();
-	void RequestAcceptanceExit();
 
 	UPROPERTY()
 	TObjectPtr<AVehicleSimCollisionTestPawn> VehicleA;
@@ -46,9 +45,7 @@ private:
 	FTransform InitialA;
 	FTransform InitialB;
 	FTimerHandle AcceptanceTimer;
-	FTimerHandle ExitTimer;
 	int32 CollisionEvents = 0;
-	int32 PendingExitStatus = 0;
 	bool bVisualizationMode = false;
 	bool bImpactScreenshotRequested = false;
 };

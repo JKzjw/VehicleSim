@@ -1,0 +1,190 @@
+{
+  "engineVersion": "5.8.4-58902052+++UE5+Release-5.8",
+  "sourceDirectory": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealParts",
+  "meshPath": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Meshes",
+  "assets": {
+    "SM_V01_Body": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Meshes/SM_V01_Body.SM_V01_Body",
+      "boundsMin": [
+        -231.7257,
+        -84.5226,
+        15.5528
+      ],
+      "boundsMax": [
+        209.1084,
+        84.558,
+        137.7394
+      ],
+      "simpleCollisionCount": 0
+    },
+    "SM_V01_Door_FL": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Meshes/SM_V01_Door_FL.SM_V01_Door_FL",
+      "boundsMin": [
+        -104.6358,
+        -19.1209,
+        -65.0133
+      ],
+      "boundsMax": [
+        0.0,
+        23.3508,
+        40.8802
+      ],
+      "simpleCollisionCount": 0
+    },
+    "SM_V01_Door_FR": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Meshes/SM_V01_Door_FR.SM_V01_Door_FR",
+      "boundsMin": [
+        -104.6358,
+        -23.3155,
+        -65.0133
+      ],
+      "boundsMax": [
+        0.0,
+        19.1563,
+        40.8802
+      ],
+      "simpleCollisionCount": 0
+    },
+    "SM_V01_Door_RL": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Meshes/SM_V01_Door_RL.SM_V01_Door_RL",
+      "boundsMin": [
+        0.0,
+        -19.121,
+        -65.0133
+      ],
+      "boundsMax": [
+        141.7284,
+        13.7463,
+        40.7062
+      ],
+      "simpleCollisionCount": 0
+    },
+    "SM_V01_Door_RR": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Meshes/SM_V01_Door_RR.SM_V01_Door_RR",
+      "boundsMin": [
+        0.0,
+        -13.7109,
+        -65.0133
+      ],
+      "boundsMax": [
+        141.7284,
+        19.1563,
+        40.7061
+      ],
+      "simpleCollisionCount": 0
+    },
+    "SM_V01_Hood": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Meshes/SM_V01_Hood.SM_V01_Hood",
+      "boundsMin": [
+        0.0,
+        -72.6,
+        -19.9387
+      ],
+      "boundsMax": [
+        124.5936,
+        72.6,
+        11.4772
+      ],
+      "simpleCollisionCount": 0
+    },
+    "SM_V01_Trunk": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Meshes/SM_V01_Trunk.SM_V01_Trunk",
+      "boundsMin": [
+        -138.4064,
+        -83.0579,
+        -17.7114
+      ],
+      "boundsMax": [
+        -10.6756,
+        83.0579,
+        21.8614
+      ],
+      "simpleCollisionCount": 0
+    },
+    "SM_V01_Wheel_FL": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Meshes/SM_V01_Wheel_FL.SM_V01_Wheel_FL",
+      "boundsMin": [
+        -30.5643,
+        -11.2814,
+        -30.5644
+      ],
+      "boundsMax": [
+        30.5644,
+        11.2814,
+        30.5644
+      ],
+      "simpleCollisionCount": 0
+    },
+    "SM_V01_Wheel_FR": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Meshes/SM_V01_Wheel_FR.SM_V01_Wheel_FR",
+      "boundsMin": [
+        -30.5644,
+        -11.2814,
+        -30.5644
+      ],
+      "boundsMax": [
+        30.5644,
+        11.2814,
+        30.5644
+      ],
+      "simpleCollisionCount": 0
+    },
+    "SM_V01_Wheel_RL": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Meshes/SM_V01_Wheel_RL.SM_V01_Wheel_RL",
+      "boundsMin": [
+        -30.5644,
+        -11.2814,
+        -30.5644
+      ],
+      "boundsMax": [
+        30.5644,
+        11.2814,
+        30.5644
+      ],
+      "simpleCollisionCount": 0
+    },
+    "SM_V01_Wheel_RR": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Meshes/SM_V01_Wheel_RR.SM_V01_Wheel_RR",
+      "boundsMin": [
+        -30.5643,
+        -11.2814,
+        -30.5644
+      ],
+      "boundsMax": [
+        30.5644,
+        11.2814,
+        30.5644
+      ],
+      "simpleCollisionCount": 0
+    },
+    "SM_V01_SteeringWheel": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Meshes/SM_V01_SteeringWheel.SM_V01_SteeringWheel",
+      "boundsMin": [
+        -6.1575,
+        -17.9752,
+        -17.6417
+      ],
+      "boundsMax": [
+        6.1575,
+        17.9752,
+        17.6417
+      ],
+      "simpleCollisionCount": 0
+    },
+    "SM_V01_Collision": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Meshes/SM_V01_Collision.SM_V01_Collision",
+      "boundsMin": [
+        -197.5,
+        -85.0,
+        29.0
+      ],
+      "boundsMax": [
+        197.5,
+        85.0,
+        137.0
+      ],
+      "simpleCollisionCount": 1
+    }
+  },
+  "collisionSimpleCount": 1
+}

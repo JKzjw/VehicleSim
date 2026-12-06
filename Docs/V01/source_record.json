@@ -1,0 +1,41 @@
+{
+  "assetId": "V01",
+  "assetType": "vehicle",
+  "displayName": "Sedan",
+  "selectionStatus": "processed_A_side_ready_pending_B_C_review",
+  "provider": "Sketchfab",
+  "modelTitle": "Tozzo '98 - Low poly model",
+  "modelUid": "d43bb748da364af2b3f0a9348365f0fb",
+  "authorDisplayName": "Daniel Zhabotinsky",
+  "authorUsername": "DanielZhabotinsky",
+  "sourceUrl": "https://sketchfab.com/3d-models/tozzo-98-low-poly-model-d43bb748da364af2b3f0a9348365f0fb",
+  "apiMetadata": "sketchfab_api_metadata.json",
+  "license": {
+    "label": "Creative Commons Attribution",
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "requirements": "Credit the author, link the license, and indicate changes.",
+    "licenseFile": "../../../08_资料与素材/许可证/CC_BY_4.0/LICENSE-CC-BY-4.0.txt"
+  },
+  "modelMetadata": {
+    "downloadable": true,
+    "faceCount": 17928,
+    "vertexCount": 10787,
+    "materialCount": 8,
+    "textureCount": 20,
+    "publishedAt": "2025-09-16T20:33:15.462648",
+    "updatedAt": "2025-09-16T20:33:15.543492"
+  },
+  "acquiredDate": "2026-12-03",
+  "archiveFile": "../01_原始包/tozzo-98-low-poly-model.zip",
+  "archiveSha256": "A85ACEA91619217F06FA309E99FE675A722326F8846814677D5C304C04770910",
+  "geometryAudit": {
+    "separateDoors": "derived_from_body_shell",
+    "separateHoodTrunk": "hood_and_trunk_derived",
+    "separateWheels": "passed",
+    "separateSteeringWheel": "passed",
+    "pivotsUsable": "passed",
+    "scaleAxesUsable": "passed"
+  },
+  "attribution": "\"Tozzo '98 - Low poly model\" by Daniel Zhabotinsky, licensed CC BY 4.0, via Sketchfab. Modified for VehicleSim."
+}

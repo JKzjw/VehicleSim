@@ -23,8 +23,6 @@ DEFINE_LOG_CATEGORY_STATIC(LogCV04ParameterResponse, Log, All);
 
 namespace
 {
-namespace ParameterResponseValidation
-{
 	constexpr float StartZ = 20.0f;
 	constexpr float StageSettleSeconds = 0.6f;
 	constexpr float ImpactImpulseNs = 180000.0f;
@@ -36,7 +34,7 @@ namespace ParameterResponseValidation
 	constexpr float BrakeLaunchSpeedCmPerSecond = 1000.0f;
 	constexpr float LateralLaunchSpeedCmPerSecond = 500.0f;
 
-	bool IsParameterResponseS03EnvironmentActor(const AActor* Actor)
+	bool IsS03EnvironmentActorParameter(const AActor* Actor)
 	{
 		const UStaticMeshComponent* MeshComponent = Actor
 			? Cast<UStaticMeshComponent>(Actor->GetRootComponent())
@@ -53,9 +51,6 @@ namespace ParameterResponseValidation
 			|| MeshPath.Contains(TEXT("SM_S03_Showroom"));
 	}
 }
-}
-
-using namespace ParameterResponseValidation;
 
 AVehicleV04ParameterResponseRunner::AVehicleV04ParameterResponseRunner()
 {
@@ -133,7 +128,7 @@ void AVehicleV04ParameterResponseRunner::PrepareTestSpace()
 
 	for (TActorIterator<AStaticMeshActor> It(World); It; ++It)
 	{
-		if (IsParameterResponseS03EnvironmentActor(*It))
+		if (IsS03EnvironmentActorParameter(*It))
 		{
 			It->GetStaticMeshComponent()->SetCollisionEnabled(
 				ECollisionEnabled::NoCollision);
@@ -421,12 +416,6 @@ void AVehicleV04ParameterResponseRunner::Tick(float DeltaSeconds)
 
 	if (Stage == 10 || Stage == 11)
 	{
-		float& StagePeakSpringForce = Stage == 10
-			? SuspensionLowPeakSpringForce
-			: SuspensionHighPeakSpringForce;
-		float& StageMinSuspensionLength = Stage == 10
-			? SuspensionLowMinLength
-			: SuspensionHighMinLength;
 		if (!bActionStarted && StageElapsedSeconds >= StageSettleSeconds)
 		{
 			TestVehicle->SetActorLocation(
@@ -437,8 +426,6 @@ void AVehicleV04ParameterResponseRunner::Tick(float DeltaSeconds)
 			Root->SetPhysicsLinearVelocity(FVector::ZeroVector);
 			Root->SetPhysicsAngularVelocityInDegrees(FVector::ZeroVector);
 			MinVehicleZAfterDrop = TestVehicle->GetActorLocation().Z;
-			StagePeakSpringForce = 0.0f;
-			StageMinSuspensionLength = 1.0f;
 			bActionStarted = true;
 			ActionElapsedSeconds = 0.0;
 		}
@@ -448,34 +435,8 @@ void AVehicleV04ParameterResponseRunner::Tick(float DeltaSeconds)
 			MinVehicleZAfterDrop = FMath::Min(
 				MinVehicleZAfterDrop,
 				static_cast<float>(TestVehicle->GetActorLocation().Z));
-			if (const UVehicleChaosPhysicsComponent* Chaos = Cast<
-				UVehicleChaosPhysicsComponent>(
-					TestVehicle->GetVehiclePhysicsComponent()))
-			{
-				for (int32 WheelIndex = 0; WheelIndex < 4; ++WheelIndex)
-				{
-					const FWheelsOutput* Wheel = Chaos->GetWheelOutput(WheelIndex);
-					if (!Wheel)
-					{
-						continue;
-					}
-					StagePeakSpringForce = FMath::Max(
-						StagePeakSpringForce,
-						Wheel->SpringForce);
-					StageMinSuspensionLength = FMath::Min(
-						StageMinSuspensionLength,
-						Wheel->NormalizedSuspensionLength);
-				}
-			}
 			if (ActionElapsedSeconds >= 1.5)
 			{
-				UE_LOG(LogCV04ParameterResponse, Display,
-					TEXT("C_VEHICLE_PARAM_SUSPENSION: stage=%d minZ=%.3f finalZ=%.3f peakSpringForce=%.3f minLength=%.4f"),
-					Stage,
-					MinVehicleZAfterDrop,
-					TestVehicle->GetActorLocation().Z,
-					StagePeakSpringForce,
-					StageMinSuspensionLength);
 				if (Stage == 10)
 				{
 					SuspensionLowMinZ = MinVehicleZAfterDrop;
@@ -722,12 +683,7 @@ void AVehicleV04ParameterResponseRunner::FinishAcceptance()
 	const bool bSuspensionPassed =
 		FMath::Abs(SuspensionLowMinZ - SuspensionHighMinZ) >= 0.5f
 		|| FMath::Abs(
-			SuspensionLowFinalZ - SuspensionHighFinalZ) >= 0.5f
-		|| FMath::Abs(
-			SuspensionLowPeakSpringForce - SuspensionHighPeakSpringForce)
-			>= FMath::Max(1000.0f, SuspensionHighPeakSpringForce * 0.10f)
-		|| FMath::Abs(
-			SuspensionLowMinLength - SuspensionHighMinLength) >= 0.02f;
+			SuspensionLowFinalZ - SuspensionHighFinalZ) >= 0.5f;
 	const bool bPassed =
 		bMassPassed
 		&& bTorquePassed
@@ -753,7 +709,7 @@ void AVehicleV04ParameterResponseRunner::FinishAcceptance()
 		TEXT("  \"torque\": {\"passed\": %s, \"low120SpeedKmh\": %.3f, \"high900SpeedKmh\": %.3f},\n")
 		TEXT("  \"brake\": {\"passed\": %s, \"low10EntryKmh\": %.3f, \"low10RemainingKmh\": %.3f, \"high8000EntryKmh\": %.3f, \"high8000RemainingKmh\": %.3f},\n")
 		TEXT("  \"friction\": {\"passed\": %s, \"low015LateralRemainingKmh\": %.3f, \"high30LateralRemainingKmh\": %.3f},\n")
-		TEXT("  \"suspension\": {\"passed\": %s, \"lowMinZ\": %.3f, \"lowFinalZ\": %.3f, \"lowPeakSpringForce\": %.3f, \"lowMinLength\": %.4f, \"highMinZ\": %.3f, \"highFinalZ\": %.3f, \"highPeakSpringForce\": %.3f, \"highMinLength\": %.4f}\n")
+		TEXT("  \"suspension\": {\"passed\": %s, \"lowMinZ\": %.3f, \"lowFinalZ\": %.3f, \"highMinZ\": %.3f, \"highFinalZ\": %.3f}\n")
 		TEXT("}\n"),
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
 		*VehicleId,
@@ -774,12 +730,8 @@ void AVehicleV04ParameterResponseRunner::FinishAcceptance()
 		bSuspensionPassed ? TEXT("true") : TEXT("false"),
 		SuspensionLowMinZ,
 		SuspensionLowFinalZ,
-		SuspensionLowPeakSpringForce,
-		SuspensionLowMinLength,
 		SuspensionHighMinZ,
-		SuspensionHighFinalZ,
-		SuspensionHighPeakSpringForce,
-		SuspensionHighMinLength);
+		SuspensionHighFinalZ);
 	FFileHelper::SaveStringToFile(Report, *ReportPath);
 	UE_LOG(LogCV04ParameterResponse, Display,
 		TEXT("C_VEHICLE_PARAMS: vehicle=%s %s mass=%d torque=%d brake=%d friction=%d suspension=%d brakeEntryLow=%.3f brakeEntryHigh=%.3f report=%s"),

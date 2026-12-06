@@ -1,0 +1,199 @@
+{
+  "status": "PASS",
+  "failures": [],
+  "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V01",
+  "generatedClass": "BP_Vehicle_V01_C",
+  "components": {
+    "Body": {
+      "mesh": "SM_V01_Body",
+      "parent": "VisualRoot",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Door_FL": {
+      "mesh": "SM_V01_Door_FL",
+      "parent": "Hinge_Door_FL",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Door_FR": {
+      "mesh": "SM_V01_Door_FR",
+      "parent": "Hinge_Door_FR",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Door_RL": {
+      "mesh": "SM_V01_Door_RL",
+      "parent": "Hinge_Door_RL",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Door_RR": {
+      "mesh": "SM_V01_Door_RR",
+      "parent": "Hinge_Door_RR",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Hood": {
+      "mesh": "SM_V01_Hood",
+      "parent": "Hinge_Hood",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Trunk": {
+      "mesh": "SM_V01_Trunk",
+      "parent": "Hinge_Trunk",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "SteeringWheel": {
+      "mesh": "SM_V01_SteeringWheel",
+      "parent": "SteeringWheelPivot",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Wheel_FL": {
+      "mesh": "SM_V01_Wheel_FL",
+      "parent": "WheelFL_Spin",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Wheel_FR": {
+      "mesh": "SM_V01_Wheel_FR",
+      "parent": "WheelFR_Spin",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Wheel_RL": {
+      "mesh": "SM_V01_Wheel_RL",
+      "parent": "WheelRL_Spin",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Wheel_RR": {
+      "mesh": "SM_V01_Wheel_RR",
+      "parent": "WheelRR_Spin",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Hinge_Door_FL": {
+      "location": [
+        112.362,
+        -70.0,
+        82.0
+      ]
+    },
+    "Hinge_Door_FR": {
+      "location": [
+        112.362,
+        70.0,
+        82.0
+      ]
+    },
+    "Hinge_Door_RL": {
+      "location": [
+        -119.454,
+        -70.0,
+        82.0
+      ]
+    },
+    "Hinge_Door_RR": {
+      "location": [
+        -119.454,
+        70.0,
+        82.0
+      ]
+    },
+    "Hinge_Hood": {
+      "location": [
+        73.83,
+        -0.018,
+        82.0
+      ]
+    },
+    "Hinge_Trunk": {
+      "location": [
+        -84.569,
+        -0.018,
+        82.0
+      ]
+    },
+    "SteeringWheelPivot": {
+      "location": [
+        34.532,
+        34.822,
+        76.1
+      ]
+    },
+    "WheelFL_Steer": {
+      "location": [
+        129.45,
+        -71.918,
+        30.564
+      ]
+    },
+    "WheelFR_Steer": {
+      "location": [
+        129.45,
+        71.918,
+        30.564
+      ]
+    },
+    "WheelRL_Spin": {
+      "location": [
+        -129.45,
+        -71.918,
+        30.564
+      ]
+    },
+    "WheelRR_Spin": {
+      "location": [
+        -129.45,
+        71.918,
+        30.564
+      ]
+    }
+  },
+  "registryProfiles": [
+    "DA_VehicleProfile_V04",
+    "DA_VehicleProfile_V05",
+    "DA_VehicleProfile_V06",
+    "DA_VehicleProfile_V01"
+  ]
+}

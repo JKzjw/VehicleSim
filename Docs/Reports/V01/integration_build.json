@@ -1,0 +1,165 @@
+{
+  "status": "PASS",
+  "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V01.BP_Vehicle_V01",
+  "vehicleProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V01.DA_VehicleProfile_V01",
+  "physicsProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V01.DA_VehiclePhysics_V01",
+  "textureCount": 20,
+  "materialCount": 8,
+  "materialAssignments": {
+    "Body": [
+      {
+        "slot": 0,
+        "sourceSlot": "Tozzo98_Bodymat",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_Tozzo98_Bodymat.M_V01_Tozzo98_Bodymat"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "UCB_Interiors_2",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_UCB_Interiors_2.M_V01_UCB_Interiors_2"
+      },
+      {
+        "slot": 2,
+        "sourceSlot": "UCB_Lights_and_Glass_Transperent",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_UCB_Lights_and_Glass_Transperent.M_V01_UCB_Lights_and_Glass_Transperent"
+      },
+      {
+        "slot": 3,
+        "sourceSlot": "UCB_Lights_and_Glass",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_UCB_Lights_and_Glass.M_V01_UCB_Lights_and_Glass"
+      },
+      {
+        "slot": 4,
+        "sourceSlot": "UCB_BOTTOM_LT",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_UCB_BOTTOM_LT.M_V01_UCB_BOTTOM_LT"
+      },
+      {
+        "slot": 5,
+        "sourceSlot": "Numberplates_Misk_U",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_Numberplates_Misk_U.M_V01_Numberplates_Misk_U"
+      },
+      {
+        "slot": 6,
+        "sourceSlot": "Carbadges_misc_U",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_Carbadges_misc_U.M_V01_Carbadges_misc_U"
+      },
+      {
+        "slot": 7,
+        "sourceSlot": "RB1c_Tire_1k",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_RB1c_Tire_1k.M_V01_RB1c_Tire_1k"
+      }
+    ],
+    "Door_FL": [
+      {
+        "slot": 0,
+        "sourceSlot": "Tozzo98_Bodymat",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_Tozzo98_Bodymat.M_V01_Tozzo98_Bodymat"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "UCB_BOTTOM_LT",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_UCB_BOTTOM_LT.M_V01_UCB_BOTTOM_LT"
+      }
+    ],
+    "Door_FR": [
+      {
+        "slot": 0,
+        "sourceSlot": "Tozzo98_Bodymat",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_Tozzo98_Bodymat.M_V01_Tozzo98_Bodymat"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "UCB_BOTTOM_LT",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_UCB_BOTTOM_LT.M_V01_UCB_BOTTOM_LT"
+      }
+    ],
+    "Door_RL": [
+      {
+        "slot": 0,
+        "sourceSlot": "Tozzo98_Bodymat",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_Tozzo98_Bodymat.M_V01_Tozzo98_Bodymat"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "UCB_BOTTOM_LT",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_UCB_BOTTOM_LT.M_V01_UCB_BOTTOM_LT"
+      }
+    ],
+    "Door_RR": [
+      {
+        "slot": 0,
+        "sourceSlot": "Tozzo98_Bodymat",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_Tozzo98_Bodymat.M_V01_Tozzo98_Bodymat"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "UCB_BOTTOM_LT",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_UCB_BOTTOM_LT.M_V01_UCB_BOTTOM_LT"
+      }
+    ],
+    "Hood": [
+      {
+        "slot": 0,
+        "sourceSlot": "Tozzo98_Bodymat",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_Tozzo98_Bodymat.M_V01_Tozzo98_Bodymat"
+      }
+    ],
+    "Trunk": [
+      {
+        "slot": 0,
+        "sourceSlot": "Tozzo98_Bodymat",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_Tozzo98_Bodymat.M_V01_Tozzo98_Bodymat"
+      },
+      {
+        "slot": 1,
+        "sourceSlot": "UCB_BOTTOM_LT",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_UCB_BOTTOM_LT.M_V01_UCB_BOTTOM_LT"
+      }
+    ],
+    "Wheel_FL": [
+      {
+        "slot": 0,
+        "sourceSlot": "RB1c_Tire_1k",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_RB1c_Tire_1k.M_V01_RB1c_Tire_1k"
+      }
+    ],
+    "Wheel_FR": [
+      {
+        "slot": 0,
+        "sourceSlot": "RB1c_Tire_1k",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_RB1c_Tire_1k.M_V01_RB1c_Tire_1k"
+      }
+    ],
+    "Wheel_RL": [
+      {
+        "slot": 0,
+        "sourceSlot": "RB1c_Tire_1k",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_RB1c_Tire_1k.M_V01_RB1c_Tire_1k"
+      }
+    ],
+    "Wheel_RR": [
+      {
+        "slot": 0,
+        "sourceSlot": "RB1c_Tire_1k",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_RB1c_Tire_1k.M_V01_RB1c_Tire_1k"
+      }
+    ],
+    "SteeringWheel": [
+      {
+        "slot": 0,
+        "sourceSlot": "UCB_Interiors_2",
+        "material": "/Game/VehicleSim/Art/Vehicles/V01_Sedan/Materials/M_V01_UCB_Interiors_2.M_V01_UCB_Interiors_2"
+      }
+    ],
+    "Collision": [
+      {
+        "slot": 0,
+        "sourceSlot": "WorldGridMaterial",
+        "material": "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+      }
+    ]
+  },
+  "registryProfiles": [
+    "DA_VehicleProfile_V04",
+    "DA_VehicleProfile_V01"
+  ]
+}

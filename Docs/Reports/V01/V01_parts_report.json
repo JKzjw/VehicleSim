@@ -1,0 +1,102 @@
+{
+  "assetId": "V01",
+  "sourceFbx": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\02_解包\\source\\Tozzo98.fbx",
+  "processedBlend": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealParts\\V01_Sedan_processed.blend",
+  "exports": {
+    "SM_V01_Body": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealParts\\SM_V01_Body.fbx",
+    "SM_V01_Door_FL": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealParts\\SM_V01_Door_FL.fbx",
+    "SM_V01_Door_FR": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealParts\\SM_V01_Door_FR.fbx",
+    "SM_V01_Door_RL": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealParts\\SM_V01_Door_RL.fbx",
+    "SM_V01_Door_RR": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealParts\\SM_V01_Door_RR.fbx",
+    "SM_V01_Hood": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealParts\\SM_V01_Hood.fbx",
+    "SM_V01_Trunk": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealParts\\SM_V01_Trunk.fbx",
+    "SM_V01_SteeringWheel": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealParts\\SM_V01_SteeringWheel.fbx",
+    "SM_V01_Wheel_FL": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealParts\\SM_V01_Wheel_FL.fbx",
+    "SM_V01_Wheel_FR": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealParts\\SM_V01_Wheel_FR.fbx",
+    "SM_V01_Wheel_RL": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealParts\\SM_V01_Wheel_RL.fbx",
+    "SM_V01_Wheel_RR": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealParts\\SM_V01_Wheel_RR.fbx",
+    "SM_V01_Collision": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\04_加工模型\\UnrealParts\\SM_V01_Collision.fbx"
+  },
+  "unresolvedTextures": [
+    {
+      "image": "Map #66",
+      "sourcePath": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\02_解包\\source\\..\\..\\HD_Vehicles_Materials\\Sources\\Reflections_1_ENV.jpg"
+    },
+    {
+      "image": "Map #66",
+      "sourcePath": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\02_解包\\source\\..\\..\\HD_Vehicles_Materials\\Sources\\Reflections_1_ENV.jpg"
+    },
+    {
+      "image": "Map #66",
+      "sourcePath": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V01_Sedan\\02_解包\\source\\..\\..\\HD_Vehicles_Materials\\Sources\\Reflections_1_ENV.jpg"
+    }
+  ],
+  "wheelPivotsMeters": {
+    "FL": [
+      1.294496,
+      -0.719176,
+      0.305644
+    ],
+    "FR": [
+      1.294496,
+      0.719176,
+      0.305644
+    ],
+    "RL": [
+      -1.294496,
+      -0.719176,
+      0.305644
+    ],
+    "RR": [
+      -1.294496,
+      0.719176,
+      0.305644
+    ]
+  },
+  "doorHingePivotsMeters": {
+    "Door_FL": [
+      1.123621,
+      -0.7,
+      0.82
+    ],
+    "Door_FR": [
+      1.123622,
+      0.7,
+      0.82
+    ],
+    "Door_RL": [
+      -1.194536,
+      -0.7,
+      0.82
+    ],
+    "Door_RR": [
+      -1.194536,
+      0.7,
+      0.82
+    ]
+  },
+  "hoodHingePivotMeters": [
+    0.738304,
+    -0.000176,
+    0.82
+  ],
+  "trunkHingePivotMeters": [
+    -0.845691,
+    -0.000176,
+    0.82
+  ],
+  "steeringPivotMeters": [
+    0.345315,
+    0.348219,
+    0.760995
+  ],
+  "collisionProxy": {
+    "sizeMeters": [
+      3.95,
+      1.7,
+      1.08
+    ],
+    "centerZMeters": 0.83,
+    "floorClearanceMeters": 0.29
+  }
+}
