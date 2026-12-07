@@ -149,6 +149,11 @@ void AVehicleActor::OnConstruction(const FTransform& Transform)
 	bChaosPhysicsPrepared = false;
 	ConfigureChaosPhysics();
 	bChaosPhysicsPrepared = true;
+	if (VehicleRoot && VehicleRoot->GetStaticMesh())
+	{
+		VehicleRoot->SetSimulatePhysics(true);
+		VehicleRoot->WakeAllRigidBodies();
+	}
 }
 
 void AVehicleActor::BeginPlay()

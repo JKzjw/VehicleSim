@@ -31,6 +31,11 @@ namespace
 	constexpr float MinimumBrakeSpeedDropKmh = 0.75f;
 	constexpr float MinimumSteerYawDegrees = 3.0f;
 	constexpr float DriveMeasureSeconds = 2.5f;
+	constexpr float SteerStageTimeoutSeconds = 1.5f;
+	constexpr float PreDriveSettleSeconds = 2.0f;
+	constexpr float PostSteerSettleSeconds = 0.5f;
+	constexpr float BrakeSetupSeconds = 2.5f;
+	constexpr float ResetRecoverySeconds = 2.0f;
 	constexpr int32 RequiredGroundedWheels = 4;
 	// V04 suspension settling varies by roughly 0.1 cm between identical runs.
 	// Keep a stable tolerance while the four-wheel contact and pose checks stay strict.
@@ -550,6 +555,17 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 		bTraceDriveSamples = FParse::Param(
 			FCommandLine::Get(),
 			TEXT("CPhysicsTraceDrive"));
+		return;
+	}
+
+	if (Phase == 11)
+	{
+		SetDriveInput(0.0f, 0.0f, 0.0f, false);
+		if (PhaseElapsedSeconds >= PreDriveSettleSeconds)
+		{
+			Phase = 3;
+			PhaseElapsedSeconds = 0.0;
+		}
 		return;
 	}
 
