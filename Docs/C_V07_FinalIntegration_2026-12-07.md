@@ -39,19 +39,49 @@
 
 ## Windows 打包烟测
 
-- Win64 Development 游戏目标构建：PASS
+- Editor Win64 Development 与 Game Win64 Development 目标构建：PASS
 - BuildCookRun：PASS
-- Cook：593 packages，0 package failure
+- Cook 未使用 `-IgnoreCookErrors`：`Success - 0 error(s), 0 warning(s)`
+- Cook：1265 total packages，1258 cooked，0 package failure
 - Stage/Pak/Archive：PASS
-- 发包：`Saved/Package_Final4/Windows`
-- IoStore：`VehicleSim-Windows`，2148 chunks，约 `217.09 MiB`
-- 打包目录：48 个文件，约 `1.05 GB`
+- 发包：`Saved/Package_Final11/Windows`
+- IoStore：`VehicleSim-Windows`，3218 chunks
+- Pak：`11,271,220` bytes
+- 打包目录：66 个文件，约 `1.19 GB`
 - 已打包 `VehicleSim.exe` 启动并成功加载 `L_S03_Showroom`
 
-Cook 使用 UE 官方 `-IgnoreCookErrors` 越过了启动期非致命
-`FBodyInstance::GetSimplePhysicalMaterial` CDO 日志。该日志来自默认碰撞网格
-在 CDO 阶段初始化材质，不影响场景 Cook、Stage、Pak 或打包运行加载；应在最终
-发布前由 A 决定是否补 AlwaysCook 或彻底移除默认 CDO 网格引用。
+CDO 问题已从源码根因修复：
+
+- 移除 `VehicleActor` 和 `VehicleSimCollisionTestPawn` 构造期的静态网格加载、
+  `SetSimulatePhysics` 与质量覆盖，改到物理配置或 `BeginPlay` 执行。
+- 将 `p.Vehicle.DisableConstraintSuspension` 从 Blueprint CDO 构造线程移到
+  GameMode `BeginPlay`，在游戏线程、Chaos 注册后、车辆生成前设置。
+- AlwaysCook 显式包含车辆 Blueprint、Data、Art 目录和 Engine BasicShapes。
+- 最终 Cook 与四份包内运行日志中的 `GetSimplePhysicalMaterial` 均为 0。
+
+## 包内 PhysicsBridge 回归
+
+最终包内分别运行 V04、V05、V06、V07，四个车型全部 PASS：
+
+| 车型 | 状态 | 驾驶峰值 | 制动后速度 | 四轮接地 | 重置 |
+| --- | --- | --- | --- | --- | --- |
+| V04 | PASS | `10.99 km/h` | `0.00 km/h` | 4 | PASS |
+| V05 | PASS | `37.34 km/h` | `0.69 km/h` | 4 | PASS |
+| V06 | PASS | `24.20 km/h` | `0.00 km/h` | 4 | PASS |
+| V07 | PASS | `23.62 km/h` | `0.00 km/h` | 4 | PASS |
+
+另用真实 D3D12/RHI 运行 V07 包内 PhysicsBridge：PASS，峰值
+`23.470 km/h`，制动后 `0.00 km/h`，四轮接地和重置 PASS。
+
+PhysicsBridge 已按独立阶段执行：
+
+- 初次自由驾驶前执行复位与稳定窗口。
+- 转向达到最小 Yaw 阈值即结束，随后复位到安全车道。
+- 制动阶段重新直线加速，再单独测量制动，不沿用转向后的越界位置。
+- 重置阶段采用两次复位和稳定窗口，不放宽位置、Yaw、速度或接地容差。
+
+最终四份包内日志均满足：Critical error = 0，Spring configuration warning = 0，
+CDO 物理材质错误 = 0。
 
 ## 复现命令
 
@@ -86,12 +116,11 @@ UnrealEditor-Cmd.exe VehicleSim.uproject `
 - 本报告关闭 C 负责的 V07 Blueprint、Chaos 物理、碰撞、重置、参数、
   Telemetry、部件运动和场景注册功能，不替代 B 的视觉性能验收。
 - A 仍需在正式合并后执行最终打包和总签署。
-- 打包启动仍会记录默认 V04 碰撞网格的 CDO 缺失/物理材质日志；当前发包可正常
-  加载 S03，但正式发布前应清理该非阻塞日志。
 
 ## 证据
 
 - `Docs/Reports/C/V07FinalIntegration_2026-12-07/`
+- `Docs/Reports/C/V07FinalIntegration_2026-12-07/PackagedFinal11/`
 - `Docs/Logs/C/V07FinalIntegration_2026-12-07/`
 - `Docs/Images/C/V07FinalIntegration_2026-12-07/C_V07ParameterUI.png`
 - `Docs/Reports/C/V07FinalIntegration_2026-12-07/C_V07FinalIntegration.json`

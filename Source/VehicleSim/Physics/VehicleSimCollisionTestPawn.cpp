@@ -5,7 +5,6 @@
 #include "DrawDebugHelpers.h"
 #include "Engine/StaticMesh.h"
 #include "PhysicalMaterials/PhysicalMaterial.h"
-#include "UObject/ConstructorHelpers.h"
 
 AVehicleSimCollisionTestPawn::AVehicleSimCollisionTestPawn()
 {
@@ -21,13 +20,11 @@ AVehicleSimCollisionTestPawn::AVehicleSimCollisionTestPawn()
 	PhysicsBody->SetCollisionObjectType(ECC_Vehicle);
 	PhysicsBody->SetCollisionResponseToAllChannels(ECR_Ignore);
 	PhysicsBody->SetCollisionResponseToChannel(ECC_Vehicle, ECR_Block);
-	PhysicsBody->SetSimulatePhysics(true);
 	PhysicsBody->SetEnableGravity(false);
 	PhysicsBody->SetUseCCD(true);
 	PhysicsBody->SetNotifyRigidBodyCollision(true);
 	PhysicsBody->SetLinearDamping(0.08f);
 	PhysicsBody->SetAngularDamping(2.0f);
-	PhysicsBody->SetMassOverrideInKg(NAME_None, 2700.0f, true);
 
 	CollisionPreview = CreateDefaultSubobject<UStaticMeshComponent>(
 		TEXT("CollisionPreview"));
@@ -37,18 +34,18 @@ AVehicleSimCollisionTestPawn::AVehicleSimCollisionTestPawn()
 	CollisionPreview->SetGenerateOverlapEvents(false);
 	CollisionPreview->SetCastShadow(false);
 
-	static ConstructorHelpers::FObjectFinder<UStaticMesh> CollisionMesh(
-		TEXT("/Game/VehicleSim/Art/Vehicles/V04_Pickup/Collision/"
-			 "SM_V04_Collision.SM_V04_Collision"));
-	if (CollisionMesh.Succeeded())
-	{
-		CollisionPreview->SetStaticMesh(CollisionMesh.Object);
-	}
 }
 
 void AVehicleSimCollisionTestPawn::BeginPlay()
 {
 	Super::BeginPlay();
+	if (CollisionPreview && !CollisionPreview->GetStaticMesh())
+	{
+		CollisionPreview->SetStaticMesh(LoadObject<UStaticMesh>(
+			nullptr,
+			TEXT("/Game/VehicleSim/Art/Vehicles/V04_Pickup/Collision/"
+				 "SM_V04_Collision.SM_V04_Collision")));
+	}
 	InitialTransform = GetActorTransform();
 	CollisionPhysicalMaterial = NewObject<UPhysicalMaterial>(
 		this,
@@ -57,6 +54,8 @@ void AVehicleSimCollisionTestPawn::BeginPlay()
 	CollisionPhysicalMaterial->Friction = 0.8f;
 	CollisionPhysicalMaterial->Restitution = 0.05f;
 	PhysicsBody->SetPhysMaterialOverride(CollisionPhysicalMaterial);
+	PhysicsBody->SetMassOverrideInKg(NAME_None, 2700.0f, true);
+	PhysicsBody->SetSimulatePhysics(true);
 	PhysicsBody->OnComponentHit.AddDynamic(
 		this, &AVehicleSimCollisionTestPawn::HandleHit);
 }
