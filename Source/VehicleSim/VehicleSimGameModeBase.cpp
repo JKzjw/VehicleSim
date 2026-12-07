@@ -2,6 +2,7 @@
 
 #include "VehicleSimGameModeBase.h"
 
+#include "HAL/IConsoleManager.h"
 #include "Misc/CommandLine.h"
 #include "Misc/Parse.h"
 #include "Blueprint/UserWidget.h"
@@ -23,6 +24,12 @@
 void AVehicleSimGameModeBase::BeginPlay()
 {
 	Super::BeginPlay();
+
+	if (IConsoleVariable* ConstraintSuspension = IConsoleManager::Get()
+		.FindConsoleVariable(TEXT("p.Vehicle.DisableConstraintSuspension")))
+	{
+		ConstraintSuspension->Set(1, ECVF_SetByGameSetting);
+	}
 
 	const TCHAR* CommandLine = FCommandLine::Get();
 	if (FParse::Param(CommandLine, TEXT("RunS03CollisionAcceptance"))
@@ -135,7 +142,9 @@ void AVehicleSimGameModeBase::ShowPhysicsPanel()
 		(CameraTarget - CameraLocation).Rotation(),
 		CameraSpawnParameters))
 	{
+#if WITH_EDITOR
 		Camera->SetActorLabel(TEXT("C_PhysicsUI_Camera"));
+#endif
 		UCameraComponent* CameraComponent = Camera->GetCameraComponent();
 		CameraComponent->SetFieldOfView(58.0f);
 		FPostProcessSettings& PostProcess = CameraComponent->PostProcessSettings;
