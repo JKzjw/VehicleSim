@@ -62,7 +62,7 @@ void UVehiclePhysicsPanelWidget::SetVehicle(AVehicleActor* InVehicle)
 	Vehicle = InVehicle;
 	if (IsValid(Vehicle))
 	{
-		InitialVehicleTransform = Vehicle->GetActorTransform();
+		AcceptanceVehicleTransform = Vehicle->GetActorTransform();
 	}
 	RefreshVehicleIdentity();
 }
@@ -252,7 +252,7 @@ void UVehiclePhysicsPanelWidget::ResolveVehicle()
 		if (Vehicles.Num() > 0 && IsValid(Vehicles[0]))
 		{
 			Vehicle = Vehicles[0];
-			InitialVehicleTransform = Vehicle->GetActorTransform();
+			AcceptanceVehicleTransform = Vehicle->GetActorTransform();
 			RefreshVehicleIdentity();
 		}
 	}
@@ -423,7 +423,7 @@ void UVehiclePhysicsPanelWidget::HandleResetClicked()
 	}
 	IVehicleControlInterface::Execute_ResetVehicle(
 		Vehicle,
-		InitialVehicleTransform);
+		AcceptanceVehicleTransform);
 	if (StatusText)
 	{
 		StatusText->SetText(FText::FromString(TEXT("Vehicle reset")));
@@ -462,7 +462,7 @@ void UVehiclePhysicsPanelWidget::RunAutomatedAcceptance(float DeltaSeconds)
 		{
 			IVehicleControlInterface::Execute_ResetVehicle(
 				Vehicle,
-				InitialVehicleTransform);
+				AcceptanceVehicleTransform);
 			bAcceptanceVehicleReset = true;
 		}
 		if (ScreenshotCountdown <= 0.0f)
@@ -482,7 +482,7 @@ void UVehiclePhysicsPanelWidget::RunAutomatedAcceptance(float DeltaSeconds)
 			const bool bPassed =
 				FMath::IsNearlyEqual(Telemetry.MassKg, 2100.0f, 1.0f)
 				&& FMath::IsNearlyEqual(Telemetry.CurrentFriction, 2.2f, 0.05f);
-			SaveAcceptanceReport(bPassed);
+			SaveAcceptanceReport(bPassed, Telemetry);
 			ScreenshotCountdown = -2.0f;
 		}
 	}
@@ -501,7 +501,9 @@ void UVehiclePhysicsPanelWidget::RunAutomatedAcceptance(float DeltaSeconds)
 	}
 }
 
-void UVehiclePhysicsPanelWidget::SaveAcceptanceReport(bool bPassed)
+void UVehiclePhysicsPanelWidget::SaveAcceptanceReport(
+	bool bPassed,
+	const FVehicleTelemetry& Telemetry)
 {
 	bReportSaved = true;
 	const FString VehicleId = GetVehicleAssetId().IsEmpty()
@@ -523,6 +525,8 @@ void UVehiclePhysicsPanelWidget::SaveAcceptanceReport(bool bPassed)
 		TEXT("  \"controls\": 5,\n")
 		TEXT("  \"applied\": {\"massKg\": 2100, \"engineTorqueNm\": 550, \"brakeTorqueNm\": 3200, \"tireFriction\": 2.2, \"suspensionStiffness\": 480},\n")
 		TEXT("  \"telemetryConfirmed\": %s,\n")
+		TEXT("  \"telemetryMassKg\": %.1f,\n")
+		TEXT("  \"telemetryFriction\": %.3f,\n")
 		TEXT("  \"vehicleResetBeforeCapture\": %s,\n")
 		TEXT("  \"screenshot\": \"%s.png\",\n")
 		TEXT("  \"screenshotRequested\": true\n")
@@ -531,6 +535,8 @@ void UVehiclePhysicsPanelWidget::SaveAcceptanceReport(bool bPassed)
 		*VehicleId.ToLower(),
 		*VehicleId,
 		bPassed ? TEXT("true") : TEXT("false"),
+		Telemetry.MassKg,
+		Telemetry.CurrentFriction,
 		bAcceptanceVehicleReset ? TEXT("true") : TEXT("false"),
 		*Filename);
 	FFileHelper::SaveStringToFile(Report, *ReportPath);

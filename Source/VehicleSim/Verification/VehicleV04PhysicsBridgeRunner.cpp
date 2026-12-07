@@ -2,12 +2,14 @@
 
 #include "Core/Interfaces/VehicleControlInterface.h"
 #include "Core/Interfaces/VehiclePhysicsProviderInterface.h"
+#include "Data/VehicleProfileDataAsset.h"
 #include "Components/StaticMeshComponent.h"
 #include "Engine/GameInstance.h"
 #include "Engine/StaticMesh.h"
 #include "Engine/StaticMeshActor.h"
 #include "EngineUtils.h"
 #include "Engine/World.h"
+#include "GameFramework/Pawn.h"
 #include "HAL/FileManager.h"
 #include "HAL/PlatformMisc.h"
 #include "Misc/CommandLine.h"
@@ -25,15 +27,23 @@ DEFINE_LOG_CATEGORY_STATIC(LogV04PhysicsBridge, Log, All);
 
 namespace
 {
+namespace PhysicsBridgeValidation
+{
 	constexpr float TelemetryTolerance = 0.05f;
 	constexpr float MinimumDriveSpeedKmh = 2.0f;
 	constexpr float MinimumBrakeSpeedDropKmh = 0.75f;
 	constexpr float MinimumSteerYawDegrees = 3.0f;
 	constexpr float DriveMeasureSeconds = 2.5f;
+	constexpr int32 RequiredGroundedWheels = 4;
+	constexpr float MaxAllowedVerticalDriftCm = 50.0f;
+	constexpr float MaxAllowedBodyPitchDegrees = 15.0f;
+	constexpr float MaxAllowedBodyRollDegrees = 15.0f;
+	constexpr float MaxAllowedAngularSpeedDegreesPerSecond = 360.0f;
+	constexpr float DefaultDriveThrottleRampSeconds = 1.0f;
 	constexpr float ResetCalibrationSeconds = 4.0f;
 	constexpr float ResetSettleSeconds = 2.0f;
 
-	AStaticMeshActor* FindS03CollisionProxyPhysics(UWorld* World)
+	AStaticMeshActor* FindPhysicsBridgeS03CollisionProxy(UWorld* World)
 	{
 		if (!World)
 		{
@@ -53,7 +63,7 @@ namespace
 		return nullptr;
 	}
 
-	AStaticMeshActor* FindS03SimpleFloorPhysics(UWorld* World)
+	AStaticMeshActor* FindPhysicsBridgeS03SimpleFloor(UWorld* World)
 	{
 		if (!World)
 		{
@@ -71,10 +81,9 @@ namespace
 		return nullptr;
 	}
 
-	void EnsureS03CollisionProxyRuntimeShapePhysics(UWorld* World)
+	void EnsurePhysicsBridgeS03CollisionProxyRuntimeShape(UWorld* World)
 	{
-		AStaticMeshActor* CollisionProxy =
-			FindS03CollisionProxyPhysics(World);
+		AStaticMeshActor* CollisionProxy = FindPhysicsBridgeS03CollisionProxy(World);
 		UStaticMeshComponent* Component = CollisionProxy
 			? CollisionProxy->GetStaticMeshComponent()
 			: nullptr;
@@ -104,6 +113,10 @@ namespace
 		}
 	}
 }
+}
+
+using namespace PhysicsBridgeValidation;
+
 AVehicleV04PhysicsBridgeRunner::AVehicleV04PhysicsBridgeRunner()
 {
 	PrimaryActorTick.bCanEverTick = true;
@@ -163,14 +176,13 @@ void AVehicleV04PhysicsBridgeRunner::StartScene()
 		return;
 	}
 
-	EnsureS03CollisionProxyRuntimeShapePhysics(GetWorld());
+	EnsurePhysicsBridgeS03CollisionProxyRuntimeShape(GetWorld());
 	if (FParse::Param(
 		FCommandLine::Get(),
-		TEXT("CPhysicsDisableS03CollisionProxy"))
-		&& TestVehicle)
+		TEXT("CPhysicsDisableS03CollisionProxy")))
 	{
 		if (AStaticMeshActor* CollisionProxy =
-			FindS03CollisionProxyPhysics(GetWorld()))
+			FindPhysicsBridgeS03CollisionProxy(GetWorld()))
 		{
 			UStaticMeshComponent* Component =
 				CollisionProxy->GetStaticMeshComponent();
@@ -184,19 +196,37 @@ void AVehicleV04PhysicsBridgeRunner::StartScene()
 		FCommandLine::Get(),
 		TEXT("CPhysicsUseOnlyDebugFloor")))
 	{
-		if (AStaticMeshActor* CollisionProxy =
-			FindS03CollisionProxyPhysics(GetWorld()))
+		for (TActorIterator<AStaticMeshActor> It(GetWorld()); It; ++It)
 		{
-			UStaticMeshComponent* Component =
-				CollisionProxy->GetStaticMeshComponent();
+			UStaticMeshComponent* Component = It->GetStaticMeshComponent();
+			if (!Component)
+			{
+				continue;
+			}
 			Component->SetCollisionEnabled(ECollisionEnabled::NoCollision);
 			Component->RecreatePhysicsState();
-			UE_LOG(LogV04PhysicsBridge, Warning,
-				TEXT("V04_PHYSICS_BRIDGE_DIAGNOSTIC: disabled S03 collision proxy for isolated floor test"));
 		}
+		UE_LOG(LogV04PhysicsBridge, Warning,
+			TEXT("V04_PHYSICS_BRIDGE_DIAGNOSTIC: disabled all existing static mesh collisions for isolated floor test"));
 	}
 
 	TestVehicle = Vehicles[0];
+	for (TActorIterator<APawn> It(GetWorld()); It; ++It)
+	{
+		APawn* OtherPawn = *It;
+		if (!OtherPawn || OtherPawn == TestVehicle)
+		{
+			continue;
+		}
+		OtherPawn->SetActorEnableCollision(false);
+		OtherPawn->SetActorHiddenInGame(true);
+		OtherPawn->SetActorTickEnabled(false);
+		UE_LOG(LogV04PhysicsBridge, Warning,
+			TEXT("V04_PHYSICS_BRIDGE: disabled non-test pawn=%s class=%s location=%s"),
+			*OtherPawn->GetName(),
+			*GetNameSafe(OtherPawn->GetClass()),
+			*OtherPawn->GetActorLocation().ToCompactString());
+	}
 	bSpawnInsideSceneBounds = PlaceVehicleInsideS03Floor();
 	InitialActorTransform = TestVehicle->GetActorTransform();
 	InitialActorZ = TestVehicle->GetActorLocation().Z;
@@ -261,7 +291,11 @@ void AVehicleV04PhysicsBridgeRunner::StartScene()
 				DebugFloor->GetStaticMeshComponent();
 			FloorComponent->SetMobility(EComponentMobility::Movable);
 			FloorComponent->SetStaticMesh(CubeMesh);
-			DebugFloor->SetActorScale3D(FVector(50.0f, 50.0f, 2.0f));
+			// The previous 50 m floor ended before the five-second acceleration
+			// run completed, which made the car appear to launch off the ground.
+			// Use a 200 m runway so contact checks measure the vehicle rather than
+			// the fixture boundary.
+			DebugFloor->SetActorScale3D(FVector(200.0f, 200.0f, 2.0f));
 			FloorComponent->SetCollisionProfileName(TEXT("BlockAll"));
 			FloorComponent->SetCollisionEnabled(
 				ECollisionEnabled::QueryAndPhysics);
@@ -333,6 +367,10 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 
 	PhaseElapsedSeconds += DeltaSeconds;
 	TotalElapsedSeconds += DeltaSeconds;
+	if (Phase >= 3 && Phase <= 5)
+	{
+		SampleMotionEnvelope();
+	}
 
 	if (Phase == 1)
 	{
@@ -360,9 +398,12 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 						->GetPhysicsLinearVelocity()
 						.ToCompactString());
 			}
-			bGroundContactPassed =
+			InitialGroundedWheels = GetGroundedWheelCount();
+			bInitialGroundContactPassed =
 				TestVehicle->GetActorLocation().Z > -50.0f
-				&& TestVehicle->GetActorLocation().Z < 300.0f;
+				&& TestVehicle->GetActorLocation().Z < 300.0f
+				&& InitialGroundedWheels >= RequiredGroundedWheels;
+			bGroundContactPassed = bInitialGroundContactPassed;
 			LogVehiclePhysicsDiagnostics(TEXT("ready"));
 			UE_LOG(LogV04PhysicsBridge, Display,
 				TEXT("V04_PHYSICS_BRIDGE_TRACE: ready location=%s velocity=%s rootMesh=%s bodyMesh=%s"),
@@ -478,9 +519,39 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 				&& bRearSuspensionAccepted
 				&& bFrontDampingAccepted
 				&& bRearDampingAccepted;
+
+			// The torque acceptance probe writes a fixed validation value.
+			// Restore the configured engine torque before driving so V05/V06
+			// are not measured with a lower, shared test torque.
+			if (UVehicleChaosPhysicsComponent* ChaosPhysics =
+				Cast<UVehicleChaosPhysicsComponent>(
+					TestVehicle->GetVehiclePhysicsComponent()))
+			{
+				UVehiclePhysicsProfileDataAsset* Profile =
+					ChaosPhysics->PhysicsProfile;
+				if (Profile)
+				{
+					ChaosPhysics->SetPhysicsParameter_Implementation(
+						TEXT("max_engine_torque_nm"),
+						Profile->MaxEngineTorqueNm);
+				}
+			}
 		}
 
-		if (FParse::Param(
+		int32 EngineTorqueOverrideNm = 0;
+		if (FParse::Value(
+			FCommandLine::Get(),
+			TEXT("CPhysicsEngineTorqueNm="),
+			EngineTorqueOverrideNm))
+		{
+			ApplyProviderParameter(
+				TEXT("max_engine_torque_nm"),
+				static_cast<float>(EngineTorqueOverrideNm));
+			UE_LOG(LogV04PhysicsBridge, Warning,
+				TEXT("V04_PHYSICS_BRIDGE_DIAGNOSTIC: applied %d Nm engine torque"),
+				EngineTorqueOverrideNm);
+		}
+		else if (FParse::Param(
 			FCommandLine::Get(),
 			TEXT("CPhysicsHighTorqueDiagnostic")))
 		{
@@ -527,6 +598,10 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 
 		Phase = 3;
 		PhaseElapsedSeconds = 0.0;
+		NextDriveTraceSeconds = 0.0;
+		bTraceDriveSamples = FParse::Param(
+			FCommandLine::Get(),
+			TEXT("CPhysicsTraceDrive"));
 		PeakDriveSpeedKmh = 0.0f;
 		DriveDistanceCm = 0.0f;
 		return;
@@ -543,11 +618,13 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 		UVehicleChaosPhysicsComponent* ChaosPhysics =
 			Cast<UVehicleChaosPhysicsComponent>(
 				TestVehicle->GetVehiclePhysicsComponent());
+		float AppliedThrottle = 0.0f;
 		if (bDirectChassisForceDiagnostic)
 		{
 			// Keep the vehicle out of the automatic stationary brake while an
 			// external chassis force is measured independently of wheel torque.
-			SetDriveInput(0.05f, 0.0f, 0.0f, false);
+			AppliedThrottle = 0.05f;
+			SetDriveInput(AppliedThrottle, 0.0f, 0.0f, false);
 			if (UPrimitiveComponent* RootPrimitive =
 				Cast<UPrimitiveComponent>(TestVehicle->GetRootComponent()))
 			{
@@ -562,7 +639,8 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 			// A zero-throttle vehicle applies Chaos' automatic hold brake even
 			// with a zero brake input. Keep a small throttle signal solely to
 			// release that brake while the external wheel torque dominates.
-			SetDriveInput(0.05f, 0.0f, 0.0f, false);
+			AppliedThrottle = 0.05f;
+			SetDriveInput(AppliedThrottle, 0.0f, 0.0f, false);
 			for (int32 WheelIndex = 0;
 				WheelIndex < ChaosPhysics->GetNumWheels();
 				++WheelIndex)
@@ -575,7 +653,59 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 		}
 		else
 		{
-			SetDriveInput(0.8f, 0.0f, 0.0f, false);
+			float DriveThrottle = 0.8f;
+			int32 DriveThrottlePermille = 800;
+			if (FParse::Value(
+				FCommandLine::Get(),
+				TEXT("CPhysicsDriveThrottlePermille="),
+				DriveThrottlePermille))
+			{
+				DriveThrottle = FMath::Clamp(
+					static_cast<float>(DriveThrottlePermille) / 1000.0f,
+					0.0f,
+					1.0f);
+			}
+			else
+			{
+				if (FParse::Param(
+					FCommandLine::Get(),
+					TEXT("CPhysicsLowDriveThrottle")))
+				{
+					DriveThrottle = 0.25f;
+				}
+			}
+			DriveThrottle = FMath::Clamp(DriveThrottle, 0.0f, 1.0f);
+			int32 DriveThrottleRampMilliseconds = static_cast<int32>(
+				DefaultDriveThrottleRampSeconds * 1000.0f);
+			if (FParse::Value(
+				FCommandLine::Get(),
+				TEXT("CPhysicsDriveRampMilliseconds="),
+				DriveThrottleRampMilliseconds))
+			{
+				DriveThrottleRampMilliseconds = FMath::Max(
+					DriveThrottleRampMilliseconds,
+					0);
+			}
+			const float RampSeconds =
+				static_cast<float>(DriveThrottleRampMilliseconds) / 1000.0f;
+			const float RampAlpha = RampSeconds > KINDA_SMALL_NUMBER
+				? FMath::Clamp(PhaseElapsedSeconds / RampSeconds, 0.0f, 1.0f)
+				: 1.0f;
+			AppliedThrottle =
+				DriveThrottle * FMath::SmoothStep(0.0f, 1.0f, RampAlpha);
+			SetDriveInput(AppliedThrottle, 0.0f, 0.0f, false);
+		}
+		if (bTraceDriveSamples
+			&& PhaseElapsedSeconds >= NextDriveTraceSeconds)
+		{
+			UE_LOG(LogV04PhysicsBridge, Display,
+				TEXT("V04_PHYSICS_BRIDGE_TRACE: stage=drive_sample elapsed=%.3f throttle=%.3f location=%s velocity=%s"),
+				PhaseElapsedSeconds,
+				AppliedThrottle,
+				*TestVehicle->GetActorLocation().ToCompactString(),
+				*TestVehicle->GetVelocity().ToCompactString());
+			LogVehiclePhysicsDiagnostics(TEXT("drive_sample"));
+			NextDriveTraceSeconds += 0.25;
 		}
 		const FVector PlanarVelocity = FVector(
 			TestVehicle->GetVelocity().X,
@@ -706,7 +836,7 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 			ResetMaxContactDeltaZ = 0.0f;
 			ResetGroundZ = 0.0f;
 			if (AStaticMeshActor* SimpleFloor =
-				FindS03SimpleFloorPhysics(GetWorld()))
+				FindPhysicsBridgeS03SimpleFloor(GetWorld()))
 			{
 				ResetGroundZ = static_cast<float>(
 					SimpleFloor
@@ -874,12 +1004,68 @@ float AVehicleV04PhysicsBridgeRunner::GetForwardSpeedKmh() const
 	return FVector::DotProduct(PlanarForward, PlanarVelocity) * 0.036f;
 }
 
+int32 AVehicleV04PhysicsBridgeRunner::GetGroundedWheelCount() const
+{
+	const UVehicleChaosPhysicsComponent* ChaosPhysics = IsValid(TestVehicle)
+		? Cast<UVehicleChaosPhysicsComponent>(
+			TestVehicle->GetVehiclePhysicsComponent())
+		: nullptr;
+	if (!ChaosPhysics)
+	{
+		return 0;
+	}
+
+	int32 GroundedWheels = 0;
+	for (int32 WheelIndex = 0;
+		WheelIndex < ChaosPhysics->GetNumWheels();
+		++WheelIndex)
+	{
+		if (ChaosPhysics->GetWheelState(WheelIndex).bInContact)
+		{
+			++GroundedWheels;
+		}
+	}
+	return GroundedWheels;
+}
+
+void AVehicleV04PhysicsBridgeRunner::SampleMotionEnvelope()
+{
+	if (!IsValid(TestVehicle))
+	{
+		return;
+	}
+
+	MinimumGroundedWheels = FMath::Min(
+		MinimumGroundedWheels,
+		GetGroundedWheelCount());
+	MaximumVerticalDriftCm = FMath::Max(
+		MaximumVerticalDriftCm,
+		FMath::Abs(
+			TestVehicle->GetActorLocation().Z
+			- ResetReferenceTransform.GetLocation().Z));
+
+	const FRotator Rotation = TestVehicle->GetActorRotation();
+	MaximumBodyPitchDegrees = FMath::Max(
+		MaximumBodyPitchDegrees,
+		FMath::Abs(FRotator::NormalizeAxis(Rotation.Pitch)));
+	MaximumBodyRollDegrees = FMath::Max(
+		MaximumBodyRollDegrees,
+		FMath::Abs(FRotator::NormalizeAxis(Rotation.Roll)));
+
+	if (const UPrimitiveComponent* RootPrimitive = Cast<UPrimitiveComponent>(
+		TestVehicle->GetRootComponent()))
+	{
+		MaximumAngularSpeedDegreesPerSecond = FMath::Max(
+			MaximumAngularSpeedDegreesPerSecond,
+			RootPrimitive->GetPhysicsAngularVelocityInDegrees().Size());
+	}
+}
+
 bool AVehicleV04PhysicsBridgeRunner::PlaceVehicleInsideS03Floor()
 {
-	AStaticMeshActor* CollisionProxy =
-		FindS03CollisionProxyPhysics(GetWorld());
+	AStaticMeshActor* CollisionProxy = FindPhysicsBridgeS03CollisionProxy(GetWorld());
 	AStaticMeshActor* SimpleFloor =
-		FindS03SimpleFloorPhysics(GetWorld());
+		FindPhysicsBridgeS03SimpleFloor(GetWorld());
 	UStaticMeshComponent* Component = CollisionProxy
 		? CollisionProxy->GetStaticMeshComponent()
 		: nullptr;
@@ -995,8 +1181,7 @@ void AVehicleV04PhysicsBridgeRunner::LogS03CollisionDiagnostics() const
 		return;
 	}
 
-	AStaticMeshActor* CollisionProxy =
-		FindS03CollisionProxyPhysics(World);
+	AStaticMeshActor* CollisionProxy = FindPhysicsBridgeS03CollisionProxy(World);
 	if (!CollisionProxy)
 	{
 		UE_LOG(LogV04PhysicsBridge, Warning,
@@ -1031,38 +1216,6 @@ void AVehicleV04PhysicsBridgeRunner::LogS03CollisionDiagnostics() const
 					: 0)
 			: -1,
 		Component ? *Component->Bounds.BoxExtent.ToCompactString() : TEXT("None"));
-
-	if (AStaticMeshActor* SimpleFloor =
-		FindS03SimpleFloorPhysics(World))
-	{
-		UStaticMeshComponent* FloorComponent =
-			SimpleFloor->GetStaticMeshComponent();
-		FBodyInstance* FloorBodyInstance =
-			FloorComponent ? FloorComponent->GetBodyInstance() : nullptr;
-		UBodySetup* FloorBodySetup = FloorBodyInstance
-			? FloorBodyInstance->GetBodySetup()
-			: nullptr;
-		UE_LOG(LogV04PhysicsBridge, Display,
-			TEXT("S03_SIMPLE_FLOOR_DIAGNOSTICS: actor=%s actorCollision=%d hidden=%d componentCollision=%d profile=%s simulate=%d physicsCreated=%d bodyValid=%d simpleElements=%d bounds=%s"),
-			*SimpleFloor->GetActorNameOrLabel(),
-			SimpleFloor->GetActorEnableCollision(),
-			SimpleFloor->IsHidden(),
-			FloorComponent
-				? static_cast<int32>(FloorComponent->GetCollisionEnabled())
-				: -1,
-			FloorComponent
-				? *FloorComponent->GetCollisionProfileName().ToString()
-				: TEXT("None"),
-			FloorComponent ? FloorComponent->IsSimulatingPhysics() : false,
-			FloorComponent ? FloorComponent->IsPhysicsStateCreated() : false,
-			FloorBodyInstance
-				? FloorBodyInstance->IsValidBodyInstance()
-				: false,
-			FloorBodySetup ? FloorBodySetup->AggGeom.GetElementCount() : -1,
-			FloorComponent
-				? *FloorComponent->Bounds.BoxExtent.ToCompactString()
-				: TEXT("None"));
-	}
 
 	const FVector Start(650.0f, 0.0f, 200.0f);
 	const FVector End(650.0f, 0.0f, -50.0f);
@@ -1113,6 +1266,13 @@ void AVehicleV04PhysicsBridgeRunner::LogVehiclePhysicsDiagnostics(
 		OutputEngineRpm);
 	ChaosPhysics->LogRuntimeWheelDynamics(Stage);
 
+	const FRotator VehicleRotation = TestVehicle->GetActorRotation();
+	const UPrimitiveComponent* RootPrimitive = Cast<UPrimitiveComponent>(
+		TestVehicle->GetRootComponent());
+	const FVector AngularVelocity = RootPrimitive
+		? RootPrimitive->GetPhysicsAngularVelocityInDegrees()
+		: FVector::ZeroVector;
+
 	UE_LOG(LogV04PhysicsBridge, Display,
 		TEXT("V04_PHYSICS_DIAGNOSTICS: stage=%s rpm=%.1f gear=%d targetGear=%d forwardSpeed=%.3f throttle=%.3f brake=%.3f steering=%.3f wheels=%d engineTorque=%.3f transmissionTorque=%.3f outputRPM=%.1f"),
 		Stage,
@@ -1127,6 +1287,13 @@ void AVehicleV04PhysicsBridgeRunner::LogVehiclePhysicsDiagnostics(
 		EngineTorque,
 		TransmissionTorque,
 		OutputEngineRpm);
+	UE_LOG(LogV04PhysicsBridge, Display,
+		TEXT("V04_VEHICLE_POSE_DIAGNOSTICS: stage=%s pitch=%.3f roll=%.3f yaw=%.3f angularVelocity=%s"),
+		Stage,
+		VehicleRotation.Pitch,
+		VehicleRotation.Roll,
+		VehicleRotation.Yaw,
+		*AngularVelocity.ToCompactString());
 
 	if (TestVehicle->Wheel_FL
 		&& TestVehicle->Wheel_FR
@@ -1142,12 +1309,6 @@ void AVehicleV04PhysicsBridgeRunner::LogVehiclePhysicsDiagnostics(
 			TestVehicle->Wheel_RL->GetComponentLocation());
 		const FVector RearRight = ActorTransform.InverseTransformPosition(
 			TestVehicle->Wheel_RR->GetComponentLocation());
-		const TArray<USceneComponent*, TInlineAllocator<4>> VisualWheels = {
-			TestVehicle->Wheel_FL,
-			TestVehicle->Wheel_FR,
-			TestVehicle->Wheel_RL,
-			TestVehicle->Wheel_RR,
-		};
 		UE_LOG(LogV04PhysicsBridge, Display,
 			TEXT("V04_VISUAL_WHEEL_DIAGNOSTICS: stage=%s fl=%s fr=%s rl=%s rr=%s"),
 			Stage,
@@ -1155,69 +1316,31 @@ void AVehicleV04PhysicsBridgeRunner::LogVehiclePhysicsDiagnostics(
 			*FrontRight.ToCompactString(),
 			*RearLeft.ToCompactString(),
 			*RearRight.ToCompactString());
+	}
 
-		for (int32 WheelIndex = 0;
-			WheelIndex < ChaosPhysics->GetNumWheels();
-			++WheelIndex)
-		{
-			const FWheelStatus& WheelState =
-				ChaosPhysics->GetWheelState(WheelIndex);
-			const FWheelsOutput* WheelOutput =
-				ChaosPhysics->GetWheelOutput(WheelIndex);
-			UE_LOG(LogV04PhysicsBridge, Display,
-				TEXT("V04_WHEEL_DIAGNOSTICS: stage=%s index=%d contact=%d suspension=%.3f springForce=%.3f driveTorque=%.3f brakeTorque=%.3f hit=%s angularVelocity=%.3f slipAngle=%.3f slipMagnitude=%.3f radius=%.3f suspensionOffset=%.3f"),
-				Stage,
-				WheelIndex,
-				WheelState.bInContact,
-				WheelState.NormalizedSuspensionLength,
-				WheelState.SpringForce,
-				WheelState.DriveTorque,
-				WheelState.BrakeTorque,
-				*WheelState.HitLocation.ToCompactString(),
-				WheelOutput ? WheelOutput->AngularVelocity : -1.0f,
-				WheelOutput ? WheelOutput->SlipAngle : -1.0f,
-				WheelOutput ? WheelOutput->SlipMagnitude : -1.0f,
-				WheelOutput ? WheelOutput->WheelRadius : -1.0f,
-				WheelOutput ? WheelOutput->SuspensionOffset : -1.0f);
-
-			USceneComponent* VisualWheel =
-				VisualWheels.IsValidIndex(WheelIndex)
-					? VisualWheels[WheelIndex]
-					: nullptr;
-			if (WheelState.bInContact && VisualWheel)
-			{
-				const FVector Start =
-					VisualWheel->GetComponentLocation() + FVector(0.0f, 0.0f, 30.0f);
-				const FVector End =
-					VisualWheel->GetComponentLocation() - FVector(0.0f, 0.0f, 150.0f);
-				FCollisionQueryParams WheelQuery(
-					SCENE_QUERY_STAT(V04WheelGroundDiagnostics),
-					false,
-					TestVehicle);
-				FHitResult GroundHit;
-				const bool bGroundHit = GetWorld()->LineTraceSingleByChannel(
-					GroundHit,
-					Start,
-					End,
-					ECC_GameTraceChannel1,
-					WheelQuery);
-				UE_LOG(LogV04PhysicsBridge, Display,
-					TEXT("V04_WHEEL_GROUND_DIAGNOSTICS: stage=%s index=%d hit=%d actor=%s component=%s location=%s normal=%s"),
-					Stage,
-					WheelIndex,
-					bGroundHit,
-					GroundHit.GetActor()
-						? *GroundHit.GetActor()->GetActorNameOrLabel()
-						: TEXT("None"),
-					*GetNameSafe(GroundHit.GetComponent()),
-					bGroundHit
-						? *GroundHit.ImpactPoint.ToCompactString()
-						: TEXT("None"),
-					bGroundHit
-						? *GroundHit.ImpactNormal.ToCompactString()
-						: TEXT("None"));
-			}
-		}
+	for (int32 WheelIndex = 0;
+		WheelIndex < ChaosPhysics->GetNumWheels();
+		++WheelIndex)
+	{
+		const FWheelStatus& WheelState =
+			ChaosPhysics->GetWheelState(WheelIndex);
+		const FWheelsOutput* WheelOutput =
+			ChaosPhysics->GetWheelOutput(WheelIndex);
+		UE_LOG(LogV04PhysicsBridge, Display,
+			TEXT("V04_WHEEL_DIAGNOSTICS: stage=%s index=%d contact=%d suspension=%.3f springForce=%.3f driveTorque=%.3f brakeTorque=%.3f hit=%s angularVelocity=%.3f slipAngle=%.3f slipMagnitude=%.3f radius=%.3f suspensionOffset=%.3f"),
+			Stage,
+			WheelIndex,
+			WheelState.bInContact,
+			WheelState.NormalizedSuspensionLength,
+			WheelState.SpringForce,
+			WheelState.DriveTorque,
+			WheelState.BrakeTorque,
+			*WheelState.HitLocation.ToCompactString(),
+			WheelOutput ? WheelOutput->AngularVelocity : -1.0f,
+			WheelOutput ? WheelOutput->SlipAngle : -1.0f,
+			WheelOutput ? WheelOutput->SlipMagnitude : -1.0f,
+			WheelOutput ? WheelOutput->WheelRadius : -1.0f,
+			WheelOutput ? WheelOutput->SuspensionOffset : -1.0f);
 	}
 }
 
@@ -1228,6 +1351,15 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		return;
 	}
 	bCompleted = true;
+	bGroundContactPassed =
+		bInitialGroundContactPassed
+		&& MinimumGroundedWheels >= RequiredGroundedWheels
+		&& MaximumVerticalDriftCm <= MaxAllowedVerticalDriftCm;
+	bPoseStabilityPassed =
+		MaximumBodyPitchDegrees <= MaxAllowedBodyPitchDegrees
+		&& MaximumBodyRollDegrees <= MaxAllowedBodyRollDegrees
+		&& MaximumAngularSpeedDegreesPerSecond
+			<= MaxAllowedAngularSpeedDegreesPerSecond;
 
 	const bool bPassed =
 		bSceneSpawned
@@ -1243,6 +1375,7 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		&& bSteerPassed
 		&& bResetPassed
 		&& bGroundContactPassed
+		&& bPoseStabilityPassed
 		&& (!bControlCubeSpawned || bControlCubeLanded);
 	const FString VehicleId = TargetVehicleId.ToString();
 	const FString ReportFilename = FString::Printf(
@@ -1257,6 +1390,8 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		TEXT("{\n")
 		TEXT("  \"status\": \"%s\",\n")
 		TEXT("  \"vehicleId\": \"%s\",\n")
+		TEXT("  \"vehicleProfile\": \"%s\",\n")
+		TEXT("  \"collisionMesh\": \"%s\",\n")
 		TEXT("  \"sceneSpawn\": %s,\n")
 		TEXT("  \"spawnInsideSceneBounds\": %s,\n")
 		TEXT("  \"physicsReady\": %s,\n")
@@ -1270,6 +1405,7 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		TEXT("  \"steerBehavior\": %s,\n")
 		TEXT("  \"resetBehavior\": %s,\n")
 		TEXT("  \"groundContact\": %s,\n")
+		TEXT("  \"poseStability\": %s,\n")
 		TEXT("  \"controlCubeSpawned\": %s,\n")
 		TEXT("  \"controlCubeLanded\": %s,\n")
 		TEXT("  \"initialActorZ\": %.3f,\n")
@@ -1285,10 +1421,24 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		TEXT("  \"speedAfterBrakeKmh\": %.3f,\n")
 		TEXT("  \"startYawDegrees\": %.3f,\n")
 		TEXT("  \"endYawDegrees\": %.3f,\n")
+		TEXT("  \"initialGroundedWheels\": %d,\n")
+		TEXT("  \"minimumGroundedWheels\": %d,\n")
+		TEXT("  \"maximumBodyPitchDegrees\": %.3f,\n")
+		TEXT("  \"maximumBodyRollDegrees\": %.3f,\n")
+		TEXT("  \"maximumVerticalDriftCm\": %.3f,\n")
+		TEXT("  \"maximumAngularSpeedDegreesPerSecond\": %.3f,\n")
 		TEXT("  \"totalElapsedSeconds\": %.3f\n")
 		TEXT("}\n"),
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
 		*VehicleId,
+		IsValid(TestVehicle) && TestVehicle->VehicleProfile
+			? *TestVehicle->VehicleProfile->GetPathName()
+			: TEXT("None"),
+		IsValid(TestVehicle)
+			&& TestVehicle->VehicleRoot
+			&& TestVehicle->VehicleRoot->GetStaticMesh()
+			? *TestVehicle->VehicleRoot->GetStaticMesh()->GetPathName()
+			: TEXT("None"),
 		bSceneSpawned ? TEXT("true") : TEXT("false"),
 		bSpawnInsideSceneBounds ? TEXT("true") : TEXT("false"),
 		bPhysicsReady ? TEXT("true") : TEXT("false"),
@@ -1302,6 +1452,7 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		bSteerPassed ? TEXT("true") : TEXT("false"),
 		bResetPassed ? TEXT("true") : TEXT("false"),
 		bGroundContactPassed ? TEXT("true") : TEXT("false"),
+		bPoseStabilityPassed ? TEXT("true") : TEXT("false"),
 		bControlCubeSpawned ? TEXT("true") : TEXT("false"),
 		bControlCubeLanded ? TEXT("true") : TEXT("false"),
 		InitialActorZ,
@@ -1317,11 +1468,17 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		SpeedAfterBrakeKmh,
 		StartYawDegrees,
 		EndYawDegrees,
+		InitialGroundedWheels,
+		MinimumGroundedWheels,
+		MaximumBodyPitchDegrees,
+		MaximumBodyRollDegrees,
+		MaximumVerticalDriftCm,
+		MaximumAngularSpeedDegreesPerSecond,
 		TotalElapsedSeconds);
 	FFileHelper::SaveStringToFile(Report, *ReportPath);
 	SaveStageReports();
 	UE_LOG(LogV04PhysicsBridge, Display,
-		TEXT("VEHICLE_PHYSICS_BRIDGE: vehicle=%s %s spawn=%d spawnInside=%d ready=%d mass=%d friction=%d torque=%d brake=%d suspension=%d drive=%d brakeBehavior=%d steer=%d reset=%d ground=%d controlCube=%d speedDrive=%.3f speedBrake=%.3f yawDelta=%.3f report=%s"),
+		TEXT("VEHICLE_PHYSICS_BRIDGE: vehicle=%s %s spawn=%d spawnInside=%d ready=%d mass=%d friction=%d torque=%d brake=%d suspension=%d drive=%d brakeBehavior=%d steer=%d reset=%d ground=%d pose=%d minWheels=%d maxPitch=%.3f maxRoll=%.3f maxDrift=%.3f controlCube=%d speedDrive=%.3f speedBrake=%.3f yawDelta=%.3f report=%s"),
 		*VehicleId,
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
 		bSceneSpawned,
@@ -1337,6 +1494,11 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		bSteerPassed,
 		bResetPassed,
 		bGroundContactPassed,
+		bPoseStabilityPassed,
+		MinimumGroundedWheels,
+		MaximumBodyPitchDegrees,
+		MaximumBodyRollDegrees,
+		MaximumVerticalDriftCm,
 		bControlCubeSpawned && bControlCubeLanded,
 		DriveSpeedKmh,
 		SpeedAfterBrakeKmh,
