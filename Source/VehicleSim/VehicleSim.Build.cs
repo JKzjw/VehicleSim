@@ -18,6 +18,7 @@ public class VehicleSim : ModuleRules
 			"EnhancedInput",
 			"ChaosVehicles",
 			"PhysicsCore",
+			"RHI",
 			"UMG",
 			"Slate",
 			"SlateCore"
