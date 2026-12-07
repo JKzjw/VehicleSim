@@ -34,7 +34,7 @@ namespace
 	constexpr float DriveMeasureSeconds = 2.5f;
 	constexpr float SteerStageTimeoutSeconds = 1.5f;
 	constexpr float PostSteerSettleSeconds = 0.5f;
-	constexpr float BrakeSetupSeconds = 2.5f;
+	constexpr float BrakeSetupSeconds = 1.8f;
 	constexpr int32 RequiredGroundedWheels = 4;
 	// V04 suspension settling varies by roughly 0.1 cm between identical runs.
 	// Keep a stable tolerance while the four-wheel contact and pose checks stay strict.
@@ -501,9 +501,8 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 				&& bFrontDampingAccepted
 				&& bRearDampingAccepted;
 
-			// The torque acceptance probe writes a fixed validation value.
-			// Restore the configured engine torque before driving so V05/V06
-			// are not measured with a lower, shared test torque.
+			// The acceptance probes mutate the live provider. Restore the
+			// configured Profile before the independent drive/brake stages.
 			if (TargetVehicleId == TEXT("V05")
 				|| TargetVehicleId == TEXT("V06"))
 			{
@@ -516,8 +515,32 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 					if (Profile)
 					{
 						ChaosPhysics->SetPhysicsParameter_Implementation(
+							TEXT("mass_kg"),
+							Profile->MassKg);
+						ChaosPhysics->SetPhysicsParameter_Implementation(
+							TEXT("tire_friction_front"),
+							Profile->FrontTireFriction);
+						ChaosPhysics->SetPhysicsParameter_Implementation(
+							TEXT("tire_friction_rear"),
+							Profile->RearTireFriction);
+						ChaosPhysics->SetPhysicsParameter_Implementation(
 							TEXT("max_engine_torque_nm"),
 							Profile->MaxEngineTorqueNm);
+						ChaosPhysics->SetPhysicsParameter_Implementation(
+							TEXT("max_brake_torque_nm"),
+							Profile->MaxBrakeTorqueNm);
+						ChaosPhysics->SetPhysicsParameter_Implementation(
+							TEXT("suspension_stiffness_front"),
+							Profile->FrontSuspensionStiffness);
+						ChaosPhysics->SetPhysicsParameter_Implementation(
+							TEXT("suspension_stiffness_rear"),
+							Profile->RearSuspensionStiffness);
+						ChaosPhysics->SetPhysicsParameter_Implementation(
+							TEXT("suspension_damping_front"),
+							Profile->FrontSuspensionDamping);
+						ChaosPhysics->SetPhysicsParameter_Implementation(
+							TEXT("suspension_damping_rear"),
+							Profile->RearSuspensionDamping);
 					}
 				}
 			}

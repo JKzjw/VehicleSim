@@ -1,0 +1,22 @@
+objects: openError: Docs/B_IntegrationEvidence_2026-12-05/C_V04ParameterUI.png (fb626d739237de2bdc6bbdfeb9e1632244c46c41885c215d960d6da30a989bfc) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/A/C_V04ParameterUI_Final_G1_2026-12-06.png (a2e19c6108b3858dd7786d0964674821c3fc5590783f5d325f22f56c0ddb1cae) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/A/C_V04ParameterUI_V05Integration_2026-12-06.png (359b0324cc20a51396c06c023e723d23c276d61c594b27a94db08ca2608aa870) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/A/C_V04ParameterUI_candidate_2026-12-05.png (c338c71249851c81888c936476b43216d3e72c1abe34e885de8efd71867c3e15) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/A/C_V05ParameterUI_V05Integration_2026-12-06.png (3891c32230346bc22da2d02a4d7ce6b2241bebafd746132247e2e5c2e1cebf88) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/V01/V01_processed_closed.png (e7fd0ba8d70d8489dfb74536a0578911acc603fdf0af1772f371bfa534f6adca) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/V01/V01_processed_open.png (f5db4032c6cc534a511d480aa808315355dfe1e93e4c1c8f55dc39c43bcc170c) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/V05/V05_SportsCar_DoorsOpen.png (40e23aacb9a83c4d933f32a7a9be37d117ad5887ef7c9c14ec3da1a5b1c46afc) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/V05/V05_SportsCar_Front.png (733bf144756bc8805f44bfc602b6dc77e9b16d80f40dfcbeea3c38cf7a0d60bd) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/V05/V05_SportsCar_Hero.png (541979b863ffb59ed713fc285d9c22ed937490eeef47080a17028b50958c2da2) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/V05/V05_SportsCar_RearThreeQuarter.png (207e6a7ac537d39cd4977e90c88f5ed2a8dbee2bc8a4c6f15676971a1ac4a57f) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/V05/V05_SportsCar_Side.png (f6d53293d78b3d31024dec05abceee388276e74b461410286daed2ceb1516ac2) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/V05/V05_SportsCar_TrunkOpen.png (ac12fc4949fb13131bbda4817935924b96c782ab8e46e1e12b59c83a953ee39b) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/V05/V05_UE_静态预览_2026-12-03.png (29877e567221eb640347eff8d2a85a1acdc80aad09531b9a7c4aaef3f5c7b857) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/V06/V06_MPV_AllOpen.png (670e287b8dd099f9a93f54505c011a766bffccd80a722813261fb9d1cb1b9fd8) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/V06/V06_MPV_Front.png (61c04e995792e8efe233b922b7431e2b6c76b7226825bd93a7e096903ee7b905) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/V06/V06_MPV_Hero.png (812c546b476a6bf4e9feb8335a257ef173f12646bdfb23c9e2be00190a897d3b) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/V06/V06_MPV_RearThreeQuarter.png (c5fa01131b5abe1d9141d53a4963715a6eddd78c562b6af29355b3a9f65a636f) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/V06/V06_MPV_Side.png (8f4ba9af7efcc13432a870752ed46b6a478594da8594030fee7417ea0b9cbbfe) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/Images/V06/V06_UE_静态预览_2026-12-03.png (9e01ad17c4b1fcd397f05bfa08e5d45be6690960c07a549a6ab59b0262e4fa2f) could not be checked: The system cannot find the file specified.
+objects: openError: Docs/S03/SM_S03_Collision_NoFloor.fbx (85893398b3138b39c616d62e75914dec822cb3b0d55fe5b5768aecd7c3819729) could not be checked: The system cannot find the file specified.
+objects: repair: moving corrupt objects to C:\Users\mali\VehicleSim\.git\lfs\bad

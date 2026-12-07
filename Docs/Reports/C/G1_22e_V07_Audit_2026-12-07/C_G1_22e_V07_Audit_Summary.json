@@ -1,0 +1,134 @@
+{
+  "status": "PASS",
+  "scope": "C-owned physics, collisions, reset, parameters, telemetry, Stage5, and Windows packaging",
+  "date": "2026-12-07",
+  "owner": "C",
+  "baseline": "22e4b229115df5e92e534bf5caf981fb6de65072",
+  "branch": "codex/g1-22e-v07-c-audit",
+  "package": "Saved/Package_22e_V07_Audit_Final2/Windows",
+  "packageBytes": 1192289014,
+  "build": {
+    "editorWin64Development": "PASS",
+    "gameWin64Development": "PASS",
+    "buildCookRun": "PASS",
+    "ignoreCookErrors": false,
+    "cook": "Success - 0 error(s), 0 warning(s)",
+    "totalPackages": 1265,
+    "cookedPackages": 1258,
+    "stagePakArchive": "PASS",
+    "ioStoreChunks": 3218
+  },
+  "packagedPhysicsBridge": {
+    "parameterMutationsSkipped": false,
+    "vehicles": {
+      "V04": {
+        "status": "PASS",
+        "peakSpeedKmh": 13.891,
+        "driveDistanceCm": 500.857,
+        "speedAfterBrakeKmh": 0.0,
+        "minimumGroundedWheels": 4,
+        "resetGroundedWheels": 4,
+        "maximumVerticalDriftCm": 50.385,
+        "maximumBodyPitchDegrees": 6.077
+      },
+      "V05": {
+        "status": "PASS",
+        "peakSpeedKmh": 37.337,
+        "driveDistanceCm": 1183.686,
+        "speedAfterBrakeKmh": 0.001,
+        "minimumGroundedWheels": 4,
+        "resetGroundedWheels": 4,
+        "maximumVerticalDriftCm": 0.754,
+        "maximumBodyPitchDegrees": 1.887
+      },
+      "V06": {
+        "status": "PASS",
+        "peakSpeedKmh": 24.108,
+        "driveDistanceCm": 795.009,
+        "speedAfterBrakeKmh": 0.0,
+        "minimumGroundedWheels": 4,
+        "resetGroundedWheels": 4,
+        "maximumVerticalDriftCm": 8.667,
+        "maximumBodyPitchDegrees": 2.224
+      },
+      "V07": {
+        "status": "PASS",
+        "peakSpeedKmh": 16.522,
+        "driveDistanceCm": 551.511,
+        "speedAfterBrakeKmh": 0.0,
+        "minimumGroundedWheels": 4,
+        "resetGroundedWheels": 4,
+        "maximumVerticalDriftCm": 3.526,
+        "maximumBodyPitchDegrees": 1.17
+      }
+    },
+    "v07RealRhi": {
+      "status": "PASS",
+      "peakSpeedKmh": 16.522,
+      "speedAfterBrakeKmh": 0.0,
+      "minimumGroundedWheels": 4
+    }
+  },
+  "environmentCollision": {
+    "v04Editor": {
+      "status": "PASS",
+      "wallImpulse": 3219460.0,
+      "podiumImpulse": 2806758.75,
+      "resetWall": true,
+      "resetPodium": true
+    },
+    "v07Editor": {
+      "status": "PASS",
+      "wallImpulse": 2511159.0,
+      "podiumImpulse": 2499854.25,
+      "resetWall": true,
+      "resetPodium": true
+    },
+    "packagedStaticEnvironment": {
+      "status": "NOT_TESTED",
+      "reason": "Cooked S03 static collision proxy had no traceable BodySetup; no-hit result was not counted as PASS"
+    }
+  },
+  "headOn": {
+    "status": "PASS",
+    "vehicleId": "V07",
+    "collisionEvents": 2,
+    "closingSpeedKmh": 61.2,
+    "impulseA": 1976139.625,
+    "impulseB": 1976139.625,
+    "resetPassed": true
+  },
+  "parameterUi": {
+    "status": "PASS",
+    "vehicleId": "V07",
+    "controls": 5,
+    "telemetryConfirmed": true,
+    "telemetryMassKg": 2100.0,
+    "telemetryFriction": 2.2,
+    "screenshot": "Docs/Images/C/G1_22e_V07_Audit_2026-12-07/C_V07ParameterUI.png"
+  },
+  "stage5": {
+    "status": "PASS",
+    "spawnedVehicles": 2,
+    "sceneSwitch": true,
+    "vehicleReset": true,
+    "sceneReset": true
+  },
+  "logChecks": {
+    "acceptanceLogs": 10,
+    "criticalErrors": 0,
+    "assertions": 0,
+    "springConfigurationWarnings": 0,
+    "cdoPhysicalMaterialErrors": 0
+  },
+  "repositoryRisks": {
+    "lfsFsck": "FAIL",
+    "missingHistoricalObjectCount": 21,
+    "log": "Docs/Logs/C/G1_22e_V07_Audit_2026-12-07/C_G1_22e_V07_LFS_FSCK.log"
+  },
+  "signoffBoundary": {
+    "cOwnedAudit": "PASS",
+    "aFinalSignoff": "PENDING",
+    "bVisualLodMaterialLightingPerformance": "PENDING"
+  }
+}

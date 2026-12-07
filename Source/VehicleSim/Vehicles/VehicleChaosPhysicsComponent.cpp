@@ -67,15 +67,6 @@ UVehicleChaosWheelRear::UVehicleChaosWheelRear()
 
 UVehicleChaosPhysicsComponent::UVehicleChaosPhysicsComponent()
 {
-	if (!HasAnyFlags(RF_ClassDefaultObject))
-	{
-		if (IConsoleVariable* ConstraintSuspension = IConsoleManager::Get()
-			.FindConsoleVariable(TEXT("p.Vehicle.DisableConstraintSuspension")))
-		{
-			ConstraintSuspension->Set(1, ECVF_SetByGameSetting);
-		}
-	}
-
 	bMechanicalSimEnabled = true;
 	bSuspensionEnabled = true;
 	bWheelFrictionEnabled = true;
