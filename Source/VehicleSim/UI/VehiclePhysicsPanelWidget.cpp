@@ -518,9 +518,6 @@ void UVehiclePhysicsPanelWidget::SaveAcceptanceReport(
 		TEXT("UI"),
 		Filename + TEXT(".json"));
 	IFileManager::Get().MakeDirectory(*FPaths::GetPath(ReportPath), true);
-	const FVehicleTelemetry Telemetry = IsValid(Vehicle)
-		? IVehicleControlInterface::Execute_GetVehicleTelemetry(Vehicle)
-		: FVehicleTelemetry();
 	const FString Report = FString::Printf(
 		TEXT("{\n")
 		TEXT("  \"status\": \"%s\",\n")

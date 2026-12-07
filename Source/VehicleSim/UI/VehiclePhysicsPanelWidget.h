@@ -99,10 +99,9 @@ private:
 	float AcceptanceElapsedSeconds = 0.0f;
 	float ScreenshotCountdown = -1.0f;
 	FTransform AcceptanceVehicleTransform = FTransform::Identity;
+	FTransform InitialVehicleTransform = FTransform::Identity;
 	bool bAutomatedAcceptance = false;
 	bool bAcceptanceStarted = false;
 	bool bAcceptanceVehicleReset = false;
 	bool bReportSaved = false;
-	FTransform InitialVehicleTransform = FTransform::Identity;
-	FTransform AcceptanceVehicleTransform = FTransform::Identity;
 };

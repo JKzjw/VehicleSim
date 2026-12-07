@@ -52,7 +52,7 @@ namespace
 
 	void EnsureHeadOnS03CollisionProxyRuntimeShape(UWorld* World)
 	{
-		AStaticMeshActor* CollisionProxy = FindHeadOnS03CollisionProxy(World);
+		AStaticMeshActor* CollisionProxy = FindS03CollisionProxyHeadOn(World);
 		UStaticMeshComponent* Component = CollisionProxy
 			? CollisionProxy->GetStaticMeshComponent()
 			: nullptr;
@@ -154,9 +154,6 @@ namespace
 				Vehicle->GetActorForwardVector()) * 1.15f);
 	}
 }
-}
-
-using namespace HeadOnValidation;
 
 AVehicleV04HeadOnRunner::AVehicleV04HeadOnRunner()
 {

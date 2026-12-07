@@ -2,6 +2,7 @@
 
 #include "Core/Interfaces/VehicleControlInterface.h"
 #include "Core/Interfaces/VehiclePhysicsProviderInterface.h"
+#include "Data/VehiclePhysicsProfileDataAsset.h"
 #include "Data/VehicleProfileDataAsset.h"
 #include "Components/StaticMeshComponent.h"
 #include "Engine/GameInstance.h"
@@ -119,6 +120,9 @@ namespace PhysicsBridgeValidation
 		}
 	}
 }
+}
+
+using namespace PhysicsBridgeValidation;
 
 AVehicleV04PhysicsBridgeRunner::AVehicleV04PhysicsBridgeRunner()
 {
