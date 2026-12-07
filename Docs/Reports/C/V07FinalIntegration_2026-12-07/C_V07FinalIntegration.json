@@ -63,11 +63,29 @@
     "partsTested": 7
   },
   "stage5Regression": "PASS",
+  "packaging": {
+    "status": "PASS_WITH_KNOWN_CDO_LOG",
+    "gameTargetBuild": "PASS",
+    "buildCookRun": "PASS",
+    "cookPackages": 593,
+    "cookPackageFailures": 0,
+    "stage": "PASS",
+    "pak": "PASS",
+    "archive": "PASS",
+    "archivePath": "Saved/Package_Final4/Windows",
+    "packagedFiles": 48,
+    "packagedBytes": 1050950096,
+    "packagedSmoke": "PASS",
+    "loadedMap": "/Game/VehicleSim/Art/Scenes/S03_Showroom/L_S03_Showroom",
+    "ignoredCookErrors": true,
+    "knownLog": "FBodyInstance::GetSimplePhysicalMaterial during default collision mesh CDO construction"
+  },
   "springConfigurationWarningCount": 0,
   "knownRemaining": [
     "B still owns V07 final visual, lighting, LOD performance, tangent cleanup, and material sign-off.",
     "The steering wheel remains procedural placeholder geometry.",
-    "A still owns final merge, packaging, and overall sign-off."
+    "The packaged build loads S03 but still logs non-blocking default collision mesh CDO initialization errors.",
+    "A still owns final merge, release packaging policy, and overall sign-off."
   ],
   "evidence": {
     "reports": "Docs/Reports/C/V07FinalIntegration_2026-12-07",

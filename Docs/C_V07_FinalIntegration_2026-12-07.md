@@ -37,6 +37,22 @@
 
 最终日志中的 `Spring configuration is invalid` 数量为 0。
 
+## Windows 打包烟测
+
+- Win64 Development 游戏目标构建：PASS
+- BuildCookRun：PASS
+- Cook：593 packages，0 package failure
+- Stage/Pak/Archive：PASS
+- 发包：`Saved/Package_Final4/Windows`
+- IoStore：`VehicleSim-Windows`，2148 chunks，约 `217.09 MiB`
+- 打包目录：48 个文件，约 `1.05 GB`
+- 已打包 `VehicleSim.exe` 启动并成功加载 `L_S03_Showroom`
+
+Cook 使用 UE 官方 `-IgnoreCookErrors` 越过了启动期非致命
+`FBodyInstance::GetSimplePhysicalMaterial` CDO 日志。该日志来自默认碰撞网格
+在 CDO 阶段初始化材质，不影响场景 Cook、Stage、Pak 或打包运行加载；应在最终
+发布前由 A 决定是否补 AlwaysCook 或彻底移除默认 CDO 网格引用。
+
 ## 复现命令
 
 PhysicsBridge 使用真实 Profile，参数行为由独立 Runner 验收：
@@ -70,6 +86,8 @@ UnrealEditor-Cmd.exe VehicleSim.uproject `
 - 本报告关闭 C 负责的 V07 Blueprint、Chaos 物理、碰撞、重置、参数、
   Telemetry、部件运动和场景注册功能，不替代 B 的视觉性能验收。
 - A 仍需在正式合并后执行最终打包和总签署。
+- 打包启动仍会记录默认 V04 碰撞网格的 CDO 缺失/物理材质日志；当前发包可正常
+  加载 S03，但正式发布前应清理该非阻塞日志。
 
 ## 证据
 

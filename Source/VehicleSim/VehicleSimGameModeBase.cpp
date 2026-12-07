@@ -135,7 +135,9 @@ void AVehicleSimGameModeBase::ShowPhysicsPanel()
 		(CameraTarget - CameraLocation).Rotation(),
 		CameraSpawnParameters))
 	{
+#if WITH_EDITOR
 		Camera->SetActorLabel(TEXT("C_PhysicsUI_Camera"));
+#endif
 		UCameraComponent* CameraComponent = Camera->GetCameraComponent();
 		CameraComponent->SetFieldOfView(58.0f);
 		FPostProcessSettings& PostProcess =
