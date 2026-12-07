@@ -10,52 +10,175 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "downloadDate": "2026-12-07"
   },
-  "licenseStatus": "CONFIRMED_NOT_DOWNLOADED",
+  "licenseStatus": "CONFIRMED",
   "files": [
     {
+      "path": "01_Original/chevy-impala-rigged-by-frigon-tech.zip",
+      "bytes": 44357487,
+      "sha256": "F0336FE6410B6C4E93AC4C9E29EBC98605C57CB818C95EFAAFD2076AC967B48D"
+    },
+    {
+      "path": "02_SourceProject/Chevy Impala Rigged by FrigonTech.fbx",
+      "bytes": 1945836,
+      "sha256": "F9D7E6B2492394959587BBE9BFEDC5F5CC7E50078509D31E2BE8E237E3F715ED"
+    },
+    {
+      "path": "03_Textures/Chrome_M_baseColor.png",
+      "bytes": 1168415,
+      "sha256": "A1F2EED597B3B4343F850C6F3B0E1FB258B5CC0A4A5D3CE6AD4AC45D3BFDD5C9"
+    },
+    {
+      "path": "03_Textures/Chrome_M_metallicRoughness.png",
+      "bytes": 2038835,
+      "sha256": "3B0B4C71356C88FE045634DBD1547A126E60912A6FEF05AB6A5EC6D76D61EB7E"
+    },
+    {
+      "path": "03_Textures/Chrome_M_normal.png",
+      "bytes": 1728073,
+      "sha256": "0084B300ABC4288F54F2A47146D679CE99988C0C7D90AF090C5FD051F09E6C59"
+    },
+    {
+      "path": "03_Textures/FrontChromes_M_baseColor.png",
+      "bytes": 2819035,
+      "sha256": "9FCACB89E5E256641C9571ED3F1D915D008CA17EC65F8D9B95B47E8871DDA087"
+    },
+    {
+      "path": "03_Textures/FrontChromes_M_metallicRoughness.png",
+      "bytes": 3360285,
+      "sha256": "BCF3531DCF6E0FAFCF798C10AA9F6DD903FE8265A50A782A395DCD3E8442EDA4"
+    },
+    {
+      "path": "03_Textures/FrontChromes_M_normal.png",
+      "bytes": 1936104,
+      "sha256": "B3C89BDABCB978D268DF978497623BDAA55C0D5DBFFAA48725AE6FBA4D98578E"
+    },
+    {
+      "path": "03_Textures/Indoor_M_baseColor.png",
+      "bytes": 1347303,
+      "sha256": "428C3870D2DCD44DA5C951BB68FD647ADF84F7B162E9CDBE90D18D66DA791E8C"
+    },
+    {
+      "path": "03_Textures/Indoor_M_metallicRoughness.png",
+      "bytes": 3048260,
+      "sha256": "BBAB137F59E2BA9B4CB388496D8F6E8D62958FADB00EBF1850632C4504009060"
+    },
+    {
+      "path": "03_Textures/Indoor_M_normal.png",
+      "bytes": 3307939,
+      "sha256": "029B0D78421ABC3D2249465998A124763BFD2BCA42D5B8B0884E79648CABE827"
+    },
+    {
+      "path": "03_Textures/internal_ground_ao_texture.jpeg",
+      "bytes": 21911,
+      "sha256": "371321FAD59C766E1E4AB8A35451644F3E6F2EA4E67358650BCACC35C4C89678"
+    },
+    {
+      "path": "03_Textures/UpCar_M1_baseColor.png",
+      "bytes": 2769387,
+      "sha256": "9EEE2A91C5DF3ED6BDC3E170174884E9D6486A3658BAA0E341754C43BEFC7D87"
+    },
+    {
+      "path": "03_Textures/UpCar_M1_metallicRoughness.png",
+      "bytes": 2030650,
+      "sha256": "69AA39E85C818C5EEADECFEEDE398BA4A2F7347B75983238EAD74E5C212DC4DC"
+    },
+    {
+      "path": "03_Textures/UpCar_M1_normal.png",
+      "bytes": 3832995,
+      "sha256": "8E51A8AD674CA711994FBDB0F9E53F928B7F7FEFCEDB6C70A8BB080CFAC8F69B"
+    },
+    {
+      "path": "03_Textures/wheel_M_baseColor.png",
+      "bytes": 3312863,
+      "sha256": "E17BD78F7D6B91CA923641C7220543DA3CDEFB24B306E36CF51A85EB34FEF135"
+    },
+    {
+      "path": "03_Textures/wheel_M_metallicRoughness.png",
+      "bytes": 3189290,
+      "sha256": "64395D3CB926670D8880268DEDCE9B762366CDBDD8613BAC0185994E83DE4693"
+    },
+    {
+      "path": "03_Textures/wheel_M_normal.png",
+      "bytes": 4196250,
+      "sha256": "FC13BF4646296573F9DFAB5520C1750072F9AB86F78340A30D912AFD27E1013A"
+    },
+    {
+      "path": "03_Textures/Window_M_baseColor.png",
+      "bytes": 1048367,
+      "sha256": "FCEAD19027C8BC5FC4642F04D6E1047A7F237E9FAD8FEC06A575F8BB388A309E"
+    },
+    {
+      "path": "03_Textures/Window_M_metallicRoughness.png",
+      "bytes": 771292,
+      "sha256": "21A8CE100A3A5DBC687F984B9273EC3496273E0633ECE5EC71A1B6C6CE12026C"
+    },
+    {
+      "path": "03_Textures/Window_M_normal.png",
+      "bytes": 481481,
+      "sha256": "BD63530407FE87422740E0F822861FEDCBDBF7E9C0F1CC4DBDD71D59D177A58A"
+    },
+    {
       "path": "04_Licenses/LICENSE_STATUS.md",
-      "bytes": 184,
-      "sha256": "220AFC4FBD75A7CF4EBB8E84FC1D8B6D85A8D331FE05A8959DF354103C9B2A4D"
+      "bytes": 163,
+      "sha256": "C7792420CB4BB36ABF0E923353B318521B9C8CB3B9C270AAEDD15919CE453D32"
+    },
+    {
+      "path": "04_Licenses/LICENSE-CC-BY-4.0.txt",
+      "bytes": 18657,
+      "sha256": "9BA9550AD48438D0836DDAB3DA480B3B69FFA0AAC7B7878B5A0039E7AB429411"
+    },
+    {
+      "path": "AUDIT.json",
+      "bytes": 865,
+      "sha256": "A5879B8ECF56118467E3396AFF6DAED042FAD757986F05C39599965667E14AE3"
     },
     {
       "path": "SOURCE.md",
-      "bytes": 886,
-      "sha256": "377A8DBC97E9D7DE791AE6B09C397C685C1E12ECE32AA1373C5F2609C6C5B3B7"
+      "bytes": 1487,
+      "sha256": "40F0017C88C17B64F95B45D824912238CA75A9E9FFBCFF6CFDBFB1A28D8DD234"
     }
   ],
   "textureSummary": {
-    "count": 18,
+    "count": 19,
     "embedded": false,
-    "missing": [
-      "not_downloaded"
-    ]
+    "missing": []
   },
-  "sourceProject": null,
+  "sourceProject": "02_SourceProject/Chevy Impala Rigged by FrigonTech.fbx",
   "independentParts": {
-    "body": null,
-    "doors": [],
-    "hood": null,
+    "body": "Chassis bone",
+    "doors": [
+      "FL_Door",
+      "FR_Door",
+      "RL_Door",
+      "RR_Door"
+    ],
+    "hood": "Hood / Hood.001",
     "trunk": null,
-    "steeringWheel": null,
-    "wheels": []
+    "steeringWheel": "SteeringWheel",
+    "wheels": [
+      "FL",
+      "FR",
+      "RL",
+      "RR"
+    ]
   },
   "missingItems": [
-    "Original download not complete",
-    "Original textures pending",
-    "Independent static meshes and pivots not confirmed",
-    "Blueprint/Physics/LOD/collision production intentionally excluded"
+    "Scale and unit conversion require repair",
+    "Meshes are skinned under one Armature",
+    "Static mesh extraction and pivots pending",
+    "No explicit trunk/tailgate bone found",
+    "No editable native source project"
   ],
   "onlineMetadata": {
-    "faces": 57104,
-    "vertices": 29143,
-    "textures": 18,
-    "riggedParts": [
-      "hood",
-      "trunk",
-      "four_doors",
-      "four_wheels",
-      "steering_wheel",
-      "gear_lever"
+    "meshes": 48,
+    "materials": 6,
+    "importedImages": 13,
+    "bones": 13,
+    "rawBounds": [
+      0.5752,
+      0.2235,
+      0.2222
     ]
-  }
+  },
+  "auditFile": "AUDIT.json"
 }

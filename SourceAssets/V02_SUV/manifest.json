@@ -13,42 +13,358 @@
   "licenseStatus": "CONDITIONAL_PRIVATE_COURSE_USE",
   "files": [
     {
+      "path": "01_Original/volkswagen-golf-gti-2025.zip",
+      "bytes": 23221263,
+      "sha256": "A589044B484974C584422A45372603E4F09200FC6830DEEF426E24258969FEEA"
+    },
+    {
+      "path": "02_SourceProject/golf_gti_my25_lights_on.glb",
+      "bytes": 19078056,
+      "sha256": "7BBC14364F887ED6AD75AD8F42BDE593F7DDB5D2F39137A0A3EE67FE808E025E"
+    },
+    {
+      "path": "03_Textures/897gd6h7_55@channels=R.png",
+      "bytes": 740275,
+      "sha256": "676754A59BEA7865FF8B9592A8F770AA6ECD8F01485AC1642A36741BA8916A6C"
+    },
+    {
+      "path": "03_Textures/Abraded_ORM_7@channels=B.png",
+      "bytes": 127,
+      "sha256": "2CFC8EFE197CF782F128FA533B263789EC73ADDD1CAF3A66B53540E1CD88DC9E"
+    },
+    {
+      "path": "03_Textures/Abraded_ORM_7@channels=G.png",
+      "bytes": 9746,
+      "sha256": "C9B283A2458C1A616FF2CF88D0F6659E7E6C9AA4436069ABAAA7A2F998F04ABC"
+    },
+    {
+      "path": "03_Textures/Abraded_ORM_7@channels=R.png",
+      "bytes": 127,
+      "sha256": "2CFC8EFE197CF782F128FA533B263789EC73ADDD1CAF3A66B53540E1CD88DC9E"
+    },
+    {
+      "path": "03_Textures/Ambilight US_36.png",
+      "bytes": 3153,
+      "sha256": "3BB2413E9205766FCFE9E20980EE37769E16C6B33E36785E94D717F18F805F3D"
+    },
+    {
+      "path": "03_Textures/AOWheelhouse_6.png",
+      "bytes": 3856,
+      "sha256": "A0114274F1D27C604F7CAC253359868B5AB98F31FAAD71DDB057AB9A7498F6C5"
+    },
+    {
+      "path": "03_Textures/be9eb77d_53@channels=R.png",
+      "bytes": 3739,
+      "sha256": "13408EFDFBE000724777D1555C8927647DCD88D546C18DAEC2FA1B07DD1B8D6D"
+    },
+    {
+      "path": "03_Textures/BlackSyntheticFabric_C_17.png",
+      "bytes": 81670,
+      "sha256": "F45FAF24C2F75848CA47F2EAB5C41A50D0E46EA0076D2EC1B0E885EBE9E0919B"
+    },
+    {
+      "path": "03_Textures/BlackSyntheticFabric_N_16.png",
+      "bytes": 141924,
+      "sha256": "884A61BDE3A8D0CE0D96D69398AAF7EA903F458987B4B48EE638B07EC1AA6B63"
+    },
+    {
+      "path": "03_Textures/BPE6C3_n_24.png",
+      "bytes": 17038,
+      "sha256": "2B9B3F0D09C32C7AD3A2D06E63933451A57094AB89DE8B629D24B942428EDD8C"
+    },
+    {
+      "path": "03_Textures/FKLSX4_n_33.png",
+      "bytes": 17365,
+      "sha256": "72C32D48F3C7842C10CEE62D87F5C3872793388AC8523FB012DDFFA1BE0D3C4C"
+    },
+    {
+      "path": "03_Textures/FSB9JZ_d_20.png",
+      "bytes": 26670,
+      "sha256": "BE1A8E94F5415DA2CA19D4429936CD3BE77CF1F79B4490E8EF47FE6A4FC906D3"
+    },
+    {
+      "path": "03_Textures/FSB9JZ_n_19.png",
+      "bytes": 12386,
+      "sha256": "CFCDD66F01A0A605D04F657CB135E0D10D1AAA9D95D17C7E2D8C2F0A78070C57"
+    },
+    {
+      "path": "03_Textures/Golf GTI MY25 Screen 1_22.png",
+      "bytes": 326716,
+      "sha256": "B0D4571CC0D2B796E9B432563897789D56FA88560606417D426D78346753A561"
+    },
+    {
+      "path": "03_Textures/Golf GTI MY25 Screen 2_21.png",
+      "bytes": 650168,
+      "sha256": "EF32E7F7F12D7B4DC55643B5BC6A47DF2C81F5DA02448117921F6A44370B93D4"
+    },
+    {
+      "path": "03_Textures/Grid-triangled_A_13.png",
+      "bytes": 320,
+      "sha256": "BE5B2EDCC946DBFFFB8345909FA8A35DD02B5E286E8BA4E3F075177E6D8D1882"
+    },
+    {
+      "path": "03_Textures/I_GKA82V_Default_Normal_25.png",
+      "bytes": 3059,
+      "sha256": "7472030287E5A4EA1C1CF6646F554FBDFB2931C30BB67648356691E170829783"
+    },
+    {
+      "path": "03_Textures/K149B9_n_23.png",
+      "bytes": 5586,
+      "sha256": "97F1BE26413D6BC2CCE0EBD54E736958BB90116AF4C2DC4C1784BBE8954BA740"
+    },
+    {
+      "path": "03_Textures/K2982V_Dot_Normal_37.png",
+      "bytes": 1321,
+      "sha256": "A5B7E1D4D05C0C5AA463613B377C540CD0F0CAC248D8FF29274F0A579B3AEF23"
+    },
+    {
+      "path": "03_Textures/K3DRM5_n_27.png",
+      "bytes": 1898,
+      "sha256": "5590F8E8BA4E4FCBD382B615815CD9A25A10E794AAA6E48B4A484706A75B5753"
+    },
+    {
+      "path": "03_Textures/L4X81U_n_49.png",
+      "bytes": 1569,
+      "sha256": "1A24A460952E8CF970ADB50E9C337524016EEE177F52899AD136357B96B7E9E2"
+    },
+    {
+      "path": "03_Textures/LineReflector_N_8.png",
+      "bytes": 679,
+      "sha256": "39FE18A0C372846D9232C1E7A36A45D0F28A4C8992C744296F2892D624334967"
+    },
+    {
+      "path": "03_Textures/MaterialAtlas_C_1.png",
+      "bytes": 1424,
+      "sha256": "1C0136227989EB4DAAC382ECF4D580217888AB8DDF75F0AE1A0B3B22722E98FC"
+    },
+    {
+      "path": "03_Textures/MaterialAtlas_ORM_0@channels=B.png",
+      "bytes": 328,
+      "sha256": "0DCEB67DF7DA56C5228D239BF3C5BB5C1EBA987CDDFEE786AB554E390837E9CE"
+    },
+    {
+      "path": "03_Textures/MaterialAtlas_ORM_0@channels=G.png",
+      "bytes": 1076,
+      "sha256": "92416DB1C2B2B404B66029FB9F70FD5F1C69E13A894F2D0CCCFCABE9CA5AAE14"
+    },
+    {
+      "path": "03_Textures/MaterialAtlas_ORM_0@channels=R.png",
+      "bytes": 127,
+      "sha256": "2CFC8EFE197CF782F128FA533B263789EC73ADDD1CAF3A66B53540E1CD88DC9E"
+    },
+    {
+      "path": "03_Textures/MaterialAtlasAR_C_14.png",
+      "bytes": 5991,
+      "sha256": "FADDC8D3D06C2728F247C259CF23BFC282801E7A72D9AC3A4072F988D63C497A"
+    },
+    {
+      "path": "03_Textures/Reflector_N_10.png",
+      "bytes": 5750,
+      "sha256": "323EB96CBA6F02FECA2B4956111EEEE68699FEB85CB33D2BB3A2FAF52F64CA41"
+    },
+    {
+      "path": "03_Textures/Reflector2_N_12.png",
+      "bytes": 1922,
+      "sha256": "2FFEAB8A0FDD552FA4560F6AAFF84DBAF4A43B7D41A1BC10A1B6575931260D95"
+    },
+    {
+      "path": "03_Textures/Sound_B_d_30.png",
+      "bytes": 292,
+      "sha256": "DED45DC7B24CED2EA8594B6E22179F947A752A144C52816F720A52491B5F5085"
+    },
+    {
+      "path": "03_Textures/Sound_n_29.png",
+      "bytes": 606,
+      "sha256": "EA2316DD8F26D51835490D652D76183D1579ACC48F4FE762CC754FE236F2BB3E"
+    },
+    {
+      "path": "03_Textures/Stitches_d_1_white_48.png",
+      "bytes": 765,
+      "sha256": "B3C0F554B11C6FE8E58DB3EF56D2645DA744B5FB6AC553380E8394FA221D7E7A"
+    },
+    {
+      "path": "03_Textures/Stitches_n_1_47.png",
+      "bytes": 736,
+      "sha256": "D4C8322339BDB54B478E1BEE55AE3F61FEF078BAC1AE9F8ABCD33E806FF102EF"
+    },
+    {
+      "path": "03_Textures/Suede_1_N_52.png",
+      "bytes": 501143,
+      "sha256": "CA2A24DE28FFFB0DC39548736AA0F3CAFB4284753C71E83EFBBD4AF2EDC2C692"
+    },
+    {
+      "path": "03_Textures/SWStitches_d_32.png",
+      "bytes": 525,
+      "sha256": "676D31452824AA31F74DE40CEE62C51FABAD7BE84D7B2B4A355F45DFF769E25A"
+    },
+    {
+      "path": "03_Textures/SWStitches_n_31.png",
+      "bytes": 1356,
+      "sha256": "32272B339A1AF9F305E7B6A5C5C0546B93434DB35F7B08BCDDBAC89455E59025"
+    },
+    {
+      "path": "03_Textures/TFBCA9_d_15.png",
+      "bytes": 37651,
+      "sha256": "97EC8EFE2EA3162DF3D1CEDE5B71EC9998866C6F05CA601C5220506207F855D1"
+    },
+    {
+      "path": "03_Textures/TFD07N_d_18.png",
+      "bytes": 52177,
+      "sha256": "DCE06719C917B1C7CAB073828A92722F09AC8EFEC03D37EB3F485BA1B24BAEF3"
+    },
+    {
+      "path": "03_Textures/TGB041_d_46.png",
+      "bytes": 100,
+      "sha256": "438A6232FA53E76299647DBCE6D0C04A8F89845DACBCC2EC79656AB5D36FAD6D"
+    },
+    {
+      "path": "03_Textures/TGB041_n_44.png",
+      "bytes": 8729,
+      "sha256": "146106C64CF7261FFCE31BB1C0AED89BCEF7DB457781472B58AC5F8D3323E077"
+    },
+    {
+      "path": "03_Textures/TGB041_orm_45@channels=G.png",
+      "bytes": 97,
+      "sha256": "DA349901E3D2B4132D6D704FB8CF58F967DFB45ADF808FB6ED00CCC0C7CE09A2"
+    },
+    {
+      "path": "03_Textures/TGB041_orm_45@channels=R.png",
+      "bytes": 71,
+      "sha256": "9EA21F22B754FE288C1A3F8F00ACB334C18563F11258D3F1ABA952A67F0D1BA3"
+    },
+    {
+      "path": "03_Textures/Tire_245_45_R20_C_4.png",
+      "bytes": 73258,
+      "sha256": "B37BA66C4D603E7E495DC0799AFB4288B094F545C18799B03E06277120349573"
+    },
+    {
+      "path": "03_Textures/Tire_245_45_R20_N_2.png",
+      "bytes": 115553,
+      "sha256": "B242445FB19539A9A43EE71E66D23D92C5EDA556F6D8F05518A49A0161BA5448"
+    },
+    {
+      "path": "03_Textures/Tire_245_45_R20_ORM_5@channels=G.png",
+      "bytes": 103905,
+      "sha256": "EEA51F1E4B43EF4C91DA95A339DEFBAF3F9C55E554F94F3CBFD176CA2A0D2461"
+    },
+    {
+      "path": "03_Textures/TPD2ZA_d_35.png",
+      "bytes": 83642,
+      "sha256": "A87EC8BC3EBECEFB10BC45C27F2D3EAF015DC3DB0FDB2D9A135C2A8F22502A52"
+    },
+    {
+      "path": "03_Textures/TPD2ZA_n_34.png",
+      "bytes": 267448,
+      "sha256": "A96219499E0468EBF63A129561E802A259D539EFA0DF7EA10B7A6B55499C4FD5"
+    },
+    {
+      "path": "03_Textures/TPDRN3_n_28.png",
+      "bytes": 3319,
+      "sha256": "511721E3DE0BFA49423A52ABB0E55EA4494AE082B96BA7C462C02ACDC694537A"
+    },
+    {
+      "path": "03_Textures/YDU7JB_n_38.png",
+      "bytes": 51543,
+      "sha256": "5A69A0B378B2B5B14E1D14FF20B7E5395B35983A3656DF06B9F67673D06FE188"
+    },
+    {
+      "path": "03_Textures/YEA2N7_d_42.png",
+      "bytes": 68945,
+      "sha256": "F59C4273A300A3740FB526A5325012F9733F5EDCC68D41C6EBFD213C25A3FADE"
+    },
+    {
+      "path": "03_Textures/YEA2N7_d-w_43.png",
+      "bytes": 94491,
+      "sha256": "6076502A8B701DB35F9ADDCF84E6012FAE2F0A3DA27AB1059034F4C01880F5E1"
+    },
+    {
+      "path": "03_Textures/YEA2N7_n_40.png",
+      "bytes": 108625,
+      "sha256": "C789B328ACE1FF4DF8ED28D38219E320466E4B4D5B0ADE905350503CEA367149"
+    },
+    {
+      "path": "03_Textures/YEA2N7_ORM_41@channels=G.png",
+      "bytes": 61175,
+      "sha256": "377AD1E6EC7824082CCD6C48541C2FF686770ABE51F975F0351624234C40C261"
+    },
+    {
+      "path": "03_Textures/YEA2N7_ORM_41@channels=R.png",
+      "bytes": 163,
+      "sha256": "3AEEC6E1548DBF0C7E1471B48735F47BA7D8855BF796474228681767C588BA63"
+    },
+    {
+      "path": "03_Textures/yfp4aier_color-tlhinvhx_data_39.png",
+      "bytes": 86076,
+      "sha256": "5839029F6028A508834601E3AEE636CD9CA006CB71F7FF225A186B7D266FE3D2"
+    },
+    {
+      "path": "03_Textures/YVA7H2_d_0001_51.png",
+      "bytes": 591,
+      "sha256": "08FA8082F462FB7F00763D40DBD246B039B991527FFE6C4F01337ED204DD2D1A"
+    },
+    {
+      "path": "03_Textures/YVA7H2_n_50.png",
+      "bytes": 3602,
+      "sha256": "2B9FCA2CC3BB3FEB0140C703EC99472105EC69A33E2F13C581721E823EEB5E25"
+    },
+    {
+      "path": "03_Textures/ywgy181b_54@channels=R.png",
+      "bytes": 342473,
+      "sha256": "F4DBE6317E761209B8C55A5044EEFC41275443D3FE694E18B0DE511F4CAFE4E8"
+    },
+    {
       "path": "04_Licenses/LICENSE_STATUS.md",
-      "bytes": 323,
-      "sha256": "57BDE9E471E98DA69D5517B0864BB98320C311DF25E1B62A43F2838E3B269E60"
+      "bytes": 303,
+      "sha256": "DDA7FE9A3D257C2A971E9304D48162B1E5C1CAC75DBBCD08CAF08A3161C60B29"
+    },
+    {
+      "path": "AUDIT.json",
+      "bytes": 877,
+      "sha256": "F2485427B8DCE66859BE632EC25519BC17D6CACEA02179CA8D3602E1638CD6CE"
     },
     {
       "path": "SOURCE.md",
-      "bytes": 759,
-      "sha256": "99E736D9DEFA93D9A7D6E35F94782FB199E1B596811A0DC6346907194D832035"
+      "bytes": 1226,
+      "sha256": "81E2E3E190A6A5D5B86BCA189DE3856B32FF4F2E999556F31F27B6315B1EDB7F"
     }
   ],
   "textureSummary": {
-    "count": 0,
+    "count": 58,
     "embedded": false,
-    "missing": [
-      "not_downloaded"
+    "missing": []
+  },
+  "sourceProject": "02_SourceProject/golf_gti_my25_lights_on.glb",
+  "independentParts": {
+    "body": "EXT_BODY",
+    "doors": [
+      "EXT_DOOR_FL",
+      "EXT_DOOR_FR",
+      "EXT_DOOR_RL",
+      "EXT_DOOR_RR"
+    ],
+    "hood": null,
+    "trunk": "EXT_TRUNK_LID",
+    "steeringWheel": "INT_STEERING_WHEEL",
+    "wheels": [
+      "WHEELS group"
     ]
   },
-  "sourceProject": null,
-  "independentParts": {
-    "body": null,
-    "doors": [],
-    "hood": null,
-    "trunk": null,
-    "steeringWheel": null,
-    "wheels": []
-  },
   "missingItems": [
-    "Original download not complete",
-    "Original textures pending",
-    "Bluepint/Physics/LOD/collision production intentionally excluded",
-    "Independent door/hood/trunk/wheel/steering objects not confirmed"
+    "No explicitly separate Hood object or Hood action found",
+    "No explicit steering-wheel action found",
+    "Wheel steering/spin hierarchy must be mapped",
+    "No native 3ds Max source project"
   ],
   "onlineMetadata": {
-    "faces": 261406,
-    "vertices": 276463,
-    "textures": 26,
-    "rigged": true
-  }
+    "meshes": 168,
+    "materials": 53,
+    "images": 53,
+    "actions": 52,
+    "dimensionsMeters": [
+      2.099,
+      4.2914,
+      1.4886
+    ]
+  },
+  "auditFile": "AUDIT.json"
 }

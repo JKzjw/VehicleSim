@@ -1,0 +1,35 @@
+{
+  "assetId": "V02",
+  "sourceFormat": "GLB + separate textures",
+  "archiveBytes": 23221263,
+  "archiveSha256": "A589044B484974C584422A45372603E4F09200FC6830DEEF426E24258969FEEA",
+  "glbBytes": 19078056,
+  "textureFiles": 58,
+  "blenderImport": {
+    "objects": 209,
+    "meshes": 168,
+    "materials": 53,
+    "images": 53,
+    "actions": 52,
+    "armatures": 0,
+    "dimensionsMeters": [2.099, 4.2914, 1.4886]
+  },
+  "confirmedObjectGroups": [
+    "EXT_DOOR_FL",
+    "EXT_DOOR_FR",
+    "EXT_DOOR_RL",
+    "EXT_DOOR_RR",
+    "INT_DOOR_FL",
+    "INT_DOOR_FR",
+    "INT_DOOR_RL",
+    "INT_DOOR_RR",
+    "EXT_TRUNK_LID",
+    "INT_TRUNK_LID"
+  ],
+  "missingOrPending": [
+    "No explicitly separate Hood object or Hood action found",
+    "No explicit steering-wheel action found",
+    "Wheel steering/spin hierarchy must be mapped",
+    "No native 3ds Max source project"
+  ]
+}

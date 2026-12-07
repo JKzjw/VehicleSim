@@ -8,10 +8,11 @@
 
 | 编号 | 名称 | 源资产状态 | 许可状态 |
 |---|---|---|---|
-| V02 | Volkswagen Golf GTI 2025 Rigged | 尚未下载完成 | 仅限课程内部、非商用、非公开；部件结构待确认 |
-| V03 | Chevy Impala *Rigged* By Frigon Tech | 尚未下载完成 | CC BY 4.0；部件是否为独立静态 Mesh 待确认 |
-| S01 | Basement Parking Garage Environment Underground | 已归档 | Sketchfab Free Standard |
-| S02 | City Scene | 已归档 | Sketchfab Free Standard |
+| V01 | 2008 Baird Silver Coronet Taxicab | GLB 1K、21 张嵌入贴图 | CC BY 4.0 |
+| V02 | Volkswagen Golf GTI 2025 Rigged | GLB、58 张贴图 | 仅课程私有使用 |
+| V03 | Chevy Impala Rigged | FBX、19 张贴图、13 骨骼 | CC BY 4.0 |
+| S01 | Basement Parking Garage | ZIP、Blend、18 张贴图 | Sketchfab Free Standard |
+| S02 | City Scene | ZIP、GLB、14 张贴图 | Sketchfab Free Standard |
 
 ## 规则
 
@@ -21,9 +22,12 @@
 - 原始资产不得在公开仓库或公开链接中单独分发。
 - 正式制作、清理、导入和验收由 B 按 V04～V07/S03 流程统一完成。
 
-## 缺失项
+## 已知源文件问题
 
-- V02、V03 原始包尚未下载完成。
-- S01 原始 ZIP 有两条同名纹理条目；解包副本将第二条保存为 `.duplicate-2`。
-- S02 只有 GLB，没有可编辑 Blend；模型是小型街角，不是完整城市道路。
-- 所有资产的完整 SHA-256 见各目录 `SHA256SUMS.txt` 和 `manifest.json`。
+- V01 只有 GLB 1K，没有 DAE/Blend；多数 Mesh 名为 `defaultMaterial`。
+- V02 未发现独立 Hood 对象和 Hood 动作；方向盘与车轮层级待确认。
+- V03 是单 Armature 蒙皮 Rig；比例异常，未发现明确 Trunk 骨骼。
+- S01 ZIP 有同名纹理条目；包含隐藏的无关车辆和门内容。
+- S02 没有可编辑 Blend，是小街角而不是完整城市道路。
+
+每个资产的完整对象审计、SHA-256、来源和缺失项见对应目录。

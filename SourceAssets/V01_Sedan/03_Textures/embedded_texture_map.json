@@ -1,0 +1,212 @@
+[
+  {
+    "index": 0,
+    "name": "embedded_texture_000",
+    "mimeType": "image/jpeg",
+    "bufferView": 4,
+    "bytes": 192739,
+    "sha256": "b45e3c246d4afe49750e026728c5aea8ac488608b9e05b8ab16b9d30c6e5a40c",
+    "file": "embedded_texture_000.jpg",
+    "embedded": true
+  },
+  {
+    "index": 1,
+    "name": "embedded_texture_001",
+    "mimeType": "image/png",
+    "bufferView": 5,
+    "bytes": 783121,
+    "sha256": "af367eed029c2e346705457329d4bf79a7060ff8d5b9194a185462406ffc48bf",
+    "file": "embedded_texture_001.png",
+    "embedded": true
+  },
+  {
+    "index": 2,
+    "name": "embedded_texture_002",
+    "mimeType": "image/jpeg",
+    "bufferView": 6,
+    "bytes": 76059,
+    "sha256": "a5dea178e003c0a43ca1baaffd46d5e3fffa64a15391dab1ac9e060033a92d69",
+    "file": "embedded_texture_002.jpg",
+    "embedded": true
+  },
+  {
+    "index": 3,
+    "name": "embedded_texture_003",
+    "mimeType": "image/png",
+    "bufferView": 7,
+    "bytes": 794382,
+    "sha256": "0687f59bcb105c826cb2e51b8a56203d83c2ca1462ef5489bf38a8265eed4e88",
+    "file": "embedded_texture_003.png",
+    "embedded": true
+  },
+  {
+    "index": 4,
+    "name": "embedded_texture_004",
+    "mimeType": "image/png",
+    "bufferView": 8,
+    "bytes": 869542,
+    "sha256": "fd3dbabf421a228f993784561b2cda179bd521eb39a86b7f0d12454b576f82f2",
+    "file": "embedded_texture_004.png",
+    "embedded": true
+  },
+  {
+    "index": 5,
+    "name": "embedded_texture_005",
+    "mimeType": "image/png",
+    "bufferView": 9,
+    "bytes": 383010,
+    "sha256": "cd0317350d294898955e50bbbac88e6e37e506e64a19d22f0cf2217cf4e1edd1",
+    "file": "embedded_texture_005.png",
+    "embedded": true
+  },
+  {
+    "index": 6,
+    "name": "embedded_texture_006",
+    "mimeType": "image/png",
+    "bufferView": 10,
+    "bytes": 283453,
+    "sha256": "791f39b9f0f9616d96f5b90192faafca0816936dc7ada1611fe110b72eeae3f4",
+    "file": "embedded_texture_006.png",
+    "embedded": true
+  },
+  {
+    "index": 7,
+    "name": "embedded_texture_007",
+    "mimeType": "image/png",
+    "bufferView": 11,
+    "bytes": 200164,
+    "sha256": "b85fecc3f8d8d364a7ce00fbffa3313fb4bc5f8b6969ba78ee327546dfbc7906",
+    "file": "embedded_texture_007.png",
+    "embedded": true
+  },
+  {
+    "index": 8,
+    "name": "embedded_texture_008",
+    "mimeType": "image/png",
+    "bufferView": 12,
+    "bytes": 317253,
+    "sha256": "1dc92765dd0d5bd7a730beb2b856cf9411ea4c9da4e5af810005fbf087e3f7a8",
+    "file": "embedded_texture_008.png",
+    "embedded": true
+  },
+  {
+    "index": 9,
+    "name": "embedded_texture_009",
+    "mimeType": "image/png",
+    "bufferView": 13,
+    "bytes": 685823,
+    "sha256": "3f92cec6c420cbc6e550173e3d4ba535f268521d8ad418750bf645df8acd2d10",
+    "file": "embedded_texture_009.png",
+    "embedded": true
+  },
+  {
+    "index": 10,
+    "name": "embedded_texture_010",
+    "mimeType": "image/jpeg",
+    "bufferView": 14,
+    "bytes": 252705,
+    "sha256": "37cd67ff633c554d076afea55295ba54f8b8a7faaff2656c1d66a7913b941447",
+    "file": "embedded_texture_010.jpg",
+    "embedded": true
+  },
+  {
+    "index": 11,
+    "name": "embedded_texture_011",
+    "mimeType": "image/png",
+    "bufferView": 15,
+    "bytes": 579201,
+    "sha256": "1b8349749f7556634a0e863b15e77ad2cf245fe49f0d0c62e4f9c577067090be",
+    "file": "embedded_texture_011.png",
+    "embedded": true
+  },
+  {
+    "index": 12,
+    "name": "embedded_texture_012",
+    "mimeType": "image/jpeg",
+    "bufferView": 16,
+    "bytes": 33947,
+    "sha256": "642cd63e402b1696aeae5c7a9f8be7d60a90cb5c086ba94ca5d69252119a6c11",
+    "file": "embedded_texture_012.jpg",
+    "embedded": true
+  },
+  {
+    "index": 13,
+    "name": "embedded_texture_013",
+    "mimeType": "image/png",
+    "bufferView": 17,
+    "bytes": 637080,
+    "sha256": "4a812b71a9847e2048154fd2172ef9db1539e4118d3caf8389cce36909e2706e",
+    "file": "embedded_texture_013.png",
+    "embedded": true
+  },
+  {
+    "index": 14,
+    "name": "embedded_texture_014",
+    "mimeType": "image/jpeg",
+    "bufferView": 18,
+    "bytes": 171845,
+    "sha256": "e39c7b4414d98059ba4b64b292aa5f23e9c89b9bde5299ba7c149d9eb64b948f",
+    "file": "embedded_texture_014.jpg",
+    "embedded": true
+  },
+  {
+    "index": 15,
+    "name": "embedded_texture_015",
+    "mimeType": "image/png",
+    "bufferView": 19,
+    "bytes": 628933,
+    "sha256": "9fc4dada7c465478f170726bbe26d05b9057a4a348189c70c1dde8a2c9c18e88",
+    "file": "embedded_texture_015.png",
+    "embedded": true
+  },
+  {
+    "index": 16,
+    "name": "embedded_texture_016",
+    "mimeType": "image/png",
+    "bufferView": 20,
+    "bytes": 1198601,
+    "sha256": "283d39dfaf960e3db1f7d4cfdbe2c94a1182c969b7157321a5e0772169744f9d",
+    "file": "embedded_texture_016.png",
+    "embedded": true
+  },
+  {
+    "index": 17,
+    "name": "embedded_texture_017",
+    "mimeType": "image/png",
+    "bufferView": 21,
+    "bytes": 324720,
+    "sha256": "800903d9426cb1cc1b405121e85301431c5bde83f0f73df8e87f5cdc09472601",
+    "file": "embedded_texture_017.png",
+    "embedded": true
+  },
+  {
+    "index": 18,
+    "name": "embedded_texture_018",
+    "mimeType": "image/png",
+    "bufferView": 22,
+    "bytes": 432762,
+    "sha256": "40f9f4c07e3add9d807dbbb9230271bfdb697061d44bed1493a43bfc5357808d",
+    "file": "embedded_texture_018.png",
+    "embedded": true
+  },
+  {
+    "index": 19,
+    "name": "embedded_texture_019",
+    "mimeType": "image/jpeg",
+    "bufferView": 23,
+    "bytes": 35183,
+    "sha256": "79955227c9606f9eb79e0d37de4c3c732afc7f526b78aca9445ac83c3986a6d0",
+    "file": "embedded_texture_019.jpg",
+    "embedded": true
+  },
+  {
+    "index": 20,
+    "name": "embedded_texture_020",
+    "mimeType": "image/png",
+    "bufferView": 24,
+    "bytes": 594467,
+    "sha256": "90b3cf762427a60fee10652b0ab9c18ad50a3e3844b8adbbdb5461f03f80b125",
+    "file": "embedded_texture_020.png",
+    "embedded": true
+  }
+]

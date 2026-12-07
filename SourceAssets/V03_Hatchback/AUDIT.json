@@ -1,0 +1,39 @@
+{
+  "assetId": "V03",
+  "sourceFormat": "FBX + separate textures",
+  "archiveBytes": 44357487,
+  "archiveSha256": "F0336FE6410B6C4E93AC4C9E29EBC98605C57CB818C95EFAAFD2076AC967B48D",
+  "fbxBytes": 1945836,
+  "textureFiles": 19,
+  "blenderImport": {
+    "objects": 49,
+    "meshes": 48,
+    "materials": 6,
+    "images": 13,
+    "armatures": 1,
+    "bones": 13,
+    "actions": 0,
+    "rawBounds": [0.5752, 0.2235, 0.2222]
+  },
+  "bones": [
+    "Chassis",
+    "Hood",
+    "Hood.001",
+    "FR",
+    "FL",
+    "RR",
+    "RL",
+    "SteeringWheel",
+    "Dashboard_lever",
+    "FL_Door",
+    "FR_Door",
+    "RL_Door",
+    "RR_Door"
+  ],
+  "missingOrPending": [
+    "Scale and unit conversion require repair",
+    "Static mesh extraction and pivots are pending",
+    "No explicit trunk/tailgate bone found in the imported rig",
+    "No editable native source project"
+  ]
+}

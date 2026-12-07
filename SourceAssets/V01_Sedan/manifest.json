@@ -1,0 +1,180 @@
+{
+  "assetId": "V01",
+  "displayName": "2008 Baird Silver Coronet Taxicab",
+  "kind": "Vehicle",
+  "sourceOnly": true,
+  "source": {
+    "page": "https://sketchfab.com/3d-models/2008-baird-silver-coronet-taxicab-d4c035d5857f4b49baf2ee27f7051a16",
+    "author": "Andrew Duong",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "downloadDate": "2026-12-07"
+  },
+  "licenseStatus": "CONFIRMED",
+  "files": [
+    {
+      "path": "01_Original/2008_baird_silver_coronet_taxicab.glb",
+      "bytes": 13543788,
+      "sha256": "5599C94FA193AE7A614F27AC9C20CA2A0BE3C6BDB14D83558745F957E626E97B"
+    },
+    {
+      "path": "03_Textures/embedded_texture_000.jpg",
+      "bytes": 192739,
+      "sha256": "B45E3C246D4AFE49750E026728C5AEA8AC488608B9E05B8AB16B9D30C6E5A40C"
+    },
+    {
+      "path": "03_Textures/embedded_texture_001.png",
+      "bytes": 783121,
+      "sha256": "AF367EED029C2E346705457329D4BF79A7060FF8D5B9194A185462406FFC48BF"
+    },
+    {
+      "path": "03_Textures/embedded_texture_002.jpg",
+      "bytes": 76059,
+      "sha256": "A5DEA178E003C0A43CA1BAAFFD46D5E3FFFA64A15391DAB1AC9E060033A92D69"
+    },
+    {
+      "path": "03_Textures/embedded_texture_003.png",
+      "bytes": 794382,
+      "sha256": "0687F59BCB105C826CB2E51B8A56203D83C2CA1462EF5489BF38A8265EED4E88"
+    },
+    {
+      "path": "03_Textures/embedded_texture_004.png",
+      "bytes": 869542,
+      "sha256": "FD3DBABF421A228F993784561B2CDA179BD521EB39A86B7F0D12454B576F82F2"
+    },
+    {
+      "path": "03_Textures/embedded_texture_005.png",
+      "bytes": 383010,
+      "sha256": "CD0317350D294898955E50BBBAC88E6E37E506E64A19D22F0CF2217CF4E1EDD1"
+    },
+    {
+      "path": "03_Textures/embedded_texture_006.png",
+      "bytes": 283453,
+      "sha256": "791F39B9F0F9616D96F5B90192FAAFCA0816936DC7ADA1611FE110B72EEAE3F4"
+    },
+    {
+      "path": "03_Textures/embedded_texture_007.png",
+      "bytes": 200164,
+      "sha256": "B85FECC3F8D8D364A7CE00FBFFA3313FB4BC5F8B6969BA78EE327546DFBC7906"
+    },
+    {
+      "path": "03_Textures/embedded_texture_008.png",
+      "bytes": 317253,
+      "sha256": "1DC92765DD0D5BD7A730BEB2B856CF9411EA4C9DA4E5AF810005FBF087E3F7A8"
+    },
+    {
+      "path": "03_Textures/embedded_texture_009.png",
+      "bytes": 685823,
+      "sha256": "3F92CEC6C420CBC6E550173E3D4BA535F268521D8AD418750BF645DF8ACD2D10"
+    },
+    {
+      "path": "03_Textures/embedded_texture_010.jpg",
+      "bytes": 252705,
+      "sha256": "37CD67FF633C554D076AFEA55295BA54F8B8A7FAAFF2656C1D66A7913B941447"
+    },
+    {
+      "path": "03_Textures/embedded_texture_011.png",
+      "bytes": 579201,
+      "sha256": "1B8349749F7556634A0E863B15E77AD2CF245FE49F0D0C62E4F9C577067090BE"
+    },
+    {
+      "path": "03_Textures/embedded_texture_012.jpg",
+      "bytes": 33947,
+      "sha256": "642CD63E402B1696AEAE5C7A9F8BE7D60A90CB5C086BA94CA5D69252119A6C11"
+    },
+    {
+      "path": "03_Textures/embedded_texture_013.png",
+      "bytes": 637080,
+      "sha256": "4A812B71A9847E2048154FD2172EF9DB1539E4118D3CAF8389CCE36909E2706E"
+    },
+    {
+      "path": "03_Textures/embedded_texture_014.jpg",
+      "bytes": 171845,
+      "sha256": "E39C7B4414D98059BA4B64B292AA5F23E9C89B9BDE5299BA7C149D9EB64B948F"
+    },
+    {
+      "path": "03_Textures/embedded_texture_015.png",
+      "bytes": 628933,
+      "sha256": "9FC4DADA7C465478F170726BBE26D05B9057A4A348189C70C1DDE8A2C9C18E88"
+    },
+    {
+      "path": "03_Textures/embedded_texture_016.png",
+      "bytes": 1198601,
+      "sha256": "283D39DFAF960E3DB1F7D4CFDBE2C94A1182C969B7157321A5E0772169744F9D"
+    },
+    {
+      "path": "03_Textures/embedded_texture_017.png",
+      "bytes": 324720,
+      "sha256": "800903D9426CB1CC1B405121E85301431C5BDE83F0F73DF8E87F5CDC09472601"
+    },
+    {
+      "path": "03_Textures/embedded_texture_018.png",
+      "bytes": 432762,
+      "sha256": "40F9F4C07E3ADD9D807DBBB9230271BFDB697061D44BED1493A43BFC5357808D"
+    },
+    {
+      "path": "03_Textures/embedded_texture_019.jpg",
+      "bytes": 35183,
+      "sha256": "79955227C9606F9EB79E0D37DE4C3C732AFC7F526B78ACA9445AC83C3986A6D0"
+    },
+    {
+      "path": "03_Textures/embedded_texture_020.png",
+      "bytes": 594467,
+      "sha256": "90B3CF762427A60FEE10652B0AB9C18AD50A3E3844B8ADBBDB5461F03F80B125"
+    },
+    {
+      "path": "03_Textures/embedded_texture_map.json",
+      "bytes": 6018,
+      "sha256": "0DD1AB50FFD52A90A9E563871CFD7B6F3820623C11B922625D3B58240A6EFFDC"
+    },
+    {
+      "path": "04_Licenses/LICENSE_STATUS.md",
+      "bytes": 196,
+      "sha256": "C9702239C877FA18EA21E689496E85F1F2F75DF6E105EEA1782A57CFAA95846A"
+    },
+    {
+      "path": "04_Licenses/LICENSE-CC-BY-4.0.txt",
+      "bytes": 18657,
+      "sha256": "9BA9550AD48438D0836DDAB3DA480B3B69FFA0AAC7B7878B5A0039E7AB429411"
+    },
+    {
+      "path": "AUDIT.json",
+      "bytes": 733,
+      "sha256": "129B6856B88F0AC1B476E4614768DCFCC3EF1434BA2519BE06541A95EA91C22E"
+    },
+    {
+      "path": "SOURCE.md",
+      "bytes": 1230,
+      "sha256": "BE760F2326E65B92A51104F3C15FB37156EA319FE86FC9767EE3EB38C7D13362"
+    }
+  ],
+  "textureSummary": {
+    "count": 21,
+    "embedded": true,
+    "missing": []
+  },
+  "sourceProject": null,
+  "independentParts": {
+    "body": null,
+    "doors": [],
+    "hood": null,
+    "trunk": null,
+    "steeringWheel": "Steeringwheel parent group",
+    "wheels": []
+  },
+  "missingItems": [
+    "No editable Blender or DAE source package",
+    "Most meshes use generic defaultMaterial names",
+    "Independent part mapping and pivots pending",
+    "Root scale and units require review"
+  ],
+  "onlineMetadata": {
+    "faces": 85369,
+    "vertices": 46711,
+    "meshes": 63,
+    "materials": 6,
+    "images": 21,
+    "downloadVariant": "GLB 1K"
+  },
+  "auditFile": "AUDIT.json"
+}

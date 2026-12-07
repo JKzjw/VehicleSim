@@ -1,0 +1,29 @@
+{
+  "assetId": "V01",
+  "sourceFormat": "GLB",
+  "downloadVariant": "GLB 1K",
+  "bytes": 13543788,
+  "sha256": "5599C94FA193AE7A614F27AC9C20CA2A0BE3C6BDB14D83558745F957E626E97B",
+  "glb": {
+    "nodes": 111,
+    "meshes": 63,
+    "materials": 6,
+    "embeddedImages": 21,
+    "animations": 0
+  },
+  "blenderImport": {
+    "objects": 111,
+    "meshes": 63,
+    "materials": 6,
+    "images": 21,
+    "armatures": 0,
+    "actions": 0,
+    "rawBounds": [431.7104, 1078.5421, 389.095]
+  },
+  "missingOrPending": [
+    "No editable Blender or DAE source package",
+    "Most mesh objects use generic defaultMaterial names",
+    "Part mapping and real pivots must be reconstructed",
+    "Root scale and unit conversion require review"
+  ]
+}

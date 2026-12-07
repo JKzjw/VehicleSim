@@ -4,37 +4,12 @@
   "date": "2026-12-07",
   "assets": [
     {
-      "assetId": "V02",
-      "path": "SourceAssets/V02_SUV",
-      "files": 4,
-      "bytes": 2748.0,
-      "licenseStatus": "CONDITIONAL_PRIVATE_COURSE_USE",
-      "missingItems": [
-        "Original download not complete",
-        "Original textures pending",
-        "Bluepint/Physics/LOD/collision production intentionally excluded",
-        "Independent door/hood/trunk/wheel/steering objects not confirmed"
-      ]
-    },
-    {
-      "assetId": "V03",
-      "path": "SourceAssets/V03_Hatchback",
-      "files": 4,
-      "bytes": 2861.0,
-      "licenseStatus": "CONFIRMED_NOT_DOWNLOADED",
-      "missingItems": [
-        "Original download not complete",
-        "Original textures pending",
-        "Independent static meshes and pivots not confirmed",
-        "Blueprint/Physics/LOD/collision production intentionally excluded"
-      ]
-    },
-    {
       "assetId": "S01",
+      "displayName": "Basement Parking Garage Environment Underground",
       "path": "SourceAssets/S01_Garage",
+      "licenseStatus": "CONFIRMED",
       "files": 24,
       "bytes": 125133016.0,
-      "licenseStatus": "CONFIRMED",
       "missingItems": [
         "Original archive has no README or license file",
         "Archive contains two identical texture paths; second saved with duplicate-2 suffix",
@@ -43,22 +18,64 @@
     },
     {
       "assetId": "S02",
+      "displayName": "City Scene",
       "path": "SourceAssets/S02_CityRoad",
+      "licenseStatus": "CONFIRMED",
       "files": 20,
       "bytes": 122534861.0,
-      "licenseStatus": "CONFIRMED",
       "missingItems": [
         "No editable Blender project",
         "Downloaded scene is a small street vignette rather than a full city road"
       ]
+    },
+    {
+      "assetId": "V01",
+      "displayName": "2008 Baird Silver Coronet Taxicab",
+      "path": "SourceAssets/V01_Sedan",
+      "licenseStatus": "CONFIRMED",
+      "files": 29,
+      "bytes": 23054306.0,
+      "missingItems": [
+        "No editable Blender or DAE source package",
+        "Most meshes use generic defaultMaterial names",
+        "Independent part mapping and pivots pending",
+        "Root scale and units require review"
+      ]
+    },
+    {
+      "assetId": "V02",
+      "displayName": "Volkswagen Golf GTI 2025 Rigged",
+      "path": "SourceAssets/V02_SUV",
+      "licenseStatus": "CONDITIONAL_PRIVATE_COURSE_USE",
+      "files": 65,
+      "bytes": 46455526.0,
+      "missingItems": [
+        "No explicitly separate Hood object or Hood action found",
+        "No explicit steering-wheel action found",
+        "Wheel steering/spin hierarchy must be mapped",
+        "No native 3ds Max source project"
+      ]
+    },
+    {
+      "assetId": "V03",
+      "displayName": "Chevy Impala *Rigged* By Frigon Tech",
+      "path": "SourceAssets/V03_Hatchback",
+      "licenseStatus": "CONFIRMED",
+      "files": 27,
+      "bytes": 88741734.0,
+      "missingItems": [
+        "Scale and unit conversion require repair",
+        "Meshes are skinned under one Armature",
+        "Static mesh extraction and pivots pending",
+        "No explicit trunk/tailgate bone found",
+        "No editable native source project"
+      ]
     }
   ],
-  "totalFiles": 50,
-  "totalBytes": 247672165.0,
   "productionAssetsIncluded": false,
   "notes": [
-    "V02 and V03 source downloads are incomplete",
-    "S01 and S02 source packages are included",
-    "Repository containing original assets must remain private"
+    "All A-side selected vehicle and scene source downloads are now included",
+    "Original assets must remain private",
+    "No formal Blueprint, PhysicsProfile, LOD, collision proxy, UE material, or final screenshot is included"
   ]
 }
