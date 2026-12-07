@@ -36,6 +36,7 @@ namespace PhysicsBridgeValidation
 	constexpr float MinimumSteerYawDegrees = 3.0f;
 	constexpr float DriveMeasureSeconds = 2.5f;
 	constexpr float SteerStageTimeoutSeconds = 1.5f;
+	constexpr float PreDriveSettleSeconds = 2.0f;
 	constexpr float PostSteerSettleSeconds = 0.5f;
 	constexpr float BrakeSetupSeconds = 2.5f;
 	constexpr float ResetRecoverySeconds = 2.0f;
@@ -621,7 +622,7 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 	if (Phase == 11)
 	{
 		SetDriveInput(0.0f, 0.0f, 0.0f, false);
-		if (PhaseElapsedSeconds >= PostSteerSettleSeconds)
+		if (PhaseElapsedSeconds >= PreDriveSettleSeconds)
 		{
 			Phase = 3;
 			PhaseElapsedSeconds = 0.0;
