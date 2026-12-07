@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "branch": "source/c-v08-v09-v10-s04-s05",
+  "preparedAt": "2026-12-07",
+  "owner": "C",
+  "scope": "SOURCE_ONLY",
+  "containsEngineAssets": false,
+  "assets": [
+    {
+      "assetId": "V08",
+      "role": "CompactCar",
+      "modelName": "Car Hatchback",
+      "creator": "Kay Lousberg",
+      "license": "CC0-1.0",
+      "licenseStatus": "VERIFIED",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourcePage": "https://poly.pizza/m/BG0KAhmGDt",
+      "files": [
+        "Vehicles/V08_CompactCar/Car_Hatchback_KayLousberg_CC0.glb",
+        "Vehicles/V08_CompactCar/Textures/citybits_texture.png"
+      ],
+      "bytes": 102117,
+      "status": "DELIVERED"
+    },
+    {
+      "assetId": "V09",
+      "role": "OffroadSUV",
+      "modelName": "Range Rover",
+      "creator": "IvOfficial",
+      "license": "CC-BY-3.0",
+      "licenseStatus": "VERIFIED_WITH_ATTRIBUTION",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sourcePage": "https://poly.pizza/m/8zk4o6nALW",
+      "files": [
+        "Vehicles/V09_OffroadSUV/Range_Rover_IvOfficial_CCBY3.glb",
+        "Vehicles/V09_OffroadSUV/Textures/Palette.png"
+      ],
+      "bytes": 2186071,
+      "status": "DELIVERED"
+    },
+    {
+      "assetId": "V10",
+      "role": "Van",
+      "modelName": "Van",
+      "creator": "Poly by Google",
+      "license": "CC-BY-3.0",
+      "licenseStatus": "VERIFIED_WITH_ATTRIBUTION",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sourcePage": "https://poly.pizza/m/aT_24cDaW1a",
+      "files": [
+        "Vehicles/V10_Van/Van_PolyByGoogle_CCBY3.glb",
+        "Vehicles/V10_Van/Textures/1387 Van.png"
+      ],
+      "bytes": 45088,
+      "status": "DELIVERED"
+    },
+    {
+      "assetId": "S04",
+      "role": "CityStreet",
+      "modelName": "City Kit (Roads) 2.2",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "licenseStatus": "VERIFIED",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourcePage": "https://kenney.nl/assets/city-kit-roads",
+      "files": [
+        "Scenes/S04_CityStreet/OriginalArchive/Kenney_CityKitRoads_v2.2_CC0.zip",
+        "Scenes/S04_CityStreet/Kenney_License.txt"
+      ],
+      "status": "DELIVERED_MODULAR_KIT_ONLY"
+    },
+    {
+      "assetId": "S05",
+      "role": "OffroadPark",
+      "modelName": "Nature Kit 2.1",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "licenseStatus": "VERIFIED",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourcePage": "https://kenney.nl/assets/nature-kit",
+      "files": [
+        "Scenes/S05_OffroadPark/OriginalArchive/Kenney_NatureKit_v2.1_CC0.zip",
+        "Scenes/S05_OffroadPark/Kenney_License.txt"
+      ],
+      "status": "DELIVERED_MODULAR_KIT_ONLY"
+    }
+  ],
+  "candidates": [
+    {
+      "assetId": "V11",
+      "role": "ClassicSedanCandidate",
+      "modelName": "Mercedes-Benz 560 SEL",
+      "status": "BLOCKED_LICENSE_UNVERIFIED",
+      "included": false
+    }
+  ],
+  "missingItems": "See MISSING_ITEMS.md",
+  "attribution": "See ATTRIBUTION.md",
+  "sha256Manifest": "SHA256SUMS.txt"
+}

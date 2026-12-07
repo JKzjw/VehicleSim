@@ -1,0 +1,20 @@
+{
+  "assetId": "V11",
+  "role": "ClassicSedanCandidate",
+  "status": "BLOCKED_LICENSE_UNVERIFIED",
+  "modelName": "Mercedes-Benz 560 SEL",
+  "sourcePage": "https://www.cgtrader.com/free-3d-models/car/car/low-poly-mercedes-benz-560-sel",
+  "sourcePageStatus": "HTTP_403_CLOUDFRONT",
+  "localCandidateArchive": "Mercedes+Benz+560+SEL.blend.zip",
+  "localCandidateArchiveSha256": "a922c57709c6ea018f54dc298b96affbf801252fba2c5090a22cff1336b8f116",
+  "localCandidateArchiveBytes": 62413961,
+  "contains": {
+    "blendFiles": 1,
+    "pngTextures": 16,
+    "hdrFiles": 1,
+    "licenseFiles": 0
+  },
+  "includedInSourceCommit": false,
+  "mayEnterFormalScene": false,
+  "reason": "No verifiable redistribution license; candidate only."
+}

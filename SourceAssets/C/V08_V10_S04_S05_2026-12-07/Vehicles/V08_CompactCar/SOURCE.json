@@ -1,0 +1,23 @@
+{
+  "assetId": "V08",
+  "role": "CompactCar",
+  "title": "Car Hatchback",
+  "creator": "Kay Lousberg",
+  "modelPage": "https://poly.pizza/m/BG0KAhmGDt",
+  "officialDownloadUrl": "https://static.poly.pizza/7dc33135-12c6-4de4-b5f9-cf445fd35994.glb",
+  "format": "GLB",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "sourceFile": "Car_Hatchback_KayLousberg_CC0.glb",
+  "sourceBytes": 82232,
+  "sourceSha256": "dae7f1e9d4358389fbdac957e51125b91208ebb710dfd1fd5bfd20711817f5c1",
+  "embeddedTextures": [
+    {
+      "file": "Textures/citybits_texture.png",
+      "bytes": 19885,
+      "sha256": "6d2d9a5a13bce32209cd8c04572ab170504d68f34b1519165c9b0c41871e235b"
+    }
+  ],
+  "verification": "Official Poly Pizza download matched the local GLB byte-for-byte.",
+  "modificationsBeforeHandoff": "None; only the embedded texture was extracted without re-encoding."
+}

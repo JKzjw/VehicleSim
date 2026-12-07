@@ -1,0 +1,24 @@
+{
+  "assetId": "V09",
+  "role": "OffroadSUV",
+  "title": "Range Rover",
+  "creator": "IvOfficial",
+  "modelPage": "https://poly.pizza/m/8zk4o6nALW",
+  "officialDownloadUrl": "https://static.poly.pizza/139b654a-14c7-4483-960a-5a02615e1af7.glb",
+  "format": "GLB",
+  "license": "CC-BY-3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "\"Range Rover\" by IvOfficial, licensed CC BY 3.0, via Poly Pizza.",
+  "sourceFile": "Range_Rover_IvOfficial_CCBY3.glb",
+  "sourceBytes": 2181560,
+  "sourceSha256": "5d4b7cf00d2d9539d9a8f5260b24f314703206793e152e9e2d66faf2acb155ee",
+  "embeddedTextures": [
+    {
+      "file": "Textures/Palette.png",
+      "bytes": 4511,
+      "sha256": "aef2398695fbc319373e2a7b69deeec4bed956fd122602f95dcb57679d0a69dc"
+    }
+  ],
+  "verification": "Official Poly Pizza download matched the local GLB byte-for-byte.",
+  "modificationsBeforeHandoff": "None; only the embedded texture was extracted without re-encoding."
+}

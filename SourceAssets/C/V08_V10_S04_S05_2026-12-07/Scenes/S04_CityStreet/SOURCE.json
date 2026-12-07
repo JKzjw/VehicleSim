@@ -1,0 +1,24 @@
+{
+  "assetId": "S04",
+  "role": "CityStreetSourceKit",
+  "title": "City Kit (Roads)",
+  "version": "2.2",
+  "creator": "Kenney",
+  "sourcePage": "https://kenney.nl/assets/city-kit-roads",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "archive": "OriginalArchive/Kenney_CityKitRoads_v2.2_CC0.zip",
+  "archiveBytes": 2852289,
+  "archiveSha256": "374a4552115cbd11b4ec5c930ee31a533562dc78a09af249a655d03f7ea3b959",
+  "archiveEntries": 496,
+  "glbModelFiles": 95,
+  "pngFiles": 102,
+  "includedTextures": [
+    "Models/FBX format/Textures/colormap.png",
+    "Models/GLB format/Textures/colormap.png",
+    "Models/OBJ format/Textures/colormap.png",
+    "Models/Textures/variation-a.png"
+  ],
+  "assemblyStatus": "SOURCE_MODULAR_KIT_ONLY",
+  "notes": "B will assemble the final UE scene and visual assets."
+}

@@ -1,0 +1,24 @@
+{
+  "assetId": "V10",
+  "role": "Van",
+  "title": "Van",
+  "creator": "Poly by Google",
+  "modelPage": "https://poly.pizza/m/aT_24cDaW1a",
+  "officialDownloadUrl": "https://static.poly.pizza/43472d7d-283d-48be-991e-698440dea10f.glb",
+  "format": "GLB",
+  "license": "CC-BY-3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "\"Van\" by Poly by Google, licensed CC BY 3.0, via Poly Pizza.",
+  "sourceFile": "Van_PolyByGoogle_CCBY3.glb",
+  "sourceBytes": 44152,
+  "sourceSha256": "21e57a7be6afbea279ed9acd91e2e0bb0ea0543100778386363eec9ccf9f6f5d",
+  "embeddedTextures": [
+    {
+      "file": "Textures/1387 Van.png",
+      "bytes": 936,
+      "sha256": "43828d642354119cc4421887280b3be1e301f02d0aed745d21e2f40c083f6e84"
+    }
+  ],
+  "verification": "Official Poly Pizza download matched the local GLB byte-for-byte.",
+  "modificationsBeforeHandoff": "None; only the embedded texture was extracted without re-encoding."
+}
