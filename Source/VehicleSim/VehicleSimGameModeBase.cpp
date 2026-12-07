@@ -18,6 +18,7 @@
 #include "Verification/VehicleV04EnvironmentRunner.h"
 #include "Verification/VehicleV04ParameterResponseRunner.h"
 #include "Verification/VehicleV04PhysicsBridgeRunner.h"
+#include "Verification/VehicleRuntimePerformanceRunner.h"
 #include "Verification/VehicleSimS03CollisionRunner.h"
 
 void AVehicleSimGameModeBase::BeginPlay()
@@ -49,6 +50,10 @@ void AVehicleSimGameModeBase::BeginPlay()
 	if (FParse::Param(CommandLine, TEXT("RunCParameterAcceptance")))
 	{
 		GetWorld()->SpawnActor<AVehicleV04ParameterResponseRunner>();
+	}
+	if (FParse::Param(CommandLine, TEXT("RunCVehiclePerformanceAcceptance")))
+	{
+		GetWorld()->SpawnActor<AVehicleRuntimePerformanceRunner>();
 	}
 	if (FParse::Param(CommandLine, TEXT("ShowCPhysicsUI"))
 		|| FParse::Param(CommandLine, TEXT("RunCParameterUIAcceptance")))
