@@ -2,6 +2,7 @@
 
 #include "Core/Interfaces/VehicleControlInterface.h"
 #include "Core/Interfaces/VehiclePhysicsProviderInterface.h"
+#include "Data/VehiclePhysicsProfileDataAsset.h"
 #include "Data/VehicleProfileDataAsset.h"
 #include "Components/StaticMeshComponent.h"
 #include "Engine/GameInstance.h"
@@ -499,6 +500,27 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 				&& bRearSuspensionAccepted
 				&& bFrontDampingAccepted
 				&& bRearDampingAccepted;
+
+			// The torque acceptance probe writes a fixed validation value.
+			// Restore the configured engine torque before driving so V05/V06
+			// are not measured with a lower, shared test torque.
+			if (TargetVehicleId == TEXT("V05")
+				|| TargetVehicleId == TEXT("V06"))
+			{
+				if (UVehicleChaosPhysicsComponent* ChaosPhysics =
+					Cast<UVehicleChaosPhysicsComponent>(
+						TestVehicle->GetVehiclePhysicsComponent()))
+				{
+					UVehiclePhysicsProfileDataAsset* Profile =
+						ChaosPhysics->PhysicsProfile;
+					if (Profile)
+					{
+						ChaosPhysics->SetPhysicsParameter_Implementation(
+							TEXT("max_engine_torque_nm"),
+							Profile->MaxEngineTorqueNm);
+					}
+				}
+			}
 		}
 
 		if (FParse::Param(
@@ -546,9 +568,16 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 				TEXT("V04_PHYSICS_BRIDGE_DIAGNOSTIC: injected root velocity -500 cm/s"));
 		}
 
-		IVehicleControlInterface::Execute_ResetVehicle(
-			TestVehicle,
-			ResetReferenceTransform);
+		if (TargetVehicleId == TEXT("V05")
+			|| TargetVehicleId == TEXT("V07"))
+		{
+			// V05/V07 can enter Chaos with the automatic stationary brake
+			// latched after profile application. Reset once before the drive
+			// stage while the configured Profile torque remains active.
+			IVehicleControlInterface::Execute_ResetVehicle(
+				TestVehicle,
+				ResetReferenceTransform);
+		}
 		SetDriveInput(0.0f, 0.0f, 0.0f, false);
 		Phase = 11;
 		PhaseElapsedSeconds = 0.0;

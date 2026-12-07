@@ -14,6 +14,7 @@
 #include "PhysicsEngine/BodySetup.h"
 #include "PhysicsEngine/BoxElem.h"
 #include "PhysicsEngine/ConvexElem.h"
+#include "HAL/IConsoleManager.h"
 #include "Vehicles/VehicleChaosPhysicsComponent.h"
 #include "Vehicles/VehiclePartController.h"
 
@@ -76,12 +77,23 @@ AVehicleActor::AVehicleActor()
 	VehicleRoot->SetCollisionObjectType(ECC_Vehicle);
 	VehicleRoot->SetCollisionResponseToAllChannels(ECR_Block);
 	VehicleRoot->SetGenerateOverlapEvents(false);
+	VehicleRoot->SetSimulatePhysics(true);
 	VehicleRoot->SetEnableGravity(true);
 	VehicleRoot->SetUseCCD(true);
 	VehicleRoot->SetNotifyRigidBodyCollision(true);
 	VehicleRoot->SetVisibility(false, true);
 	VehicleRoot->SetHiddenInGame(true, true);
 	SetRootComponent(VehicleRoot);
+
+	if (!HasAnyFlags(RF_ClassDefaultObject))
+	{
+		if (UStaticMesh* DefaultCollisionMesh = LoadObject<UStaticMesh>(
+			nullptr,
+			TEXT("/Game/VehicleSim/Data/Collision/SM_V04_PhysicsProxy.SM_V04_PhysicsProxy")))
+		{
+			VehicleRoot->SetStaticMesh(DefaultCollisionMesh);
+		}
+	}
 
 	VisualRoot = AddSceneChild(this, TEXT("VisualRoot"), VehicleRoot);
 	PhysicsRoot = AddSceneChild(this, TEXT("PhysicsRoot"), VehicleRoot);
@@ -135,10 +147,23 @@ void AVehicleActor::OnConstruction(const FTransform& Transform)
 {
 	Super::OnConstruction(Transform);
 
+	if (IConsoleVariable* ConstraintSuspension = IConsoleManager::Get()
+		.FindConsoleVariable(TEXT("p.Vehicle.DisableConstraintSuspension")))
+	{
+		ConstraintSuspension->Set(1, ECVF_SetByGameSetting);
+	}
+
 	// Chaos creates its wheel and suspension simulation during construction.
 	// Configure the profile before that state is created.
 	bChaosPhysicsPrepared = false;
 	ConfigureChaosPhysics();
+	// ConfigureChaosPhysics replaces the chassis mesh with simulation disabled.
+	// Re-enable it on the instance after the profile mesh is ready, but never
+	// touch physics assets from the native class-default-object constructor.
+	if (VehicleRoot && VehicleRoot->GetStaticMesh())
+	{
+		VehicleRoot->SetSimulatePhysics(true);
+	}
 	bChaosPhysicsPrepared = true;
 }
 
@@ -276,6 +301,11 @@ void AVehicleActor::ConfigureChaosPhysics()
 					}
 				}
 			}
+			UE_LOG(LogVehicleActor, Display,
+				TEXT("Vehicle physics profile=%s chassisFloorClearance=%.3f collision=%s"),
+				*Profile->GetPathName(),
+				PreparedChassisFloorClearanceCm,
+				*CollisionMesh->GetPathName());
 		}
 	}
 	else if (UStaticMesh* DefaultCollisionMesh = LoadObject<UStaticMesh>(
