@@ -1,0 +1,61 @@
+{
+  "assetId": "V03",
+  "displayName": "Chevy Impala *Rigged* By Frigon Tech",
+  "kind": "Vehicle",
+  "sourceOnly": true,
+  "source": {
+    "page": "https://sketchfab.com/3d-models/chevy-impala-rigged-by-frigon-tech-e1c7974b8cd34697a7d651fa73d02065",
+    "author": "Frigon Tech / original model by Eques_inferno",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "downloadDate": "2026-12-07"
+  },
+  "licenseStatus": "CONFIRMED_NOT_DOWNLOADED",
+  "files": [
+    {
+      "path": "04_Licenses/LICENSE_STATUS.md",
+      "bytes": 184,
+      "sha256": "220AFC4FBD75A7CF4EBB8E84FC1D8B6D85A8D331FE05A8959DF354103C9B2A4D"
+    },
+    {
+      "path": "SOURCE.md",
+      "bytes": 886,
+      "sha256": "377A8DBC97E9D7DE791AE6B09C397C685C1E12ECE32AA1373C5F2609C6C5B3B7"
+    }
+  ],
+  "textureSummary": {
+    "count": 18,
+    "embedded": false,
+    "missing": [
+      "not_downloaded"
+    ]
+  },
+  "sourceProject": null,
+  "independentParts": {
+    "body": null,
+    "doors": [],
+    "hood": null,
+    "trunk": null,
+    "steeringWheel": null,
+    "wheels": []
+  },
+  "missingItems": [
+    "Original download not complete",
+    "Original textures pending",
+    "Independent static meshes and pivots not confirmed",
+    "Blueprint/Physics/LOD/collision production intentionally excluded"
+  ],
+  "onlineMetadata": {
+    "faces": 57104,
+    "vertices": 29143,
+    "textures": 18,
+    "riggedParts": [
+      "hood",
+      "trunk",
+      "four_doors",
+      "four_wheels",
+      "steering_wheel",
+      "gear_lever"
+    ]
+  }
+}

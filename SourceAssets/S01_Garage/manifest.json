@@ -1,0 +1,145 @@
+{
+  "assetId": "S01",
+  "displayName": "Basement Parking Garage Environment Underground",
+  "kind": "Scene",
+  "sourceOnly": true,
+  "source": {
+    "page": "https://sketchfab.com/3d-models/basement-parking-garage-environment-underground-1ce0cc998a654a408d25832ab620a5d1",
+    "author": "PolyNeast",
+    "license": "Sketchfab Free Standard",
+    "licenseUrl": "https://sketchfab.com/licenses",
+    "downloadDate": "2026-12-07"
+  },
+  "licenseStatus": "CONFIRMED",
+  "files": [
+    {
+      "path": "01_Original/basement-parking-garage-environment-underground.zip",
+      "bytes": 62563609,
+      "sha256": "03EF3921E77420037D200E70931A4BE9C8C15A564A8241AE5EA39F1DFBB7AEFF"
+    },
+    {
+      "path": "02_SourceProject/untitled.blend",
+      "bytes": 43928578,
+      "sha256": "948E8F1BF108BE4EA359C15ACFEEC202FB728808C4825230C33D888CE2EB9C1B"
+    },
+    {
+      "path": "03_Textures/ChatGPTImageMay31202602_04_04PM.png",
+      "bytes": 2646039,
+      "sha256": "A9B8DFDABA188E2671F00912804E17ACA8A56919E908201C4FF98F5E3ADD9B0F"
+    },
+    {
+      "path": "03_Textures/Grunge-Texturmitgelb-schwarzenStreifen_DownloadfürprivateNut.jpeg",
+      "bytes": 303733,
+      "sha256": "42104E6DF22556B97C8E3F8B9F7B983C8CC0E91556FFEA360C10A2D0F58CF51A"
+    },
+    {
+      "path": "03_Textures/GWCBasicSteel_BaseColor.png",
+      "bytes": 64707,
+      "sha256": "90CD6E240BD525DAFAB693FA416F51CEB0A710F80432C59D8DEE7D50A73B7734"
+    },
+    {
+      "path": "03_Textures/GWCBasicSteel_Metalness_jpg-GWCBasicSteel_Roughness_jpg@chan.duplicate-2.png",
+      "bytes": 35286,
+      "sha256": "ECEFD728CFA3AC9CAEDC21C33E688677F8C2016A15EFAA96E106BDD92119698F"
+    },
+    {
+      "path": "03_Textures/GWCBasicSteel_Metalness_jpg-GWCBasicSteel_Roughness_jpg@chan.png",
+      "bytes": 341,
+      "sha256": "DC38860236FC4BB7CEBF97A99CBE2B5864B00B8DDFEB298A0D046395185CB2EA"
+    },
+    {
+      "path": "03_Textures/GWCBasicSteel_Normal.jpeg",
+      "bytes": 7225,
+      "sha256": "C40750212B3E61C80AEE114A5579BEC00A45988FE8A3BF93506A37BED9183C62"
+    },
+    {
+      "path": "03_Textures/imagetextures.png",
+      "bytes": 2329526,
+      "sha256": "26F8594A3A67FF22A65BCAF6BFF0B68C45314E03BD5F328C7FB00DEF0A004797"
+    },
+    {
+      "path": "03_Textures/Mapgo_Huyhieukts178-1@channels=G.png",
+      "bytes": 483504,
+      "sha256": "4418BA46B928B5066C37AA6DECB4C2F1A24F161DA2B32272B275564705BEF133"
+    },
+    {
+      "path": "03_Textures/Mapgo_Huyhieukts178.jpeg",
+      "bytes": 219684,
+      "sha256": "B558979976D78E2AB84F36DBB09A4D2650A7E3365587B4494C317F509DF413A2"
+    },
+    {
+      "path": "03_Textures/metalfloor_ao@channels=B.png",
+      "bytes": 109593,
+      "sha256": "C35C9D2B9876C5BD4E2C8513D14E03915C16431F8B502BF8D503BAABEFAD2B04"
+    },
+    {
+      "path": "03_Textures/metalfloor_ao@channels=G.png",
+      "bytes": 260,
+      "sha256": "808410A3505E1CB2BAE78F6D0CC1383C7890AA060F56C1B5A87CAC74A5ED0C6D"
+    },
+    {
+      "path": "03_Textures/metalfloor_diffuseOriginal.png",
+      "bytes": 265234,
+      "sha256": "E7EDEA7EF4B15BFCB4DB30C4FA1B31FE0B43A28A348A0078F01202D1CE32852B"
+    },
+    {
+      "path": "03_Textures/metalfloor_normal.png",
+      "bytes": 351761,
+      "sha256": "84AFA3682094A809B9EFFE0C75EDE62392E98CBC7DE60F3AA128ACD1F109FECD"
+    },
+    {
+      "path": "03_Textures/Nornalmap.png",
+      "bytes": 3366371,
+      "sha256": "33355F5BD9D4B852C87BEDEA1A33CD153BEB4513C5ACFAF5C31CF2F81621295C"
+    },
+    {
+      "path": "03_Textures/reghness@channels=G.png",
+      "bytes": 1325421,
+      "sha256": "5C5AD7DCDD29EF6CFE32CF3F66E7BCEA80FE59727FFEE0A0E34CE7DFD8DC72A4"
+    },
+    {
+      "path": "03_Textures/wall02_diffuse.jpeg",
+      "bytes": 1858064,
+      "sha256": "AE782530135B6D7B4BC5EFB15192D1EBD3E46B785B0E3A075736A1666005D583"
+    },
+    {
+      "path": "03_Textures/wall02_glossiness@channels=G.png",
+      "bytes": 2952618,
+      "sha256": "F10CC0F5106ACFAD1E074F402989F2C4FA007132EB437E837497BCFE72DB09F5"
+    },
+    {
+      "path": "03_Textures/wall02_normal.jpeg",
+      "bytes": 2312692,
+      "sha256": "B1345728FD9228BED0545348B13E268E29A31303D8655AAA2AAF7DBAAE7D1D62"
+    },
+    {
+      "path": "04_Licenses/LICENSE_STATUS.md",
+      "bytes": 184,
+      "sha256": "94D8B5EC0CB915B2210CBA0F925739FAEED4F2673A88C39645DD81203A60C358"
+    },
+    {
+      "path": "SOURCE.md",
+      "bytes": 1063,
+      "sha256": "B46329311BC4AD7D30C53373E4CBA08E3001F8A3EFD24BC92DECB1CCB2A42912"
+    }
+  ],
+  "textureSummary": {
+    "count": 18,
+    "embedded": true,
+    "missing": []
+  },
+  "sourceProject": "02_SourceProject/untitled.blend",
+  "independentParts": null,
+  "missingItems": [
+    "Original archive has no README or license file",
+    "Archive contains two identical texture paths; second saved with duplicate-2 suffix",
+    "Source contains hidden unrelated car and door collections"
+  ],
+  "onlineMetadata": {
+    "faces": 80813,
+    "vertices": 37924,
+    "textures": 18,
+    "materials": 17,
+    "animations": 2
+  }
+}

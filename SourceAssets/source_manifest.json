@@ -1,0 +1,64 @@
+{
+  "branch": "source/a-v02-v03-s01-s02",
+  "sourceOnly": true,
+  "date": "2026-12-07",
+  "assets": [
+    {
+      "assetId": "V02",
+      "path": "SourceAssets/V02_SUV",
+      "files": 4,
+      "bytes": 2748.0,
+      "licenseStatus": "CONDITIONAL_PRIVATE_COURSE_USE",
+      "missingItems": [
+        "Original download not complete",
+        "Original textures pending",
+        "Bluepint/Physics/LOD/collision production intentionally excluded",
+        "Independent door/hood/trunk/wheel/steering objects not confirmed"
+      ]
+    },
+    {
+      "assetId": "V03",
+      "path": "SourceAssets/V03_Hatchback",
+      "files": 4,
+      "bytes": 2861.0,
+      "licenseStatus": "CONFIRMED_NOT_DOWNLOADED",
+      "missingItems": [
+        "Original download not complete",
+        "Original textures pending",
+        "Independent static meshes and pivots not confirmed",
+        "Blueprint/Physics/LOD/collision production intentionally excluded"
+      ]
+    },
+    {
+      "assetId": "S01",
+      "path": "SourceAssets/S01_Garage",
+      "files": 24,
+      "bytes": 125133016.0,
+      "licenseStatus": "CONFIRMED",
+      "missingItems": [
+        "Original archive has no README or license file",
+        "Archive contains two identical texture paths; second saved with duplicate-2 suffix",
+        "Source contains hidden unrelated car and door collections"
+      ]
+    },
+    {
+      "assetId": "S02",
+      "path": "SourceAssets/S02_CityRoad",
+      "files": 20,
+      "bytes": 122534861.0,
+      "licenseStatus": "CONFIRMED",
+      "missingItems": [
+        "No editable Blender project",
+        "Downloaded scene is a small street vignette rather than a full city road"
+      ]
+    }
+  ],
+  "totalFiles": 50,
+  "totalBytes": 247672165.0,
+  "productionAssetsIncluded": false,
+  "notes": [
+    "V02 and V03 source downloads are incomplete",
+    "S01 and S02 source packages are included",
+    "Repository containing original assets must remain private"
+  ]
+}

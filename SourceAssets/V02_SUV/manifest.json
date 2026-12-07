@@ -1,0 +1,54 @@
+{
+  "assetId": "V02",
+  "displayName": "Volkswagen Golf GTI 2025 Rigged",
+  "kind": "Vehicle",
+  "sourceOnly": true,
+  "source": {
+    "page": "https://www.cgtrader.com/3d-models/car/car/volkswagen-golf-gti-2025-rigged",
+    "author": "3d_molier International",
+    "license": "CGTrader Royalty Free License (no AI)",
+    "licenseUrl": "https://www.cgtrader.com/pages/terms-and-conditions",
+    "downloadDate": "2026-12-07"
+  },
+  "licenseStatus": "CONDITIONAL_PRIVATE_COURSE_USE",
+  "files": [
+    {
+      "path": "04_Licenses/LICENSE_STATUS.md",
+      "bytes": 323,
+      "sha256": "57BDE9E471E98DA69D5517B0864BB98320C311DF25E1B62A43F2838E3B269E60"
+    },
+    {
+      "path": "SOURCE.md",
+      "bytes": 759,
+      "sha256": "99E736D9DEFA93D9A7D6E35F94782FB199E1B596811A0DC6346907194D832035"
+    }
+  ],
+  "textureSummary": {
+    "count": 0,
+    "embedded": false,
+    "missing": [
+      "not_downloaded"
+    ]
+  },
+  "sourceProject": null,
+  "independentParts": {
+    "body": null,
+    "doors": [],
+    "hood": null,
+    "trunk": null,
+    "steeringWheel": null,
+    "wheels": []
+  },
+  "missingItems": [
+    "Original download not complete",
+    "Original textures pending",
+    "Bluepint/Physics/LOD/collision production intentionally excluded",
+    "Independent door/hood/trunk/wheel/steering objects not confirmed"
+  ],
+  "onlineMetadata": {
+    "faces": 261406,
+    "vertices": 276463,
+    "textures": 26,
+    "rigged": true
+  }
+}

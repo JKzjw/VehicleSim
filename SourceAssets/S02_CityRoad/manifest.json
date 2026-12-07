@@ -1,0 +1,128 @@
+{
+  "assetId": "S02",
+  "displayName": "City Scene",
+  "kind": "Scene",
+  "sourceOnly": true,
+  "source": {
+    "page": "https://sketchfab.com/3d-models/city-scene-aa9aa11d58e44826afa5f2b518a8d562",
+    "author": "abhayexe",
+    "license": "Sketchfab Free Standard",
+    "licenseUrl": "https://sketchfab.com/licenses",
+    "downloadDate": "2026-12-07"
+  },
+  "licenseStatus": "CONFIRMED",
+  "files": [
+    {
+      "path": "01_Original/city-scene.zip",
+      "bytes": 61264954,
+      "sha256": "32E6135BB50A61A2341262986F3BB216008CC517663C3E81225ED3D52D073B24"
+    },
+    {
+      "path": "02_SourceProject/Untitled.glb",
+      "bytes": 26846744,
+      "sha256": "3DB77E86625ED458B9C30DF97339F438744324DE771C1F24F555F4A7AFAAFA56"
+    },
+    {
+      "path": "03_Textures/bake_diffuse_8.jpeg",
+      "bytes": 4813962,
+      "sha256": "706BC8EF8DF9AEF7FDC93CF7A26ED9C82F676B17C37C642A94B0100AF948FFC9"
+    },
+    {
+      "path": "03_Textures/bake_metal-bake_rough_9@channels=B.jpeg",
+      "bytes": 3453913,
+      "sha256": "F8792FB92CACAB5D8ADD407F9B3AEDE1F8E6115224ED9D8869966B04F7769175"
+    },
+    {
+      "path": "03_Textures/bake_metal-bake_rough_9@channels=G.jpeg",
+      "bytes": 3581054,
+      "sha256": "57A83C86B6E86470DE6BD8EA69DD8BA049A92E92186B839803AF1A022D561D67"
+    },
+    {
+      "path": "03_Textures/bake_normal_7.jpeg",
+      "bytes": 10210631,
+      "sha256": "77D59D3E6B6A9ADA5EEDCF0A6244EFFC57B9B9E79EEFE704EB32E3A03137B4EC"
+    },
+    {
+      "path": "03_Textures/branch (1)_2.jpeg",
+      "bytes": 688440,
+      "sha256": "02D2F4810FF7204198C2285706190D7A35D703CB8728FED0A210787493FAC6F2"
+    },
+    {
+      "path": "03_Textures/branch (2)_1.jpeg",
+      "bytes": 570148,
+      "sha256": "98C2CAC3363FF2CAD2E354DBB9CA6A99E9943BDB7872499E675FC0277DDFCC4F"
+    },
+    {
+      "path": "03_Textures/Brick_Wall_sf5om0l_1K_BaseColor_11.jpeg",
+      "bytes": 1180109,
+      "sha256": "6F0140EA0026BDC50C2C145D340D9F74286CEE257C42C84CADE098E8F67E6F61"
+    },
+    {
+      "path": "03_Textures/Building_02_basecolor_5.jpeg",
+      "bytes": 1955156,
+      "sha256": "E4A1B07F281E7B31B67B9A2BEFB7BA955CE372C70949FE29D7F8D96318282617"
+    },
+    {
+      "path": "03_Textures/Building_02_metallic-Building_02_roughness_6@channels=B.jpeg",
+      "bytes": 1473217,
+      "sha256": "C04CB61209EFC006BD4AB2C6395420D9DB403E6B8C4076A3237462C79D093A72"
+    },
+    {
+      "path": "03_Textures/Building_02_metallic-Building_02_roughness_6@channels=G.jpeg",
+      "bytes": 1461285,
+      "sha256": "B8243E2F7882942A05D554ECB79F412AB2E3D10FC1DA6551F6DD56342A0F83FA"
+    },
+    {
+      "path": "03_Textures/Building_02_normal_4.jpeg",
+      "bytes": 1414991,
+      "sha256": "F17D151CE91A8B84B95A12C74116D4BBA9931376DF9C45CB1DDB648D8FB54670"
+    },
+    {
+      "path": "03_Textures/Damaged_Brick_Wall_ujykbhklw_1K_Normal_10.jpeg",
+      "bytes": 2011038,
+      "sha256": "B9A237F3E862C487EF50544CDB18D1BBD83F7B8AED29EB33173940BCF7D4B2F5"
+    },
+    {
+      "path": "03_Textures/middle-eastern-wall-dirty_albedo_12.jpeg",
+      "bytes": 1457742,
+      "sha256": "CCFF5C0FAB049BF87FBF3389141431A410E197D85544635A5249C36454BBE75D"
+    },
+    {
+      "path": "03_Textures/Untitled_0.png",
+      "bytes": 144150,
+      "sha256": "95E96C4A82049B5518523E3BE171877B17998E9574A89EF0A116EDB3E5DED759"
+    },
+    {
+      "path": "04_Licenses/LICENSE_STATUS.md",
+      "bytes": 223,
+      "sha256": "29FA9AF61CD22A7240CE164283D6E32D3485B8339869E2C06043AF97938DE60F"
+    },
+    {
+      "path": "SOURCE.md",
+      "bytes": 937,
+      "sha256": "2DD037055D92E254DEA3141BFC99C84B99B304BAAAB57C0C7B358DFEC89CEBA2"
+    }
+  ],
+  "textureSummary": {
+    "count": 14,
+    "embedded": false,
+    "missing": []
+  },
+  "sourceProject": "02_SourceProject/Untitled.glb",
+  "independentParts": null,
+  "missingItems": [
+    "No editable Blender project",
+    "Downloaded scene is a small street vignette rather than a full city road"
+  ],
+  "onlineMetadata": {
+    "faces": 238796,
+    "vertices": 125335,
+    "textures": 14,
+    "materials": 6,
+    "dimensionsMeters": [
+      8.0994,
+      9.5847,
+      5.281
+    ]
+  }
+}
