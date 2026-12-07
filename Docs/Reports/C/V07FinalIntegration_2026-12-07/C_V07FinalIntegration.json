@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "date": "2026-12-07",
+  "owner": "C",
+  "engineVersion": "5.8.4",
+  "baseline": {
+    "branch": "verify/g1-final-0440-v05fix",
+    "commit": "23c15e3392956fc8657706b431aeaf68ba94aacc"
+  },
+  "branch": "codex/v07-final-integration",
+  "assets": {
+    "bodyLfsOid": "dee01df34d19cc1a699a9e3a65bfe36681546c17cb30e829a397fdde1162d755",
+    "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V07",
+    "vehicleProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V07",
+    "physicsProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V07",
+    "collisionMesh": "/Game/VehicleSim/Data/Collision/SM_V07_PhysicsProxy",
+    "simpleCollisionBoxes": 4,
+    "collisionTriangles": 48,
+    "visualParts": 12,
+    "registryAssetIds": ["V01", "V04", "V05", "V06", "V07"]
+  },
+  "physics": {
+    "status": "PASS",
+    "peakSpeedKmh": 23.447,
+    "distanceCm": 766.782,
+    "yawDeltaDegrees": 23.025,
+    "groundedWheels": 4,
+    "reset": "PASS",
+    "resetGroundZ": 0.0
+  },
+  "environment": {
+    "status": "PASS",
+    "wallImpulse": 2495219.0,
+    "podiumImpulse": 2535001.75,
+    "wallReset": "PASS",
+    "podiumReset": "PASS"
+  },
+  "headOn": {
+    "status": "PASS",
+    "collisionEvents": 2,
+    "closingSpeedKmh": 61.2,
+    "symmetricImpulse": true,
+    "resetSpeedKmh": 0.0
+  },
+  "parameterBehavior": {
+    "status": "PASS",
+    "mass": "PASS",
+    "torque": "PASS",
+    "brake": "PASS",
+    "friction": "PASS",
+    "suspension": "PASS"
+  },
+  "parameterUI": {
+    "status": "PASS",
+    "controls": 5,
+    "telemetryConfirmed": true,
+    "telemetryMassKg": 2100.0,
+    "telemetryFriction": 2.2,
+    "resolution": [1280, 720]
+  },
+  "partControl": {
+    "status": "PASS",
+    "partsTested": 7
+  },
+  "stage5Regression": "PASS",
+  "packaging": {
+    "status": "PASS",
+    "editorTargetBuild": "PASS",
+    "gameTargetBuild": "PASS",
+    "buildCookRun": "PASS",
+    "ignoreCookErrors": false,
+    "cookTotalPackages": 1265,
+    "cookPackages": 1258,
+    "cookPackageFailures": 0,
+    "cookErrors": 0,
+    "cookWarnings": 0,
+    "stage": "PASS",
+    "pak": "PASS",
+    "archive": "PASS",
+    "archivePath": "Saved/Package_Final11/Windows",
+    "packagedFiles": 66,
+    "packagedBytes": 1191770165,
+    "pakBytes": 11271220,
+    "iostoreContainer": "VehicleSim-Windows",
+    "packagedIostoreChunks": 3218,
+    "packagedRuntime": "PASS",
+    "loadedMap": "/Game/VehicleSim/Art/Scenes/S03_Showroom/L_S03_Showroom",
+    "packagedPhysicsBridge": {
+      "status": "PASS",
+      "V04": {
+        "status": "PASS",
+        "peakSpeedKmh": 10.99,
+        "speedAfterBrakeKmh": 0.0,
+        "groundedWheels": 4
+      },
+      "V05": {
+        "status": "PASS",
+        "peakSpeedKmh": 37.34,
+        "speedAfterBrakeKmh": 0.69,
+        "groundedWheels": 4
+      },
+      "V06": {
+        "status": "PASS",
+        "peakSpeedKmh": 24.2,
+        "speedAfterBrakeKmh": 0.0,
+        "groundedWheels": 4
+      },
+      "V07": {
+        "status": "PASS",
+        "peakSpeedKmh": 23.62,
+        "speedAfterBrakeKmh": 0.0,
+        "groundedWheels": 4
+      }
+    },
+    "realRhiPhysicsBridge": {
+      "status": "PASS",
+      "vehicleId": "V07",
+      "peakSpeedKmh": 23.47,
+      "speedAfterBrakeKmh": 0.0,
+      "resetBehavior": "PASS",
+      "groundedWheels": 4
+    }
+  },
+  "springConfigurationWarningCount": 0,
+  "cdOConstructionErrorCount": 0,
+  "packagedCriticalErrorCount": 0,
+  "knownRemaining": [
+    "B still owns V07 final visual, lighting, LOD performance, tangent cleanup, and material sign-off.",
+    "The steering wheel remains procedural placeholder geometry.",
+    "A still owns final merge, release packaging policy, and overall sign-off."
+  ],
+  "evidence": {
+    "reports": "Docs/Reports/C/V07FinalIntegration_2026-12-07",
+    "packagedRegressions": "Docs/Reports/C/V07FinalIntegration_2026-12-07/PackagedFinal11",
+    "logs": "Docs/Logs/C/V07FinalIntegration_2026-12-07",
+    "screenshot": "Docs/Images/C/V07FinalIntegration_2026-12-07/C_V07ParameterUI.png"
+  }
+}

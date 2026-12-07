@@ -67,15 +67,6 @@ UVehicleChaosWheelRear::UVehicleChaosWheelRear()
 
 UVehicleChaosPhysicsComponent::UVehicleChaosPhysicsComponent()
 {
-	// Static-mesh vehicles cannot use skeletal-wheel constraint suspension.
-	// Set this before component registration so the Chaos vehicle is created
-	// through the force-based suspension path from its first physics state.
-	if (IConsoleVariable* ConstraintSuspension = IConsoleManager::Get()
-		.FindConsoleVariable(TEXT("p.Vehicle.DisableConstraintSuspension")))
-	{
-		ConstraintSuspension->Set(1, ECVF_SetByGameSetting);
-	}
-
 	bMechanicalSimEnabled = true;
 	bSuspensionEnabled = true;
 	bWheelFrictionEnabled = true;

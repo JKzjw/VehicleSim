@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "testKind": "real_chaos_vehicle_s03_reset",
+  "vehicleId": "V04",
+  "xyDeltaCm": [-0.169, -1.769],
+  "yawDeltaDegrees": 0.326,
+  "speedKmh": -0.041,
+  "groundedWheels": 4,
+  "groundZ": 0.000,
+  "maxContactDeltaZ": 0.000
+}

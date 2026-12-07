@@ -31,6 +31,9 @@ namespace
 	constexpr float MinimumBrakeSpeedDropKmh = 0.75f;
 	constexpr float MinimumSteerYawDegrees = 3.0f;
 	constexpr float DriveMeasureSeconds = 2.5f;
+	constexpr float SteerStageTimeoutSeconds = 1.5f;
+	constexpr float PostSteerSettleSeconds = 0.5f;
+	constexpr float BrakeSetupSeconds = 2.5f;
 	constexpr int32 RequiredGroundedWheels = 4;
 	// V04 suspension settling varies by roughly 0.1 cm between identical runs.
 	// Keep a stable tolerance while the four-wheel contact and pose checks stay strict.
@@ -40,6 +43,7 @@ namespace
 	constexpr float MaxAllowedAngularSpeedDegreesPerSecond = 360.0f;
 	constexpr float DefaultDriveThrottleRampSeconds = 1.0f;
 	constexpr float ResetCalibrationSeconds = 4.0f;
+	constexpr float ResetRecoverySeconds = 2.0f;
 	constexpr float ResetSettleSeconds = 2.0f;
 
 	AStaticMeshActor* FindS03CollisionProxyPhysics(UWorld* World)
@@ -542,7 +546,11 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 				TEXT("V04_PHYSICS_BRIDGE_DIAGNOSTIC: injected root velocity -500 cm/s"));
 		}
 
-		Phase = 3;
+		IVehicleControlInterface::Execute_ResetVehicle(
+			TestVehicle,
+			ResetReferenceTransform);
+		SetDriveInput(0.0f, 0.0f, 0.0f, false);
+		Phase = 11;
 		PhaseElapsedSeconds = 0.0;
 		PeakDriveSpeedKmh = 0.0f;
 		DriveDistanceCm = 0.0f;
@@ -550,6 +558,17 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 		bTraceDriveSamples = FParse::Param(
 			FCommandLine::Get(),
 			TEXT("CPhysicsTraceDrive"));
+		return;
+	}
+
+	if (Phase == 11)
+	{
+		SetDriveInput(0.0f, 0.0f, 0.0f, false);
+		if (PhaseElapsedSeconds >= PostSteerSettleSeconds)
+		{
+			Phase = 3;
+			PhaseElapsedSeconds = 0.0;
+		}
 		return;
 	}
 
@@ -642,21 +661,53 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 	if (Phase == 4)
 	{
 		SetDriveInput(0.45f, 0.0f, 0.9f, false);
-		if (PhaseElapsedSeconds >= 1.5)
+		EndYawDegrees = TestVehicle->GetActorRotation().Yaw;
+		const float YawDelta = FMath::Abs(
+			FMath::FindDeltaAngleDegrees(
+				StartYawDegrees,
+				EndYawDegrees));
+		if (YawDelta >= MinimumSteerYawDegrees
+			|| PhaseElapsedSeconds >= SteerStageTimeoutSeconds)
 		{
 			LogVehiclePhysicsDiagnostics(TEXT("steer"));
-			EndYawDegrees = TestVehicle->GetActorRotation().Yaw;
 			UE_LOG(LogV04PhysicsBridge, Display,
 				TEXT("V04_PHYSICS_BRIDGE_TRACE: steer location=%s velocity=%s yaw=%.3f"),
 				*TestVehicle->GetActorLocation().ToCompactString(),
 				*TestVehicle->GetVelocity().ToCompactString(),
 				EndYawDegrees);
-			const float YawDelta = FMath::Abs(
-				FMath::FindDeltaAngleDegrees(
-					StartYawDegrees,
-					EndYawDegrees));
 			bSteerPassed = YawDelta >= MinimumSteerYawDegrees;
+			IVehicleControlInterface::Execute_ResetVehicle(
+				TestVehicle,
+				ResetReferenceTransform);
+			SetDriveInput(0.0f, 0.0f, 0.0f, false);
+			Phase = 9;
+			PhaseElapsedSeconds = 0.0;
+		}
+		return;
+	}
+
+	if (Phase == 9)
+	{
+		SetDriveInput(0.0f, 0.0f, 0.0f, false);
+		if (PhaseElapsedSeconds >= PostSteerSettleSeconds)
+		{
+			Phase = 10;
+			PhaseElapsedSeconds = 0.0;
+		}
+		return;
+	}
+
+	if (Phase == 10)
+	{
+		SetDriveInput(0.8f, 0.0f, 0.0f, false);
+		if (PhaseElapsedSeconds >= BrakeSetupSeconds)
+		{
 			SpeedBeforeBrakeKmh = GetForwardSpeedKmh();
+			UE_LOG(LogV04PhysicsBridge, Display,
+				TEXT("V04_PHYSICS_BRIDGE_TRACE: brake_setup location=%s velocity=%s speed=%.3f"),
+				*TestVehicle->GetActorLocation().ToCompactString(),
+				*TestVehicle->GetVelocity().ToCompactString(),
+				SpeedBeforeBrakeKmh);
 			Phase = 5;
 			PhaseElapsedSeconds = 0.0;
 		}
@@ -700,6 +751,20 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 	{
 		SetDriveInput(0.0f, 0.0f, 0.0f, false);
 		if (PhaseElapsedSeconds >= 0.5)
+		{
+			IVehicleControlInterface::Execute_ResetVehicle(
+				TestVehicle,
+				ResetReferenceTransform);
+			Phase = 12;
+			PhaseElapsedSeconds = 0.0;
+		}
+		return;
+	}
+
+	if (Phase == 12)
+	{
+		SetDriveInput(0.0f, 1.0f, 0.0f, false);
+		if (PhaseElapsedSeconds >= ResetRecoverySeconds)
 		{
 			IVehicleControlInterface::Execute_ResetVehicle(
 				TestVehicle,

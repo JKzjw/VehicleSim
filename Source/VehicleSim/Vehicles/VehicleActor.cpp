@@ -14,7 +14,6 @@
 #include "PhysicsEngine/BodySetup.h"
 #include "PhysicsEngine/BoxElem.h"
 #include "PhysicsEngine/ConvexElem.h"
-#include "UObject/ConstructorHelpers.h"
 #include "Vehicles/VehicleChaosPhysicsComponent.h"
 #include "Vehicles/VehiclePartController.h"
 
@@ -77,20 +76,12 @@ AVehicleActor::AVehicleActor()
 	VehicleRoot->SetCollisionObjectType(ECC_Vehicle);
 	VehicleRoot->SetCollisionResponseToAllChannels(ECR_Block);
 	VehicleRoot->SetGenerateOverlapEvents(false);
-	VehicleRoot->SetSimulatePhysics(true);
 	VehicleRoot->SetEnableGravity(true);
 	VehicleRoot->SetUseCCD(true);
 	VehicleRoot->SetNotifyRigidBodyCollision(true);
 	VehicleRoot->SetVisibility(false, true);
 	VehicleRoot->SetHiddenInGame(true, true);
 	SetRootComponent(VehicleRoot);
-
-	static ConstructorHelpers::FObjectFinder<UStaticMesh> DefaultCollisionMesh(
-		TEXT("/Game/VehicleSim/Data/Collision/SM_V04_PhysicsProxy.SM_V04_PhysicsProxy"));
-	if (DefaultCollisionMesh.Succeeded())
-	{
-		VehicleRoot->SetStaticMesh(DefaultCollisionMesh.Object);
-	}
 
 	VisualRoot = AddSceneChild(this, TEXT("VisualRoot"), VehicleRoot);
 	PhysicsRoot = AddSceneChild(this, TEXT("PhysicsRoot"), VehicleRoot);
@@ -286,6 +277,16 @@ void AVehicleActor::ConfigureChaosPhysics()
 				}
 			}
 		}
+	}
+	else if (UStaticMesh* DefaultCollisionMesh = LoadObject<UStaticMesh>(
+		nullptr,
+		TEXT("/Game/VehicleSim/Data/Collision/SM_V04_PhysicsProxy.SM_V04_PhysicsProxy")))
+	{
+		VehicleRoot->SetSimulatePhysics(false);
+		VehicleRoot->SetStaticMesh(DefaultCollisionMesh);
+		VehicleRoot->SetCollisionEnabled(ECollisionEnabled::QueryAndPhysics);
+		VehicleRoot->SetCollisionObjectType(ECC_Vehicle);
+		VehicleRoot->SetCollisionResponseToAllChannels(ECR_Block);
 	}
 
 	ChaosVehicleMovement->SetUpdatedComponent(VehicleRoot);

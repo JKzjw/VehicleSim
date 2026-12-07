@@ -1,0 +1,214 @@
+{
+  "status": "PASS",
+  "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V07.BP_Vehicle_V07",
+  "vehicleProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V07.DA_VehicleProfile_V07",
+  "physicsProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V07.DA_VehiclePhysics_V07",
+  "collisionMesh": "/Game/VehicleSim/Data/Collision/SM_V07_PhysicsProxy.SM_V07_PhysicsProxy",
+  "wheelRadiusMeters": 0.33399999141693115,
+  "registryAssetIds": [
+    "V04",
+    "V05",
+    "V06",
+    "V01",
+    "V07"
+  ],
+  "componentResults": {
+    "Body": {
+      "parent": "VisualRoot",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Body.SM_V07_Body",
+      "parentOk": true,
+      "meshOk": true,
+      "collisionValue": "<CollisionEnabled.NO_COLLISION: 0>",
+      "collisionDisabled": true
+    },
+    "Door_FL": {
+      "parent": "Hinge_Door_FL",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Door_FL.SM_V07_Door_FL",
+      "parentOk": true,
+      "meshOk": true,
+      "collisionValue": "<CollisionEnabled.NO_COLLISION: 0>",
+      "collisionDisabled": true
+    },
+    "Door_FR": {
+      "parent": "Hinge_Door_FR",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Door_FR.SM_V07_Door_FR",
+      "parentOk": true,
+      "meshOk": true,
+      "collisionValue": "<CollisionEnabled.NO_COLLISION: 0>",
+      "collisionDisabled": true
+    },
+    "Door_RL": {
+      "parent": "Hinge_Door_RL",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Door_RL.SM_V07_Door_RL",
+      "parentOk": true,
+      "meshOk": true,
+      "collisionValue": "<CollisionEnabled.NO_COLLISION: 0>",
+      "collisionDisabled": true
+    },
+    "Door_RR": {
+      "parent": "Hinge_Door_RR",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Door_RR.SM_V07_Door_RR",
+      "parentOk": true,
+      "meshOk": true,
+      "collisionValue": "<CollisionEnabled.NO_COLLISION: 0>",
+      "collisionDisabled": true
+    },
+    "Hood": {
+      "parent": "Hinge_Hood",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Hood.SM_V07_Hood",
+      "parentOk": true,
+      "meshOk": true,
+      "collisionValue": "<CollisionEnabled.NO_COLLISION: 0>",
+      "collisionDisabled": true
+    },
+    "Trunk": {
+      "parent": "Hinge_Trunk",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Trunk.SM_V07_Trunk",
+      "parentOk": true,
+      "meshOk": true,
+      "collisionValue": "<CollisionEnabled.NO_COLLISION: 0>",
+      "collisionDisabled": true
+    },
+    "SteeringWheel": {
+      "parent": "SteeringWheelPivot",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_SteeringWheel.SM_V07_SteeringWheel",
+      "parentOk": true,
+      "meshOk": true,
+      "collisionValue": "<CollisionEnabled.NO_COLLISION: 0>",
+      "collisionDisabled": true
+    },
+    "Wheel_FL": {
+      "parent": "WheelFL_Spin",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Wheel_FL.SM_V07_Wheel_FL",
+      "parentOk": true,
+      "meshOk": true,
+      "collisionValue": "<CollisionEnabled.NO_COLLISION: 0>",
+      "collisionDisabled": true
+    },
+    "Wheel_FR": {
+      "parent": "WheelFR_Spin",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Wheel_FR.SM_V07_Wheel_FR",
+      "parentOk": true,
+      "meshOk": true,
+      "collisionValue": "<CollisionEnabled.NO_COLLISION: 0>",
+      "collisionDisabled": true
+    },
+    "Wheel_RL": {
+      "parent": "WheelRL_Spin",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Wheel_RL.SM_V07_Wheel_RL",
+      "parentOk": true,
+      "meshOk": true,
+      "collisionValue": "<CollisionEnabled.NO_COLLISION: 0>",
+      "collisionDisabled": true
+    },
+    "Wheel_RR": {
+      "parent": "WheelRR_Spin",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Wheel_RR.SM_V07_Wheel_RR",
+      "parentOk": true,
+      "meshOk": true,
+      "collisionValue": "<CollisionEnabled.NO_COLLISION: 0>",
+      "collisionDisabled": true
+    }
+  },
+  "partDefinitions": {
+    "BODY": {
+      "componentName": "Body",
+      "motionType": "STATIC",
+      "axis": "Z",
+      "maxValue": 0.0,
+      "enabled": true
+    },
+    "DOOR_FL": {
+      "componentName": "Door_FL",
+      "motionType": "HINGE",
+      "axis": "Z",
+      "maxValue": -70.0,
+      "enabled": true
+    },
+    "DOOR_FR": {
+      "componentName": "Door_FR",
+      "motionType": "HINGE",
+      "axis": "Z",
+      "maxValue": 70.0,
+      "enabled": true
+    },
+    "DOOR_RL": {
+      "componentName": "Door_RL",
+      "motionType": "HINGE",
+      "axis": "Z",
+      "maxValue": -70.0,
+      "enabled": true
+    },
+    "DOOR_RR": {
+      "componentName": "Door_RR",
+      "motionType": "HINGE",
+      "axis": "Z",
+      "maxValue": 70.0,
+      "enabled": true
+    },
+    "HOOD": {
+      "componentName": "Hood",
+      "motionType": "HINGE",
+      "axis": "X",
+      "maxValue": 55.0,
+      "enabled": true
+    },
+    "TRUNK": {
+      "componentName": "Trunk",
+      "motionType": "HINGE",
+      "axis": "X",
+      "maxValue": 80.0,
+      "enabled": true
+    },
+    "WHEEL_FL": {
+      "componentName": "Wheel_FL",
+      "motionType": "STEER_SPIN",
+      "axis": "Y",
+      "maxValue": 0.0,
+      "enabled": true
+    },
+    "WHEEL_FR": {
+      "componentName": "Wheel_FR",
+      "motionType": "STEER_SPIN",
+      "axis": "Y",
+      "maxValue": 0.0,
+      "enabled": true
+    },
+    "WHEEL_RL": {
+      "componentName": "Wheel_RL",
+      "motionType": "SPIN",
+      "axis": "Y",
+      "maxValue": 0.0,
+      "enabled": true
+    },
+    "WHEEL_RR": {
+      "componentName": "Wheel_RR",
+      "motionType": "SPIN",
+      "axis": "Y",
+      "maxValue": 0.0,
+      "enabled": true
+    },
+    "STEERING_WHEEL": {
+      "componentName": "SteeringWheel",
+      "motionType": "ROTATE",
+      "axis": "X",
+      "maxValue": 180.0,
+      "enabled": true
+    }
+  },
+  "physicsValues": {
+    "massKg": 2059.0,
+    "centerOfMass": [
+      -175.0,
+      0.0,
+      45.0
+    ],
+    "chassisFloorClearanceCm": 13.0,
+    "wheelRadiusCm": 33.40000534057617,
+    "maxEngineTorqueNm": 640.0,
+    "maxBrakeTorqueNm": 3800.0
+  },
+  "simpleCollisionBoxCount": 4,
+  "collisionTriangles": 48,
+  "failures": []
+}
