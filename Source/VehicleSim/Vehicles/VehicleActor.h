@@ -278,6 +278,8 @@ private:
 	float SmoothedSteeringInput = 0.0f;
 	float AccumulatedWheelSpinDegrees = 0.0f;
 	float CurrentFrontWheelAngleDegrees = 0.0f;
+	float PreparedChassisFloorClearanceCm = 30.0f;
+	bool bChaosPhysicsPrepared = false;
 
 	FTransform WheelFLSteerRestTransform = FTransform::Identity;
 	FTransform WheelFRSteerRestTransform = FTransform::Identity;
@@ -290,8 +292,6 @@ private:
 	FTransform HoodHingeImpactRestTransform = FTransform::Identity;
 	float ImpactDeformationAlpha = 0.0f;
 	bool bImpactDeformationApplied = false;
-	float PreparedChassisFloorClearanceCm = 30.0f;
-	bool bChaosPhysicsPrepared = false;
 	bool bResetCorrectionPending = false;
 	FTimerHandle ResetCorrectionTimer;
 	FTransform PendingResetTransform = FTransform::Identity;

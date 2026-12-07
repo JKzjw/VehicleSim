@@ -46,7 +46,9 @@ private:
 	FName TargetVehicleId = NAME_None;
 	double PhaseElapsedSeconds = 0.0;
 	double TotalElapsedSeconds = 0.0;
+	double NextDriveTraceSeconds = 0.0;
 	bool bCompleted = false;
+	bool bTraceDriveSamples = false;
 
 	bool bSceneSpawned = false;
 	bool bSpawnInsideSceneBounds = false;

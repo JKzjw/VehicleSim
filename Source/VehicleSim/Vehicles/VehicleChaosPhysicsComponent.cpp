@@ -269,6 +269,14 @@ void UVehicleChaosPhysicsComponent::ApplyVehicleProfile(
 	PhysicsProfile = const_cast<UVehiclePhysicsProfileDataAsset*>(Profile);
 	Mass = FMath::Max(Profile->MassKg, 1.0f);
 	CenterOfMassOverride = Profile->CenterOfMass;
+	int32 CenterOfMassZOverrideCm = 0;
+	if (FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CPhysicsCenterOfMassZCm="),
+		CenterOfMassZOverrideCm))
+	{
+		CenterOfMassOverride.Z = static_cast<float>(CenterOfMassZOverrideCm);
+	}
 	ChassisWidth = FMath::Max(Profile->ChassisWidthCm, 1.0f);
 	ChassisHeight = FMath::Max(Profile->ChassisHeightCm, 1.0f);
 	DragCoefficient = FMath::Max(Profile->DragCoefficient, 0.0f);
@@ -782,6 +790,29 @@ bool UVehicleChaosPhysicsComponent::SetPhysicsParameter_Implementation(
 	{
 		RearSuspensionDamping = FMath::Clamp(Value, 0.0f, 1.0f);
 		return SetWheelParameterByAxle(ParameterId, Value, false);
+	}
+	if (ParameterId == TEXT("wheel_load_ratio"))
+	{
+		if (Value < 0.0f || Value > 1.0f)
+		{
+			return false;
+		}
+		WheelLoadRatio = Value;
+		for (int32 WheelIndex = 0; WheelIndex < Wheels.Num(); ++WheelIndex)
+		{
+			const bool bFront =
+				WheelIndex == FrontLeftWheel
+				|| WheelIndex == FrontRightWheel;
+			ApplyWheelSuspension(
+				WheelIndex,
+				bFront ? FrontSuspensionStiffness : RearSuspensionStiffness,
+				bFront ? FrontSuspensionDamping : RearSuspensionDamping,
+				WheelLoadRatio,
+				DefaultSuspensionPreload,
+				DefaultSuspensionMaxRaise,
+				DefaultSuspensionMaxDrop);
+		}
+		return true;
 	}
 	if (ParameterId == TEXT("max_steering_angle_deg"))
 	{

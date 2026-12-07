@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "date": "2026-12-07",
+  "owner": "C",
+  "engineVersion": "5.8.4",
+  "baseline": {
+    "branch": "feat/g1-final-integration",
+    "commit": "0440e27a00afbfd82ea72f9cd476116e43fd9e53",
+    "sourcePatchFrom": "481828256e56dd5cd00b6a38f1f3bc634c12106e"
+  },
+  "outputBranch": "codex/g1-c-final-supplement",
+  "build": {
+    "status": "PASS",
+    "unity": true,
+    "dllBytes": 902144,
+    "dllSha256": "5F0EDA41C11B0E91EDA328231736A90A50EB8505748F7E798F9749B3B399D343"
+  },
+  "rootCauses": [
+    "Incomplete Git LFS materialization produced invalid packages and unusable V05/V06 drive results.",
+    "C runtime Profile and COM-relative spring setup were not fully applied before driving.",
+    "The torque acceptance probe left the engine at 420 Nm instead of restoring the selected vehicle profile.",
+    "CPhysicsDisableS03CollisionProxy was evaluated before TestVehicle assignment and therefore did nothing."
+  ],
+  "driving": {
+    "V04": {
+      "status": "PASS",
+      "peakSpeedKmh": 11.128,
+      "distanceCm": 336.560,
+      "groundedWheels": 4,
+      "reset": "PASS"
+    },
+    "V05": {
+      "status": "PASS",
+      "peakSpeedKmh": 27.955,
+      "distanceCm": 658.062,
+      "groundedWheels": 4,
+      "reset": "PASS"
+    },
+    "V06": {
+      "status": "PASS",
+      "peakSpeedKmh": 20.671,
+      "distanceCm": 526.380,
+      "groundedWheels": 4,
+      "reset": "PASS"
+    }
+  },
+  "proxyComparison": {
+    "V05": {
+      "proxyOn": {
+        "status": "PASS",
+        "peakSpeedKmh": 27.955
+      },
+      "isolatedDebugFloor": {
+        "status": "PASS",
+        "peakSpeedKmh": 28.016
+      }
+    },
+    "V06": {
+      "proxyOn": {
+        "status": "PASS",
+        "peakSpeedKmh": 20.671
+      },
+      "isolatedDebugFloor": {
+        "status": "PASS",
+        "peakSpeedKmh": 21.293
+      }
+    }
+  },
+  "environment": {
+    "V04": "PASS",
+    "V05": "PASS",
+    "V06": "PASS"
+  },
+  "headOn": {
+    "V04": {
+      "status": "PASS",
+      "closingSpeedKmh": 61.200,
+      "collisionEvents": 2
+    },
+    "V05": {
+      "status": "PASS",
+      "closingSpeedKmh": 61.200,
+      "collisionEvents": 2
+    }
+  },
+  "parameterBehavior": {
+    "V05": "PASS",
+    "V06": "PASS"
+  },
+  "springConfigurationWarningCount": 0,
+  "knownRemaining": [
+    "Remote Git LFS object for Content/VehicleSim/Art/Vehicles/V07_Wagon/Meshes/SM_V07_Body.uasset remains missing.",
+    "B still owns final V05/V06 visual, LOD, lighting, and performance sign-off."
+  ],
+  "evidence": {
+    "reports": "Docs/Reports/C/G1_FinalSupplement_2026-12-07",
+    "logs": "Docs/Logs/C/G1_FinalSupplement_2026-12-07"
+  }
+}

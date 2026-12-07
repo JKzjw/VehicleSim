@@ -50,10 +50,9 @@ namespace
 		return nullptr;
 	}
 
-	void EnsureS03CollisionProxyRuntimeShapeHeadOn(UWorld* World)
+	void EnsureHeadOnS03CollisionProxyRuntimeShape(UWorld* World)
 	{
-		AStaticMeshActor* CollisionProxy =
-			FindS03CollisionProxyHeadOn(World);
+		AStaticMeshActor* CollisionProxy = FindHeadOnS03CollisionProxy(World);
 		UStaticMeshComponent* Component = CollisionProxy
 			? CollisionProxy->GetStaticMeshComponent()
 			: nullptr;
@@ -78,7 +77,7 @@ namespace
 		}
 	}
 
-	void StopVehicle(AVehicleActor* Vehicle)
+	void StopHeadOnVehicle(AVehicleActor* Vehicle)
 	{
 		if (!Vehicle)
 		{
@@ -155,6 +154,9 @@ namespace
 				Vehicle->GetActorForwardVector()) * 1.15f);
 	}
 }
+}
+
+using namespace HeadOnValidation;
 
 AVehicleV04HeadOnRunner::AVehicleV04HeadOnRunner()
 {
@@ -246,7 +248,7 @@ void AVehicleV04HeadOnRunner::StartScene()
 		return;
 	}
 
-	EnsureS03CollisionProxyRuntimeShapeHeadOn(World);
+	EnsureHeadOnS03CollisionProxyRuntimeShape(World);
 	VehicleA = Vehicles[0];
 	VehicleB = Vehicles[1];
 	VehicleA->EnsurePhysicsReadyForAcceptance();
@@ -371,8 +373,8 @@ void AVehicleV04HeadOnRunner::Tick(float DeltaSeconds)
 	{
 		bVisualDeformationA = VehicleA->HasImpactDeformation();
 		bVisualDeformationB = VehicleB->HasImpactDeformation();
-		StopVehicle(VehicleA);
-		StopVehicle(VehicleB);
+		StopHeadOnVehicle(VehicleA);
+		StopHeadOnVehicle(VehicleB);
 		IVehicleControlInterface::Execute_ResetVehicle(VehicleA, InitialA);
 		IVehicleControlInterface::Execute_ResetVehicle(VehicleB, InitialB);
 		ResetImmediateSpeedAKmh = VehicleA->GetVelocity().Size() * 0.036f;
@@ -420,8 +422,11 @@ void AVehicleV04HeadOnRunner::HandleVehicleAHit(
 		if (bVisualizationMode && !bScreenshotRequested)
 		{
 			bScreenshotRequested = true;
+			const FString ScreenshotName = FString::Printf(
+				TEXT("C_%sHeadOn_Impact"),
+				*TargetVehicleIdA.ToString());
 			FScreenshotRequest::RequestScreenshot(
-				TEXT("C_V04HeadOn_Impact"),
+				ScreenshotName,
 				false,
 				false);
 		}
@@ -460,8 +465,11 @@ void AVehicleV04HeadOnRunner::HandleVehicleBHit(
 		if (bVisualizationMode && !bScreenshotRequested)
 		{
 			bScreenshotRequested = true;
+			const FString ScreenshotName = FString::Printf(
+				TEXT("C_%sHeadOn_Impact"),
+				*TargetVehicleIdA.ToString());
 			FScreenshotRequest::RequestScreenshot(
-				TEXT("C_V04HeadOn_Impact"),
+				ScreenshotName,
 				false,
 				false);
 		}

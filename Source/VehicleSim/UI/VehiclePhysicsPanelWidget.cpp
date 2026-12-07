@@ -483,7 +483,7 @@ void UVehiclePhysicsPanelWidget::RunAutomatedAcceptance(float DeltaSeconds)
 			const bool bPassed =
 				FMath::IsNearlyEqual(Telemetry.MassKg, 2100.0f, 1.0f)
 				&& FMath::IsNearlyEqual(Telemetry.CurrentFriction, 2.2f, 0.05f);
-			SaveAcceptanceReport(bPassed);
+			SaveAcceptanceReport(bPassed, Telemetry);
 			ScreenshotCountdown = -2.0f;
 		}
 	}
@@ -502,7 +502,9 @@ void UVehiclePhysicsPanelWidget::RunAutomatedAcceptance(float DeltaSeconds)
 	}
 }
 
-void UVehiclePhysicsPanelWidget::SaveAcceptanceReport(bool bPassed)
+void UVehiclePhysicsPanelWidget::SaveAcceptanceReport(
+	bool bPassed,
+	const FVehicleTelemetry& Telemetry)
 {
 	bReportSaved = true;
 	const FString VehicleId = GetVehicleAssetId().IsEmpty()
