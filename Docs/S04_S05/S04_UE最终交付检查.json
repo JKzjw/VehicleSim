@@ -1,0 +1,240 @@
+{
+  "status": "PASS",
+  "assetId": "S04",
+  "levelPath": "/Game/VehicleSim/Art/Scenes/S04_Bridge/L_S04_Bridge",
+  "levelActorCount": 35,
+  "levelLocalActorCount": 35,
+  "checks": {
+    "levelLoaded": true,
+    "visualScalePassed": true,
+    "visualMaterialSlotsPassed": true,
+    "visualCollisionDisabled": true,
+    "collisionProxyActorsPresent": true,
+    "collisionPreviewEnabled": true,
+    "spawnPointClassAndLabelsPassed": true,
+    "cameraCountAtLeastThree": true,
+    "actorScaleNormalized": true
+  },
+  "visualMeshes": {
+    "SM_S04_Visual": {
+      "path": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Meshes/SM_S04_Visual.SM_S04_Visual",
+      "triangles": 448416,
+      "vertices": 509359,
+      "dimensionsM": [
+        79.5154,
+        12.0324,
+        23.218
+      ],
+      "expectedDimensionsM": [
+        12.0324,
+        79.5154,
+        23.218
+      ],
+      "scaleRatio": 1.0,
+      "scalePassed": true,
+      "slotCount": 6,
+      "missingMaterialSlots": []
+    },
+    "SM_S04_Visual_2": {
+      "path": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Meshes/SM_S04_Visual_2.SM_S04_Visual_2",
+      "triangles": 558674,
+      "vertices": 1367384,
+      "dimensionsM": [
+        366.5,
+        520.0,
+        54.675
+      ],
+      "expectedDimensionsM": [
+        520.0,
+        366.5,
+        54.675
+      ],
+      "scaleRatio": 1.0,
+      "scalePassed": true,
+      "slotCount": 12,
+      "missingMaterialSlots": []
+    }
+  },
+  "collisionMeshes": {
+    "SM_S04_COL_Ground": {
+      "path": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Ground.SM_S04_COL_Ground",
+      "triangles": 24,
+      "vertices": 48,
+      "dimensionsM": [
+        366.5,
+        520.0,
+        0.7
+      ],
+      "expectedDimensionsM": [
+        520.0,
+        366.5,
+        0.7
+      ],
+      "scaleRatio": 1.0,
+      "scalePassed": true,
+      "slotCount": 1,
+      "missingMaterialSlots": []
+    },
+    "SM_S04_COL_Bridge": {
+      "path": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Bridge.SM_S04_COL_Bridge",
+      "triangles": 96,
+      "vertices": 192,
+      "dimensionsM": [
+        75.0,
+        10.8,
+        16.95
+      ],
+      "expectedDimensionsM": [
+        10.8,
+        75.0,
+        16.95
+      ],
+      "scaleRatio": 1.0,
+      "scalePassed": true,
+      "slotCount": 1,
+      "missingMaterialSlots": []
+    },
+    "SM_S04_COL_Buildings": {
+      "path": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Buildings.SM_S04_COL_Buildings",
+      "triangles": 48,
+      "vertices": 96,
+      "dimensionsM": [
+        233.5,
+        68.5,
+        38.0
+      ],
+      "expectedDimensionsM": [
+        68.5,
+        233.5,
+        38.0
+      ],
+      "scaleRatio": 1.0,
+      "scalePassed": true,
+      "slotCount": 1,
+      "missingMaterialSlots": []
+    },
+    "SM_S04_COL_Props": {
+      "path": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Props.SM_S04_COL_Props",
+      "triangles": 168,
+      "vertices": 336,
+      "dimensionsM": [
+        303.0,
+        48.0,
+        8.5
+      ],
+      "expectedDimensionsM": [
+        48.0,
+        303.0,
+        8.5
+      ],
+      "scaleRatio": 1.0,
+      "scalePassed": true,
+      "slotCount": 1,
+      "missingMaterialSlots": []
+    }
+  },
+  "visualActors": [
+    {
+      "label": "S04_Visual",
+      "class": "StaticMeshActor",
+      "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Meshes/SM_S04_Visual.SM_S04_Visual",
+      "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+      "collisionProfile": "NoCollision",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "S04_Visual_2",
+      "class": "StaticMeshActor",
+      "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Meshes/SM_S04_Visual_2.SM_S04_Visual_2",
+      "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+      "collisionProfile": "NoCollision",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "collisionActors": [
+    {
+      "label": "SM_S04_COL_Ground",
+      "class": "StaticMeshActor",
+      "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Ground.SM_S04_COL_Ground",
+      "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+      "collisionProfile": "BlockAll",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "SM_S04_COL_Bridge",
+      "class": "StaticMeshActor",
+      "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Bridge.SM_S04_COL_Bridge",
+      "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+      "collisionProfile": "BlockAll",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "SM_S04_COL_Buildings",
+      "class": "StaticMeshActor",
+      "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Buildings.SM_S04_COL_Buildings",
+      "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+      "collisionProfile": "BlockAll",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "SM_S04_COL_Props",
+      "class": "StaticMeshActor",
+      "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Props.SM_S04_COL_Props",
+      "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+      "collisionProfile": "BlockAll",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "spawnActors": [
+    {
+      "label": "S04_Spawn_Vehicle_A",
+      "class": "PlayerStart",
+      "location": [
+        -12500.0,
+        0.0,
+        55.0
+      ],
+      "tags": [
+        "S04_Spawn_Vehicle_A"
+      ]
+    },
+    {
+      "label": "S04_Spawn_Vehicle_B",
+      "class": "PlayerStart",
+      "location": [
+        12500.0,
+        0.0,
+        55.0
+      ],
+      "tags": [
+        "S04_Spawn_Vehicle_B"
+      ]
+    }
+  ],
+  "cameraCount": 5,
+  "boundary": "B visual/proxy/layout verification only. C owns dedicated collision channels, physics validation and scene Data Assets."
+}

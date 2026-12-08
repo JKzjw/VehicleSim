@@ -1,0 +1,1047 @@
+{
+  "status": "FAIL",
+  "engineVersion": "5.8.4-58902052+++UE5+Release-5.8",
+  "assetId": "S05",
+  "levelPath": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/L_S05_TestTrack",
+  "visualActors": [
+    "S05_Visual"
+  ],
+  "collisionActors": [
+    "SM_S05_COL_Ground",
+    "SM_S05_COL_TrackAndStructures"
+  ],
+  "visualMeshes": [
+    {
+      "assetPath": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Meshes/SM_S05_Visual.SM_S05_Visual",
+      "triangles": 1366182,
+      "vertices": 2397885,
+      "boundsMinCm": [
+        -104545.828,
+        -104679.781,
+        -6479.311
+      ],
+      "boundsMaxCm": [
+        95454.172,
+        115320.25,
+        5718.194
+      ],
+      "dimensionsM": [
+        2000.0,
+        2200.0003,
+        121.975
+      ],
+      "expectedDimensionsM": [
+        2200.0,
+        2000.0,
+        121.9753
+      ],
+      "scaleRatio": 1.0,
+      "scalePassed": true,
+      "materialSlots": [
+        {
+          "slot": 0,
+          "name": "MI_S05_advert_side_a",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a.MI_S05_advert_side_a"
+        },
+        {
+          "slot": 1,
+          "name": "MI_S05_advert_side_a_0",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_0.MI_S05_advert_side_a_0"
+        },
+        {
+          "slot": 2,
+          "name": "MI_S05_advert_side_a_1",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_1.MI_S05_advert_side_a_1"
+        },
+        {
+          "slot": 3,
+          "name": "MI_S05_advert_side_a_2",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_2.MI_S05_advert_side_a_2"
+        },
+        {
+          "slot": 4,
+          "name": "MI_S05_advert_side_a_3",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_3.MI_S05_advert_side_a_3"
+        },
+        {
+          "slot": 5,
+          "name": "MI_S05_advert_side_a_4",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_4.MI_S05_advert_side_a_4"
+        },
+        {
+          "slot": 6,
+          "name": "MI_S05_advert_side_a_5",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_5.MI_S05_advert_side_a_5"
+        },
+        {
+          "slot": 7,
+          "name": "MI_S05_advert_side_a_6",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_6.MI_S05_advert_side_a_6"
+        },
+        {
+          "slot": 8,
+          "name": "MI_S05_advert_side_a_7",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_7.MI_S05_advert_side_a_7"
+        },
+        {
+          "slot": 9,
+          "name": "MI_S05_advert_side_a_8",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_8.MI_S05_advert_side_a_8"
+        },
+        {
+          "slot": 10,
+          "name": "MI_S05_advert_side_a_9",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_9.MI_S05_advert_side_a_9"
+        },
+        {
+          "slot": 11,
+          "name": "MI_S05_advert_side_a_10",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_10.MI_S05_advert_side_a_10"
+        },
+        {
+          "slot": 12,
+          "name": "MI_S05_advert_side_a_11",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_11.MI_S05_advert_side_a_11"
+        },
+        {
+          "slot": 13,
+          "name": "MI_S05_advert_side_a_12",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_12.MI_S05_advert_side_a_12"
+        },
+        {
+          "slot": 14,
+          "name": "MI_S05_advert_side_a_13",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_13.MI_S05_advert_side_a_13"
+        },
+        {
+          "slot": 15,
+          "name": "MI_S05_advert_side_a_14",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_14.MI_S05_advert_side_a_14"
+        },
+        {
+          "slot": 16,
+          "name": "MI_S05_advert_side_a_15",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_15.MI_S05_advert_side_a_15"
+        },
+        {
+          "slot": 17,
+          "name": "MI_S05_advert_side_a_16",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_16.MI_S05_advert_side_a_16"
+        },
+        {
+          "slot": 18,
+          "name": "MI_S05_advert_side_a_17",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_17.MI_S05_advert_side_a_17"
+        },
+        {
+          "slot": 19,
+          "name": "MI_S05_advert_side_a_18",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_18.MI_S05_advert_side_a_18"
+        },
+        {
+          "slot": 20,
+          "name": "MI_S05_advert_side_a_19",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_19.MI_S05_advert_side_a_19"
+        },
+        {
+          "slot": 21,
+          "name": "MI_S05_advert_side_a_20",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_20.MI_S05_advert_side_a_20"
+        },
+        {
+          "slot": 22,
+          "name": "MI_S05_advert_side_a_21",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_21.MI_S05_advert_side_a_21"
+        },
+        {
+          "slot": 23,
+          "name": "MI_S05_advert_side_a_22",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_22.MI_S05_advert_side_a_22"
+        },
+        {
+          "slot": 24,
+          "name": "MI_S05_advert_side_a_23",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_23.MI_S05_advert_side_a_23"
+        },
+        {
+          "slot": 25,
+          "name": "MI_S05_advert_side_a_24",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_24.MI_S05_advert_side_a_24"
+        },
+        {
+          "slot": 26,
+          "name": "MI_S05_advert_side_a_25",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_25.MI_S05_advert_side_a_25"
+        },
+        {
+          "slot": 27,
+          "name": "MI_S05_advert_side_a_26",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_26.MI_S05_advert_side_a_26"
+        },
+        {
+          "slot": 28,
+          "name": "MI_S05_advert_side_a_27",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_27.MI_S05_advert_side_a_27"
+        },
+        {
+          "slot": 29,
+          "name": "MI_S05_advert_side_a_29",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_29.MI_S05_advert_side_a_29"
+        },
+        {
+          "slot": 30,
+          "name": "MI_S05_advert_side_a_30",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_30.MI_S05_advert_side_a_30"
+        },
+        {
+          "slot": 31,
+          "name": "MI_S05_advert_side_a_31",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_31.MI_S05_advert_side_a_31"
+        },
+        {
+          "slot": 32,
+          "name": "MI_S05_advert_side_a_32",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_32.MI_S05_advert_side_a_32"
+        },
+        {
+          "slot": 33,
+          "name": "MI_S05_advert_side_a_33",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_33.MI_S05_advert_side_a_33"
+        },
+        {
+          "slot": 34,
+          "name": "MI_S05_advert_side_a_34",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_34.MI_S05_advert_side_a_34"
+        },
+        {
+          "slot": 35,
+          "name": "MI_S05_advert_side_a_35",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_35.MI_S05_advert_side_a_35"
+        },
+        {
+          "slot": 36,
+          "name": "MI_S05_advert_side_a_36",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_36.MI_S05_advert_side_a_36"
+        },
+        {
+          "slot": 37,
+          "name": "MI_S05_advert_side_a_37",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_37.MI_S05_advert_side_a_37"
+        },
+        {
+          "slot": 38,
+          "name": "MI_S05_advert_side_a_38",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_38.MI_S05_advert_side_a_38"
+        },
+        {
+          "slot": 39,
+          "name": "MI_S05_advert_side_a_39",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_39.MI_S05_advert_side_a_39"
+        },
+        {
+          "slot": 40,
+          "name": "MI_S05_advert_side_a_40",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_40.MI_S05_advert_side_a_40"
+        },
+        {
+          "slot": 41,
+          "name": "MI_S05_advert_side_a_41",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_41.MI_S05_advert_side_a_41"
+        },
+        {
+          "slot": 42,
+          "name": "MI_S05_advert_side_a_42",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_42.MI_S05_advert_side_a_42"
+        },
+        {
+          "slot": 43,
+          "name": "MI_S05_advert_side_a_43",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_43.MI_S05_advert_side_a_43"
+        },
+        {
+          "slot": 44,
+          "name": "MI_S05_advert_side_a_44",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_44.MI_S05_advert_side_a_44"
+        },
+        {
+          "slot": 45,
+          "name": "MI_S05_advert_side_a_45",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_45.MI_S05_advert_side_a_45"
+        },
+        {
+          "slot": 46,
+          "name": "MI_S05_advert_side_a_46",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_46.MI_S05_advert_side_a_46"
+        },
+        {
+          "slot": 47,
+          "name": "MI_S05_advert_side_a_47",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_47.MI_S05_advert_side_a_47"
+        },
+        {
+          "slot": 48,
+          "name": "MI_S05_advert_side_a_48",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_48.MI_S05_advert_side_a_48"
+        },
+        {
+          "slot": 49,
+          "name": "MI_S05_advert_side_a_49",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_49.MI_S05_advert_side_a_49"
+        },
+        {
+          "slot": 50,
+          "name": "MI_S05_advert_side_a_50",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_50.MI_S05_advert_side_a_50"
+        },
+        {
+          "slot": 51,
+          "name": "MI_S05_advert_side_a_51",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_51.MI_S05_advert_side_a_51"
+        },
+        {
+          "slot": 52,
+          "name": "MI_S05_advert_side_a_52",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_52.MI_S05_advert_side_a_52"
+        },
+        {
+          "slot": 53,
+          "name": "MI_S05_advert_side_a_53",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_53.MI_S05_advert_side_a_53"
+        },
+        {
+          "slot": 54,
+          "name": "MI_S05_advert_side_a_54",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_54.MI_S05_advert_side_a_54"
+        },
+        {
+          "slot": 55,
+          "name": "MI_S05_advert_side_a_55",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_55.MI_S05_advert_side_a_55"
+        },
+        {
+          "slot": 56,
+          "name": "MI_S05_advert_side_a_56",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_56.MI_S05_advert_side_a_56"
+        },
+        {
+          "slot": 57,
+          "name": "MI_S05_advert_side_a_57",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_57.MI_S05_advert_side_a_57"
+        },
+        {
+          "slot": 58,
+          "name": "MI_S05_advert_side_a_58",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_58.MI_S05_advert_side_a_58"
+        },
+        {
+          "slot": 59,
+          "name": "MI_S05_advert_side_a_59",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_59.MI_S05_advert_side_a_59"
+        },
+        {
+          "slot": 60,
+          "name": "MI_S05_advert_side_a_60",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_60.MI_S05_advert_side_a_60"
+        },
+        {
+          "slot": 61,
+          "name": "MI_S05_advert_side_a_61",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_61.MI_S05_advert_side_a_61"
+        },
+        {
+          "slot": 62,
+          "name": "MI_S05_advert_side_a_62",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_62.MI_S05_advert_side_a_62"
+        },
+        {
+          "slot": 63,
+          "name": "MI_S05_advert_side_a_63",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_63.MI_S05_advert_side_a_63"
+        },
+        {
+          "slot": 64,
+          "name": "MI_S05_advert_side_a_64",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_64.MI_S05_advert_side_a_64"
+        },
+        {
+          "slot": 65,
+          "name": "MI_S05_advert_side_a_65",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_65.MI_S05_advert_side_a_65"
+        },
+        {
+          "slot": 66,
+          "name": "MI_S05_advert_side_a_66",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_66.MI_S05_advert_side_a_66"
+        },
+        {
+          "slot": 67,
+          "name": "MI_S05_advert_side_a_67",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_67.MI_S05_advert_side_a_67"
+        },
+        {
+          "slot": 68,
+          "name": "MI_S05_advert_side_a_68",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_68.MI_S05_advert_side_a_68"
+        },
+        {
+          "slot": 69,
+          "name": "MI_S05_advert_side_a_69",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_69.MI_S05_advert_side_a_69"
+        },
+        {
+          "slot": 70,
+          "name": "MI_S05_advert_side_a_70",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_70.MI_S05_advert_side_a_70"
+        },
+        {
+          "slot": 71,
+          "name": "MI_S05_advert_side_a_71",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_71.MI_S05_advert_side_a_71"
+        },
+        {
+          "slot": 72,
+          "name": "MI_S05_advert_side_a_72",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_72.MI_S05_advert_side_a_72"
+        },
+        {
+          "slot": 73,
+          "name": "MI_S05_advert_side_a_73",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_73.MI_S05_advert_side_a_73"
+        },
+        {
+          "slot": 74,
+          "name": "MI_S05_advert_side_a_74",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_74.MI_S05_advert_side_a_74"
+        },
+        {
+          "slot": 75,
+          "name": "MI_S05_advert_side_a_75",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_75.MI_S05_advert_side_a_75"
+        },
+        {
+          "slot": 76,
+          "name": "MI_S05_advert_side_a_76",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_76.MI_S05_advert_side_a_76"
+        },
+        {
+          "slot": 77,
+          "name": "MI_S05_advert_side_a_77",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_77.MI_S05_advert_side_a_77"
+        },
+        {
+          "slot": 78,
+          "name": "MI_S05_advert_side_a_78",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_78.MI_S05_advert_side_a_78"
+        },
+        {
+          "slot": 79,
+          "name": "MI_S05_advert_side_a_79",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_79.MI_S05_advert_side_a_79"
+        },
+        {
+          "slot": 80,
+          "name": "MI_S05_advert_side_a_80",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_80.MI_S05_advert_side_a_80"
+        },
+        {
+          "slot": 81,
+          "name": "MI_S05_advert_side_a_81",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_81.MI_S05_advert_side_a_81"
+        },
+        {
+          "slot": 82,
+          "name": "MI_S05_advert_side_a_82",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_82.MI_S05_advert_side_a_82"
+        },
+        {
+          "slot": 83,
+          "name": "MI_S05_advert_side_a_83",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_83.MI_S05_advert_side_a_83"
+        },
+        {
+          "slot": 84,
+          "name": "MI_S05_advert_side_a_84",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_84.MI_S05_advert_side_a_84"
+        },
+        {
+          "slot": 85,
+          "name": "MI_S05_Merged_materials",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_Merged_materials.MI_S05_Merged_materials"
+        },
+        {
+          "slot": 86,
+          "name": "MI_S05_advert_side_a_85",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_85.MI_S05_advert_side_a_85"
+        },
+        {
+          "slot": 87,
+          "name": "MI_S05_advert_side_a_86",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_86.MI_S05_advert_side_a_86"
+        },
+        {
+          "slot": 88,
+          "name": "MI_S05_advert_side_a_87",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_87.MI_S05_advert_side_a_87"
+        },
+        {
+          "slot": 89,
+          "name": "MI_S05_advert_side_a_88",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_88.MI_S05_advert_side_a_88"
+        },
+        {
+          "slot": 90,
+          "name": "MI_S05_advert_side_a_89",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_89.MI_S05_advert_side_a_89"
+        },
+        {
+          "slot": 91,
+          "name": "MI_S05_advert_side_a_90",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_90.MI_S05_advert_side_a_90"
+        },
+        {
+          "slot": 92,
+          "name": "MI_S05_advert_side_a_91",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_91.MI_S05_advert_side_a_91"
+        },
+        {
+          "slot": 93,
+          "name": "MI_S05_advert_side_a_92",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_92.MI_S05_advert_side_a_92"
+        },
+        {
+          "slot": 94,
+          "name": "MI_S05_advert_side_a_93",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_93.MI_S05_advert_side_a_93"
+        },
+        {
+          "slot": 95,
+          "name": "MI_S05_advert_side_a_94",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_94.MI_S05_advert_side_a_94"
+        },
+        {
+          "slot": 96,
+          "name": "MI_S05_advert_side_a_95",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_95.MI_S05_advert_side_a_95"
+        },
+        {
+          "slot": 97,
+          "name": "MI_S05_advert_side_a_96",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_96.MI_S05_advert_side_a_96"
+        },
+        {
+          "slot": 98,
+          "name": "MI_S05_advert_side_a_97",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_97.MI_S05_advert_side_a_97"
+        },
+        {
+          "slot": 99,
+          "name": "MI_S05_MI_S05_GrassPhotoreal",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_MI_S05_GrassPhotoreal.MI_S05_MI_S05_GrassPhotoreal"
+        }
+      ]
+    }
+  ],
+  "collisionMeshes": [
+    {
+      "assetPath": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_Ground.SM_S05_COL_Ground",
+      "triangles": 12,
+      "vertices": 28,
+      "boundsMinCm": [
+        -104545.836,
+        -104679.781,
+        -260.0
+      ],
+      "boundsMaxCm": [
+        95454.18,
+        115320.242,
+        -200.0
+      ],
+      "dimensionsM": [
+        2000.0002,
+        2200.0002,
+        0.6
+      ],
+      "expectedDimensionsM": [
+        2200.0,
+        2000.0,
+        0.6
+      ],
+      "scaleRatio": 1.0,
+      "scalePassed": true,
+      "materialSlots": [
+        {
+          "slot": 0,
+          "name": "MI_S05_CollisionPreview",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/MI_S05_CollisionPreview.MI_S05_CollisionPreview"
+        }
+      ]
+    },
+    {
+      "assetPath": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_TrackAndStructures.SM_S05_COL_TrackAndStructures",
+      "triangles": 218523,
+      "vertices": 488923,
+      "boundsMinCm": [
+        -72598.672,
+        -70937.336,
+        -1481.686
+      ],
+      "boundsMaxCm": [
+        65166.75,
+        81577.797,
+        5718.194
+      ],
+      "dimensionsM": [
+        1377.6542,
+        1525.1513,
+        71.9988
+      ],
+      "expectedDimensionsM": [
+        1525.1511,
+        1377.6545,
+        122.1177
+      ],
+      "scaleRatio": 0.8632,
+      "scalePassed": false,
+      "materialSlots": [
+        {
+          "slot": 0,
+          "name": "MI_S05_CollisionPreview",
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/MI_S05_CollisionPreview.MI_S05_CollisionPreview"
+        }
+      ]
+    }
+  ],
+  "spawnPoints": {
+    "S05_Spawn_Vehicle_A": {
+      "locationCm": [
+        -44500.0,
+        59000.0,
+        2653.529930114746
+      ],
+      "yawDegrees": 140.0
+    },
+    "S05_Spawn_Vehicle_B": {
+      "locationCm": [
+        -50000.0,
+        66000.0,
+        -129.99999523162842
+      ],
+      "yawDegrees": 320.0
+    }
+  },
+  "materialAssetCount": 105,
+  "materialAssets": [
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/MI_S05_CollisionPreview.MI_S05_CollisionPreview",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_MI_S05_GrassPhotoreal.MI_S05_MI_S05_GrassPhotoreal",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_Merged_materials.MI_S05_Merged_materials",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a.MI_S05_advert_side_a",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_0.MI_S05_advert_side_a_0",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_1.MI_S05_advert_side_a_1",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_10.MI_S05_advert_side_a_10",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_11.MI_S05_advert_side_a_11",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_12.MI_S05_advert_side_a_12",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_13.MI_S05_advert_side_a_13",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_14.MI_S05_advert_side_a_14",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_15.MI_S05_advert_side_a_15",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_16.MI_S05_advert_side_a_16",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_17.MI_S05_advert_side_a_17",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_18.MI_S05_advert_side_a_18",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_19.MI_S05_advert_side_a_19",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_2.MI_S05_advert_side_a_2",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_20.MI_S05_advert_side_a_20",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_21.MI_S05_advert_side_a_21",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_22.MI_S05_advert_side_a_22",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_23.MI_S05_advert_side_a_23",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_24.MI_S05_advert_side_a_24",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_25.MI_S05_advert_side_a_25",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_26.MI_S05_advert_side_a_26",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_27.MI_S05_advert_side_a_27",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_29.MI_S05_advert_side_a_29",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_3.MI_S05_advert_side_a_3",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_30.MI_S05_advert_side_a_30",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_31.MI_S05_advert_side_a_31",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_32.MI_S05_advert_side_a_32",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_33.MI_S05_advert_side_a_33",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_34.MI_S05_advert_side_a_34",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_35.MI_S05_advert_side_a_35",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_36.MI_S05_advert_side_a_36",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_37.MI_S05_advert_side_a_37",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_38.MI_S05_advert_side_a_38",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_39.MI_S05_advert_side_a_39",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_4.MI_S05_advert_side_a_4",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_40.MI_S05_advert_side_a_40",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_41.MI_S05_advert_side_a_41",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_42.MI_S05_advert_side_a_42",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_43.MI_S05_advert_side_a_43",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_44.MI_S05_advert_side_a_44",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_45.MI_S05_advert_side_a_45",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_46.MI_S05_advert_side_a_46",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_47.MI_S05_advert_side_a_47",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_48.MI_S05_advert_side_a_48",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_49.MI_S05_advert_side_a_49",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_5.MI_S05_advert_side_a_5",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_50.MI_S05_advert_side_a_50",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_51.MI_S05_advert_side_a_51",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_52.MI_S05_advert_side_a_52",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_53.MI_S05_advert_side_a_53",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_54.MI_S05_advert_side_a_54",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_55.MI_S05_advert_side_a_55",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_56.MI_S05_advert_side_a_56",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_57.MI_S05_advert_side_a_57",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_58.MI_S05_advert_side_a_58",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_59.MI_S05_advert_side_a_59",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_6.MI_S05_advert_side_a_6",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_60.MI_S05_advert_side_a_60",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_61.MI_S05_advert_side_a_61",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_62.MI_S05_advert_side_a_62",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_63.MI_S05_advert_side_a_63",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_64.MI_S05_advert_side_a_64",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_65.MI_S05_advert_side_a_65",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_66.MI_S05_advert_side_a_66",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_67.MI_S05_advert_side_a_67",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_68.MI_S05_advert_side_a_68",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_69.MI_S05_advert_side_a_69",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_7.MI_S05_advert_side_a_7",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_70.MI_S05_advert_side_a_70",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_71.MI_S05_advert_side_a_71",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_72.MI_S05_advert_side_a_72",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_73.MI_S05_advert_side_a_73",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_74.MI_S05_advert_side_a_74",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_75.MI_S05_advert_side_a_75",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_76.MI_S05_advert_side_a_76",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_77.MI_S05_advert_side_a_77",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_78.MI_S05_advert_side_a_78",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_79.MI_S05_advert_side_a_79",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_8.MI_S05_advert_side_a_8",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_80.MI_S05_advert_side_a_80",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_81.MI_S05_advert_side_a_81",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_82.MI_S05_advert_side_a_82",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_83.MI_S05_advert_side_a_83",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_84.MI_S05_advert_side_a_84",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_85.MI_S05_advert_side_a_85",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_86.MI_S05_advert_side_a_86",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_87.MI_S05_advert_side_a_87",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_88.MI_S05_advert_side_a_88",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_89.MI_S05_advert_side_a_89",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_9.MI_S05_advert_side_a_9",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_90.MI_S05_advert_side_a_90",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_91.MI_S05_advert_side_a_91",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_92.MI_S05_advert_side_a_92",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_93.MI_S05_advert_side_a_93",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_94.MI_S05_advert_side_a_94",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_95.MI_S05_advert_side_a_95",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_96.MI_S05_advert_side_a_96",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_97.MI_S05_advert_side_a_97",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/M_SceneBaseColor.M_SceneBaseColor",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/M_ScenePBR_ARM.M_ScenePBR_ARM",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/M_ScenePBR_Rough.M_ScenePBR_Rough",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/M_SceneSimple.M_SceneSimple"
+  ],
+  "textureAssetCount": 95,
+  "textureAssets": [
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_0.T_S05_Image_0",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_1.T_S05_Image_1",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_10.T_S05_Image_10",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_11.T_S05_Image_11",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_12.T_S05_Image_12",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_13.T_S05_Image_13",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_14.T_S05_Image_14",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_15.T_S05_Image_15",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_16.T_S05_Image_16",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_17.T_S05_Image_17",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_18.T_S05_Image_18",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_19.T_S05_Image_19",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_2.T_S05_Image_2",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_20.T_S05_Image_20",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_21.T_S05_Image_21",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_22.T_S05_Image_22",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_23.T_S05_Image_23",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_24.T_S05_Image_24",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_25.T_S05_Image_25",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_26.T_S05_Image_26",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_27.T_S05_Image_27",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_28.T_S05_Image_28",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_29.T_S05_Image_29",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_3.T_S05_Image_3",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_30.T_S05_Image_30",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_31.T_S05_Image_31",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_32.T_S05_Image_32",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_33.T_S05_Image_33",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_34.T_S05_Image_34",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_35.T_S05_Image_35",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_36.T_S05_Image_36",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_37.T_S05_Image_37",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_38.T_S05_Image_38",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_39.T_S05_Image_39",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_4.T_S05_Image_4",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_40.T_S05_Image_40",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_41.T_S05_Image_41",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_42.T_S05_Image_42",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_43.T_S05_Image_43",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_44.T_S05_Image_44",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_45.T_S05_Image_45",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_46.T_S05_Image_46",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_47.T_S05_Image_47",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_48.T_S05_Image_48",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_49.T_S05_Image_49",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_5.T_S05_Image_5",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_50.T_S05_Image_50",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_51.T_S05_Image_51",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_52.T_S05_Image_52",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_53.T_S05_Image_53",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_54.T_S05_Image_54",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_55.T_S05_Image_55",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_56.T_S05_Image_56",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_57.T_S05_Image_57",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_58.T_S05_Image_58",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_59.T_S05_Image_59",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_6.T_S05_Image_6",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_60.T_S05_Image_60",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_61.T_S05_Image_61",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_62.T_S05_Image_62",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_63.T_S05_Image_63",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_64.T_S05_Image_64",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_65.T_S05_Image_65",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_66.T_S05_Image_66",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_67.T_S05_Image_67",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_68.T_S05_Image_68",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_69.T_S05_Image_69",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_7.T_S05_Image_7",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_70.T_S05_Image_70",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_71.T_S05_Image_71",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_72.T_S05_Image_72",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_73.T_S05_Image_73",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_74.T_S05_Image_74",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_75.T_S05_Image_75",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_76.T_S05_Image_76",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_77.T_S05_Image_77",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_78.T_S05_Image_78",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_79.T_S05_Image_79",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_8.T_S05_Image_8",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_80.T_S05_Image_80",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_82.T_S05_Image_82",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_83.T_S05_Image_83",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_84.T_S05_Image_84",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_85.T_S05_Image_85",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_86.T_S05_Image_86",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_87.T_S05_Image_87",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_88.T_S05_Image_88",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_89.T_S05_Image_89",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_9.T_S05_Image_9",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_90.T_S05_Image_90",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_91.T_S05_Image_91",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_92.T_S05_Image_92",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_aerial_grass_rock_arm_2k_jpg.T_S05_aerial_grass_rock_arm_2k_jpg",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_aerial_grass_rock_diffuse_2k_jpg.T_S05_aerial_grass_rock_diffuse_2k_jpg",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_aerial_grass_rock_nor_gl_2k_jpg.T_S05_aerial_grass_rock_nor_gl_2k_jpg"
+  ],
+  "assetCount": 204,
+  "assets": [
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/MI_S05_CollisionPreview.MI_S05_CollisionPreview",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_Ground.SM_S05_COL_Ground",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_TrackAndStructures.SM_S05_COL_TrackAndStructures",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/L_S05_TestTrack.L_S05_TestTrack",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_MI_S05_GrassPhotoreal.MI_S05_MI_S05_GrassPhotoreal",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_Merged_materials.MI_S05_Merged_materials",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a.MI_S05_advert_side_a",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_0.MI_S05_advert_side_a_0",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_1.MI_S05_advert_side_a_1",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_10.MI_S05_advert_side_a_10",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_11.MI_S05_advert_side_a_11",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_12.MI_S05_advert_side_a_12",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_13.MI_S05_advert_side_a_13",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_14.MI_S05_advert_side_a_14",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_15.MI_S05_advert_side_a_15",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_16.MI_S05_advert_side_a_16",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_17.MI_S05_advert_side_a_17",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_18.MI_S05_advert_side_a_18",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_19.MI_S05_advert_side_a_19",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_2.MI_S05_advert_side_a_2",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_20.MI_S05_advert_side_a_20",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_21.MI_S05_advert_side_a_21",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_22.MI_S05_advert_side_a_22",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_23.MI_S05_advert_side_a_23",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_24.MI_S05_advert_side_a_24",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_25.MI_S05_advert_side_a_25",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_26.MI_S05_advert_side_a_26",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_27.MI_S05_advert_side_a_27",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_29.MI_S05_advert_side_a_29",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_3.MI_S05_advert_side_a_3",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_30.MI_S05_advert_side_a_30",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_31.MI_S05_advert_side_a_31",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_32.MI_S05_advert_side_a_32",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_33.MI_S05_advert_side_a_33",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_34.MI_S05_advert_side_a_34",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_35.MI_S05_advert_side_a_35",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_36.MI_S05_advert_side_a_36",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_37.MI_S05_advert_side_a_37",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_38.MI_S05_advert_side_a_38",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_39.MI_S05_advert_side_a_39",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_4.MI_S05_advert_side_a_4",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_40.MI_S05_advert_side_a_40",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_41.MI_S05_advert_side_a_41",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_42.MI_S05_advert_side_a_42",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_43.MI_S05_advert_side_a_43",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_44.MI_S05_advert_side_a_44",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_45.MI_S05_advert_side_a_45",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_46.MI_S05_advert_side_a_46",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_47.MI_S05_advert_side_a_47",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_48.MI_S05_advert_side_a_48",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_49.MI_S05_advert_side_a_49",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_5.MI_S05_advert_side_a_5",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_50.MI_S05_advert_side_a_50",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_51.MI_S05_advert_side_a_51",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_52.MI_S05_advert_side_a_52",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_53.MI_S05_advert_side_a_53",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_54.MI_S05_advert_side_a_54",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_55.MI_S05_advert_side_a_55",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_56.MI_S05_advert_side_a_56",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_57.MI_S05_advert_side_a_57",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_58.MI_S05_advert_side_a_58",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_59.MI_S05_advert_side_a_59",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_6.MI_S05_advert_side_a_6",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_60.MI_S05_advert_side_a_60",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_61.MI_S05_advert_side_a_61",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_62.MI_S05_advert_side_a_62",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_63.MI_S05_advert_side_a_63",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_64.MI_S05_advert_side_a_64",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_65.MI_S05_advert_side_a_65",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_66.MI_S05_advert_side_a_66",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_67.MI_S05_advert_side_a_67",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_68.MI_S05_advert_side_a_68",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_69.MI_S05_advert_side_a_69",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_7.MI_S05_advert_side_a_7",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_70.MI_S05_advert_side_a_70",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_71.MI_S05_advert_side_a_71",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_72.MI_S05_advert_side_a_72",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_73.MI_S05_advert_side_a_73",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_74.MI_S05_advert_side_a_74",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_75.MI_S05_advert_side_a_75",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_76.MI_S05_advert_side_a_76",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_77.MI_S05_advert_side_a_77",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_78.MI_S05_advert_side_a_78",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_79.MI_S05_advert_side_a_79",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_8.MI_S05_advert_side_a_8",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_80.MI_S05_advert_side_a_80",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_81.MI_S05_advert_side_a_81",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_82.MI_S05_advert_side_a_82",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_83.MI_S05_advert_side_a_83",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_84.MI_S05_advert_side_a_84",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_85.MI_S05_advert_side_a_85",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_86.MI_S05_advert_side_a_86",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_87.MI_S05_advert_side_a_87",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_88.MI_S05_advert_side_a_88",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_89.MI_S05_advert_side_a_89",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_9.MI_S05_advert_side_a_9",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_90.MI_S05_advert_side_a_90",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_91.MI_S05_advert_side_a_91",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_92.MI_S05_advert_side_a_92",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_93.MI_S05_advert_side_a_93",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_94.MI_S05_advert_side_a_94",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_95.MI_S05_advert_side_a_95",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_96.MI_S05_advert_side_a_96",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/MI_S05_advert_side_a_97.MI_S05_advert_side_a_97",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/M_SceneBaseColor.M_SceneBaseColor",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/M_ScenePBR_ARM.M_ScenePBR_ARM",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/M_ScenePBR_Rough.M_ScenePBR_Rough",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Materials/M_SceneSimple.M_SceneSimple",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Meshes/SM_S05_Visual.SM_S05_Visual",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_0.T_S05_Image_0",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_1.T_S05_Image_1",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_10.T_S05_Image_10",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_11.T_S05_Image_11",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_12.T_S05_Image_12",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_13.T_S05_Image_13",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_14.T_S05_Image_14",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_15.T_S05_Image_15",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_16.T_S05_Image_16",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_17.T_S05_Image_17",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_18.T_S05_Image_18",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_19.T_S05_Image_19",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_2.T_S05_Image_2",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_20.T_S05_Image_20",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_21.T_S05_Image_21",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_22.T_S05_Image_22",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_23.T_S05_Image_23",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_24.T_S05_Image_24",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_25.T_S05_Image_25",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_26.T_S05_Image_26",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_27.T_S05_Image_27",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_28.T_S05_Image_28",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_29.T_S05_Image_29",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_3.T_S05_Image_3",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_30.T_S05_Image_30",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_31.T_S05_Image_31",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_32.T_S05_Image_32",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_33.T_S05_Image_33",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_34.T_S05_Image_34",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_35.T_S05_Image_35",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_36.T_S05_Image_36",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_37.T_S05_Image_37",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_38.T_S05_Image_38",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_39.T_S05_Image_39",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_4.T_S05_Image_4",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_40.T_S05_Image_40",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_41.T_S05_Image_41",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_42.T_S05_Image_42",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_43.T_S05_Image_43",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_44.T_S05_Image_44",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_45.T_S05_Image_45",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_46.T_S05_Image_46",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_47.T_S05_Image_47",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_48.T_S05_Image_48",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_49.T_S05_Image_49",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_5.T_S05_Image_5",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_50.T_S05_Image_50",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_51.T_S05_Image_51",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_52.T_S05_Image_52",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_53.T_S05_Image_53",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_54.T_S05_Image_54",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_55.T_S05_Image_55",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_56.T_S05_Image_56",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_57.T_S05_Image_57",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_58.T_S05_Image_58",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_59.T_S05_Image_59",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_6.T_S05_Image_6",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_60.T_S05_Image_60",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_61.T_S05_Image_61",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_62.T_S05_Image_62",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_63.T_S05_Image_63",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_64.T_S05_Image_64",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_65.T_S05_Image_65",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_66.T_S05_Image_66",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_67.T_S05_Image_67",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_68.T_S05_Image_68",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_69.T_S05_Image_69",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_7.T_S05_Image_7",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_70.T_S05_Image_70",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_71.T_S05_Image_71",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_72.T_S05_Image_72",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_73.T_S05_Image_73",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_74.T_S05_Image_74",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_75.T_S05_Image_75",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_76.T_S05_Image_76",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_77.T_S05_Image_77",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_78.T_S05_Image_78",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_79.T_S05_Image_79",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_8.T_S05_Image_8",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_80.T_S05_Image_80",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_82.T_S05_Image_82",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_83.T_S05_Image_83",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_84.T_S05_Image_84",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_85.T_S05_Image_85",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_86.T_S05_Image_86",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_87.T_S05_Image_87",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_88.T_S05_Image_88",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_89.T_S05_Image_89",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_9.T_S05_Image_9",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_90.T_S05_Image_90",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_91.T_S05_Image_91",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_Image_92.T_S05_Image_92",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_aerial_grass_rock_arm_2k_jpg.T_S05_aerial_grass_rock_arm_2k_jpg",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_aerial_grass_rock_diffuse_2k_jpg.T_S05_aerial_grass_rock_diffuse_2k_jpg",
+    "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Textures/T_S05_aerial_grass_rock_nor_gl_2k_jpg.T_S05_aerial_grass_rock_nor_gl_2k_jpg"
+  ],
+  "sourceExportStatus": "PASS",
+  "boundary": "B visual asset import and preview only; C owns collision channels, physics validation, UI and scene Data Asset."
+}
