@@ -1,0 +1,5138 @@
+{
+  "status": "PASS",
+  "testKind": "c_s04_s05_physics_layout_audit",
+  "scenes": {
+    "S04": {
+      "status": "PASS",
+      "level": "/Game/VehicleSim/Art/Scenes/S04_Bridge/L_S04_Bridge",
+      "actorCount": 35,
+      "checks": {
+        "twoSpawnPoints": true,
+        "atLeastThreeCameras": true,
+        "twoOrMoreCollisionProxies": true,
+        "allSpawnPointTagged": true,
+        "allProxyPhysicsEnabled": true,
+        "allProxyCollisionGeometryAvailable": true
+      },
+      "spawnPoints": [
+        {
+          "label": "S04_Spawn_Vehicle_A",
+          "class": "PlayerStart",
+          "location": [
+            -12500.0,
+            0.0,
+            55.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [
+            "S04_Spawn_Vehicle_A"
+          ],
+          "bounds": {
+            "origin": [
+              -12400.0,
+              0.0,
+              55.0
+            ],
+            "extent": [
+              140.0,
+              80.0,
+              92.0
+            ],
+            "min": [
+              -12540.0,
+              -80.0,
+              -37.0
+            ],
+            "max": [
+              -12260.0,
+              80.0,
+              147.0
+            ]
+          },
+          "playerStartTag": "None"
+        },
+        {
+          "label": "S04_Spawn_Vehicle_B",
+          "class": "PlayerStart",
+          "location": [
+            12500.0,
+            0.0,
+            55.0
+          ],
+          "rotation": [
+            0.0,
+            180.0,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [
+            "S04_Spawn_Vehicle_B"
+          ],
+          "bounds": {
+            "origin": [
+              12400.0,
+              0.0,
+              55.0
+            ],
+            "extent": [
+              140.0,
+              80.0,
+              92.0
+            ],
+            "min": [
+              12260.0,
+              -80.0,
+              -37.0
+            ],
+            "max": [
+              12540.0,
+              80.0,
+              147.0
+            ]
+          },
+          "playerStartTag": "None"
+        }
+      ],
+      "cameras": [
+        {
+          "label": "S04_Camera_Preview",
+          "class": "CameraActor",
+          "location": [
+            -6400.0,
+            3800.0,
+            2600.0
+          ],
+          "rotation": [
+            -18.911,
+            -30.7,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -6400.0,
+              3800.0,
+              2600.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              -7410.0,
+              2790.0,
+              1590.0
+            ],
+            "max": [
+              -5390.0,
+              4810.0,
+              3610.0
+            ]
+          }
+        },
+        {
+          "label": "S04_Camera_Reverse",
+          "class": "CameraActor",
+          "location": [
+            6200.0,
+            -4200.0,
+            2700.0
+          ],
+          "rotation": [
+            -19.487,
+            145.886,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              6200.0,
+              -4200.0,
+              2700.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              5190.0,
+              -5210.0,
+              1690.0
+            ],
+            "max": [
+              7210.0,
+              -3190.0,
+              3710.0
+            ]
+          }
+        },
+        {
+          "label": "S04_Camera_RoadLevel",
+          "class": "CameraActor",
+          "location": [
+            -11400.0,
+            0.0,
+            230.0
+          ],
+          "rotation": [
+            -0.352,
+            0.0,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -11400.0,
+              0.0,
+              230.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              -12410.0,
+              -1010.0,
+              -780.0
+            ],
+            "max": [
+              -10390.0,
+              1010.0,
+              1240.0
+            ]
+          }
+        },
+        {
+          "label": "S04_Camera_Overview",
+          "class": "CameraActor",
+          "location": [
+            -9200.0,
+            7000.0,
+            7200.0
+          ],
+          "rotation": [
+            -32.271,
+            -37.266,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -9200.0,
+              7000.0,
+              7200.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              -10210.0,
+              5990.0,
+              6190.0
+            ],
+            "max": [
+              -8190.0,
+              8010.0,
+              8210.0
+            ]
+          }
+        },
+        {
+          "label": "S04_Camera_CollisionTest",
+          "class": "CameraActor",
+          "location": [
+            -1200.0,
+            1500.0,
+            900.0
+          ],
+          "rotation": [
+            -26.53,
+            -56.31,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -1200.0,
+              1500.0,
+              900.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              -2210.0,
+              490.0,
+              -110.0
+            ],
+            "max": [
+              -190.0,
+              2510.0,
+              1910.0
+            ]
+          }
+        }
+      ],
+      "collisionProxies": [
+        {
+          "label": "SM_S04_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -75.0,
+              0.0,
+              -35.0
+            ],
+            "extent": [
+              18325.002,
+              26000.0,
+              35.0
+            ],
+            "min": [
+              -18400.002,
+              -26000.0,
+              -70.0
+            ],
+            "max": [
+              18250.002,
+              26000.0,
+              0.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Ground.SM_S04_COL_Ground",
+          "triangleCount": 24,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Bridge",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -226.0,
+              0.0,
+              -752.5
+            ],
+            "extent": [
+              3750.0,
+              540.0,
+              847.5
+            ],
+            "min": [
+              -3976.0,
+              -540.0,
+              -1600.0
+            ],
+            "max": [
+              3524.0,
+              540.0,
+              95.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Bridge.SM_S04_COL_Bridge",
+          "triangleCount": 96,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Buildings",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -25.0,
+              -75.001,
+              1900.0
+            ],
+            "extent": [
+              11675.0,
+              3425.0,
+              1900.0
+            ],
+            "min": [
+              -11700.0,
+              -3500.001,
+              0.0
+            ],
+            "max": [
+              11650.0,
+              3349.999,
+              3800.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Buildings.SM_S04_COL_Buildings",
+          "triangleCount": 48,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Props",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.0,
+              49.999,
+              425.0
+            ],
+            "extent": [
+              15150.0,
+              2400.0,
+              425.0
+            ],
+            "min": [
+              -15150.0,
+              -2350.001,
+              -0.0
+            ],
+            "max": [
+              15150.0,
+              2449.999,
+              850.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Props.SM_S04_COL_Props",
+          "triangleCount": 168,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -75.0,
+              0.0,
+              -35.0
+            ],
+            "extent": [
+              18325.002,
+              26000.0,
+              35.0
+            ],
+            "min": [
+              -18400.002,
+              -26000.0,
+              -70.0
+            ],
+            "max": [
+              18250.002,
+              26000.0,
+              0.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Ground.SM_S04_COL_Ground",
+          "triangleCount": 24,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Bridge",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -226.0,
+              0.0,
+              -752.5
+            ],
+            "extent": [
+              3750.0,
+              540.0,
+              847.5
+            ],
+            "min": [
+              -3976.0,
+              -540.0,
+              -1600.0
+            ],
+            "max": [
+              3524.0,
+              540.0,
+              95.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Bridge.SM_S04_COL_Bridge",
+          "triangleCount": 96,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Buildings",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -25.0,
+              -75.001,
+              1900.0
+            ],
+            "extent": [
+              11675.0,
+              3425.0,
+              1900.0
+            ],
+            "min": [
+              -11700.0,
+              -3500.001,
+              0.0
+            ],
+            "max": [
+              11650.0,
+              3349.999,
+              3800.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Buildings.SM_S04_COL_Buildings",
+          "triangleCount": 48,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Props",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.0,
+              49.999,
+              425.0
+            ],
+            "extent": [
+              15150.0,
+              2400.0,
+              425.0
+            ],
+            "min": [
+              -15150.0,
+              -2350.001,
+              -0.0
+            ],
+            "max": [
+              15150.0,
+              2449.999,
+              850.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Props.SM_S04_COL_Props",
+          "triangleCount": 168,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -75.0,
+              0.0,
+              -35.0
+            ],
+            "extent": [
+              18325.002,
+              26000.0,
+              35.0
+            ],
+            "min": [
+              -18400.002,
+              -26000.0,
+              -70.0
+            ],
+            "max": [
+              18250.002,
+              26000.0,
+              0.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Ground.SM_S04_COL_Ground",
+          "triangleCount": 24,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Bridge",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -226.0,
+              0.0,
+              -752.5
+            ],
+            "extent": [
+              3750.0,
+              540.0,
+              847.5
+            ],
+            "min": [
+              -3976.0,
+              -540.0,
+              -1600.0
+            ],
+            "max": [
+              3524.0,
+              540.0,
+              95.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Bridge.SM_S04_COL_Bridge",
+          "triangleCount": 96,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Buildings",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -25.0,
+              -75.001,
+              1900.0
+            ],
+            "extent": [
+              11675.0,
+              3425.0,
+              1900.0
+            ],
+            "min": [
+              -11700.0,
+              -3500.001,
+              0.0
+            ],
+            "max": [
+              11650.0,
+              3349.999,
+              3800.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Buildings.SM_S04_COL_Buildings",
+          "triangleCount": 48,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Props",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.0,
+              49.999,
+              425.0
+            ],
+            "extent": [
+              15150.0,
+              2400.0,
+              425.0
+            ],
+            "min": [
+              -15150.0,
+              -2350.001,
+              -0.0
+            ],
+            "max": [
+              15150.0,
+              2449.999,
+              850.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Props.SM_S04_COL_Props",
+          "triangleCount": 168,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -75.0,
+              0.0,
+              -35.0
+            ],
+            "extent": [
+              18325.002,
+              26000.0,
+              35.0
+            ],
+            "min": [
+              -18400.002,
+              -26000.0,
+              -70.0
+            ],
+            "max": [
+              18250.002,
+              26000.0,
+              0.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Ground.SM_S04_COL_Ground",
+          "triangleCount": 24,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Bridge",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -226.0,
+              0.0,
+              -752.5
+            ],
+            "extent": [
+              3750.0,
+              540.0,
+              847.5
+            ],
+            "min": [
+              -3976.0,
+              -540.0,
+              -1600.0
+            ],
+            "max": [
+              3524.0,
+              540.0,
+              95.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Bridge.SM_S04_COL_Bridge",
+          "triangleCount": 96,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Buildings",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -25.0,
+              -75.001,
+              1900.0
+            ],
+            "extent": [
+              11675.0,
+              3425.0,
+              1900.0
+            ],
+            "min": [
+              -11700.0,
+              -3500.001,
+              0.0
+            ],
+            "max": [
+              11650.0,
+              3349.999,
+              3800.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Buildings.SM_S04_COL_Buildings",
+          "triangleCount": 48,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Props",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.0,
+              49.999,
+              425.0
+            ],
+            "extent": [
+              15150.0,
+              2400.0,
+              425.0
+            ],
+            "min": [
+              -15150.0,
+              -2350.001,
+              -0.0
+            ],
+            "max": [
+              15150.0,
+              2449.999,
+              850.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Props.SM_S04_COL_Props",
+          "triangleCount": 168,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -75.0,
+              0.0,
+              -35.0
+            ],
+            "extent": [
+              18325.002,
+              26000.0,
+              35.0
+            ],
+            "min": [
+              -18400.002,
+              -26000.0,
+              -70.0
+            ],
+            "max": [
+              18250.002,
+              26000.0,
+              0.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Ground.SM_S04_COL_Ground",
+          "triangleCount": 24,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Bridge",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -226.0,
+              0.0,
+              -752.5
+            ],
+            "extent": [
+              3750.0,
+              540.0,
+              847.5
+            ],
+            "min": [
+              -3976.0,
+              -540.0,
+              -1600.0
+            ],
+            "max": [
+              3524.0,
+              540.0,
+              95.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Bridge.SM_S04_COL_Bridge",
+          "triangleCount": 96,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Buildings",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -25.0,
+              -75.001,
+              1900.0
+            ],
+            "extent": [
+              11675.0,
+              3425.0,
+              1900.0
+            ],
+            "min": [
+              -11700.0,
+              -3500.001,
+              0.0
+            ],
+            "max": [
+              11650.0,
+              3349.999,
+              3800.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Buildings.SM_S04_COL_Buildings",
+          "triangleCount": 48,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Props",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.0,
+              49.999,
+              425.0
+            ],
+            "extent": [
+              15150.0,
+              2400.0,
+              425.0
+            ],
+            "min": [
+              -15150.0,
+              -2350.001,
+              -0.0
+            ],
+            "max": [
+              15150.0,
+              2449.999,
+              850.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Props.SM_S04_COL_Props",
+          "triangleCount": 168,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        }
+      ],
+      "actors": [
+        {
+          "label": "SM_S04_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -75.0,
+              0.0,
+              -35.0
+            ],
+            "extent": [
+              18325.002,
+              26000.0,
+              35.0
+            ],
+            "min": [
+              -18400.002,
+              -26000.0,
+              -70.0
+            ],
+            "max": [
+              18250.002,
+              26000.0,
+              0.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Ground.SM_S04_COL_Ground",
+          "triangleCount": 24,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Bridge",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -226.0,
+              0.0,
+              -752.5
+            ],
+            "extent": [
+              3750.0,
+              540.0,
+              847.5
+            ],
+            "min": [
+              -3976.0,
+              -540.0,
+              -1600.0
+            ],
+            "max": [
+              3524.0,
+              540.0,
+              95.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Bridge.SM_S04_COL_Bridge",
+          "triangleCount": 96,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Buildings",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -25.0,
+              -75.001,
+              1900.0
+            ],
+            "extent": [
+              11675.0,
+              3425.0,
+              1900.0
+            ],
+            "min": [
+              -11700.0,
+              -3500.001,
+              0.0
+            ],
+            "max": [
+              11650.0,
+              3349.999,
+              3800.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Buildings.SM_S04_COL_Buildings",
+          "triangleCount": 48,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Props",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.0,
+              49.999,
+              425.0
+            ],
+            "extent": [
+              15150.0,
+              2400.0,
+              425.0
+            ],
+            "min": [
+              -15150.0,
+              -2350.001,
+              -0.0
+            ],
+            "max": [
+              15150.0,
+              2449.999,
+              850.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Props.SM_S04_COL_Props",
+          "triangleCount": 168,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -75.0,
+              0.0,
+              -35.0
+            ],
+            "extent": [
+              18325.002,
+              26000.0,
+              35.0
+            ],
+            "min": [
+              -18400.002,
+              -26000.0,
+              -70.0
+            ],
+            "max": [
+              18250.002,
+              26000.0,
+              0.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Ground.SM_S04_COL_Ground",
+          "triangleCount": 24,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Bridge",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -226.0,
+              0.0,
+              -752.5
+            ],
+            "extent": [
+              3750.0,
+              540.0,
+              847.5
+            ],
+            "min": [
+              -3976.0,
+              -540.0,
+              -1600.0
+            ],
+            "max": [
+              3524.0,
+              540.0,
+              95.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Bridge.SM_S04_COL_Bridge",
+          "triangleCount": 96,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Buildings",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -25.0,
+              -75.001,
+              1900.0
+            ],
+            "extent": [
+              11675.0,
+              3425.0,
+              1900.0
+            ],
+            "min": [
+              -11700.0,
+              -3500.001,
+              0.0
+            ],
+            "max": [
+              11650.0,
+              3349.999,
+              3800.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Buildings.SM_S04_COL_Buildings",
+          "triangleCount": 48,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Props",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.0,
+              49.999,
+              425.0
+            ],
+            "extent": [
+              15150.0,
+              2400.0,
+              425.0
+            ],
+            "min": [
+              -15150.0,
+              -2350.001,
+              -0.0
+            ],
+            "max": [
+              15150.0,
+              2449.999,
+              850.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Props.SM_S04_COL_Props",
+          "triangleCount": 168,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -75.0,
+              0.0,
+              -35.0
+            ],
+            "extent": [
+              18325.002,
+              26000.0,
+              35.0
+            ],
+            "min": [
+              -18400.002,
+              -26000.0,
+              -70.0
+            ],
+            "max": [
+              18250.002,
+              26000.0,
+              0.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Ground.SM_S04_COL_Ground",
+          "triangleCount": 24,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Bridge",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -226.0,
+              0.0,
+              -752.5
+            ],
+            "extent": [
+              3750.0,
+              540.0,
+              847.5
+            ],
+            "min": [
+              -3976.0,
+              -540.0,
+              -1600.0
+            ],
+            "max": [
+              3524.0,
+              540.0,
+              95.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Bridge.SM_S04_COL_Bridge",
+          "triangleCount": 96,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Buildings",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -25.0,
+              -75.001,
+              1900.0
+            ],
+            "extent": [
+              11675.0,
+              3425.0,
+              1900.0
+            ],
+            "min": [
+              -11700.0,
+              -3500.001,
+              0.0
+            ],
+            "max": [
+              11650.0,
+              3349.999,
+              3800.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Buildings.SM_S04_COL_Buildings",
+          "triangleCount": 48,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Props",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.0,
+              49.999,
+              425.0
+            ],
+            "extent": [
+              15150.0,
+              2400.0,
+              425.0
+            ],
+            "min": [
+              -15150.0,
+              -2350.001,
+              -0.0
+            ],
+            "max": [
+              15150.0,
+              2449.999,
+              850.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Props.SM_S04_COL_Props",
+          "triangleCount": 168,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -75.0,
+              0.0,
+              -35.0
+            ],
+            "extent": [
+              18325.002,
+              26000.0,
+              35.0
+            ],
+            "min": [
+              -18400.002,
+              -26000.0,
+              -70.0
+            ],
+            "max": [
+              18250.002,
+              26000.0,
+              0.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Ground.SM_S04_COL_Ground",
+          "triangleCount": 24,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Bridge",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -226.0,
+              0.0,
+              -752.5
+            ],
+            "extent": [
+              3750.0,
+              540.0,
+              847.5
+            ],
+            "min": [
+              -3976.0,
+              -540.0,
+              -1600.0
+            ],
+            "max": [
+              3524.0,
+              540.0,
+              95.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Bridge.SM_S04_COL_Bridge",
+          "triangleCount": 96,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Buildings",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -25.0,
+              -75.001,
+              1900.0
+            ],
+            "extent": [
+              11675.0,
+              3425.0,
+              1900.0
+            ],
+            "min": [
+              -11700.0,
+              -3500.001,
+              0.0
+            ],
+            "max": [
+              11650.0,
+              3349.999,
+              3800.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Buildings.SM_S04_COL_Buildings",
+          "triangleCount": 48,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Props",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.0,
+              49.999,
+              425.0
+            ],
+            "extent": [
+              15150.0,
+              2400.0,
+              425.0
+            ],
+            "min": [
+              -15150.0,
+              -2350.001,
+              -0.0
+            ],
+            "max": [
+              15150.0,
+              2449.999,
+              850.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Props.SM_S04_COL_Props",
+          "triangleCount": 168,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "S04_Light_Sun",
+          "class": "DirectionalLight",
+          "location": [
+            0.0,
+            0.0,
+            3000.0
+          ],
+          "rotation": [
+            -28.0,
+            -0.0,
+            -42.0
+          ],
+          "scale": [
+            2.5,
+            2.5,
+            2.5
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              264.884,
+              0.0,
+              2859.159
+            ],
+            "extent": [
+              397.489,
+              282.455,
+              390.235
+            ],
+            "min": [
+              -132.605,
+              -282.455,
+              2468.924
+            ],
+            "max": [
+              662.373,
+              282.455,
+              3249.393
+            ]
+          }
+        },
+        {
+          "label": "S04_Light_Sky",
+          "class": "SkyLight",
+          "location": [
+            0.0,
+            0.0,
+            1000.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.0,
+              0.0,
+              499.5
+            ],
+            "extent": [
+              1.0,
+              1.0,
+              500.5
+            ],
+            "min": [
+              -1.0,
+              -1.0,
+              -1.0
+            ],
+            "max": [
+              1.0,
+              1.0,
+              1000.0
+            ]
+          }
+        },
+        {
+          "label": "S04_SkyAtmosphere",
+          "class": "SkyAtmosphere",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              120.0,
+              0.0,
+              0.0
+            ],
+            "extent": [
+              120.0,
+              80.0,
+              80.0
+            ],
+            "min": [
+              0.0,
+              -80.0,
+              -80.0
+            ],
+            "max": [
+              240.0,
+              80.0,
+              80.0
+            ]
+          }
+        },
+        {
+          "label": "S04_HeightFog",
+          "class": "ExponentialHeightFog",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "extent": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "max": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "label": "S04_PostProcess",
+          "class": "PostProcessVolume",
+          "location": [
+            0.0,
+            0.0,
+            500.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.0,
+              0.0,
+              500.0
+            ],
+            "extent": [
+              100.0,
+              100.0,
+              100.0
+            ],
+            "min": [
+              -100.0,
+              -100.0,
+              400.0
+            ],
+            "max": [
+              100.0,
+              100.0,
+              600.0
+            ]
+          }
+        },
+        {
+          "label": "S04_Visual",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.245,
+              -16.321,
+              -454.495
+            ],
+            "extent": [
+              3975.768,
+              601.621,
+              1160.899
+            ],
+            "min": [
+              -3975.523,
+              -617.943,
+              -1615.394
+            ],
+            "max": [
+              3976.013,
+              585.3,
+              706.405
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Meshes/SM_S04_Visual.SM_S04_Visual",
+          "triangleCount": 448416,
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "collisionProfile": "NoCollision",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "S04_Visual_2",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "extent": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "max": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "mesh": null,
+          "triangleCount": 0,
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "collisionProfile": "NoCollision"
+        },
+        {
+          "label": "SM_S04_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -75.0,
+              0.0,
+              -35.0
+            ],
+            "extent": [
+              18325.002,
+              26000.0,
+              35.0
+            ],
+            "min": [
+              -18400.002,
+              -26000.0,
+              -70.0
+            ],
+            "max": [
+              18250.002,
+              26000.0,
+              0.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Ground.SM_S04_COL_Ground",
+          "triangleCount": 24,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Bridge",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -226.0,
+              0.0,
+              -752.5
+            ],
+            "extent": [
+              3750.0,
+              540.0,
+              847.5
+            ],
+            "min": [
+              -3976.0,
+              -540.0,
+              -1600.0
+            ],
+            "max": [
+              3524.0,
+              540.0,
+              95.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Bridge.SM_S04_COL_Bridge",
+          "triangleCount": 96,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Buildings",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -25.0,
+              -75.001,
+              1900.0
+            ],
+            "extent": [
+              11675.0,
+              3425.0,
+              1900.0
+            ],
+            "min": [
+              -11700.0,
+              -3500.001,
+              0.0
+            ],
+            "max": [
+              11650.0,
+              3349.999,
+              3800.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Buildings.SM_S04_COL_Buildings",
+          "triangleCount": 48,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S04_COL_Props",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.0,
+              49.999,
+              425.0
+            ],
+            "extent": [
+              15150.0,
+              2400.0,
+              425.0
+            ],
+            "min": [
+              -15150.0,
+              -2350.001,
+              -0.0
+            ],
+            "max": [
+              15150.0,
+              2449.999,
+              850.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/SM_S04_COL_Props.SM_S04_COL_Props",
+          "triangleCount": 168,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "S04_Spawn_Vehicle_A",
+          "class": "PlayerStart",
+          "location": [
+            -12500.0,
+            0.0,
+            55.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [
+            "S04_Spawn_Vehicle_A"
+          ],
+          "bounds": {
+            "origin": [
+              -12400.0,
+              0.0,
+              55.0
+            ],
+            "extent": [
+              140.0,
+              80.0,
+              92.0
+            ],
+            "min": [
+              -12540.0,
+              -80.0,
+              -37.0
+            ],
+            "max": [
+              -12260.0,
+              80.0,
+              147.0
+            ]
+          },
+          "playerStartTag": "None"
+        },
+        {
+          "label": "S04_Spawn_Vehicle_B",
+          "class": "PlayerStart",
+          "location": [
+            12500.0,
+            0.0,
+            55.0
+          ],
+          "rotation": [
+            0.0,
+            180.0,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [
+            "S04_Spawn_Vehicle_B"
+          ],
+          "bounds": {
+            "origin": [
+              12400.0,
+              0.0,
+              55.0
+            ],
+            "extent": [
+              140.0,
+              80.0,
+              92.0
+            ],
+            "min": [
+              12260.0,
+              -80.0,
+              -37.0
+            ],
+            "max": [
+              12540.0,
+              80.0,
+              147.0
+            ]
+          },
+          "playerStartTag": "None"
+        },
+        {
+          "label": "S04_Camera_Preview",
+          "class": "CameraActor",
+          "location": [
+            -6400.0,
+            3800.0,
+            2600.0
+          ],
+          "rotation": [
+            -18.911,
+            -30.7,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -6400.0,
+              3800.0,
+              2600.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              -7410.0,
+              2790.0,
+              1590.0
+            ],
+            "max": [
+              -5390.0,
+              4810.0,
+              3610.0
+            ]
+          }
+        },
+        {
+          "label": "S04_Camera_Reverse",
+          "class": "CameraActor",
+          "location": [
+            6200.0,
+            -4200.0,
+            2700.0
+          ],
+          "rotation": [
+            -19.487,
+            145.886,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              6200.0,
+              -4200.0,
+              2700.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              5190.0,
+              -5210.0,
+              1690.0
+            ],
+            "max": [
+              7210.0,
+              -3190.0,
+              3710.0
+            ]
+          }
+        },
+        {
+          "label": "S04_Camera_RoadLevel",
+          "class": "CameraActor",
+          "location": [
+            -11400.0,
+            0.0,
+            230.0
+          ],
+          "rotation": [
+            -0.352,
+            0.0,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -11400.0,
+              0.0,
+              230.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              -12410.0,
+              -1010.0,
+              -780.0
+            ],
+            "max": [
+              -10390.0,
+              1010.0,
+              1240.0
+            ]
+          }
+        },
+        {
+          "label": "S04_Camera_Overview",
+          "class": "CameraActor",
+          "location": [
+            -9200.0,
+            7000.0,
+            7200.0
+          ],
+          "rotation": [
+            -32.271,
+            -37.266,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -9200.0,
+              7000.0,
+              7200.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              -10210.0,
+              5990.0,
+              6190.0
+            ],
+            "max": [
+              -8190.0,
+              8010.0,
+              8210.0
+            ]
+          }
+        },
+        {
+          "label": "S04_Camera_CollisionTest",
+          "class": "CameraActor",
+          "location": [
+            -1200.0,
+            1500.0,
+            900.0
+          ],
+          "rotation": [
+            -26.53,
+            -56.31,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -1200.0,
+              1500.0,
+              900.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              -2210.0,
+              490.0,
+              -110.0
+            ],
+            "max": [
+              -190.0,
+              2510.0,
+              1910.0
+            ]
+          }
+        },
+        {
+          "label": "S04_Camera_OrbitCenter",
+          "class": "TargetPoint",
+          "location": [
+            0.0,
+            0.0,
+            200.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              60.0,
+              0.0,
+              200.0
+            ],
+            "extent": [
+              60.0,
+              80.0,
+              80.0
+            ],
+            "min": [
+              0.0,
+              -80.0,
+              120.0
+            ],
+            "max": [
+              120.0,
+              80.0,
+              280.0
+            ]
+          }
+        }
+      ]
+    },
+    "S05": {
+      "status": "PASS",
+      "level": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/L_S05_TestTrack",
+      "actorCount": 24,
+      "checks": {
+        "twoSpawnPoints": true,
+        "atLeastThreeCameras": true,
+        "twoOrMoreCollisionProxies": true,
+        "allSpawnPointTagged": true,
+        "allProxyPhysicsEnabled": true,
+        "allProxyCollisionGeometryAvailable": true
+      },
+      "spawnPoints": [
+        {
+          "label": "S05_Spawn_Vehicle_A",
+          "class": "PlayerStart",
+          "location": [
+            -44500.0,
+            59000.0,
+            2653.53
+          ],
+          "rotation": [
+            0.0,
+            140.0,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [
+            "S05_Spawn_Vehicle_A"
+          ],
+          "bounds": {
+            "origin": [
+              -44589.46,
+              59077.135,
+              2653.53
+            ],
+            "extent": [
+              145.813,
+              138.418,
+              92.0
+            ],
+            "min": [
+              -44735.274,
+              58938.716,
+              2561.53
+            ],
+            "max": [
+              -44443.647,
+              59215.553,
+              2745.53
+            ]
+          },
+          "playerStartTag": "None"
+        },
+        {
+          "label": "S05_Spawn_Vehicle_B",
+          "class": "PlayerStart",
+          "location": [
+            -50000.0,
+            66000.0,
+            -130.0
+          ],
+          "rotation": [
+            0.0,
+            -40.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [
+            "S05_Spawn_Vehicle_B"
+          ],
+          "bounds": {
+            "origin": [
+              -49910.54,
+              65922.865,
+              -130.0
+            ],
+            "extent": [
+              145.813,
+              138.418,
+              92.0
+            ],
+            "min": [
+              -50056.353,
+              65784.447,
+              -222.0
+            ],
+            "max": [
+              -49764.726,
+              66061.284,
+              -38.0
+            ]
+          },
+          "playerStartTag": "None"
+        }
+      ],
+      "cameras": [
+        {
+          "label": "S05_Camera_Preview",
+          "class": "CameraActor",
+          "location": [
+            -57000.0,
+            78000.0,
+            17000.0
+          ],
+          "rotation": [
+            -27.271,
+            -53.842,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -57000.0,
+              78000.0,
+              17000.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              -58010.0,
+              76990.0,
+              15990.0
+            ],
+            "max": [
+              -55990.0,
+              79010.0,
+              18010.0
+            ]
+          }
+        },
+        {
+          "label": "S05_Camera_Overview",
+          "class": "CameraActor",
+          "location": [
+            -82000.0,
+            65000.0,
+            62000.0
+          ],
+          "rotation": [
+            -32.378,
+            -37.615,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -82000.0,
+              65000.0,
+              62000.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              -83010.0,
+              63990.0,
+              60990.0
+            ],
+            "max": [
+              -80990.0,
+              66010.0,
+              63010.0
+            ]
+          }
+        },
+        {
+          "label": "S05_Camera_RaceWide",
+          "class": "CameraActor",
+          "location": [
+            -30000.0,
+            90000.0,
+            26000.0
+          ],
+          "rotation": [
+            -18.778,
+            -59.689,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -30000.0,
+              90000.0,
+              26000.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              -31010.0,
+              88990.0,
+              24990.0
+            ],
+            "max": [
+              -28990.0,
+              91010.0,
+              27010.0
+            ]
+          }
+        },
+        {
+          "label": "S05_Camera_MainStraight",
+          "class": "CameraActor",
+          "location": [
+            -32000.0,
+            52000.0,
+            1800.0
+          ],
+          "rotation": [
+            -3.191,
+            142.306,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -32000.0,
+              52000.0,
+              1800.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              -33010.0,
+              50990.0,
+              790.0
+            ],
+            "max": [
+              -30990.0,
+              53010.0,
+              2810.0
+            ]
+          }
+        },
+        {
+          "label": "S05_Camera_CollisionTest",
+          "class": "CameraActor",
+          "location": [
+            -42000.0,
+            70000.0,
+            2500.0
+          ],
+          "rotation": [
+            -11.625,
+            -116.565,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -42000.0,
+              70000.0,
+              2500.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              -43010.0,
+              68990.0,
+              1490.0
+            ],
+            "max": [
+              -40990.0,
+              71010.0,
+              3510.0
+            ]
+          }
+        }
+      ],
+      "collisionProxies": [
+        {
+          "label": "SM_S05_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -4545.828,
+              5320.23,
+              -230.0
+            ],
+            "extent": [
+              100000.008,
+              110000.012,
+              30.0
+            ],
+            "min": [
+              -104545.836,
+              -104679.781,
+              -260.0
+            ],
+            "max": [
+              95454.18,
+              115320.242,
+              -200.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_Ground.SM_S05_COL_Ground",
+          "triangleCount": 12,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S05_COL_TrackAndStructures",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -3715.961,
+              5320.23,
+              2118.254
+            ],
+            "extent": [
+              68882.711,
+              76257.566,
+              3599.94
+            ],
+            "min": [
+              -72598.672,
+              -70937.336,
+              -1481.686
+            ],
+            "max": [
+              65166.75,
+              81577.797,
+              5718.194
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_TrackAndStructures.SM_S05_COL_TrackAndStructures",
+          "triangleCount": 218523,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S05_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -4545.828,
+              5320.23,
+              -230.0
+            ],
+            "extent": [
+              100000.008,
+              110000.012,
+              30.0
+            ],
+            "min": [
+              -104545.836,
+              -104679.781,
+              -260.0
+            ],
+            "max": [
+              95454.18,
+              115320.242,
+              -200.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_Ground.SM_S05_COL_Ground",
+          "triangleCount": 12,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S05_COL_TrackAndStructures",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -3715.961,
+              5320.23,
+              2118.254
+            ],
+            "extent": [
+              68882.711,
+              76257.566,
+              3599.94
+            ],
+            "min": [
+              -72598.672,
+              -70937.336,
+              -1481.686
+            ],
+            "max": [
+              65166.75,
+              81577.797,
+              5718.194
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_TrackAndStructures.SM_S05_COL_TrackAndStructures",
+          "triangleCount": 218523,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S05_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -4545.828,
+              5320.23,
+              -230.0
+            ],
+            "extent": [
+              100000.008,
+              110000.012,
+              30.0
+            ],
+            "min": [
+              -104545.836,
+              -104679.781,
+              -260.0
+            ],
+            "max": [
+              95454.18,
+              115320.242,
+              -200.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_Ground.SM_S05_COL_Ground",
+          "triangleCount": 12,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S05_COL_TrackAndStructures",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -3715.961,
+              5320.23,
+              2118.254
+            ],
+            "extent": [
+              68882.711,
+              76257.566,
+              3599.94
+            ],
+            "min": [
+              -72598.672,
+              -70937.336,
+              -1481.686
+            ],
+            "max": [
+              65166.75,
+              81577.797,
+              5718.194
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_TrackAndStructures.SM_S05_COL_TrackAndStructures",
+          "triangleCount": 218523,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S05_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -4545.828,
+              5320.23,
+              -230.0
+            ],
+            "extent": [
+              100000.008,
+              110000.012,
+              30.0
+            ],
+            "min": [
+              -104545.836,
+              -104679.781,
+              -260.0
+            ],
+            "max": [
+              95454.18,
+              115320.242,
+              -200.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_Ground.SM_S05_COL_Ground",
+          "triangleCount": 12,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S05_COL_TrackAndStructures",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -3715.961,
+              5320.23,
+              2118.254
+            ],
+            "extent": [
+              68882.711,
+              76257.566,
+              3599.94
+            ],
+            "min": [
+              -72598.672,
+              -70937.336,
+              -1481.686
+            ],
+            "max": [
+              65166.75,
+              81577.797,
+              5718.194
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_TrackAndStructures.SM_S05_COL_TrackAndStructures",
+          "triangleCount": 218523,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S05_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -4545.828,
+              5320.23,
+              -230.0
+            ],
+            "extent": [
+              100000.008,
+              110000.012,
+              30.0
+            ],
+            "min": [
+              -104545.836,
+              -104679.781,
+              -260.0
+            ],
+            "max": [
+              95454.18,
+              115320.242,
+              -200.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_Ground.SM_S05_COL_Ground",
+          "triangleCount": 12,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S05_COL_TrackAndStructures",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -3715.961,
+              5320.23,
+              2118.254
+            ],
+            "extent": [
+              68882.711,
+              76257.566,
+              3599.94
+            ],
+            "min": [
+              -72598.672,
+              -70937.336,
+              -1481.686
+            ],
+            "max": [
+              65166.75,
+              81577.797,
+              5718.194
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_TrackAndStructures.SM_S05_COL_TrackAndStructures",
+          "triangleCount": 218523,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        }
+      ],
+      "actors": [
+        {
+          "label": "SM_S05_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -4545.828,
+              5320.23,
+              -230.0
+            ],
+            "extent": [
+              100000.008,
+              110000.012,
+              30.0
+            ],
+            "min": [
+              -104545.836,
+              -104679.781,
+              -260.0
+            ],
+            "max": [
+              95454.18,
+              115320.242,
+              -200.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_Ground.SM_S05_COL_Ground",
+          "triangleCount": 12,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S05_COL_TrackAndStructures",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -3715.961,
+              5320.23,
+              2118.254
+            ],
+            "extent": [
+              68882.711,
+              76257.566,
+              3599.94
+            ],
+            "min": [
+              -72598.672,
+              -70937.336,
+              -1481.686
+            ],
+            "max": [
+              65166.75,
+              81577.797,
+              5718.194
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_TrackAndStructures.SM_S05_COL_TrackAndStructures",
+          "triangleCount": 218523,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S05_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -4545.828,
+              5320.23,
+              -230.0
+            ],
+            "extent": [
+              100000.008,
+              110000.012,
+              30.0
+            ],
+            "min": [
+              -104545.836,
+              -104679.781,
+              -260.0
+            ],
+            "max": [
+              95454.18,
+              115320.242,
+              -200.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_Ground.SM_S05_COL_Ground",
+          "triangleCount": 12,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S05_COL_TrackAndStructures",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -3715.961,
+              5320.23,
+              2118.254
+            ],
+            "extent": [
+              68882.711,
+              76257.566,
+              3599.94
+            ],
+            "min": [
+              -72598.672,
+              -70937.336,
+              -1481.686
+            ],
+            "max": [
+              65166.75,
+              81577.797,
+              5718.194
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_TrackAndStructures.SM_S05_COL_TrackAndStructures",
+          "triangleCount": 218523,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S05_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -4545.828,
+              5320.23,
+              -230.0
+            ],
+            "extent": [
+              100000.008,
+              110000.012,
+              30.0
+            ],
+            "min": [
+              -104545.836,
+              -104679.781,
+              -260.0
+            ],
+            "max": [
+              95454.18,
+              115320.242,
+              -200.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_Ground.SM_S05_COL_Ground",
+          "triangleCount": 12,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S05_COL_TrackAndStructures",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -3715.961,
+              5320.23,
+              2118.254
+            ],
+            "extent": [
+              68882.711,
+              76257.566,
+              3599.94
+            ],
+            "min": [
+              -72598.672,
+              -70937.336,
+              -1481.686
+            ],
+            "max": [
+              65166.75,
+              81577.797,
+              5718.194
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_TrackAndStructures.SM_S05_COL_TrackAndStructures",
+          "triangleCount": 218523,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S05_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -4545.828,
+              5320.23,
+              -230.0
+            ],
+            "extent": [
+              100000.008,
+              110000.012,
+              30.0
+            ],
+            "min": [
+              -104545.836,
+              -104679.781,
+              -260.0
+            ],
+            "max": [
+              95454.18,
+              115320.242,
+              -200.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_Ground.SM_S05_COL_Ground",
+          "triangleCount": 12,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S05_COL_TrackAndStructures",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -3715.961,
+              5320.23,
+              2118.254
+            ],
+            "extent": [
+              68882.711,
+              76257.566,
+              3599.94
+            ],
+            "min": [
+              -72598.672,
+              -70937.336,
+              -1481.686
+            ],
+            "max": [
+              65166.75,
+              81577.797,
+              5718.194
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_TrackAndStructures.SM_S05_COL_TrackAndStructures",
+          "triangleCount": 218523,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "S05_Light_Sun",
+          "class": "DirectionalLight",
+          "location": [
+            0.0,
+            0.0,
+            3000.0
+          ],
+          "rotation": [
+            -28.0,
+            -0.0,
+            -42.0
+          ],
+          "scale": [
+            2.5,
+            2.5,
+            2.5
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              264.884,
+              0.0,
+              2859.159
+            ],
+            "extent": [
+              397.489,
+              282.455,
+              390.235
+            ],
+            "min": [
+              -132.605,
+              -282.455,
+              2468.924
+            ],
+            "max": [
+              662.373,
+              282.455,
+              3249.393
+            ]
+          }
+        },
+        {
+          "label": "S05_Light_Sky",
+          "class": "SkyLight",
+          "location": [
+            0.0,
+            0.0,
+            1000.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.0,
+              0.0,
+              499.5
+            ],
+            "extent": [
+              1.0,
+              1.0,
+              500.5
+            ],
+            "min": [
+              -1.0,
+              -1.0,
+              -1.0
+            ],
+            "max": [
+              1.0,
+              1.0,
+              1000.0
+            ]
+          }
+        },
+        {
+          "label": "S05_SkyAtmosphere",
+          "class": "SkyAtmosphere",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              120.0,
+              0.0,
+              0.0
+            ],
+            "extent": [
+              120.0,
+              80.0,
+              80.0
+            ],
+            "min": [
+              0.0,
+              -80.0,
+              -80.0
+            ],
+            "max": [
+              240.0,
+              80.0,
+              80.0
+            ]
+          }
+        },
+        {
+          "label": "S05_HeightFog",
+          "class": "ExponentialHeightFog",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "extent": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "max": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "label": "S05_PostProcess",
+          "class": "PostProcessVolume",
+          "location": [
+            0.0,
+            0.0,
+            500.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.0,
+              0.0,
+              500.0
+            ],
+            "extent": [
+              100.0,
+              100.0,
+              100.0
+            ],
+            "min": [
+              -100.0,
+              -100.0,
+              400.0
+            ],
+            "max": [
+              100.0,
+              100.0,
+              600.0
+            ]
+          }
+        },
+        {
+          "label": "S05_Visual",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "extent": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "max": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "mesh": null,
+          "triangleCount": 0,
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "collisionProfile": "NoCollision"
+        },
+        {
+          "label": "SM_S05_COL_Ground",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -4545.828,
+              5320.23,
+              -230.0
+            ],
+            "extent": [
+              100000.008,
+              110000.012,
+              30.0
+            ],
+            "min": [
+              -104545.836,
+              -104679.781,
+              -260.0
+            ],
+            "max": [
+              95454.18,
+              115320.242,
+              -200.0
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_Ground.SM_S05_COL_Ground",
+          "triangleCount": 12,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "SM_S05_COL_TrackAndStructures",
+          "class": "StaticMeshActor",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -3715.961,
+              5320.23,
+              2118.254
+            ],
+            "extent": [
+              68882.711,
+              76257.566,
+              3599.94
+            ],
+            "min": [
+              -72598.672,
+              -70937.336,
+              -1481.686
+            ],
+            "max": [
+              65166.75,
+              81577.797,
+              5718.194
+            ]
+          },
+          "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_TrackAndStructures.SM_S05_COL_TrackAndStructures",
+          "triangleCount": 218523,
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "collisionProfile": "BlockAll",
+          "bodySetup": {
+            "exists": true,
+            "simpleElementCount": 0,
+            "boxCount": 0,
+            "boxes": [],
+            "convexCount": 0,
+            "collisionTraceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+          }
+        },
+        {
+          "label": "S05_Spawn_Vehicle_A",
+          "class": "PlayerStart",
+          "location": [
+            -44500.0,
+            59000.0,
+            2653.53
+          ],
+          "rotation": [
+            0.0,
+            140.0,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [
+            "S05_Spawn_Vehicle_A"
+          ],
+          "bounds": {
+            "origin": [
+              -44589.46,
+              59077.135,
+              2653.53
+            ],
+            "extent": [
+              145.813,
+              138.418,
+              92.0
+            ],
+            "min": [
+              -44735.274,
+              58938.716,
+              2561.53
+            ],
+            "max": [
+              -44443.647,
+              59215.553,
+              2745.53
+            ]
+          },
+          "playerStartTag": "None"
+        },
+        {
+          "label": "S05_Spawn_Vehicle_B",
+          "class": "PlayerStart",
+          "location": [
+            -50000.0,
+            66000.0,
+            -130.0
+          ],
+          "rotation": [
+            0.0,
+            -40.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [
+            "S05_Spawn_Vehicle_B"
+          ],
+          "bounds": {
+            "origin": [
+              -49910.54,
+              65922.865,
+              -130.0
+            ],
+            "extent": [
+              145.813,
+              138.418,
+              92.0
+            ],
+            "min": [
+              -50056.353,
+              65784.447,
+              -222.0
+            ],
+            "max": [
+              -49764.726,
+              66061.284,
+              -38.0
+            ]
+          },
+          "playerStartTag": "None"
+        },
+        {
+          "label": "S05_Camera_Preview",
+          "class": "CameraActor",
+          "location": [
+            -57000.0,
+            78000.0,
+            17000.0
+          ],
+          "rotation": [
+            -27.271,
+            -53.842,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -57000.0,
+              78000.0,
+              17000.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              -58010.0,
+              76990.0,
+              15990.0
+            ],
+            "max": [
+              -55990.0,
+              79010.0,
+              18010.0
+            ]
+          }
+        },
+        {
+          "label": "S05_Camera_Overview",
+          "class": "CameraActor",
+          "location": [
+            -82000.0,
+            65000.0,
+            62000.0
+          ],
+          "rotation": [
+            -32.378,
+            -37.615,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -82000.0,
+              65000.0,
+              62000.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              -83010.0,
+              63990.0,
+              60990.0
+            ],
+            "max": [
+              -80990.0,
+              66010.0,
+              63010.0
+            ]
+          }
+        },
+        {
+          "label": "S05_Camera_RaceWide",
+          "class": "CameraActor",
+          "location": [
+            -30000.0,
+            90000.0,
+            26000.0
+          ],
+          "rotation": [
+            -18.778,
+            -59.689,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -30000.0,
+              90000.0,
+              26000.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              -31010.0,
+              88990.0,
+              24990.0
+            ],
+            "max": [
+              -28990.0,
+              91010.0,
+              27010.0
+            ]
+          }
+        },
+        {
+          "label": "S05_Camera_MainStraight",
+          "class": "CameraActor",
+          "location": [
+            -32000.0,
+            52000.0,
+            1800.0
+          ],
+          "rotation": [
+            -3.191,
+            142.306,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -32000.0,
+              52000.0,
+              1800.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              -33010.0,
+              50990.0,
+              790.0
+            ],
+            "max": [
+              -30990.0,
+              53010.0,
+              2810.0
+            ]
+          }
+        },
+        {
+          "label": "S05_Camera_CollisionTest",
+          "class": "CameraActor",
+          "location": [
+            -42000.0,
+            70000.0,
+            2500.0
+          ],
+          "rotation": [
+            -11.625,
+            -116.565,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -42000.0,
+              70000.0,
+              2500.0
+            ],
+            "extent": [
+              1010.0,
+              1010.0,
+              1010.0
+            ],
+            "min": [
+              -43010.0,
+              68990.0,
+              1490.0
+            ],
+            "max": [
+              -40990.0,
+              71010.0,
+              3510.0
+            ]
+          }
+        },
+        {
+          "label": "S05_Camera_OrbitCenter",
+          "class": "TargetPoint",
+          "location": [
+            -4545.828,
+            5320.224,
+            200.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "tags": [],
+          "bounds": {
+            "origin": [
+              -4485.828,
+              5320.224,
+              200.0
+            ],
+            "extent": [
+              60.0,
+              80.0,
+              80.0
+            ],
+            "min": [
+              -4545.828,
+              5240.224,
+              120.0
+            ],
+            "max": [
+              -4425.828,
+              5400.224,
+              280.0
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

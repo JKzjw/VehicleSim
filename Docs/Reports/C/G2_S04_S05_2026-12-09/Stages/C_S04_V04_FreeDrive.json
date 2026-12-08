@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "testKind": "real_chaos_vehicle_scene_free_drive",
+  "vehicleId": "V04",
+  "sceneId": "S04",
+  "peakSpeedKmh": 10.961,
+  "distanceCm": 324.922,
+  "groundContact": true,
+  "scope": "drive and steer are measured before obstacle collision"
+}

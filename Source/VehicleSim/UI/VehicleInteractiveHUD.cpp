@@ -161,7 +161,7 @@ void UVehicleInteractiveHUD::BuildLayout()
 		&UVehicleInteractiveHUD::HandleSceneS03Clicked);
 	UButton* SceneS04Button = AddButton(
 		LeftContent,
-		TEXT("S04 Bridge"),
+		TEXT("S04 Bridge  [READY]"),
 		ButtonColor,
 		true);
 	SceneS04Button->OnClicked.AddDynamic(
@@ -169,14 +169,14 @@ void UVehicleInteractiveHUD::BuildLayout()
 		&UVehicleInteractiveHUD::HandleSceneS04Clicked);
 	UButton* SceneS05Button = AddButton(
 		LeftContent,
-		TEXT("S05 Test Track"),
+		TEXT("S05 Test Track  [READY]"),
 		ButtonColor,
 		true);
 	SceneS05Button->OnClicked.AddDynamic(
 		this,
 		&UVehicleInteractiveHUD::HandleSceneS05Clicked);
 	LeftContent->AddChildToVerticalBox(MakeText(
-		TEXT("S01/S02 pending   S04/S05 activate after A registers profiles"),
+		TEXT("S01/S02 pending"),
 		10,
 		DisabledText));
 
@@ -289,6 +289,8 @@ FString UVehicleInteractiveHUD::GetVehicleDisplayName(FName VehicleId) const
 	if (VehicleId == TEXT("V06")) return TEXT("V06 MPV");
 	if (VehicleId == TEXT("V07")) return TEXT("V07 Wagon");
 	if (VehicleId == TEXT("V08")) return TEXT("V08 Compact Car");
+	if (VehicleId == TEXT("V09")) return TEXT("V09 Offroad SUV");
+	if (VehicleId == TEXT("V10")) return TEXT("V10 Van");
 	return VehicleId.ToString();
 }
 
@@ -388,7 +390,7 @@ void UVehicleInteractiveHUD::NativeTick(
 
 void UVehicleInteractiveHUD::HandleSceneS03Clicked()
 {
-	if (DemoController) DemoController->RespawnCurrentScene();
+	if (DemoController) DemoController->SwitchScene(TEXT("S03"));
 }
 void UVehicleInteractiveHUD::HandleSceneS04Clicked()
 {
@@ -465,4 +467,12 @@ void UVehicleInteractiveHUD::HandleV07Clicked()
 void UVehicleInteractiveHUD::HandleV08Clicked()
 {
 	SelectVehicle(TEXT("V08"));
+}
+void UVehicleInteractiveHUD::HandleV09Clicked()
+{
+	SelectVehicle(TEXT("V09"));
+}
+void UVehicleInteractiveHUD::HandleV10Clicked()
+{
+	SelectVehicle(TEXT("V10"));
 }

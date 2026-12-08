@@ -5,12 +5,14 @@
 #include "Data/VehicleProfileDataAsset.h"
 #include "Data/VehicleSceneRegistryDataAsset.h"
 #include "Engine/GameInstance.h"
+#include "Engine/StaticMesh.h"
 #include "Engine/StaticMeshActor.h"
 #include "Engine/World.h"
 #include "EngineUtils.h"
 #include "HAL/IConsoleManager.h"
 #include "Kismet/GameplayStatics.h"
 #include "Misc/PackageName.h"
+#include "PhysicsEngine/BodySetup.h"
 #include "TimerManager.h"
 #include "UObject/UObjectGlobals.h"
 #include "Vehicles/VehicleActor.h"
@@ -448,11 +450,15 @@ void UVehicleSceneManagerSubsystem::RefreshRuntimeStaticCollision(
 		return;
 	}
 
+	TSet<FString> ActiveEnvironmentMeshes;
+	bool bGroundBoundsCaptured = false;
+	FBox RuntimeGroundBounds(ForceInit);
 	for (TActorIterator<AStaticMeshActor> It(World); It; ++It)
 	{
 		const FString ActorName = It->GetActorNameOrLabel();
 		if (!ActorName.EndsWith(TEXT("_SimpleFloorActor"))
-			&& !ActorName.EndsWith(TEXT("_Showroom_Visual")))
+			&& !ActorName.EndsWith(TEXT("_Showroom_Visual"))
+			&& !ActorName.Contains(TEXT("_COL_")))
 		{
 			continue;
 		}
@@ -466,12 +472,71 @@ void UVehicleSceneManagerSubsystem::RefreshRuntimeStaticCollision(
 
 		const bool bSimpleFloor =
 			ActorName.EndsWith(TEXT("_SimpleFloorActor"));
-		Component->SetCollisionProfileName(
-			bSimpleFloor ? TEXT("BlockAll") : TEXT("NoCollision"));
-		Component->SetCollisionEnabled(
-			bSimpleFloor
-				? ECollisionEnabled::QueryAndPhysics
-				: ECollisionEnabled::NoCollision);
+		const bool bEnvironmentProxy = ActorName.Contains(TEXT("_COL_"));
+		if (bEnvironmentProxy)
+		{
+			const bool bGroundProxy =
+				ActorName.Contains(TEXT("_COL_Ground"));
+			const FString MeshPath = Component->GetStaticMesh()
+				? Component->GetStaticMesh()->GetPathName()
+				: FString();
+			if (bGroundProxy)
+			{
+				if (!bGroundBoundsCaptured)
+				{
+					RuntimeGroundBounds = Component->Bounds.GetBox();
+					bGroundBoundsCaptured = true;
+				}
+				Component->SetCollisionEnabled(
+					ECollisionEnabled::NoCollision);
+				Component->RecreatePhysicsState();
+				continue;
+			}
+			if (!MeshPath.IsEmpty()
+				&& ActiveEnvironmentMeshes.Contains(MeshPath))
+			{
+				Component->SetCollisionEnabled(
+					ECollisionEnabled::NoCollision);
+				Component->RecreatePhysicsState();
+				UE_LOG(LogVehicleSceneManager, Warning,
+					TEXT("Disabled duplicate environment proxy %s for mesh %s."),
+					*ActorName,
+					*MeshPath);
+				continue;
+			}
+			if (!MeshPath.IsEmpty())
+			{
+				ActiveEnvironmentMeshes.Add(MeshPath);
+			}
+			Component->SetCollisionProfileName(TEXT("BlockAll"));
+			Component->SetCollisionEnabled(
+				ECollisionEnabled::QueryAndPhysics);
+			UBodySetup* BodySetup = Component->GetStaticMesh()
+				? Component->GetStaticMesh()->GetBodySetup()
+				: nullptr;
+			if (BodySetup
+				&& BodySetup->AggGeom.GetElementCount() == 0
+				&& BodySetup->GetCollisionTraceFlag()
+					!= ECollisionTraceFlag::CTF_UseComplexAsSimple)
+			{
+				BodySetup->CollisionTraceFlag =
+					ECollisionTraceFlag::CTF_UseComplexAsSimple;
+				BodySetup->InvalidatePhysicsData();
+				BodySetup->CreatePhysicsMeshes();
+				UE_LOG(LogVehicleSceneManager, Display,
+					TEXT("Enabled runtime complex-as-simple collision for %s."),
+					*ActorName);
+			}
+		}
+		else
+		{
+			Component->SetCollisionProfileName(
+				bSimpleFloor ? TEXT("BlockAll") : TEXT("NoCollision"));
+			Component->SetCollisionEnabled(
+				bSimpleFloor
+					? ECollisionEnabled::QueryAndPhysics
+					: ECollisionEnabled::NoCollision);
+		}
 		Component->RecreatePhysicsState();
 		UE_LOG(LogVehicleSceneManager, Display,
 			TEXT("Refreshed runtime collision for %s profile=%s enabled=%d bounds=%s"),
@@ -479,6 +544,51 @@ void UVehicleSceneManagerSubsystem::RefreshRuntimeStaticCollision(
 			*Component->GetCollisionProfileName().ToString(),
 			static_cast<int32>(Component->GetCollisionEnabled()),
 			*Component->Bounds.ToString());
+	}
+
+	AStaticMeshActor* ExistingRuntimeGround = nullptr;
+	for (TActorIterator<AStaticMeshActor> It(World); It; ++It)
+	{
+		if (It->Tags.Contains(FName(TEXT("C_RuntimeGroundProxy"))))
+		{
+			ExistingRuntimeGround = *It;
+			break;
+		}
+	}
+	if (!ExistingRuntimeGround && bGroundBoundsCaptured)
+	{
+		UStaticMesh* CubeMesh = LoadObject<UStaticMesh>(
+			nullptr,
+			TEXT("/Engine/BasicShapes/Cube.Cube"));
+		FActorSpawnParameters SpawnParameters;
+		SpawnParameters.SpawnCollisionHandlingOverride =
+			ESpawnActorCollisionHandlingMethod::AlwaysSpawn;
+		AStaticMeshActor* RuntimeGround = World->SpawnActor<AStaticMeshActor>(
+			RuntimeGroundBounds.GetCenter(),
+			FRotator::ZeroRotator,
+			SpawnParameters);
+		if (RuntimeGround && CubeMesh)
+		{
+			RuntimeGround->Tags.Add(FName(TEXT("C_RuntimeGroundProxy")));
+			UStaticMeshComponent* GroundComponent =
+				RuntimeGround->GetStaticMeshComponent();
+			GroundComponent->SetMobility(EComponentMobility::Movable);
+			GroundComponent->SetStaticMesh(CubeMesh);
+			RuntimeGround->SetActorScale3D(FVector(
+				RuntimeGroundBounds.GetExtent().X / 50.0f,
+				RuntimeGroundBounds.GetExtent().Y / 50.0f,
+				RuntimeGroundBounds.GetExtent().Z / 50.0f));
+			GroundComponent->SetCollisionProfileName(TEXT("BlockAll"));
+			GroundComponent->SetCollisionEnabled(
+				ECollisionEnabled::QueryAndPhysics);
+			GroundComponent->SetVisibility(false, true);
+			GroundComponent->SetHiddenInGame(true, true);
+			GroundComponent->RecreatePhysicsState();
+			UE_LOG(LogVehicleSceneManager, Display,
+				TEXT("Spawned runtime simple ground proxy center=%s extent=%s."),
+				*RuntimeGroundBounds.GetCenter().ToCompactString(),
+				*RuntimeGroundBounds.GetExtent().ToCompactString());
+		}
 	}
 }
 

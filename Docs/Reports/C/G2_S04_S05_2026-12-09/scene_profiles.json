@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "registry": "/Game/VehicleSim/Data/Systems/DA_VehicleSceneRegistry.DA_VehicleSceneRegistry",
+  "registeredVehicles": [
+    "V01",
+    "V04",
+    "V05",
+    "V06",
+    "V07",
+    "V08",
+    "V09",
+    "V10"
+  ],
+  "missingVehicles": [],
+  "scenes": [
+    {
+      "sceneId": "S04",
+      "profile": "/Game/VehicleSim/Data/Scenes/DA_SceneProfile_S04.DA_SceneProfile_S04",
+      "level": "/Game/VehicleSim/Art/Scenes/S04_Bridge/L_S04_Bridge.L_S04_Bridge",
+      "spawnPointTags": [
+        "S04_Spawn_Vehicle_A",
+        "S04_Spawn_Vehicle_B"
+      ],
+      "defaultVehicleIds": [
+        "V04"
+      ],
+      "status": "PASS"
+    },
+    {
+      "sceneId": "S05",
+      "profile": "/Game/VehicleSim/Data/Scenes/DA_SceneProfile_S05.DA_SceneProfile_S05",
+      "level": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/L_S05_TestTrack.L_S05_TestTrack",
+      "spawnPointTags": [
+        "S05_Spawn_Vehicle_B",
+        "S05_Spawn_Vehicle_A"
+      ],
+      "defaultVehicleIds": [
+        "V04"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "registryVehicleEntries": [
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V01.DA_VehicleProfile_V01' (0x0000024DA9EDB580) Class 'VehicleProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V04.DA_VehicleProfile_V04' (0x0000024DA9ED8100) Class 'VehicleProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V05.DA_VehicleProfile_V05' (0x0000024DA9EDC600) Class 'VehicleProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V06.DA_VehicleProfile_V06' (0x0000024DA9EDCC00) Class 'VehicleProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V07.DA_VehicleProfile_V07' (0x0000024DA9EDD200) Class 'VehicleProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V08.DA_VehicleProfile_V08' (0x0000024DA9EDD800) Class 'VehicleProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V09.DA_VehicleProfile_V09' (0x0000024DA9EDDE00) Class 'VehicleProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V10.DA_VehicleProfile_V10' (0x0000024DA9EDE400) Class 'VehicleProfileDataAsset'>"
+  ],
+  "registrySceneEntries": [
+    "<Object '/Game/VehicleSim/Data/Scenes/DA_SceneProfile_S03.DA_SceneProfile_S03' (0x0000024D7E3DED80) Class 'SceneProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Scenes/DA_SceneProfile_S04.DA_SceneProfile_S04' (0x0000024D7E3DC800) Class 'SceneProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Scenes/DA_SceneProfile_S05.DA_SceneProfile_S05' (0x0000024D7E3DBCC0) Class 'SceneProfileDataAsset'>"
+  ]
+}

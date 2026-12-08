@@ -1,0 +1,126 @@
+{
+  "status": "PASS_WITH_BOUNDARIES",
+  "date": "2026-12-09",
+  "owner": "C",
+  "baseBranch": "feat/b-s04-s05-visual-assets",
+  "baseCommit": "77e06aac88d09f7ac357d2d9d5fa9f786f75fe2c",
+  "build": {
+    "status": "PASS",
+    "engine": "UE 5.8.4",
+    "log": "Logs/UE58_UnityBuild.log"
+  },
+  "sceneAssets": {
+    "S04": {
+      "layoutAudit": "PASS",
+      "spawnPoints": 2,
+      "cameras": 5,
+      "collisionProxyUniqueMeshes": 4,
+      "sourceProxyInstances": 20,
+      "runtimePolicy": "One instance retained per mesh; duplicate overlaps disabled."
+    },
+    "S05": {
+      "layoutAudit": "PASS",
+      "spawnPoints": 2,
+      "cameras": 5,
+      "collisionProxyUniqueMeshes": 2,
+      "sourceProxyInstances": 10,
+      "defaultSpawn": "S05_Spawn_Vehicle_B",
+      "runtimePolicy": "Ground replaced by a simple runtime box; TrackAndStructures uses complex-as-simple collision."
+    }
+  },
+  "sceneProfiles": {
+    "status": "PASS",
+    "registeredScenes": ["S03", "S04", "S05"],
+    "registeredVehicles": [
+      "V01",
+      "V04",
+      "V05",
+      "V06",
+      "V07",
+      "V08",
+      "V09",
+      "V10"
+    ],
+    "report": "scene_profiles.json"
+  },
+  "sceneSwitch": {
+    "status": "PASS",
+    "route": ["S03", "S04", "S05"],
+    "vehicleId": "V04",
+    "report": "Stages/C_SceneSwitchAcceptance.json"
+  },
+  "scenePhysics": {
+    "S04": {
+      "status": "PASS",
+      "vehicleId": "V04",
+      "peakDriveSpeedKmh": 10.961,
+      "speedBeforeBrakeKmh": 7.953,
+      "yawDeltaDegrees": 3.007,
+      "groundedWheels": 4,
+      "resetGroundZ": 0.0,
+      "report": "Stages/C_S04_V04_PhysicsBridge.json"
+    },
+    "S05": {
+      "status": "PASS",
+      "vehicleId": "V04",
+      "peakDriveSpeedKmh": 10.034,
+      "speedBeforeBrakeKmh": 9.333,
+      "yawDeltaDegrees": 3.010,
+      "groundedWheels": 4,
+      "resetGroundZ": -200.0,
+      "report": "Stages/C_S05_V04_PhysicsBridge.json"
+    }
+  },
+  "obstacleCollision": {
+    "S04": {
+      "status": "PASS",
+      "target": "SM_S04_COL_Buildings",
+      "impulse": 621274.562,
+      "speedBeforeKmh": 36.0,
+      "speedAfterKmh": 0.157,
+      "visualDeformation": true,
+      "resetZDeltaCm": -0.015,
+      "report": "Stages/C_S04_V04_ObstacleCollision.json"
+    },
+    "S05": {
+      "status": "PASS",
+      "target": "SM_S05_COL_TrackAndStructures",
+      "impulse": 1311566.625,
+      "speedBeforeKmh": 36.0,
+      "speedAfterKmh": 3.889,
+      "visualDeformation": true,
+      "resetZDeltaCm": -0.609,
+      "report": "Stages/C_S05_V04_ObstacleCollision.json"
+    }
+  },
+  "regression": {
+    "S03V04PhysicsBridge": {
+      "status": "PASS",
+      "peakDriveSpeedKmh": 11.223,
+      "report": "Stages/C_S03_V04_PhysicsBridge_Regression.json"
+    }
+  },
+  "boundaries": [
+    {
+      "id": "V08_S04_SCENE_DRIVE",
+      "status": "FAIL",
+      "detail": "V08 remains at approximately 0.002-0.031 km/h in the first S04 drive stage while the same scene and reset path pass with V04.",
+      "evidence": "Stages/C_S04_V08_PhysicsBridge_KNOWN_FAIL.json"
+    },
+    {
+      "id": "V09_V10_HUD",
+      "status": "LOCKED",
+      "detail": "V09/V10 profiles and Blueprints are registered, but their dependent mesh/material LFS objects and physical tuning are not signed off; HUD remains locked."
+    },
+    {
+      "id": "S05_SOURCE_LICENSE",
+      "status": "REVIEW_REQUIRED",
+      "detail": "B reported the S05 source label contains Ripped with CC BY platform metadata; course redistribution scope still requires confirmation."
+    },
+    {
+      "id": "VISUAL_ASSET_COMPLETENESS",
+      "status": "PARTIAL_IN_C_WORKTREE",
+      "detail": "C recovered maps, collision proxies, scene material UAssets and S04 visual mesh required for physics. Remaining large visual mesh/texture LFS objects are not required for physics acceptance and retain B visual ownership."
+    }
+  ]
+}

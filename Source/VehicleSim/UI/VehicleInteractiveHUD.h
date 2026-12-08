@@ -90,6 +90,10 @@ private:
 	void HandleV07Clicked();
 	UFUNCTION()
 	void HandleV08Clicked();
+	UFUNCTION()
+	void HandleV09Clicked();
+	UFUNCTION()
+	void HandleV10Clicked();
 
 	UPROPERTY(Transient)
 	TObjectPtr<AVehicleDemoPlayerController> DemoController;

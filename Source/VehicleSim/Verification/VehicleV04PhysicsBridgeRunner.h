@@ -21,6 +21,7 @@ public:
 
 private:
 	FName GetTargetVehicleId() const;
+	FName GetTargetSceneId() const;
 	void StartScene();
 	void FinishAcceptance();
 	void SaveStageReports();
@@ -30,6 +31,7 @@ private:
 	int32 GetGroundedWheelCount() const;
 	void SampleMotionEnvelope();
 	bool PlaceVehicleInsideS03Floor();
+	float ResolveGroundZAtVehicle() const;
 	void LogS03CollisionDiagnostics() const;
 	void LogVehiclePhysicsDiagnostics(const TCHAR* Stage);
 
@@ -44,9 +46,11 @@ private:
 
 	int32 Phase = 0;
 	FName TargetVehicleId = NAME_None;
+	FName TargetSceneId = NAME_None;
 	double PhaseElapsedSeconds = 0.0;
 	double TotalElapsedSeconds = 0.0;
 	double NextDriveTraceSeconds = 0.0;
+	int32 StageTickCount = 0;
 	bool bCompleted = false;
 	bool bTraceDriveSamples = false;
 

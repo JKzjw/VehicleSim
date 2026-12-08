@@ -125,6 +125,8 @@ bool AVehicleDemoPlayerController::IsAutomationMode() const
 		|| FParse::Param(CommandLine, TEXT("RunCParameterAcceptance"))
 		|| FParse::Param(CommandLine, TEXT("RunCParameterUIAcceptance"))
 		|| FParse::Param(CommandLine, TEXT("RunCVehiclePerformanceAcceptance"))
+		|| FParse::Param(CommandLine, TEXT("RunCSceneObstacleAcceptance"))
+		|| FParse::Param(CommandLine, TEXT("RunCSceneSwitchAcceptance"))
 		|| FParse::Param(CommandLine, TEXT("ShowCPhysicsUI"));
 }
 
