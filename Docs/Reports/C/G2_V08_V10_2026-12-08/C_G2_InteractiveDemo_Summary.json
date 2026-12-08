@@ -1,0 +1,55 @@
+{
+  "status": "INTERACTIVE_VERTICAL_SLICE_PASS",
+  "date": "2026-12-08",
+  "branch": "codex/g2-v08-v10-physics",
+  "playable": {
+    "vehicles": ["V01", "V04", "V05", "V06", "V07", "V08"],
+    "scenes": ["S03"],
+    "multiVehicleSafeLimit": 2
+  },
+  "requirements": {
+    "vehiclesRequired": 10,
+    "vehiclesAvailable": 6,
+    "scenesRequired": 5,
+    "scenesAvailable": 1,
+    "status": "NOT_COMPLETE"
+  },
+  "controls": {
+    "drive": "W/S/A/D",
+    "brake": "Space",
+    "reset": "R",
+    "switchMainVehicle": "Tab",
+    "doorFl": "G",
+    "doorFr": "H",
+    "doorRl": "J",
+    "doorRr": "K",
+    "hood": "E",
+    "trunk": "F"
+  },
+  "fixes": {
+    "spawnInsideColumn": false,
+    "doorDirectionsMirrored": true,
+    "hoodAxis": "Y",
+    "hoodAngleDegrees": -55.0,
+    "trunkAxis": "Y",
+    "trunkAngleDegrees": 80.0,
+    "followLightIntensity": 500.0,
+    "autoExposureBias": -1.0,
+    "bloomIntensity": 0.1
+  },
+  "packagedValidation": {
+    "package": "Saved/Package_InteractiveDemo/Windows",
+    "sceneLoaded": true,
+    "initialVehicle": "V08",
+    "hudVisible": true,
+    "twoVehicleRosterObserved": true
+  },
+  "physicsRegression": {
+    "vehicleId": "V08",
+    "status": "PASS",
+    "peakSpeedKmh": 16.157,
+    "speedAfterBrakeKmh": 0.001,
+    "minimumGroundedWheels": 4,
+    "resetPassed": true
+  }
+}

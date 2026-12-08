@@ -3,7 +3,7 @@ setlocal
 chcp 65001 >nul
 
 set "ROOT=C:\Users\mali\.codex\worktrees\g1-22e-v07-audit\VehicleSim"
-set "EXE=%ROOT%\Saved\Package_G2_V08_Visual\Windows\VehicleSim\Binaries\Win64\VehicleSim.exe"
+set "EXE=%ROOT%\Saved\Package_InteractiveDemo\Windows\VehicleSim\Binaries\Win64\VehicleSim.exe"
 set "EDITOR=C:\Program Files\UE_5.8\Engine\Binaries\Win64\UnrealEditor-Cmd.exe"
 set "PROJECT=%ROOT%\VehicleSim.uproject"
 set "MAP=/Game/VehicleSim/Art/Scenes/S03_Showroom/L_S03_Showroom"
@@ -24,31 +24,38 @@ echo ============================================================
 echo  VehicleSim G2 V08 Final Demo
 echo ============================================================
 echo.
-echo  [1] V08 vs V08 head-on collision - visual demo
-echo      Opens the game, runs the collision, and leaves the window open.
+echo  [1] Interactive vehicle demo
+echo      S03, V08 main vehicle, HUD, WASD driving and part buttons.
 echo.
-echo  [2] V08 parameter UI and Telemetry - visual demo
-echo      Opens the live physics panel and saves a screenshot.
+echo  [2] V08 vs V08 head-on collision - automatic visual demo
+echo      Opens the collision camera and saves an impact screenshot.
 echo.
-echo  [3] V08 complete PhysicsBridge - automated PASS/FAIL
-echo      Runs drive, steering, brake, ground contact, and reset checks.
+echo  [3] V08 parameter UI and Telemetry
 echo.
-echo  [4] V08 wall and podium collision - automated PASS/FAIL
-echo      Runs the S03 environment collision acceptance.
+echo  [4] V08 complete PhysicsBridge - automated PASS/FAIL
 echo.
-echo  [5] Open final evidence and reports
+echo  [5] V08 wall and podium collision - automated PASS/FAIL
+echo.
+echo  [6] Open final evidence and reports
 echo.
 echo  [0] Exit
 echo.
 set /p "CHOICE=Select an option: "
 
-if "%CHOICE%"=="1" goto head_on
-if "%CHOICE%"=="2" goto parameter_ui
-if "%CHOICE%"=="3" goto physics_bridge
-if "%CHOICE%"=="4" goto environment
-if "%CHOICE%"=="5" goto reports
+if "%CHOICE%"=="1" goto interactive
+if "%CHOICE%"=="2" goto head_on
+if "%CHOICE%"=="3" goto parameter_ui
+if "%CHOICE%"=="4" goto physics_bridge
+if "%CHOICE%"=="5" goto environment
+if "%CHOICE%"=="6" goto reports
 if "%CHOICE%"=="0" exit /b 0
 goto menu
+
+:interactive
+echo.
+echo Launching interactive VehicleSim demo...
+start "" "%EXE%" "%MAP%" -game -windowed -ResX=1280 -ResY=720 -nosplash -nop4 -NoSound
+exit /b 0
 
 :head_on
 echo.

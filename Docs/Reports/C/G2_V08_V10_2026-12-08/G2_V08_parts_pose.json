@@ -1,0 +1,134 @@
+[
+  {
+    "part_id": "<VehiclePartId.BODY: 0>",
+    "component_name": "Body",
+    "motion_type": "<VehiclePartMotionType.STATIC: 0>",
+    "motion_axis": "<VehicleMotionAxis.Z: 2>",
+    "default_target": "0.0",
+    "max_angle_degrees": "0.0",
+    "b_enabled": {
+      "error": "VehiclePartDefinition: Failed to find property 'b_enabled' for attribute 'b_enabled' on 'VehiclePartDefinition'"
+    }
+  },
+  {
+    "part_id": "<VehiclePartId.DOOR_FL: 1>",
+    "component_name": "Door_FL",
+    "motion_type": "<VehiclePartMotionType.HINGE: 1>",
+    "motion_axis": "<VehicleMotionAxis.Z: 2>",
+    "default_target": "0.0",
+    "max_angle_degrees": "-70.0",
+    "b_enabled": {
+      "error": "VehiclePartDefinition: Failed to find property 'b_enabled' for attribute 'b_enabled' on 'VehiclePartDefinition'"
+    }
+  },
+  {
+    "part_id": "<VehiclePartId.DOOR_FR: 2>",
+    "component_name": "Door_FR",
+    "motion_type": "<VehiclePartMotionType.HINGE: 1>",
+    "motion_axis": "<VehicleMotionAxis.Z: 2>",
+    "default_target": "0.0",
+    "max_angle_degrees": "70.0",
+    "b_enabled": {
+      "error": "VehiclePartDefinition: Failed to find property 'b_enabled' for attribute 'b_enabled' on 'VehiclePartDefinition'"
+    }
+  },
+  {
+    "part_id": "<VehiclePartId.DOOR_RL: 3>",
+    "component_name": "Door_RL",
+    "motion_type": "<VehiclePartMotionType.HINGE: 1>",
+    "motion_axis": "<VehicleMotionAxis.Z: 2>",
+    "default_target": "0.0",
+    "max_angle_degrees": "-70.0",
+    "b_enabled": {
+      "error": "VehiclePartDefinition: Failed to find property 'b_enabled' for attribute 'b_enabled' on 'VehiclePartDefinition'"
+    }
+  },
+  {
+    "part_id": "<VehiclePartId.DOOR_RR: 4>",
+    "component_name": "Door_RR",
+    "motion_type": "<VehiclePartMotionType.HINGE: 1>",
+    "motion_axis": "<VehicleMotionAxis.Z: 2>",
+    "default_target": "0.0",
+    "max_angle_degrees": "70.0",
+    "b_enabled": {
+      "error": "VehiclePartDefinition: Failed to find property 'b_enabled' for attribute 'b_enabled' on 'VehiclePartDefinition'"
+    }
+  },
+  {
+    "part_id": "<VehiclePartId.HOOD: 5>",
+    "component_name": "Hood",
+    "motion_type": "<VehiclePartMotionType.HINGE: 1>",
+    "motion_axis": "<VehicleMotionAxis.X: 0>",
+    "default_target": "0.0",
+    "max_angle_degrees": "55.0",
+    "b_enabled": {
+      "error": "VehiclePartDefinition: Failed to find property 'b_enabled' for attribute 'b_enabled' on 'VehiclePartDefinition'"
+    }
+  },
+  {
+    "part_id": "<VehiclePartId.TRUNK: 6>",
+    "component_name": "Trunk",
+    "motion_type": "<VehiclePartMotionType.HINGE: 1>",
+    "motion_axis": "<VehicleMotionAxis.X: 0>",
+    "default_target": "0.0",
+    "max_angle_degrees": "80.0",
+    "b_enabled": {
+      "error": "VehiclePartDefinition: Failed to find property 'b_enabled' for attribute 'b_enabled' on 'VehiclePartDefinition'"
+    }
+  },
+  {
+    "part_id": "<VehiclePartId.WHEEL_FL: 7>",
+    "component_name": "Wheel_FL",
+    "motion_type": "<VehiclePartMotionType.STEER_SPIN: 3>",
+    "motion_axis": "<VehicleMotionAxis.Y: 1>",
+    "default_target": "0.0",
+    "max_angle_degrees": "0.0",
+    "b_enabled": {
+      "error": "VehiclePartDefinition: Failed to find property 'b_enabled' for attribute 'b_enabled' on 'VehiclePartDefinition'"
+    }
+  },
+  {
+    "part_id": "<VehiclePartId.WHEEL_FR: 8>",
+    "component_name": "Wheel_FR",
+    "motion_type": "<VehiclePartMotionType.STEER_SPIN: 3>",
+    "motion_axis": "<VehicleMotionAxis.Y: 1>",
+    "default_target": "0.0",
+    "max_angle_degrees": "0.0",
+    "b_enabled": {
+      "error": "VehiclePartDefinition: Failed to find property 'b_enabled' for attribute 'b_enabled' on 'VehiclePartDefinition'"
+    }
+  },
+  {
+    "part_id": "<VehiclePartId.WHEEL_RL: 9>",
+    "component_name": "Wheel_RL",
+    "motion_type": "<VehiclePartMotionType.SPIN: 4>",
+    "motion_axis": "<VehicleMotionAxis.Y: 1>",
+    "default_target": "0.0",
+    "max_angle_degrees": "0.0",
+    "b_enabled": {
+      "error": "VehiclePartDefinition: Failed to find property 'b_enabled' for attribute 'b_enabled' on 'VehiclePartDefinition'"
+    }
+  },
+  {
+    "part_id": "<VehiclePartId.WHEEL_RR: 10>",
+    "component_name": "Wheel_RR",
+    "motion_type": "<VehiclePartMotionType.SPIN: 4>",
+    "motion_axis": "<VehicleMotionAxis.Y: 1>",
+    "default_target": "0.0",
+    "max_angle_degrees": "0.0",
+    "b_enabled": {
+      "error": "VehiclePartDefinition: Failed to find property 'b_enabled' for attribute 'b_enabled' on 'VehiclePartDefinition'"
+    }
+  },
+  {
+    "part_id": "<VehiclePartId.STEERING_WHEEL: 11>",
+    "component_name": "SteeringWheel",
+    "motion_type": "<VehiclePartMotionType.ROTATE: 5>",
+    "motion_axis": "<VehicleMotionAxis.X: 0>",
+    "default_target": "0.0",
+    "max_angle_degrees": "180.0",
+    "b_enabled": {
+      "error": "VehiclePartDefinition: Failed to find property 'b_enabled' for attribute 'b_enabled' on 'VehiclePartDefinition'"
+    }
+  }
+]

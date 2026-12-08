@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V08",
+  "parts": [
+    {
+      "partId": "<VehiclePartId.DOOR_FL: 1>",
+      "axis": "<VehicleMotionAxis.Z: 2>",
+      "maxAngleDegrees": 70.0
+    },
+    {
+      "partId": "<VehiclePartId.DOOR_FR: 2>",
+      "axis": "<VehicleMotionAxis.Z: 2>",
+      "maxAngleDegrees": -70.0
+    },
+    {
+      "partId": "<VehiclePartId.DOOR_RL: 3>",
+      "axis": "<VehicleMotionAxis.Z: 2>",
+      "maxAngleDegrees": 70.0
+    },
+    {
+      "partId": "<VehiclePartId.DOOR_RR: 4>",
+      "axis": "<VehicleMotionAxis.Z: 2>",
+      "maxAngleDegrees": -70.0
+    },
+    {
+      "partId": "<VehiclePartId.HOOD: 5>",
+      "axis": "<VehicleMotionAxis.Y: 1>",
+      "maxAngleDegrees": -55.0
+    },
+    {
+      "partId": "<VehiclePartId.TRUNK: 6>",
+      "axis": "<VehicleMotionAxis.Y: 1>",
+      "maxAngleDegrees": 80.0
+    }
+  ]
+}

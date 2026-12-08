@@ -10,6 +10,7 @@
 #include "Camera/CameraComponent.h"
 #include "Engine/GameInstance.h"
 #include "GameFramework/PlayerController.h"
+#include "Player/VehicleDemoPlayerController.h"
 #include "Systems/VehicleSceneManagerSubsystem.h"
 #include "TimerManager.h"
 #include "UI/VehiclePhysicsPanelWidget.h"
@@ -21,6 +22,12 @@
 #include "Verification/VehicleV04PhysicsBridgeRunner.h"
 #include "Verification/VehicleRuntimePerformanceRunner.h"
 #include "Verification/VehicleSimS03CollisionRunner.h"
+
+AVehicleSimGameModeBase::AVehicleSimGameModeBase()
+{
+	PlayerControllerClass = AVehicleDemoPlayerController::StaticClass();
+	DefaultPawnClass = nullptr;
+}
 
 void AVehicleSimGameModeBase::BeginPlay()
 {

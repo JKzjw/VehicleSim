@@ -374,7 +374,8 @@ void UVehiclePartController::ApplyPartTransform(
 	case EVehiclePartMotionType::Rotate:
 	{
 		const float AngleDegrees =
-			State.Definition.MaxAngleDegrees * State.CurrentValue;
+			State.Definition.MaxAngleDegrees
+			* State.CurrentValue;
 		const FQuat DeltaRotation(
 			Axis,
 			FMath::DegreesToRadians(AngleDegrees));
