@@ -4,10 +4,12 @@
 #include "Components/StaticMeshComponent.h"
 #include "Camera/CameraActor.h"
 #include "Camera/CameraComponent.h"
+#include "Components/PointLightComponent.h"
 #include "Core/Interfaces/VehicleControlInterface.h"
 #include "Engine/GameInstance.h"
 #include "Engine/StaticMesh.h"
 #include "Engine/StaticMeshActor.h"
+#include "Engine/PointLight.h"
 #include "Engine/World.h"
 #include "EngineUtils.h"
 #include "HAL/FileManager.h"
@@ -279,9 +281,9 @@ void AVehicleV04HeadOnRunner::StartScene()
 		FActorSpawnParameters CameraSpawnParameters;
 		CameraSpawnParameters.SpawnCollisionHandlingOverride =
 			ESpawnActorCollisionHandlingMethod::AlwaysSpawn;
-		const FVector CameraLocation(0.0f, HeadOnLaneY - 900.0f, 360.0f);
+		const FVector CameraLocation(0.0f, -100.0f, 260.0f);
 		const FRotator CameraRotation =
-			(FVector(0.0f, HeadOnLaneY, 75.0f) - CameraLocation).Rotation();
+			(FVector(0.0f, HeadOnLaneY, 65.0f) - CameraLocation).Rotation();
 		ACameraActor* VisualCamera = World->SpawnActor<ACameraActor>(
 			ACameraActor::StaticClass(),
 			CameraLocation,
@@ -291,17 +293,34 @@ void AVehicleV04HeadOnRunner::StartScene()
 		{
 			UCameraComponent* CameraComponent =
 				VisualCamera->GetCameraComponent();
-			CameraComponent->SetFieldOfView(68.0f);
+			CameraComponent->SetFieldOfView(62.0f);
 			FPostProcessSettings& PostProcess =
 				CameraComponent->PostProcessSettings;
 			PostProcess.bOverride_AutoExposureBias = true;
-			PostProcess.AutoExposureBias = -3.0f;
+			PostProcess.AutoExposureBias = 0.0f;
 			PostProcess.bOverride_MotionBlurAmount = true;
 			PostProcess.MotionBlurAmount = 0.0f;
 			if (APlayerController* PlayerController =
 				World->GetFirstPlayerController())
 			{
 				PlayerController->SetViewTargetWithBlend(VisualCamera, 0.0f);
+			}
+		}
+		APointLight* VisualLight = World->SpawnActor<APointLight>(
+			APointLight::StaticClass(),
+			FVector(0.0f, HeadOnLaneY, 420.0f),
+			FRotator::ZeroRotator,
+			CameraSpawnParameters);
+		if (VisualLight)
+		{
+			if (UPointLightComponent* LightComponent =
+				Cast<UPointLightComponent>(
+					VisualLight->GetLightComponent()))
+			{
+				LightComponent->SetMobility(EComponentMobility::Movable);
+				LightComponent->SetIntensity(50000.0f);
+				LightComponent->SetAttenuationRadius(3000.0f);
+				LightComponent->SetLightColor(FLinearColor::White);
 			}
 		}
 	}
@@ -419,12 +438,11 @@ void AVehicleV04HeadOnRunner::HandleVehicleAHit(
 		if (bVisualizationMode && !bScreenshotRequested)
 		{
 			bScreenshotRequested = true;
-			const FString ScreenshotName = FString::Printf(
-				TEXT("C_%sHeadOn_Impact"),
-				*TargetVehicleIdA.ToString());
-			FScreenshotRequest::RequestScreenshot(
-				ScreenshotName,
-				false,
+			GetWorldTimerManager().SetTimer(
+				ImpactScreenshotTimer,
+				this,
+				&AVehicleV04HeadOnRunner::CaptureImpactScreenshot,
+				0.12f,
 				false);
 		}
 	}
@@ -462,15 +480,25 @@ void AVehicleV04HeadOnRunner::HandleVehicleBHit(
 		if (bVisualizationMode && !bScreenshotRequested)
 		{
 			bScreenshotRequested = true;
-			const FString ScreenshotName = FString::Printf(
-				TEXT("C_%sHeadOn_Impact"),
-				*TargetVehicleIdA.ToString());
-			FScreenshotRequest::RequestScreenshot(
-				ScreenshotName,
-				false,
+			GetWorldTimerManager().SetTimer(
+				ImpactScreenshotTimer,
+				this,
+				&AVehicleV04HeadOnRunner::CaptureImpactScreenshot,
+				0.12f,
 				false);
 		}
 	}
+}
+
+void AVehicleV04HeadOnRunner::CaptureImpactScreenshot()
+{
+	const FString ScreenshotName = FString::Printf(
+		TEXT("C_%sHeadOn_Impact"),
+		*TargetVehicleIdA.ToString());
+	FScreenshotRequest::RequestScreenshot(
+		ScreenshotName,
+		false,
+		false);
 }
 
 void AVehicleV04HeadOnRunner::FinishAcceptance()

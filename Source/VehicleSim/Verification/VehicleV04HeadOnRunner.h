@@ -25,6 +25,7 @@ private:
 	FString GetReportPath() const;
 	void StartScene();
 	void FinishAcceptance();
+	void CaptureImpactScreenshot();
 
 	UFUNCTION()
 	void HandleVehicleAHit(
@@ -60,6 +61,7 @@ private:
 	bool bVehicleBNotified = false;
 	bool bVisualDeformationA = false;
 	bool bVisualDeformationB = false;
+	FTimerHandle ImpactScreenshotTimer;
 
 	FTransform InitialA = FTransform::Identity;
 	FTransform InitialB = FTransform::Identity;

@@ -133,7 +133,8 @@
     "report": "Docs/C_G2_V08_V10_Physics_2026-12-08.md",
     "json": "Docs/Reports/C/G2_V08_V10_2026-12-08/Final2",
     "logs": "Docs/Logs/C/G2_V08_V10_2026-12-08",
-    "screenshot": "Docs/Images/C/G2_V08_V10_2026-12-08/C_V08ParameterUI.png"
+    "parameterUiScreenshot": "Docs/Images/C/G2_V08_V10_2026-12-08/C_V08ParameterUI.png",
+    "headOnScreenshot": "Docs/Images/C/G2_V08_V10_2026-12-08/C_V08HeadOn_Impact.png"
   },
   "signoffBoundary": {
     "cOwnedV08": "PASS",
