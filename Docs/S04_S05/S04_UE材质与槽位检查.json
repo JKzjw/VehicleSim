@@ -1,0 +1,253 @@
+{
+  "status": "PASS",
+  "assetId": "S04",
+  "textureCount": 21,
+  "materialInstanceCount": 19,
+  "materialRows": [
+    {
+      "sourceMaterial": "XI_CMS_Bridge_Pillar_mat",
+      "instance": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_XI_CMS_Bridge_Pillar_mat.MI_S04_XI_CMS_Bridge_Pillar_mat",
+      "parentKind": "base",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_Image_0.T_S04_Image_0"
+      }
+    },
+    {
+      "sourceMaterial": "XI_CMS_Bridge_Sec_mat",
+      "instance": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_XI_CMS_Bridge_Sec_mat.MI_S04_XI_CMS_Bridge_Sec_mat",
+      "parentKind": "base",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_Image_1.T_S04_Image_1"
+      }
+    },
+    {
+      "sourceMaterial": "XI_CMS_Bridge_Rail_mat",
+      "instance": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_XI_CMS_Bridge_Rail_mat.MI_S04_XI_CMS_Bridge_Rail_mat",
+      "parentKind": "base",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_Image_2.T_S04_Image_2"
+      }
+    },
+    {
+      "sourceMaterial": "XI_CMS_Bridge_Fence_mat",
+      "instance": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_XI_CMS_Bridge_Fence_mat.MI_S04_XI_CMS_Bridge_Fence_mat",
+      "parentKind": "base",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_Image_3.T_S04_Image_3"
+      }
+    },
+    {
+      "sourceMaterial": "XI_CMS_Bridge_Square_Fence_mat",
+      "instance": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_XI_CMS_Bridge_Square_Fence_mat.MI_S04_XI_CMS_Bridge_Square_Fence_mat",
+      "parentKind": "base",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_Image_4.T_S04_Image_4"
+      }
+    },
+    {
+      "sourceMaterial": "XI_CMS_Bridge_Electric_Poles_mat",
+      "instance": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_XI_CMS_Bridge_Electric_Poles_mat.MI_S04_XI_CMS_Bridge_Electric_Poles_mat",
+      "parentKind": "base",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_Image_5.T_S04_Image_5"
+      }
+    },
+    {
+      "sourceMaterial": "MI_S04_RiverBank",
+      "instance": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_MI_S04_RiverBank.MI_S04_MI_S04_RiverBank",
+      "parentKind": "simple",
+      "textures": {}
+    },
+    {
+      "sourceMaterial": "MI_S04_GrassPhotoreal",
+      "instance": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_MI_S04_GrassPhotoreal.MI_S04_MI_S04_GrassPhotoreal",
+      "parentKind": "pbr_arm",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_aerial_grass_rock_diffuse_2k_jpg.T_S04_aerial_grass_rock_diffuse_2k_jpg",
+        "NormalTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_aerial_grass_rock_nor_gl_2k_jpg.T_S04_aerial_grass_rock_nor_gl_2k_jpg",
+        "ORMTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_aerial_grass_rock_arm_2k_jpg.T_S04_aerial_grass_rock_arm_2k_jpg"
+      }
+    },
+    {
+      "sourceMaterial": "MI_S04_RiverWater",
+      "instance": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_MI_S04_RiverWater.MI_S04_MI_S04_RiverWater",
+      "parentKind": "simple",
+      "textures": {}
+    },
+    {
+      "sourceMaterial": "MI_S04_Concrete",
+      "instance": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_MI_S04_Concrete.MI_S04_MI_S04_Concrete",
+      "parentKind": "simple",
+      "textures": {}
+    },
+    {
+      "sourceMaterial": "MI_S04_AsphaltPhotoreal",
+      "instance": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_MI_S04_AsphaltPhotoreal.MI_S04_MI_S04_AsphaltPhotoreal",
+      "parentKind": "pbr_arm",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_asphalt_02_diffuse_2k_jpg.T_S04_asphalt_02_diffuse_2k_jpg",
+        "NormalTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_asphalt_02_nor_gl_2k_jpg.T_S04_asphalt_02_nor_gl_2k_jpg",
+        "ORMTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_asphalt_02_arm_2k_jpg.T_S04_asphalt_02_arm_2k_jpg"
+      }
+    },
+    {
+      "sourceMaterial": "MI_S04_RoadMarking",
+      "instance": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_MI_S04_RoadMarking.MI_S04_MI_S04_RoadMarking",
+      "parentKind": "simple",
+      "textures": {}
+    },
+    {
+      "sourceMaterial": "MI_S04_DarkConcrete",
+      "instance": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_MI_S04_DarkConcrete.MI_S04_MI_S04_DarkConcrete",
+      "parentKind": "simple",
+      "textures": {}
+    },
+    {
+      "sourceMaterial": "MI_S04_Glass",
+      "instance": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_MI_S04_Glass.MI_S04_MI_S04_Glass",
+      "parentKind": "simple",
+      "textures": {}
+    },
+    {
+      "sourceMaterial": "MI_S04_LightGlow",
+      "instance": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_MI_S04_LightGlow.MI_S04_MI_S04_LightGlow",
+      "parentKind": "simple",
+      "textures": {}
+    },
+    {
+      "sourceMaterial": "jacaranda_tree_branches",
+      "instance": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_jacaranda_tree_branches.MI_S04_jacaranda_tree_branches",
+      "parentKind": "pbr_rough",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_jacaranda_tree_branches_diff.T_S04_jacaranda_tree_branches_diff",
+        "NormalTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_jacaranda_tree_branches_nor_gl.T_S04_jacaranda_tree_branches_nor_gl",
+        "RoughnessTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_jacaranda_tree_branches_rough.T_S04_jacaranda_tree_branches_rough"
+      }
+    },
+    {
+      "sourceMaterial": "jacaranda_tree_trunk",
+      "instance": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_jacaranda_tree_trunk.MI_S04_jacaranda_tree_trunk",
+      "parentKind": "pbr_rough",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_jacaranda_tree_trunk_diff.T_S04_jacaranda_tree_trunk_diff",
+        "NormalTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_jacaranda_tree_trunk_nor_gl.T_S04_jacaranda_tree_trunk_nor_gl",
+        "RoughnessTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_jacaranda_tree_trunk_rough.T_S04_jacaranda_tree_trunk_rough"
+      }
+    },
+    {
+      "sourceMaterial": "jacaranda_tree_leaves",
+      "instance": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_jacaranda_tree_leaves.MI_S04_jacaranda_tree_leaves",
+      "parentKind": "pbr_rough",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_jacaranda_tree_leaves_diff_jacaranda_tree_leaves_alpha.T_S04_jacaranda_tree_leaves_diff_jacaranda_tree_leaves_alpha",
+        "NormalTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_jacaranda_tree_leaves_nor_gl.T_S04_jacaranda_tree_leaves_nor_gl",
+        "RoughnessTexture": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Textures/T_S04_jacaranda_tree_leaves_rough.T_S04_jacaranda_tree_leaves_rough"
+      }
+    }
+  ],
+  "collisionMaterial": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Collision/MI_S04_CollisionPreview.MI_S04_CollisionPreview",
+  "meshChecks": {
+    "SM_S04_Visual": {
+      "slotCount": 6,
+      "missingSlots": [],
+      "materialSlots": [
+        {
+          "slot": 0,
+          "material": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_XI_CMS_Bridge_Pillar_mat.MI_S04_XI_CMS_Bridge_Pillar_mat"
+        },
+        {
+          "slot": 1,
+          "material": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_XI_CMS_Bridge_Sec_mat.MI_S04_XI_CMS_Bridge_Sec_mat"
+        },
+        {
+          "slot": 2,
+          "material": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_XI_CMS_Bridge_Rail_mat.MI_S04_XI_CMS_Bridge_Rail_mat"
+        },
+        {
+          "slot": 3,
+          "material": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_XI_CMS_Bridge_Fence_mat.MI_S04_XI_CMS_Bridge_Fence_mat"
+        },
+        {
+          "slot": 4,
+          "material": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_XI_CMS_Bridge_Square_Fence_mat.MI_S04_XI_CMS_Bridge_Square_Fence_mat"
+        },
+        {
+          "slot": 5,
+          "material": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_XI_CMS_Bridge_Electric_Poles_mat.MI_S04_XI_CMS_Bridge_Electric_Poles_mat"
+        }
+      ]
+    },
+    "SM_S04_Visual_2": {
+      "slotCount": 12,
+      "missingSlots": [],
+      "materialSlots": [
+        {
+          "slot": 0,
+          "material": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_MI_S04_RiverBank.MI_S04_MI_S04_RiverBank"
+        },
+        {
+          "slot": 1,
+          "material": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_MI_S04_GrassPhotoreal.MI_S04_MI_S04_GrassPhotoreal"
+        },
+        {
+          "slot": 2,
+          "material": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_MI_S04_RiverWater.MI_S04_MI_S04_RiverWater"
+        },
+        {
+          "slot": 3,
+          "material": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_MI_S04_Concrete.MI_S04_MI_S04_Concrete"
+        },
+        {
+          "slot": 4,
+          "material": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_MI_S04_AsphaltPhotoreal.MI_S04_MI_S04_AsphaltPhotoreal"
+        },
+        {
+          "slot": 5,
+          "material": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_MI_S04_RoadMarking.MI_S04_MI_S04_RoadMarking"
+        },
+        {
+          "slot": 6,
+          "material": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_MI_S04_DarkConcrete.MI_S04_MI_S04_DarkConcrete"
+        },
+        {
+          "slot": 7,
+          "material": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_MI_S04_Glass.MI_S04_MI_S04_Glass"
+        },
+        {
+          "slot": 8,
+          "material": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_MI_S04_LightGlow.MI_S04_MI_S04_LightGlow"
+        },
+        {
+          "slot": 9,
+          "material": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_jacaranda_tree_branches.MI_S04_jacaranda_tree_branches"
+        },
+        {
+          "slot": 10,
+          "material": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_jacaranda_tree_trunk.MI_S04_jacaranda_tree_trunk"
+        },
+        {
+          "slot": 11,
+          "material": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Materials/MI_S04_jacaranda_tree_leaves.MI_S04_jacaranda_tree_leaves"
+        }
+      ]
+    },
+    "SM_S04_COL_Ground": {
+      "slotCount": 1,
+      "missingSlots": []
+    },
+    "SM_S04_COL_Bridge": {
+      "slotCount": 1,
+      "missingSlots": []
+    },
+    "SM_S04_COL_Buildings": {
+      "slotCount": 1,
+      "missingSlots": []
+    },
+    "SM_S04_COL_Props": {
+      "slotCount": 1,
+      "missingSlots": []
+    }
+  },
+  "engineVersion": "5.8.4-58902052+++UE5+Release-5.8",
+  "boundary": "B visual material import only; C owns collision channels, physics validation, UI and scene Data Asset."
+}
