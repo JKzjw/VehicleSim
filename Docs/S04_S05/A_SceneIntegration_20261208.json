@@ -1,0 +1,216 @@
+{
+  "status": "PASS",
+  "checks": {
+    "profilesCreated": true,
+    "s04Registered": true,
+    "s05Registered": true,
+    "s04LevelLoaded": true,
+    "s05LevelLoaded": true,
+    "s04Spawns": true,
+    "s05Spawns": true,
+    "s04Cameras": true,
+    "s05Cameras": true,
+    "s04Reload": true
+  },
+  "profiles": {
+    "S04": {
+      "sceneId": "S04",
+      "displayName": "S04 Bridge",
+      "sceneType": "<VehicleSceneType.OUTDOOR: 1>",
+      "owner": "B",
+      "level": "/Game/VehicleSim/Art/Scenes/S04_Bridge/L_S04_Bridge.L_S04_Bridge",
+      "defaultSpawnTag": "S04_Spawn_Vehicle_A",
+      "spawnPointTags": [
+        "S04_Spawn_Vehicle_A",
+        "S04_Spawn_Vehicle_B"
+      ],
+      "defaultVehicleIds": [
+        "V04",
+        "V04"
+      ],
+      "lightingProfile": "S04_Outdoor",
+      "collisionProfile": "EnvironmentStatic",
+      "enabled": true,
+      "status": "<VehicleAssetStatus.PENDING_REVIEW: 1>"
+    },
+    "S05": {
+      "sceneId": "S05",
+      "displayName": "S05 Test Track",
+      "sceneType": "<VehicleSceneType.OUTDOOR: 1>",
+      "owner": "B",
+      "level": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/L_S05_TestTrack.L_S05_TestTrack",
+      "defaultSpawnTag": "S05_Spawn_Vehicle_A",
+      "spawnPointTags": [
+        "S05_Spawn_Vehicle_A",
+        "S05_Spawn_Vehicle_B"
+      ],
+      "defaultVehicleIds": [
+        "V04",
+        "V04"
+      ],
+      "lightingProfile": "S05_Outdoor",
+      "collisionProfile": "EnvironmentStatic",
+      "enabled": true,
+      "status": "<VehicleAssetStatus.PENDING_REVIEW: 1>"
+    }
+  },
+  "registrySceneProfiles": [
+    {
+      "sceneId": "S03",
+      "displayName": "VehicleSim Showroom",
+      "sceneType": "<VehicleSceneType.INDOOR: 0>",
+      "owner": "B",
+      "level": "/Game/VehicleSim/Art/Scenes/S03_Showroom/L_S03_Showroom.L_S03_Showroom",
+      "defaultSpawnTag": "S03_Spawn_Vehicle_A",
+      "spawnPointTags": [
+        "S03_Spawn_Vehicle_A",
+        "S03_Spawn_Vehicle_B"
+      ],
+      "defaultVehicleIds": [
+        "V04",
+        "V04"
+      ],
+      "lightingProfile": "S03_Showroom",
+      "collisionProfile": "EnvironmentStatic",
+      "enabled": true,
+      "status": "<VehicleAssetStatus.PENDING_REVIEW: 1>"
+    },
+    {
+      "sceneId": "S04",
+      "displayName": "S04 Bridge",
+      "sceneType": "<VehicleSceneType.OUTDOOR: 1>",
+      "owner": "B",
+      "level": "/Game/VehicleSim/Art/Scenes/S04_Bridge/L_S04_Bridge.L_S04_Bridge",
+      "defaultSpawnTag": "S04_Spawn_Vehicle_A",
+      "spawnPointTags": [
+        "S04_Spawn_Vehicle_A",
+        "S04_Spawn_Vehicle_B"
+      ],
+      "defaultVehicleIds": [
+        "V04",
+        "V04"
+      ],
+      "lightingProfile": "S04_Outdoor",
+      "collisionProfile": "EnvironmentStatic",
+      "enabled": true,
+      "status": "<VehicleAssetStatus.PENDING_REVIEW: 1>"
+    },
+    {
+      "sceneId": "S05",
+      "displayName": "S05 Test Track",
+      "sceneType": "<VehicleSceneType.OUTDOOR: 1>",
+      "owner": "B",
+      "level": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/L_S05_TestTrack.L_S05_TestTrack",
+      "defaultSpawnTag": "S05_Spawn_Vehicle_A",
+      "spawnPointTags": [
+        "S05_Spawn_Vehicle_A",
+        "S05_Spawn_Vehicle_B"
+      ],
+      "defaultVehicleIds": [
+        "V04",
+        "V04"
+      ],
+      "lightingProfile": "S05_Outdoor",
+      "collisionProfile": "EnvironmentStatic",
+      "enabled": true,
+      "status": "<VehicleAssetStatus.PENDING_REVIEW: 1>"
+    }
+  ],
+  "levelVerification": {
+    "S04": {
+      "loaded": true,
+      "actorCount": 35,
+      "actorCountPassed": true,
+      "spawnPoints": [
+        {
+          "tag": "S04_Spawn_Vehicle_A",
+          "found": true,
+          "class": "PlayerStart",
+          "locationCm": [
+            -12500.0,
+            0.0,
+            55.0
+          ]
+        },
+        {
+          "tag": "S04_Spawn_Vehicle_B",
+          "found": true,
+          "class": "PlayerStart",
+          "locationCm": [
+            12500.0,
+            0.0,
+            55.0
+          ]
+        }
+      ],
+      "spawnPointsPassed": true,
+      "cameraCount": 5,
+      "cameraCountPassed": true
+    },
+    "S05": {
+      "loaded": true,
+      "actorCount": 24,
+      "actorCountPassed": true,
+      "spawnPoints": [
+        {
+          "tag": "S05_Spawn_Vehicle_A",
+          "found": true,
+          "class": "PlayerStart",
+          "locationCm": [
+            -44500.0,
+            59000.0,
+            2653.53
+          ]
+        },
+        {
+          "tag": "S05_Spawn_Vehicle_B",
+          "found": true,
+          "class": "PlayerStart",
+          "locationCm": [
+            -50000.0,
+            66000.0,
+            -130.0
+          ]
+        }
+      ],
+      "spawnPointsPassed": true,
+      "cameraCount": 5,
+      "cameraCountPassed": true
+    },
+    "S04_reload": {
+      "loaded": true,
+      "actorCount": 35,
+      "actorCountPassed": true,
+      "spawnPoints": [
+        {
+          "tag": "S04_Spawn_Vehicle_A",
+          "found": true,
+          "class": "PlayerStart",
+          "locationCm": [
+            -12500.0,
+            0.0,
+            55.0
+          ]
+        },
+        {
+          "tag": "S04_Spawn_Vehicle_B",
+          "found": true,
+          "class": "PlayerStart",
+          "locationCm": [
+            12500.0,
+            0.0,
+            55.0
+          ]
+        }
+      ],
+      "spawnPointsPassed": true,
+      "cameraCount": 5,
+      "cameraCountPassed": true
+    }
+  },
+  "defaultVehicleAssumption": [
+    "V04",
+    "V04"
+  ],
+  "runtimeSwitchBoundary": "Data Asset fields and repeated level loading are verified. The full GameInstance SwitchScene + vehicle spawn path remains to be exercised in PIE with C's final collision setup."
+}

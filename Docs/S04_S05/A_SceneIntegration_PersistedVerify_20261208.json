@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "checks": {
+    "bothRegistered": true,
+    "profilesPersisted": true,
+    "levelsPersisted": true,
+    "spawnsPersisted": true,
+    "pendingReview": true
+  },
+  "scenes": {
+    "S04": {
+      "profilePath": "/Game/VehicleSim/Data/Scenes/DA_SceneProfile_S04.DA_SceneProfile_S04",
+      "levelPath": "/Game/VehicleSim/Art/Scenes/S04_Bridge/L_S04_Bridge.L_S04_Bridge",
+      "levelPathMatches": true,
+      "registeredMatch": true,
+      "spawnTags": [
+        "S04_Spawn_Vehicle_A",
+        "S04_Spawn_Vehicle_B"
+      ],
+      "spawnTagsMatch": true,
+      "status": "<VehicleAssetStatus.PENDING_REVIEW: 1>",
+      "enabled": true
+    },
+    "S05": {
+      "profilePath": "/Game/VehicleSim/Data/Scenes/DA_SceneProfile_S05.DA_SceneProfile_S05",
+      "levelPath": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/L_S05_TestTrack.L_S05_TestTrack",
+      "levelPathMatches": true,
+      "registeredMatch": true,
+      "spawnTags": [
+        "S05_Spawn_Vehicle_A",
+        "S05_Spawn_Vehicle_B"
+      ],
+      "spawnTagsMatch": true,
+      "status": "<VehicleAssetStatus.PENDING_REVIEW: 1>",
+      "enabled": true
+    }
+  },
+  "registrySceneIds": [
+    "S03",
+    "S04",
+    "S05"
+  ],
+  "runtimeBoundary": "Profile and registry persistence passed after process restart. Level loading and repeated loading were verified separately in the creation process. Cross-level GameInstance SwitchScene with spawned vehicles remains pending C collision/PIE."
+}
