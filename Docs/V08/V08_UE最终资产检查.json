@@ -1,0 +1,117 @@
+{
+  "status": "PASS",
+  "failures": [],
+  "meshes": {
+    "Body": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Body.SM_V08_Body",
+      "lodCount": 3,
+      "triangles": 50161,
+      "materialSlots": 23,
+      "missingMaterialSlots": []
+    },
+    "Door_FL": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_FL.SM_V08_Door_FL",
+      "lodCount": 3,
+      "triangles": 5912,
+      "materialSlots": 15,
+      "missingMaterialSlots": []
+    },
+    "Door_FR": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_FR.SM_V08_Door_FR",
+      "lodCount": 3,
+      "triangles": 6411,
+      "materialSlots": 15,
+      "missingMaterialSlots": []
+    },
+    "Door_RL": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_RL.SM_V08_Door_RL",
+      "lodCount": 3,
+      "triangles": 6148,
+      "materialSlots": 12,
+      "missingMaterialSlots": []
+    },
+    "Door_RR": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_RR.SM_V08_Door_RR",
+      "lodCount": 3,
+      "triangles": 6015,
+      "materialSlots": 12,
+      "missingMaterialSlots": []
+    },
+    "Hood": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Hood.SM_V08_Hood",
+      "lodCount": 3,
+      "triangles": 9004,
+      "materialSlots": 13,
+      "missingMaterialSlots": []
+    },
+    "Trunk": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Trunk.SM_V08_Trunk",
+      "lodCount": 3,
+      "triangles": 15507,
+      "materialSlots": 20,
+      "missingMaterialSlots": []
+    },
+    "SteeringWheel": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_SteeringWheel.SM_V08_SteeringWheel",
+      "lodCount": 3,
+      "triangles": 1276,
+      "materialSlots": 1,
+      "missingMaterialSlots": []
+    },
+    "Wheel_FL": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_FL.SM_V08_Wheel_FL",
+      "lodCount": 3,
+      "triangles": 3073,
+      "materialSlots": 3,
+      "missingMaterialSlots": []
+    },
+    "Wheel_FR": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_FR.SM_V08_Wheel_FR",
+      "lodCount": 3,
+      "triangles": 3073,
+      "materialSlots": 3,
+      "missingMaterialSlots": []
+    },
+    "Wheel_RL": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_RL.SM_V08_Wheel_RL",
+      "lodCount": 3,
+      "triangles": 3073,
+      "materialSlots": 3,
+      "missingMaterialSlots": []
+    },
+    "Wheel_RR": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_RR.SM_V08_Wheel_RR",
+      "lodCount": 3,
+      "triangles": 3073,
+      "materialSlots": 3,
+      "missingMaterialSlots": []
+    }
+  },
+  "collisionTriangles": 48,
+  "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V08",
+  "boundMeshes": {
+    "Body": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Body.SM_V08_Body",
+    "Door_FL": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_FL.SM_V08_Door_FL",
+    "Door_FR": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_FR.SM_V08_Door_FR",
+    "Door_RL": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_RL.SM_V08_Door_RL",
+    "Door_RR": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_RR.SM_V08_Door_RR",
+    "Hood": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Hood.SM_V08_Hood",
+    "Trunk": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Trunk.SM_V08_Trunk",
+    "SteeringWheel": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_SteeringWheel.SM_V08_SteeringWheel",
+    "Wheel_FL": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_FL.SM_V08_Wheel_FL",
+    "Wheel_FR": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_FR.SM_V08_Wheel_FR",
+    "Wheel_RL": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_RL.SM_V08_Wheel_RL",
+    "Wheel_RR": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_RR.SM_V08_Wheel_RR"
+  },
+  "profile": {
+    "asset_id": "V08",
+    "display_name": "2020 Honda Fit Hybrid",
+    "vehicle_class": "CompactCar",
+    "owner": "C",
+    "body_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Body.SM_V08_Body' (0x000001B8A866B000) Class 'StaticMesh'>",
+    "physics_profile": "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V08.DA_VehiclePhysics_V08' (0x000001B8D22FA080) Class 'VehiclePhysicsProfileDataAsset'>"
+  },
+  "physics": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V08",
+  "previewLevel": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/L_V08_CompactCarPreview",
+  "previewLevelExists": true
+}

@@ -1,0 +1,254 @@
+{
+  "status": "PASS",
+  "changes": [
+    {
+      "component": "Hinge_Door_FL",
+      "relativeLocation": [
+        97.55,
+        -76.88,
+        92.794
+      ]
+    },
+    {
+      "component": "Hinge_Door_FR",
+      "relativeLocation": [
+        97.646,
+        76.926,
+        92.794
+      ]
+    },
+    {
+      "component": "Hinge_Door_RL",
+      "relativeLocation": [
+        -32.358,
+        -70.448,
+        92.702
+      ]
+    },
+    {
+      "component": "Hinge_Door_RR",
+      "relativeLocation": [
+        -32.358,
+        70.521,
+        92.702
+      ]
+    },
+    {
+      "component": "Hinge_Hood",
+      "relativeLocation": [
+        74.656,
+        0.052,
+        122.211
+      ]
+    },
+    {
+      "component": "Hinge_Trunk",
+      "relativeLocation": [
+        -132.376,
+        0.034,
+        144.989
+      ]
+    },
+    {
+      "component": "SteeringWheelPivot",
+      "relativeLocation": [
+        58.648,
+        -34.0,
+        102.0
+      ]
+    },
+    {
+      "component": "WheelFL_Steer",
+      "relativeLocation": [
+        120.84,
+        -76.359,
+        30.775
+      ]
+    },
+    {
+      "component": "WheelFR_Steer",
+      "relativeLocation": [
+        120.84,
+        76.462,
+        30.775
+      ]
+    },
+    {
+      "component": "WheelRL_Spin",
+      "relativeLocation": [
+        -135.607,
+        -76.38,
+        30.775
+      ]
+    },
+    {
+      "component": "WheelRR_Spin",
+      "relativeLocation": [
+        -135.607,
+        76.484,
+        30.775
+      ]
+    }
+  ],
+  "verification": [
+    {
+      "component": "Hinge_Door_FL",
+      "expected": [
+        97.55,
+        -76.88,
+        92.794
+      ],
+      "actual": [
+        97.55,
+        -76.88,
+        92.794
+      ],
+      "passed": true
+    },
+    {
+      "component": "Hinge_Door_FR",
+      "expected": [
+        97.646,
+        76.926,
+        92.794
+      ],
+      "actual": [
+        97.646,
+        76.926,
+        92.794
+      ],
+      "passed": true
+    },
+    {
+      "component": "Hinge_Door_RL",
+      "expected": [
+        -32.358,
+        -70.448,
+        92.702
+      ],
+      "actual": [
+        -32.358,
+        -70.448,
+        92.702
+      ],
+      "passed": true
+    },
+    {
+      "component": "Hinge_Door_RR",
+      "expected": [
+        -32.358,
+        70.521,
+        92.702
+      ],
+      "actual": [
+        -32.358,
+        70.521,
+        92.702
+      ],
+      "passed": true
+    },
+    {
+      "component": "Hinge_Hood",
+      "expected": [
+        74.656,
+        0.052,
+        122.211
+      ],
+      "actual": [
+        74.656,
+        0.052,
+        122.211
+      ],
+      "passed": true
+    },
+    {
+      "component": "Hinge_Trunk",
+      "expected": [
+        -132.376,
+        0.034,
+        144.989
+      ],
+      "actual": [
+        -132.376,
+        0.034,
+        144.989
+      ],
+      "passed": true
+    },
+    {
+      "component": "SteeringWheelPivot",
+      "expected": [
+        58.648,
+        -34.0,
+        102.0
+      ],
+      "actual": [
+        58.648,
+        -34.0,
+        102.0
+      ],
+      "passed": true
+    },
+    {
+      "component": "WheelFL_Steer",
+      "expected": [
+        120.84,
+        -76.359,
+        30.775
+      ],
+      "actual": [
+        120.84,
+        -76.359,
+        30.775
+      ],
+      "passed": true
+    },
+    {
+      "component": "WheelFR_Steer",
+      "expected": [
+        120.84,
+        76.462,
+        30.775
+      ],
+      "actual": [
+        120.84,
+        76.462,
+        30.775
+      ],
+      "passed": true
+    },
+    {
+      "component": "WheelRL_Spin",
+      "expected": [
+        -135.607,
+        -76.38,
+        30.775
+      ],
+      "actual": [
+        -135.607,
+        -76.38,
+        30.775
+      ],
+      "passed": true
+    },
+    {
+      "component": "WheelRR_Spin",
+      "expected": [
+        -135.607,
+        76.484,
+        30.775
+      ],
+      "actual": [
+        -135.607,
+        76.484,
+        30.775
+      ],
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "saved": true,
+  "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V08.BP_Vehicle_V08",
+  "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V08.DA_VehicleProfile_V08",
+  "physics": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V08.DA_VehiclePhysics_V08"
+}

@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "level": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/L_V08_CompactCarPreview",
+  "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V08",
+  "renderPath": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\05_渲染\\V08_UE_静态预览_2026-12-08.png",
+  "renderExported": null,
+  "components": [
+    {
+      "name": "VehicleRoot",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Collision/SM_V08_Collision.SM_V08_Collision",
+      "visible": false
+    },
+    {
+      "name": "Body",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Body.SM_V08_Body",
+      "visible": true
+    },
+    {
+      "name": "Door_FL",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_FL.SM_V08_Door_FL",
+      "visible": true
+    },
+    {
+      "name": "Door_FR",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_FR.SM_V08_Door_FR",
+      "visible": true
+    },
+    {
+      "name": "Door_RL",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_RL.SM_V08_Door_RL",
+      "visible": true
+    },
+    {
+      "name": "Door_RR",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_RR.SM_V08_Door_RR",
+      "visible": true
+    },
+    {
+      "name": "Hood",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Hood.SM_V08_Hood",
+      "visible": true
+    },
+    {
+      "name": "Trunk",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Trunk.SM_V08_Trunk",
+      "visible": true
+    },
+    {
+      "name": "SteeringWheel",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_SteeringWheel.SM_V08_SteeringWheel",
+      "visible": true
+    },
+    {
+      "name": "Wheel_FL",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_FL.SM_V08_Wheel_FL",
+      "visible": true
+    },
+    {
+      "name": "Wheel_FR",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_FR.SM_V08_Wheel_FR",
+      "visible": true
+    },
+    {
+      "name": "Wheel_RL",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_RL.SM_V08_Wheel_RL",
+      "visible": true
+    },
+    {
+      "name": "Wheel_RR",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_RR.SM_V08_Wheel_RR",
+      "visible": true
+    }
+  ]
+}

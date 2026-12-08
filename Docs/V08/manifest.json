@@ -1,0 +1,86 @@
+{
+  "assetId": "V08",
+  "assetType": "CompactCar",
+  "model": "2020 Honda Fit Hybrid",
+  "status": "UE_STATIC_AND_BLUEPRINT_PASS_PHYSICS_PENDING_C",
+  "date": "2026-12-08",
+  "author": "Nieve5677",
+  "license": "CC Attribution",
+  "sourceUrl": "https://sketchfab.com/3d-models/2020-honda-fit-hybrid-974385e940e84fd6bf47ca04c2e69313",
+  "sourceFiles": {
+    "sourceZip": {
+      "path": "01_源模型/Original/HondaFit_Hybrid_2020_source.zip",
+      "bytes": 6525286,
+      "sha256": "EF9C88A025AFF1B33A60E35E03AE74A7422560CE3A5CE01B81C7C317F273BF0B"
+    },
+    "glb": {
+      "path": "01_源模型/Original/HondaFit_Hybrid_2020.glb",
+      "bytes": 9544528,
+      "sha256": "346CF659EBA51D6482C36359DB8BABCDF3E0A9F93ED80497C3FFCF33B7A0E6E8"
+    }
+  },
+  "workingFile": {
+    "path": "02_Blender工程/V08_CompactCar.blend",
+    "sha256": "D99B33FBAF730B7470E603D35F33A1792D1C603225E6C5320D978772F0A4F854"
+  },
+  "dimensionsMeters": [
+    1.978626,
+    4.050886,
+    1.560745
+  ],
+  "parts": [
+    "Body",
+    "Door_FL",
+    "Door_FR",
+    "Door_RL",
+    "Door_RR",
+    "Hood",
+    "Trunk",
+    "SteeringWheel",
+    "Wheel_FL",
+    "Wheel_FR",
+    "Wheel_RL",
+    "Wheel_RR"
+  ],
+  "lodLevels": [
+    "LOD0",
+    "LOD1",
+    "LOD2"
+  ],
+  "collision": {
+    "mesh": "SM_V08_Collision",
+    "triangles": 48
+  },
+  "uePaths": {
+    "assetRoot": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar",
+    "previewLevel": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/L_V08_CompactCarPreview",
+    "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V08",
+    "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V08",
+    "physics": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V08"
+  },
+  "previews": {
+    "blenderHero": {
+      "path": "05_渲染/最终检查/V08_CompactCar_Hero.png",
+      "sha256": "3603BDA774A9829E4E67622C4BDC53B5CE719BF43794600C899A4B2FD3767576"
+    },
+    "ueStatic": {
+      "path": "05_渲染/V08_UE_静态预览_2026-12-08.png",
+      "sha256": "D68DE282CFAE1621DD67CC3C06DCE39C8B109A34B5257938E537A45114D6A441"
+    }
+  },
+  "validation": {
+    "blender": "PASS",
+    "ueImport": "PASS",
+    "blueprintMeshBinding": "PASS",
+    "materialSlots": "123/123 PASS",
+    "uniqueMaterialInstances": 36,
+    "lodCountPerPart": 3,
+    "previewLevel": "PASS",
+    "finalAssets": "PASS"
+  },
+  "knownLimitations": [
+    "Steering wheel is a procedural placeholder.",
+    "Physics profile is provisional from V07 and requires C tuning.",
+    "UE preview lighting is neutral; final scene material acceptance remains pending."
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "parts": {
+    "V08_Body": {
+      "objectName": "SM_V08_Body",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Body.fbx",
+      "blenderPivot": [
+        0.000519,
+        -2.026482,
+        0.0
+      ],
+      "unrealActorLocationCm": [
+        0.0,
+        0.052,
+        0.0
+      ],
+      "vertices": 29478,
+      "triangles": 50161,
+      "materials": 32
+    },
+    "V08_Door_FL": {
+      "objectName": "SM_V08_Door_FL",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Door_FL.fbx",
+      "blenderPivot": [
+        -0.768799,
+        -1.050982,
+        0.927942
+      ],
+      "unrealActorLocationCm": [
+        97.55,
+        -76.88,
+        92.794
+      ],
+      "vertices": 3786,
+      "triangles": 5912,
+      "materials": 32
+    },
+    "V08_Door_FR": {
+      "objectName": "SM_V08_Door_FR",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Door_FR.fbx",
+      "blenderPivot": [
+        0.769259,
+        -1.050026,
+        0.927942
+      ],
+      "unrealActorLocationCm": [
+        97.646,
+        76.926,
+        92.794
+      ],
+      "vertices": 4063,
+      "triangles": 6411,
+      "materials": 32
+    },
+    "V08_Door_RL": {
+      "objectName": "SM_V08_Door_RL",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Door_RL.fbx",
+      "blenderPivot": [
+        -0.704476,
+        -2.350064,
+        0.927024
+      ],
+      "unrealActorLocationCm": [
+        -32.358,
+        -70.448,
+        92.702
+      ],
+      "vertices": 3828,
+      "triangles": 6148,
+      "materials": 32
+    },
+    "V08_Door_RR": {
+      "objectName": "SM_V08_Door_RR",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Door_RR.fbx",
+      "blenderPivot": [
+        0.705212,
+        -2.350064,
+        0.927024
+      ],
+      "unrealActorLocationCm": [
+        -32.358,
+        70.521,
+        92.702
+      ],
+      "vertices": 3791,
+      "triangles": 6015,
+      "materials": 32
+    },
+    "V08_Hood": {
+      "objectName": "SM_V08_Hood",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Hood.fbx",
+      "blenderPivot": [
+        0.000519,
+        -1.279926,
+        1.222111
+      ],
+      "unrealActorLocationCm": [
+        74.656,
+        0.052,
+        122.211
+      ],
+      "vertices": 5344,
+      "triangles": 9004,
+      "materials": 32
+    },
+    "V08_Trunk": {
+      "objectName": "SM_V08_Trunk",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Trunk.fbx",
+      "blenderPivot": [
+        0.000336,
+        -3.350239,
+        1.44989
+      ],
+      "unrealActorLocationCm": [
+        -132.376,
+        0.034,
+        144.989
+      ],
+      "vertices": 9161,
+      "triangles": 15507,
+      "materials": 32
+    },
+    "V08_SteeringWheel": {
+      "objectName": "SM_V08_SteeringWheel",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_SteeringWheel.fbx",
+      "blenderPivot": [
+        -0.34,
+        -1.44,
+        1.02
+      ],
+      "unrealActorLocationCm": [
+        58.648,
+        -34.0,
+        102.0
+      ],
+      "vertices": 640,
+      "triangles": 1276,
+      "materials": 2
+    },
+    "V08_Wheel_FL": {
+      "objectName": "SM_V08_Wheel_FL",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Wheel_FL.fbx",
+      "blenderPivot": [
+        -0.763586,
+        -0.81808,
+        0.307749
+      ],
+      "unrealActorLocationCm": [
+        120.84,
+        -76.359,
+        30.775
+      ],
+      "vertices": 1858,
+      "triangles": 3073,
+      "materials": 3
+    },
+    "V08_Wheel_FR": {
+      "objectName": "SM_V08_Wheel_FR",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Wheel_FR.fbx",
+      "blenderPivot": [
+        0.764624,
+        -0.81808,
+        0.307749
+      ],
+      "unrealActorLocationCm": [
+        120.84,
+        76.462,
+        30.775
+      ],
+      "vertices": 1858,
+      "triangles": 3073,
+      "materials": 3
+    },
+    "V08_Wheel_RL": {
+      "objectName": "SM_V08_Wheel_RL",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Wheel_RL.fbx",
+      "blenderPivot": [
+        -0.763803,
+        -3.382555,
+        0.307748
+      ],
+      "unrealActorLocationCm": [
+        -135.607,
+        -76.38,
+        30.775
+      ],
+      "vertices": 1858,
+      "triangles": 3073,
+      "materials": 3
+    },
+    "V08_Wheel_RR": {
+      "objectName": "SM_V08_Wheel_RR",
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Wheel_RR.fbx",
+      "blenderPivot": [
+        0.764841,
+        -3.382556,
+        0.307748
+      ],
+      "unrealActorLocationCm": [
+        -135.607,
+        76.484,
+        30.775
+      ],
+      "vertices": 1858,
+      "triangles": 3073,
+      "materials": 3
+    }
+  },
+  "lods": {
+    "SM_V08_Door_FL_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Door_FL_LOD1.fbx",
+      "source": "V08_Door_FL_LOD1",
+      "level": "LOD1",
+      "vertices": 1647,
+      "triangles": 2068
+    },
+    "SM_V08_Door_FR_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Door_FR_LOD1.fbx",
+      "source": "V08_Door_FR_LOD1",
+      "level": "LOD1",
+      "vertices": 1757,
+      "triangles": 2243
+    },
+    "SM_V08_Door_RL_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Door_RL_LOD1.fbx",
+      "source": "V08_Door_RL_LOD1",
+      "level": "LOD1",
+      "vertices": 1606,
+      "triangles": 2152
+    },
+    "SM_V08_Door_RR_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Door_RR_LOD1.fbx",
+      "source": "V08_Door_RR_LOD1",
+      "level": "LOD1",
+      "vertices": 1583,
+      "triangles": 2105
+    },
+    "SM_V08_Hood_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Hood_LOD1.fbx",
+      "source": "V08_Hood_LOD1",
+      "level": "LOD1",
+      "vertices": 2214,
+      "triangles": 3151
+    },
+    "SM_V08_Trunk_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Trunk_LOD1.fbx",
+      "source": "V08_Trunk_LOD1",
+      "level": "LOD1",
+      "vertices": 3621,
+      "triangles": 5428
+    },
+    "SM_V08_Body_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Body_LOD1.fbx",
+      "source": "V08_Body_LOD1",
+      "level": "LOD1",
+      "vertices": 11974,
+      "triangles": 17557
+    },
+    "SM_V08_Wheel_RR_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Wheel_RR_LOD1.fbx",
+      "source": "V08_Wheel_RR_LOD1",
+      "level": "LOD1",
+      "vertices": 689,
+      "triangles": 1075
+    },
+    "SM_V08_Wheel_RL_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Wheel_RL_LOD1.fbx",
+      "source": "V08_Wheel_RL_LOD1",
+      "level": "LOD1",
+      "vertices": 688,
+      "triangles": 1075
+    },
+    "SM_V08_Wheel_FL_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Wheel_FL_LOD1.fbx",
+      "source": "V08_Wheel_FL_LOD1",
+      "level": "LOD1",
+      "vertices": 692,
+      "triangles": 1074
+    },
+    "SM_V08_Wheel_FR_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Wheel_FR_LOD1.fbx",
+      "source": "V08_Wheel_FR_LOD1",
+      "level": "LOD1",
+      "vertices": 691,
+      "triangles": 1074
+    },
+    "SM_V08_SteeringWheel_LOD1": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_SteeringWheel_LOD1.fbx",
+      "source": "V08_SteeringWheel_LOD1",
+      "level": "LOD1",
+      "vertices": 225,
+      "triangles": 446
+    },
+    "SM_V08_Door_FL_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Door_FL_LOD2.fbx",
+      "source": "V08_Door_FL_LOD2",
+      "level": "LOD2",
+      "vertices": 540,
+      "triangles": 472
+    },
+    "SM_V08_Door_FR_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Door_FR_LOD2.fbx",
+      "source": "V08_Door_FR_LOD2",
+      "level": "LOD2",
+      "vertices": 571,
+      "triangles": 512
+    },
+    "SM_V08_Door_RL_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Door_RL_LOD2.fbx",
+      "source": "V08_Door_RL_LOD2",
+      "level": "LOD2",
+      "vertices": 494,
+      "triangles": 491
+    },
+    "SM_V08_Door_RR_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Door_RR_LOD2.fbx",
+      "source": "V08_Door_RR_LOD2",
+      "level": "LOD2",
+      "vertices": 490,
+      "triangles": 481
+    },
+    "SM_V08_Hood_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Hood_LOD2.fbx",
+      "source": "V08_Hood_LOD2",
+      "level": "LOD2",
+      "vertices": 684,
+      "triangles": 720
+    },
+    "SM_V08_Trunk_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Trunk_LOD2.fbx",
+      "source": "V08_Trunk_LOD2",
+      "level": "LOD2",
+      "vertices": 1076,
+      "triangles": 1240
+    },
+    "SM_V08_Body_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Body_LOD2.fbx",
+      "source": "V08_Body_LOD2",
+      "level": "LOD2",
+      "vertices": 3511,
+      "triangles": 4010
+    },
+    "SM_V08_Wheel_RR_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Wheel_RR_LOD2.fbx",
+      "source": "V08_Wheel_RR_LOD2",
+      "level": "LOD2",
+      "vertices": 180,
+      "triangles": 245
+    },
+    "SM_V08_Wheel_RL_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Wheel_RL_LOD2.fbx",
+      "source": "V08_Wheel_RL_LOD2",
+      "level": "LOD2",
+      "vertices": 180,
+      "triangles": 245
+    },
+    "SM_V08_Wheel_FL_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Wheel_FL_LOD2.fbx",
+      "source": "V08_Wheel_FL_LOD2",
+      "level": "LOD2",
+      "vertices": 180,
+      "triangles": 245
+    },
+    "SM_V08_Wheel_FR_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Wheel_FR_LOD2.fbx",
+      "source": "V08_Wheel_FR_LOD2",
+      "level": "LOD2",
+      "vertices": 180,
+      "triangles": 244
+    },
+    "SM_V08_SteeringWheel_LOD2": {
+      "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_SteeringWheel_LOD2.fbx",
+      "source": "V08_SteeringWheel_LOD2",
+      "level": "LOD2",
+      "vertices": 53,
+      "triangles": 102
+    }
+  },
+  "collision": {
+    "objectName": "SM_V08_Collision",
+    "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V08_紧凑车\\04_导出\\UnrealParts\\SM_V08_Collision.fbx",
+    "blenderPivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unrealActorLocationCm": [
+      202.648,
+      0.0,
+      0.0
+    ],
+    "vertices": 32,
+    "triangles": 48
+  },
+  "status": "PASS"
+}
