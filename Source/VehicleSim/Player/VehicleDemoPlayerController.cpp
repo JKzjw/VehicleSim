@@ -3,6 +3,9 @@
 #include "Camera/CameraActor.h"
 #include "Camera/CameraComponent.h"
 #include "Components/PointLightComponent.h"
+#include "Data/SceneProfileDataAsset.h"
+#include "Data/VehicleProfileDataAsset.h"
+#include "Data/VehicleSceneRegistryDataAsset.h"
 #include "Core/Interfaces/VehicleControlInterface.h"
 #include "Engine/GameInstance.h"
 #include "Engine/World.h"
@@ -143,9 +146,28 @@ void AVehicleDemoPlayerController::StartInteractiveDemo()
 	bInteractiveStarted = true;
 
 	CreateInteractiveHUD();
-	if (!GetSceneManager())
+	UVehicleSceneManagerSubsystem* Manager = GetSceneManager();
+	if (!Manager)
 	{
 		ShowStatus(TEXT("Scene manager is unavailable."));
+		return;
+	}
+
+	FString RequestedSceneId;
+	FParse::Value(
+		FCommandLine::Get(),
+		TEXT("scene_id="),
+		RequestedSceneId);
+	if (!RequestedSceneId.IsEmpty())
+	{
+		ActiveSceneId = FName(*RequestedSceneId.ToUpper());
+		PendingSceneAdoptAttempts = 0;
+		GetWorldTimerManager().SetTimer(
+			PendingSceneAdoptTimer,
+			this,
+			&AVehicleDemoPlayerController::TryAdoptPendingSceneVehicles,
+			0.1f,
+			true);
 		return;
 	}
 
@@ -153,6 +175,97 @@ void AVehicleDemoPlayerController::StartInteractiveDemo()
 	if (!SetVehicleRoster(InitialVehicles))
 	{
 		ShowStatus(TEXT("Unable to spawn the initial V08 vehicle."));
+	}
+}
+
+bool AVehicleDemoPlayerController::IsSceneAvailable(FName SceneId) const
+{
+	UVehicleSceneManagerSubsystem* Manager = GetSceneManager();
+	UVehicleSceneRegistryDataAsset* Registry =
+		Manager ? Manager->GetRegistry() : nullptr;
+	if (!Registry)
+	{
+		return false;
+	}
+	for (const TSoftObjectPtr<USceneProfileDataAsset>& SoftScene
+		: Registry->SceneProfiles)
+	{
+		const USceneProfileDataAsset* Scene = SoftScene.LoadSynchronous();
+		if (Scene && Scene->SceneId == SceneId)
+		{
+			return true;
+		}
+	}
+	return false;
+}
+
+void AVehicleDemoPlayerController::SwitchScene(FName SceneId)
+{
+	UVehicleSceneManagerSubsystem* Manager = GetSceneManager();
+	if (!Manager)
+	{
+		ShowStatus(TEXT("Scene manager is unavailable."));
+		return;
+	}
+	if (!IsSceneAvailable(SceneId))
+	{
+		ShowStatus(FString::Printf(
+			TEXT("Scene profile is not registered: %s"),
+			*SceneId.ToString()));
+		return;
+	}
+	FString Message;
+	const EVehicleSceneOperationResult Result = Manager->LoadScene(
+		SceneId,
+		ActiveVehicleIds,
+		Message);
+	ShowStatus(Message);
+	if (Result == EVehicleSceneOperationResult::Success)
+	{
+		ActiveSceneId = SceneId;
+	}
+}
+
+void AVehicleDemoPlayerController::TryAdoptPendingSceneVehicles()
+{
+	UVehicleSceneManagerSubsystem* Manager = GetSceneManager();
+	if (Manager && Manager->GetCurrentSceneId() == ActiveSceneId)
+	{
+		const TArray<AVehicleActor*> Vehicles =
+			Manager->GetSpawnedVehicles();
+		if (!Vehicles.IsEmpty())
+		{
+			GetWorldTimerManager().ClearTimer(PendingSceneAdoptTimer);
+			ActiveVehicleIds.Reset();
+			VehicleRestTransforms.Reset();
+			for (AVehicleActor* Vehicle : Vehicles)
+			{
+				if (!IsValid(Vehicle))
+				{
+					continue;
+				}
+				if (Vehicle->VehicleProfile)
+				{
+					ActiveVehicleIds.Add(Vehicle->VehicleProfile->AssetId);
+				}
+				VehicleRestTransforms.Add(
+					Vehicle,
+					Vehicle->GetActorTransform());
+			}
+			SetControlledVehicle(Vehicles[0]);
+			ShowStatus(FString::Printf(
+				TEXT("Loaded scene %s with %d vehicle(s)."),
+				*ActiveSceneId.ToString(),
+				Vehicles.Num()));
+			return;
+		}
+	}
+	if (++PendingSceneAdoptAttempts >= 40)
+	{
+		GetWorldTimerManager().ClearTimer(PendingSceneAdoptTimer);
+		ShowStatus(FString::Printf(
+			TEXT("Timed out adopting scene %s vehicles."),
+			*ActiveSceneId.ToString()));
 	}
 }
 

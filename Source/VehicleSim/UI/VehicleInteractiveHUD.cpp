@@ -159,8 +159,24 @@ void UVehicleInteractiveHUD::BuildLayout()
 	SceneButton->OnClicked.AddDynamic(
 		this,
 		&UVehicleInteractiveHUD::HandleSceneS03Clicked);
+	UButton* SceneS04Button = AddButton(
+		LeftContent,
+		TEXT("S04 Bridge"),
+		ButtonColor,
+		true);
+	SceneS04Button->OnClicked.AddDynamic(
+		this,
+		&UVehicleInteractiveHUD::HandleSceneS04Clicked);
+	UButton* SceneS05Button = AddButton(
+		LeftContent,
+		TEXT("S05 Test Track"),
+		ButtonColor,
+		true);
+	SceneS05Button->OnClicked.AddDynamic(
+		this,
+		&UVehicleInteractiveHUD::HandleSceneS05Clicked);
 	LeftContent->AddChildToVerticalBox(MakeText(
-		TEXT("S01/S02 pending   S04/S05 source-only"),
+		TEXT("S01/S02 pending   S04/S05 activate after A registers profiles"),
 		10,
 		DisabledText));
 
@@ -373,6 +389,14 @@ void UVehicleInteractiveHUD::NativeTick(
 void UVehicleInteractiveHUD::HandleSceneS03Clicked()
 {
 	if (DemoController) DemoController->RespawnCurrentScene();
+}
+void UVehicleInteractiveHUD::HandleSceneS04Clicked()
+{
+	if (DemoController) DemoController->SwitchScene(TEXT("S04"));
+}
+void UVehicleInteractiveHUD::HandleSceneS05Clicked()
+{
+	if (DemoController) DemoController->SwitchScene(TEXT("S05"));
 }
 void UVehicleInteractiveHUD::HandleUseSingleClicked()
 {

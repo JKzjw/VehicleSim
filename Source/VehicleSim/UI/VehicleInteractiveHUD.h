@@ -52,6 +52,10 @@ private:
 	UFUNCTION()
 	void HandleSceneS03Clicked();
 	UFUNCTION()
+	void HandleSceneS04Clicked();
+	UFUNCTION()
+	void HandleSceneS05Clicked();
+	UFUNCTION()
 	void HandleUseSingleClicked();
 	UFUNCTION()
 	void HandleAddVehicleClicked();

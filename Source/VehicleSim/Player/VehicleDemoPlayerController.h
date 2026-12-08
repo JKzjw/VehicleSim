@@ -30,6 +30,8 @@ public:
 	bool AddVehicle(FName VehicleId);
 	bool RemoveLastVehicle();
 	void RespawnCurrentScene();
+	void SwitchScene(FName SceneId);
+	bool IsSceneAvailable(FName SceneId) const;
 	void CycleControlledVehicle();
 	void ResetControlledVehicle();
 	void TogglePart(EVehiclePartId PartId);
@@ -48,6 +50,7 @@ private:
 	void EnsureDriveGear(int32 Gear);
 	void UpdateChaseCamera();
 	void CreateInteractiveHUD();
+	void TryAdoptPendingSceneVehicles();
 	void HandleForwardPressed();
 	void HandleForwardReleased();
 	void HandleReversePressed();
@@ -90,4 +93,6 @@ private:
 	bool bLeftDown = false;
 	bool bRightDown = false;
 	bool bHandbrakeDown = false;
+	int32 PendingSceneAdoptAttempts = 0;
+	FTimerHandle PendingSceneAdoptTimer;
 };
