@@ -1,4 +1,4 @@
-# V03 Hatchback
+# V03 Full-size Classic Sedan
 
 模型：Chevy Impala *Rigged* By Frigon Tech  
 上传者：Frigon Tech  
@@ -29,3 +29,4 @@
 - 下载包没有可编辑 Maya/Blender/Max 工程。
 - 本次导入的 13 根骨骼中没有明确的 Trunk/尾门骨骼；需确认尾门由 Chassis、其他网格或丢失控制器驱动。
 - 署名必须包含 Eques_inferno 和 Frigon Tech。
+

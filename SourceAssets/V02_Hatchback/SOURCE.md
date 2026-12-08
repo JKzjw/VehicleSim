@@ -1,4 +1,4 @@
-# V02 SUV
+# V02 Compact Hatchback
 
 模型：Volkswagen Golf GTI 2025 Rigged  
 作者/卖家：3d_molier International  
@@ -28,3 +28,4 @@
 - 未发现明确的独立方向盘动作或前轮 Steer/Spin 层级。
 - 无 3ds Max 原生工程，仅有 GLB 和贴图。
 - 复杂对象名需要 B 统一映射和清理。
+

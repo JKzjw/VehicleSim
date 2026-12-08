@@ -1,11 +1,13 @@
 {
-  "branch": "source/a-v02-v03-s01-s02",
+  "branch": "source/a-v01-v02-v03-s01-s02",
   "sourceOnly": true,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
+  "mappingEffective": "SourceAssets/GLOBAL_ASSET_MAPPING.md",
   "assets": [
     {
       "assetId": "S01",
       "displayName": "Basement Parking Garage Environment Underground",
+      "category": null,
       "path": "SourceAssets/S01_Garage",
       "licenseStatus": "CONFIRMED",
       "files": 24,
@@ -19,6 +21,7 @@
     {
       "assetId": "S02",
       "displayName": "City Scene",
+      "category": null,
       "path": "SourceAssets/S02_CityRoad",
       "licenseStatus": "CONFIRMED",
       "files": 20,
@@ -31,10 +34,11 @@
     {
       "assetId": "V01",
       "displayName": "2008 Baird Silver Coronet Taxicab",
+      "category": "Sedan",
       "path": "SourceAssets/V01_Sedan",
       "licenseStatus": "CONFIRMED",
       "files": 29,
-      "bytes": 23054306.0,
+      "bytes": 23054330.0,
       "missingItems": [
         "No editable Blender or DAE source package",
         "Most meshes use generic defaultMaterial names",
@@ -45,10 +49,11 @@
     {
       "assetId": "V02",
       "displayName": "Volkswagen Golf GTI 2025 Rigged",
-      "path": "SourceAssets/V02_SUV",
+      "category": "Compact Hatchback",
+      "path": "SourceAssets/V02_Hatchback",
       "licenseStatus": "CONDITIONAL_PRIVATE_COURSE_USE",
       "files": 65,
-      "bytes": 46455526.0,
+      "bytes": 46455578.0,
       "missingItems": [
         "No explicitly separate Hood object or Hood action found",
         "No explicit steering-wheel action found",
@@ -59,10 +64,11 @@
     {
       "assetId": "V03",
       "displayName": "Chevy Impala *Rigged* By Frigon Tech",
-      "path": "SourceAssets/V03_Hatchback",
+      "category": "Full-size Classic Sedan",
+      "path": "SourceAssets/V03_ClassicSedan",
       "licenseStatus": "CONFIRMED",
       "files": 27,
-      "bytes": 88741734.0,
+      "bytes": 88741792.0,
       "missingItems": [
         "Scale and unit conversion require repair",
         "Meshes are skinned under one Armature",
@@ -74,7 +80,8 @@
   ],
   "productionAssetsIncluded": false,
   "notes": [
-    "All A-side selected vehicle and scene source downloads are now included",
+    "V02 category changed to Compact Hatchback",
+    "V03 category changed to Full-size Classic Sedan",
     "Original assets must remain private",
     "No formal Blueprint, PhysicsProfile, LOD, collision proxy, UE material, or final screenshot is included"
   ]

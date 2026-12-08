@@ -1,7 +1,7 @@
 # A Source-only Delivery
 
-分支：`source/a-v02-v03-s01-s02`  
-日期：2026-12-07
+分支：`source/a-v01-v02-v03-s01-s02`  
+日期：2026-12-08
 
 ## 已包含
 
@@ -36,3 +36,4 @@
 - 车辆目录额外包含 `AUDIT.json`。
 - 根级 `source_manifest.json` 和 `SHA256SUMS.txt` 提供汇总与完整性校验。
 - 所有受支持的大文件通过 Git LFS 跟踪。
+

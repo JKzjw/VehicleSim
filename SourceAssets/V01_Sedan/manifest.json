@@ -176,5 +176,6 @@
     "images": 21,
     "downloadVariant": "GLB 1K"
   },
-  "auditFile": "AUDIT.json"
+  "auditFile": "AUDIT.json",
+  "category": "Sedan"
 }
