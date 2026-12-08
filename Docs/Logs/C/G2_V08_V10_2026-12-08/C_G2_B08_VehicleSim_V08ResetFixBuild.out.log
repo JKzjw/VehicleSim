@@ -1,0 +1,29 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" VehicleSim Win64 Development -Project=C:\Users\mali\.codex\worktrees\g1-22e-v07-audit\VehicleSim\VehicleSim.uproject -WaitMutex -FromMsBuild
+Log file: C:\Users\mali\AppData\Local\UnrealBuildTool\Log.txt
+Determining max actions to execute in parallel (16 physical cores, 32 logical cores)
+  Executing up to 16 processes, one per physical core
+Using 'git status' to determine working set for adaptive non-unity build (C:\Users\mali\.codex\worktrees\g1-22e-v07-audit\VehicleSim).
+UbaServer - Listening on 0.0.0.0:1345
+Building VehicleSim...
+===== Toolchain Information =====
+Using ISPC compiler (C:\Program Files\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.50.35728 toolchain (C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from VehicleSim unity file: VehicleActor.cpp, VehicleV04PhysicsBridgeRunner.cpp
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 3 action(s)
+  CPU 16 physical cores, 32 logical cores
+  Memory 31.05 GB physical, 24.53 GB/63.05 GB committed
+  UBA Storage capacity 40 GB
+[1/3] Compile [x64] VehicleV04PhysicsBridgeRunner.cpp
+[2/3] Link [x64] VehicleSim.exe
+  正在创建库 C:\Users\mali\.codex\worktrees\g1-22e-v07-audit\VehicleSim\Binaries\Win64\VehicleSim.lib 和对象 C:\Users\mali\.codex\worktrees\g1-22e-v07-audit\VehicleSim\Binaries\Win64\VehicleSim.exp
+[3/3] WriteMetadata VehicleSim.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 20.04 seconds
+Output binary: C:\Users\mali\.codex\worktrees\g1-22e-v07-audit\VehicleSim\Binaries\Win64\VehicleSim.exe
+
+Result: Succeeded
+Total execution time: 21.27 seconds
+Trace written to file C:\Users\mali\AppData\Local\UnrealBuildTool\Trace.uba with size 6.7kb

@@ -1,0 +1,144 @@
+{
+  "status": "PARTIAL_PASS",
+  "date": "2026-12-08",
+  "owner": "C",
+  "baseline": "6bb60c3ee794900c3a7648767754228d73616575",
+  "branch": "codex/g2-v08-v10-physics",
+  "v08": {
+    "status": "PASS",
+    "profileStatus": "PASS",
+    "physics": {
+      "massKg": 1200.0,
+      "centerOfMassCm": [18.0, 0.0, 45.0],
+      "wheelRadiusCm": 30.775,
+      "wheelWidthCm": 18.5,
+      "maxEngineTorqueNm": 260.0,
+      "maxEngineRpm": 6500.0,
+      "maxBrakeTorqueNm": 1800.0,
+      "frontTireFriction": 1.85,
+      "rearTireFriction": 1.8,
+      "frontSuspensionStiffness": 260.0,
+      "rearSuspensionStiffness": 235.0,
+      "frontSuspensionDamping": 0.58,
+      "rearSuspensionDamping": 0.6,
+      "collisionCenterXCm": 0.0
+    },
+    "physicsBridge": {
+      "status": "PASS",
+      "peakSpeedKmh": 17.142,
+      "driveDistanceCm": 461.61,
+      "speedAfterBrakeKmh": 0.0,
+      "minimumGroundedWheels": 4,
+      "resetGroundedWheels": 4,
+      "maximumVerticalDriftCm": 5.781,
+      "maximumBodyPitchDegrees": 3.909,
+      "maximumBodyRollDegrees": 1.23
+    },
+    "environmentCollision": {
+      "status": "PASS",
+      "wallImpulse": 1177098.25,
+      "wallImpactLocalXCm": 200.551,
+      "podiumImpulse": 1451974.375,
+      "podiumImpactLocalXCm": 200.784,
+      "resetPassed": true
+    },
+    "headOn": {
+      "status": "PASS",
+      "collisionEvents": 2,
+      "closingSpeedKmh": 61.2,
+      "impulseA": 952339.0,
+      "impulseB": 952339.0,
+      "resetPassed": true
+    },
+    "parameterUi": {
+      "status": "PASS",
+      "controls": 5,
+      "telemetryConfirmed": true,
+      "telemetryMassKg": 2100.0,
+      "telemetryFriction": 2.2,
+      "vehicleResetBeforeCapture": true
+    }
+  },
+  "vehicleRegression": {
+    "V04": {
+      "status": "PASS",
+      "peakSpeedKmh": 11.205,
+      "speedAfterBrakeKmh": 0.0,
+      "minimumGroundedWheels": 4
+    },
+    "V05": {
+      "status": "PASS",
+      "peakSpeedKmh": 24.288,
+      "speedAfterBrakeKmh": 0.001,
+      "minimumGroundedWheels": 4
+    },
+    "V06": {
+      "status": "PASS",
+      "peakSpeedKmh": 18.597,
+      "speedAfterBrakeKmh": 0.0,
+      "minimumGroundedWheels": 4
+    },
+    "V07": {
+      "status": "PASS",
+      "peakSpeedKmh": 12.734,
+      "speedAfterBrakeKmh": 0.0,
+      "minimumGroundedWheels": 4
+    },
+    "V08": {
+      "status": "PASS",
+      "peakSpeedKmh": 17.142,
+      "speedAfterBrakeKmh": 0.0,
+      "minimumGroundedWheels": 4
+    }
+  },
+  "registry": {
+    "vehicleIds": ["V01", "V04", "V05", "V06", "V07", "V08"],
+    "duplicateV08": false,
+    "v09Present": false,
+    "v10Present": false
+  },
+  "build": {
+    "editorWin64Development": "PASS",
+    "gameWin64Development": "PASS",
+    "buildCookRun": "PASS",
+    "ignoreCookErrors": false,
+    "cook": "Success - 0 error(s), 0 warning(s)",
+    "totalPackages": 1320,
+    "cookedPackages": 1313,
+    "stagePakArchive": "PASS"
+  },
+  "v09": {
+    "status": "BLOCKED_ASSET_NOT_DELIVERED",
+    "missing": [
+      "BP_Vehicle_V09",
+      "DA_VehicleProfile_V09",
+      "DA_VehiclePhysics_V09",
+      "V09 part meshes",
+      "V09 collision proxy"
+    ]
+  },
+  "v10": {
+    "status": "BLOCKED_ASSET_NOT_DELIVERED",
+    "missing": [
+      "BP_Vehicle_V10",
+      "DA_VehicleProfile_V10",
+      "DA_VehiclePhysics_V10",
+      "V10 part meshes",
+      "V10 collision proxy"
+    ]
+  },
+  "package": "Saved/Package_G2_V08_Final2/Windows",
+  "packageBytes": 1200464681,
+  "evidence": {
+    "report": "Docs/C_G2_V08_V10_Physics_2026-12-08.md",
+    "json": "Docs/Reports/C/G2_V08_V10_2026-12-08/Final2",
+    "logs": "Docs/Logs/C/G2_V08_V10_2026-12-08",
+    "screenshot": "Docs/Images/C/G2_V08_V10_2026-12-08/C_V08ParameterUI.png"
+  },
+  "signoffBoundary": {
+    "cOwnedV08": "PASS",
+    "v09V10": "BLOCKED_ASSET_NOT_DELIVERED",
+    "g2Final": "PENDING",
+    "bVisualLodMaterialLighting": "PENDING"
+  }
+}

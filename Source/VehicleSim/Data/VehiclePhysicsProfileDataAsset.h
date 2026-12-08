@@ -30,6 +30,12 @@ public:
 	float ChassisFloorClearanceCm = 60.0f;
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Chassis")
+	bool bCenterChassisCollisionX = false;
+
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Chassis")
+	float ChassisCollisionCenterXCm = 0.0f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Chassis")
 	TSoftObjectPtr<UStaticMesh> ChassisCollisionMesh;
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Aerodynamics", meta = (ClampMin = "0.0"))

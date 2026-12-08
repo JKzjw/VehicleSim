@@ -279,6 +279,8 @@ private:
 	float AccumulatedWheelSpinDegrees = 0.0f;
 	float CurrentFrontWheelAngleDegrees = 0.0f;
 	float PreparedChassisFloorClearanceCm = 30.0f;
+	float PreparedChassisCollisionCenterXCm = 0.0f;
+	bool bCenterPreparedChassisCollisionX = false;
 	bool bChaosPhysicsPrepared = false;
 
 	FTransform WheelFLSteerRestTransform = FTransform::Identity;

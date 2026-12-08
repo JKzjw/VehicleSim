@@ -22,6 +22,26 @@ DEFINE_LOG_CATEGORY_STATIC(LogVehicleActor, Log, All);
 
 namespace
 {
+	void TranslateChassisCollision(
+		FKAggregateGeom& Aggregate,
+		const FVector& Delta)
+	{
+		if (Delta.IsNearlyZero())
+		{
+			return;
+		}
+		for (FKBoxElem& Box : Aggregate.BoxElems)
+		{
+			Box.Center += Delta;
+		}
+		for (FKConvexElem& Convex : Aggregate.ConvexElems)
+		{
+			FTransform Transform = Convex.GetTransform();
+			Transform.AddToTranslation(Delta);
+			Convex.SetTransform(Transform);
+		}
+	}
+
 	USceneComponent* AddSceneChild(
 		AActor* Actor,
 		FName ComponentName,
@@ -252,7 +272,16 @@ void AVehicleActor::ConfigureChaosPhysics()
 		PreparedChassisFloorClearanceCm = FMath::Max(
 			Profile->ChassisFloorClearanceCm,
 			0.0f);
-		ChaosVehicleMovement->ApplyVehicleProfile(Profile);
+		bCenterPreparedChassisCollisionX =
+			Profile->bCenterChassisCollisionX;
+		PreparedChassisCollisionCenterXCm =
+			Profile->ChassisCollisionCenterXCm;
+		const bool bDeferProfileUntilCollisionReady =
+			Profile->bCenterChassisCollisionX;
+		if (!bDeferProfileUntilCollisionReady)
+		{
+			ChaosVehicleMovement->ApplyVehicleProfile(Profile);
+		}
 		if (UStaticMesh* CollisionMesh = Profile->ChassisCollisionMesh.LoadSynchronous())
 		{
 			// The root starts without a mesh so its Chaos body must be rebuilt
@@ -268,6 +297,80 @@ void AVehicleActor::ConfigureChaosPhysics()
 			// by vehicle proxy and comes from the physics profile.
 			if (UBodySetup* BodySetup = CollisionMesh->GetBodySetup())
 			{
+				if (BodySetup->AggGeom.GetElementCount() == 0)
+				{
+					const FBox MeshBounds = CollisionMesh->GetBoundingBox();
+					if (MeshBounds.IsValid)
+					{
+						FVector BoxCenter = MeshBounds.GetCenter();
+						FVector BoxExtent = MeshBounds.GetExtent();
+						if (bCenterPreparedChassisCollisionX)
+						{
+							BoxCenter.X =
+								PreparedChassisCollisionCenterXCm;
+						}
+						const float BoxTop =
+							BoxCenter.Z + BoxExtent.Z;
+						const float BoxBottom = FMath::Max(
+							BoxCenter.Z - BoxExtent.Z,
+							PreparedChassisFloorClearanceCm);
+						BoxCenter.Z = (BoxTop + BoxBottom) * 0.5f;
+						BoxExtent.Z = FMath::Max(
+							(BoxTop - BoxBottom) * 0.5f,
+							0.5f);
+
+						FKBoxElem ChassisBox;
+						ChassisBox.Center = BoxCenter;
+						ChassisBox.X = BoxExtent.X * 2.0f;
+						ChassisBox.Y = BoxExtent.Y * 2.0f;
+						ChassisBox.Z = BoxExtent.Z * 2.0f;
+						ChassisBox.SetCollisionEnabled(
+							ECollisionEnabled::QueryAndPhysics);
+						ChassisBox.SetContributeToMass(true);
+						BodySetup->AggGeom.BoxElems.Add(ChassisBox);
+						BodySetup->CollisionTraceFlag =
+							ECollisionTraceFlag::CTF_UseSimpleAndComplex;
+						BodySetup->InvalidatePhysicsData();
+						BodySetup->CreatePhysicsMeshes();
+						VehicleRoot->RecreatePhysicsState();
+						UE_LOG(LogVehicleActor, Warning,
+							TEXT("VehicleRoot prepared fallback collision before Chaos: center=%s extent=(%.3f,%.3f,%.3f) mesh=%s"),
+							*BoxCenter.ToCompactString(),
+							BoxExtent.X,
+							BoxExtent.Y,
+							BoxExtent.Z,
+							*CollisionMesh->GetPathName());
+					}
+				}
+
+				FBox CollisionBounds = BodySetup->AggGeom.CalcAABB(
+					FTransform::Identity);
+				FVector CollisionOffset = FVector::ZeroVector;
+				if (Profile->bCenterChassisCollisionX
+					&& CollisionBounds.IsValid)
+				{
+					CollisionOffset.X =
+						Profile->ChassisCollisionCenterXCm
+						- CollisionBounds.GetCenter().X;
+				}
+				TranslateChassisCollision(
+					BodySetup->AggGeom,
+					CollisionOffset);
+				if (!CollisionOffset.IsNearlyZero())
+				{
+					BodySetup->InvalidatePhysicsData();
+					BodySetup->CreatePhysicsMeshes();
+					VehicleRoot->RecreatePhysicsState();
+					UStaticMesh* Mesh = VehicleRoot->GetStaticMesh();
+					CollisionBounds = BodySetup->AggGeom.CalcAABB(
+						FTransform::Identity);
+					UE_LOG(LogVehicleActor, Display,
+						TEXT("VehicleRoot collision centered before Chaos: centerX=%.3f targetX=%.3f mesh=%s"),
+						CollisionBounds.GetCenter().X,
+						Profile->ChassisCollisionCenterXCm,
+						*GetNameSafe(Mesh));
+				}
+
 				FKBoxElem* ChassisBox = nullptr;
 				float LargestFootprint = 0.0f;
 				for (FKBoxElem& Box : BodySetup->AggGeom.BoxElems)
@@ -305,12 +408,37 @@ void AVehicleActor::ConfigureChaosPhysics()
 							*CollisionMesh->GetPathName());
 					}
 				}
+				else if (CollisionBounds.IsValid
+					&& CollisionBounds.Min.Z
+						< PreparedChassisFloorClearanceCm)
+				{
+					const FVector FloorOffset(
+						0.0f,
+						0.0f,
+						PreparedChassisFloorClearanceCm
+							- CollisionBounds.Min.Z);
+					TranslateChassisCollision(
+						BodySetup->AggGeom,
+						FloorOffset);
+					BodySetup->InvalidatePhysicsData();
+					BodySetup->CreatePhysicsMeshes();
+					VehicleRoot->RecreatePhysicsState();
+					UE_LOG(LogVehicleActor, Display,
+						TEXT("VehicleRoot convex collision raised before Chaos: targetBottom=%.3f deltaZ=%.3f mesh=%s"),
+						PreparedChassisFloorClearanceCm,
+						FloorOffset.Z,
+						*CollisionMesh->GetPathName());
+				}
 			}
 			UE_LOG(LogVehicleActor, Display,
 				TEXT("Vehicle physics profile=%s chassisFloorClearance=%.3f collision=%s"),
 				*Profile->GetPathName(),
 				PreparedChassisFloorClearanceCm,
 				*CollisionMesh->GetPathName());
+		}
+		if (bDeferProfileUntilCollisionReady)
+		{
+			ChaosVehicleMovement->ApplyVehicleProfile(Profile);
 		}
 	}
 	else if (UStaticMesh* DefaultCollisionMesh = LoadObject<UStaticMesh>(
@@ -384,6 +512,10 @@ void AVehicleActor::EnsureRootPhysicsState()
 				// chassis by that origin breaks the suspension load path.
 				FVector BoxCenter = MeshBounds.GetCenter();
 				FVector BoxExtent = MeshBounds.GetExtent();
+				if (bCenterPreparedChassisCollisionX)
+				{
+					BoxCenter.X = PreparedChassisCollisionCenterXCm;
+				}
 				const float BoxTop = BoxCenter.Z + BoxExtent.Z;
 				const float BoxBottom = FMath::Max(
 					BoxCenter.Z - BoxExtent.Z,

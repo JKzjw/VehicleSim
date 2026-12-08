@@ -632,9 +632,10 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 		}
 
 		if (TargetVehicleId == TEXT("V05")
-			|| TargetVehicleId == TEXT("V07"))
+			|| TargetVehicleId == TEXT("V07")
+			|| TargetVehicleId == TEXT("V08"))
 		{
-			// V05/V07 can enter Chaos with the automatic stationary brake
+			// V05/V07/V08 can enter Chaos with the automatic stationary brake
 			// latched after profile application. Reset once before the drive
 			// stage while the configured Profile torque remains active.
 			IVehicleControlInterface::Execute_ResetVehicle(
@@ -656,7 +657,11 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 	if (Phase == 11)
 	{
 		SetDriveInput(0.0f, 0.0f, 0.0f, false);
-		if (PhaseElapsedSeconds >= PreDriveSettleSeconds)
+		const float RequiredSettleSeconds =
+			TargetVehicleId == TEXT("V04")
+				? PreDriveSettleSeconds
+				: PostSteerSettleSeconds;
+		if (PhaseElapsedSeconds >= RequiredSettleSeconds)
 		{
 			Phase = 3;
 			PhaseElapsedSeconds = 0.0;

@@ -1,0 +1,707 @@
+{
+  "physicsPath": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V08",
+  "profilePath": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V08",
+  "blueprintPath": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V08",
+  "collisionPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Collision/SM_V08_Collision",
+  "physics": {
+    "mass_kg": 1200.0,
+    "center_of_mass": {
+      "x": 18.0,
+      "y": 0.0,
+      "z": 45.0
+    },
+    "chassis_width_cm": 197.8000030517578,
+    "chassis_height_cm": 156.0,
+    "chassis_floor_clearance_cm": 18.0,
+    "drag_coefficient": 0.30000001192092896,
+    "downforce_coefficient": 0.03999999910593033,
+    "max_engine_torque_nm": 260.0,
+    "max_engine_rpm": 6500.0,
+    "engine_idle_rpm": 850.0,
+    "max_brake_torque_nm": 1800.0,
+    "max_handbrake_torque_nm": 2600.0,
+    "front_tire_friction": 1.850000023841858,
+    "rear_tire_friction": 1.7999999523162842,
+    "front_suspension_stiffness": 260.0,
+    "rear_suspension_stiffness": 235.0,
+    "front_suspension_damping": 0.5799999833106995,
+    "rear_suspension_damping": 0.6000000238418579,
+    "wheel_load_ratio": 0.5,
+    "max_steering_angle_degrees": 35.0,
+    "front_left_wheel_offset": {
+      "x": 120.84,
+      "y": -76.359,
+      "z": 30.775
+    },
+    "front_right_wheel_offset": {
+      "x": 120.84,
+      "y": 76.462,
+      "z": 30.775
+    },
+    "rear_left_wheel_offset": {
+      "x": -135.607,
+      "y": -76.38,
+      "z": 30.775
+    },
+    "rear_right_wheel_offset": {
+      "x": -135.607,
+      "y": 76.484,
+      "z": 30.775
+    },
+    "wheel_radius_cm": 30.774999618530273,
+    "wheel_width_cm": 18.5,
+    "wheel_mass_kg": 20.0
+  },
+  "profile": {
+    "asset_id": "V08",
+    "display_name": "2020 Honda Fit Hybrid",
+    "vehicle_class": "CompactCar",
+    "owner": "C",
+    "vehicle_blueprint": "<Object '/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V08.BP_Vehicle_V08_C' (0x0000027B8B596200) Class 'BlueprintGeneratedClass'>",
+    "body_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Body.SM_V08_Body' (0x0000027EE8F56800) Class 'StaticMesh'>",
+    "physics_profile": "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V08.DA_VehiclePhysics_V08' (0x0000027F23FEB400) Class 'VehiclePhysicsProfileDataAsset'>",
+    "b_enabled": {
+      "error": "VehicleProfileDataAsset: Failed to find property 'b_enabled' for attribute 'b_enabled' on 'VehicleProfileDataAsset'"
+    },
+    "status": "<VehicleAssetStatus.PENDING_REVIEW: 1>"
+  },
+  "collision": {
+    "min": {
+      "x": -403.1925048828125,
+      "y": -91.95419311523438,
+      "z": 14.999998092651367
+    },
+    "max": {
+      "x": -2.103870391845703,
+      "y": 92.0580825805664,
+      "z": 133.0
+    },
+    "is_valid": true,
+    "triangles": 48,
+    "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Collision/SM_V08_Collision.SM_V08_Collision",
+    "boxes": [],
+    "convexCount": 0,
+    "convexElems": []
+  },
+  "blueprintComponents": [
+    {
+      "name": "VehicleRoot",
+      "class": "StaticMeshComponent",
+      "relative_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "relative_rotation": "<Struct 'Rotator' (0x0000027F057B1598) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "relative_scale3d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "static_mesh": "<Object '/Game/VehicleSim/Data/Collision/SM_V07_PhysicsProxy.SM_V07_PhysicsProxy' (0x0000027EE8F57800) Class 'StaticMesh'>",
+      "bounds": [
+        {
+          "x": -235.5000457763672,
+          "y": -97.11376953125,
+          "z": 16.0
+        },
+        {
+          "x": 235.61122131347656,
+          "y": 97.11376953125,
+          "z": 139.0
+        }
+      ]
+    },
+    {
+      "name": "Body",
+      "class": "StaticMeshComponent",
+      "relative_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "relative_rotation": "<Struct 'Rotator' (0x0000027F057B0B98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "relative_scale3d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Body.SM_V08_Body' (0x0000027EE8F56800) Class 'StaticMesh'>",
+      "bounds": [
+        {
+          "x": -202.54432678222656,
+          "y": -85.99627685546875,
+          "z": 2.3049040009937016e-06
+        },
+        {
+          "x": 202.5443115234375,
+          "y": 85.99627685546875,
+          "z": 156.07444763183594
+        }
+      ]
+    },
+    {
+      "name": "Door_FL",
+      "class": "StaticMeshComponent",
+      "relative_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "relative_rotation": "<Struct 'Rotator' (0x0000027F057B0198) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "relative_scale3d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_FL.SM_V08_Door_FL' (0x0000027EE8F55000) Class 'StaticMesh'>",
+      "bounds": [
+        {
+          "x": -140.03564453125,
+          "y": -21.99945640563965,
+          "z": -61.675811767578125
+        },
+        {
+          "x": 8.378888130187988,
+          "y": 26.662277221679688,
+          "z": 58.17190933227539
+        }
+      ]
+    },
+    {
+      "name": "Door_FR",
+      "class": "StaticMeshComponent",
+      "relative_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "relative_rotation": "<Struct 'Rotator' (0x0000027F057B1F98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "relative_scale3d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_FR.SM_V08_Door_FR' (0x0000027EE8F55800) Class 'StaticMesh'>",
+      "bounds": [
+        {
+          "x": -140.1409149169922,
+          "y": -26.60576057434082,
+          "z": -61.675804138183594
+        },
+        {
+          "x": 8.270763397216797,
+          "y": 22.057376861572266,
+          "z": 58.17190933227539
+        }
+      ]
+    },
+    {
+      "name": "Door_RL",
+      "class": "StaticMeshComponent",
+      "relative_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "relative_rotation": "<Struct 'Rotator' (0x0000027EE8C5AB98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "relative_scale3d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_RL.SM_V08_Door_RL' (0x0000027EE8F54000) Class 'StaticMesh'>",
+      "bounds": [
+        {
+          "x": -140.80966186523438,
+          "y": -15.437650680541992,
+          "z": -71.42460632324219
+        },
+        {
+          "x": 11.528326034545898,
+          "y": 22.92658042907715,
+          "z": 58.26366424560547
+        }
+      ]
+    },
+    {
+      "name": "Door_RR",
+      "class": "StaticMeshComponent",
+      "relative_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "relative_rotation": "<Struct 'Rotator' (0x0000027EE8C5A198) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "relative_scale3d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_RR.SM_V08_Door_RR' (0x0000027EE8F54800) Class 'StaticMesh'>",
+      "bounds": [
+        {
+          "x": -140.82061767578125,
+          "y": -22.92446517944336,
+          "z": -71.42460632324219
+        },
+        {
+          "x": 11.518477439880371,
+          "y": 15.467849731445312,
+          "z": 58.26366424560547
+        }
+      ]
+    },
+    {
+      "name": "Hood",
+      "class": "StaticMeshComponent",
+      "relative_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "relative_rotation": "<Struct 'Rotator' (0x0000027EE8C59798) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "relative_scale3d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Hood.SM_V08_Hood' (0x0000027EAB81E800) Class 'StaticMesh'>",
+      "bounds": [
+        {
+          "x": -9.241955757141113,
+          "y": -85.90037536621094,
+          "z": -58.9991569519043
+        },
+        {
+          "x": 108.258544921875,
+          "y": 85.90037536621094,
+          "z": 2.716529369354248
+        }
+      ]
+    },
+    {
+      "name": "Trunk",
+      "class": "StaticMeshComponent",
+      "relative_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "relative_rotation": "<Struct 'Rotator' (0x0000027EE8C58D98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "relative_scale3d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Trunk.SM_V08_Trunk' (0x0000027C41AA7800) Class 'StaticMesh'>",
+      "bounds": [
+        {
+          "x": -66.92137908935547,
+          "y": -85.8551254272461,
+          "z": -84.42898559570312
+        },
+        {
+          "x": 9.779450416564941,
+          "y": 85.85511779785156,
+          "z": 0.7299065589904785
+        }
+      ]
+    },
+    {
+      "name": "SteeringWheel",
+      "class": "StaticMeshComponent",
+      "relative_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "relative_rotation": "<Struct 'Rotator' (0x0000027EE8C58398) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "relative_scale3d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_SteeringWheel.SM_V08_SteeringWheel' (0x0000027EC61BA000) Class 'StaticMesh'>",
+      "bounds": [
+        {
+          "x": -2.5000011920928955,
+          "y": -20.500001907348633,
+          "z": -20.500001907348633
+        },
+        {
+          "x": 2.5000011920928955,
+          "y": 20.500001907348633,
+          "z": 20.500001907348633
+        }
+      ]
+    },
+    {
+      "name": "Wheel_FL",
+      "class": "StaticMeshComponent",
+      "relative_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "relative_rotation": "<Struct 'Rotator' (0x0000027EE8C57998) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "relative_scale3d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_FL.SM_V08_Wheel_FL' (0x0000027EE8F52000) Class 'StaticMesh'>",
+      "bounds": [
+        {
+          "x": -18.87044334411621,
+          "y": -7.0380940437316895,
+          "z": -18.715600967407227
+        },
+        {
+          "x": 18.870437622070312,
+          "y": 7.0381178855896,
+          "z": 18.715595245361328
+        }
+      ]
+    },
+    {
+      "name": "Wheel_FR",
+      "class": "StaticMeshComponent",
+      "relative_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "relative_rotation": "<Struct 'Rotator' (0x0000027EE8C56F98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "relative_scale3d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_FR.SM_V08_Wheel_FR' (0x0000027EE8F52800) Class 'StaticMesh'>",
+      "bounds": [
+        {
+          "x": -18.87044334411621,
+          "y": -7.038079738616943,
+          "z": -18.715600967407227
+        },
+        {
+          "x": 18.870437622070312,
+          "y": 7.03810453414917,
+          "z": 18.715595245361328
+        }
+      ]
+    },
+    {
+      "name": "Wheel_RL",
+      "class": "StaticMeshComponent",
+      "relative_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "relative_rotation": "<Struct 'Rotator' (0x0000027EE8C56598) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "relative_scale3d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_RL.SM_V08_Wheel_RL' (0x0000027EE8F53000) Class 'StaticMesh'>",
+      "bounds": [
+        {
+          "x": -18.87044906616211,
+          "y": -7.03809118270874,
+          "z": -18.715599060058594
+        },
+        {
+          "x": 18.87044906616211,
+          "y": 7.0381178855896,
+          "z": 18.715595245361328
+        }
+      ]
+    },
+    {
+      "name": "Wheel_RR",
+      "class": "StaticMeshComponent",
+      "relative_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "relative_rotation": "<Struct 'Rotator' (0x0000027EE8C55B98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "relative_scale3d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_RR.SM_V08_Wheel_RR' (0x0000027EE8F53800) Class 'StaticMesh'>",
+      "bounds": [
+        {
+          "x": -18.87044906616211,
+          "y": -7.038083076477051,
+          "z": -18.715599060058594
+        },
+        {
+          "x": 18.87044906616211,
+          "y": 7.038101673126221,
+          "z": 18.715595245361328
+        }
+      ]
+    }
+  ],
+  "registryVehicles": [
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V04.DA_VehicleProfile_V04' (0x0000027F23CD0000) Class 'VehicleProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V05.DA_VehicleProfile_V05' (0x0000027F23CD2A00) Class 'VehicleProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V06.DA_VehicleProfile_V06' (0x0000027F23CD7B00) Class 'VehicleProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V01.DA_VehicleProfile_V01' (0x0000027F23CD7980) Class 'VehicleProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V07.DA_VehicleProfile_V07' (0x0000027F23CD8880) Class 'VehicleProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V08.DA_VehicleProfile_V08' (0x0000027F23FE8E80) Class 'VehicleProfileDataAsset'>"
+  ],
+  "referencePhysics": {
+    "V01": {
+      "mass_kg": 1450.0,
+      "center_of_mass": {
+        "x": -5.0,
+        "y": 0.0,
+        "z": 45.0
+      },
+      "chassis_width_cm": 169.0,
+      "chassis_height_cm": 108.0,
+      "chassis_floor_clearance_cm": 29.0,
+      "drag_coefficient": 0.3100000023841858,
+      "downforce_coefficient": 0.05000000074505806,
+      "max_engine_torque_nm": 240.0,
+      "max_engine_rpm": 6200.0,
+      "engine_idle_rpm": 800.0,
+      "max_brake_torque_nm": 1700.0,
+      "max_handbrake_torque_nm": 2300.0,
+      "front_tire_friction": 1.7999999523162842,
+      "rear_tire_friction": 1.7999999523162842,
+      "front_suspension_stiffness": 285.0,
+      "rear_suspension_stiffness": 260.0,
+      "front_suspension_damping": 0.5799999833106995,
+      "rear_suspension_damping": 0.6000000238418579,
+      "wheel_load_ratio": 0.5,
+      "max_steering_angle_degrees": 35.0,
+      "front_left_wheel_offset": {
+        "x": 140.5,
+        "y": 71.9,
+        "z": 30.5644
+      },
+      "front_right_wheel_offset": {
+        "x": 140.5,
+        "y": -71.9,
+        "z": 30.5644
+      },
+      "rear_left_wheel_offset": {
+        "x": -118.4,
+        "y": 71.9,
+        "z": 30.5644
+      },
+      "rear_right_wheel_offset": {
+        "x": -118.4,
+        "y": -71.9,
+        "z": 30.5644
+      },
+      "wheel_radius_cm": 30.56439971923828,
+      "wheel_width_cm": 22.56279945373535,
+      "wheel_mass_kg": 18.0
+    },
+    "V04": {
+      "mass_kg": 2700.0,
+      "center_of_mass": {
+        "x": -180.0,
+        "y": 0.0,
+        "z": 50.0
+      },
+      "chassis_width_cm": 190.0,
+      "chassis_height_cm": 155.0,
+      "chassis_floor_clearance_cm": 60.0,
+      "drag_coefficient": 0.41999998688697815,
+      "downforce_coefficient": 0.11999999731779099,
+      "max_engine_torque_nm": 420.0,
+      "max_engine_rpm": 4500.0,
+      "engine_idle_rpm": 900.0,
+      "max_brake_torque_nm": 2200.0,
+      "max_handbrake_torque_nm": 3600.0,
+      "front_tire_friction": 1.7999999523162842,
+      "rear_tire_friction": 1.7999999523162842,
+      "front_suspension_stiffness": 340.0,
+      "rear_suspension_stiffness": 380.0,
+      "front_suspension_damping": 0.6200000047683716,
+      "rear_suspension_damping": 0.6600000262260437,
+      "wheel_load_ratio": 0.5,
+      "max_steering_angle_degrees": 35.0,
+      "front_left_wheel_offset": {
+        "x": -0.2460000067949295,
+        "y": -90.60900115966797,
+        "z": 47.68600082397461
+      },
+      "front_right_wheel_offset": {
+        "x": -0.2460000067949295,
+        "y": 90.60900115966797,
+        "z": 47.68600082397461
+      },
+      "rear_left_wheel_offset": {
+        "x": -374.86700439453125,
+        "y": -90.63300323486328,
+        "z": 47.68600082397461
+      },
+      "rear_right_wheel_offset": {
+        "x": -374.86700439453125,
+        "y": 90.62300109863281,
+        "z": 47.68600082397461
+      },
+      "wheel_radius_cm": 47.68600082397461,
+      "wheel_width_cm": 30.0,
+      "wheel_mass_kg": 42.0
+    },
+    "V05": {
+      "mass_kg": 1995.0,
+      "center_of_mass": {
+        "x": 20.0,
+        "y": 0.0,
+        "z": 25.0
+      },
+      "chassis_width_cm": 214.16990661621094,
+      "chassis_height_cm": 115.7406997680664,
+      "chassis_floor_clearance_cm": 12.0,
+      "drag_coefficient": 0.3499999940395355,
+      "downforce_coefficient": 0.18000000715255737,
+      "max_engine_torque_nm": 900.0,
+      "max_engine_rpm": 6900.0,
+      "engine_idle_rpm": 1000.0,
+      "max_brake_torque_nm": 4800.0,
+      "max_handbrake_torque_nm": 6000.0,
+      "front_tire_friction": 1.2000000476837158,
+      "rear_tire_friction": 1.399999976158142,
+      "front_suspension_stiffness": 700.0,
+      "rear_suspension_stiffness": 760.0,
+      "front_suspension_damping": 0.7200000286102295,
+      "rear_suspension_damping": 0.75,
+      "wheel_load_ratio": 0.5,
+      "max_steering_angle_degrees": 18.0,
+      "front_left_wheel_offset": {
+        "x": 140.365,
+        "y": -85.677,
+        "z": 33.689
+      },
+      "front_right_wheel_offset": {
+        "x": 140.365,
+        "y": 85.677,
+        "z": 33.689
+      },
+      "rear_left_wheel_offset": {
+        "x": -125.71,
+        "y": -81.994,
+        "z": 35.109
+      },
+      "rear_right_wheel_offset": {
+        "x": -125.71,
+        "y": 81.994,
+        "z": 35.109
+      },
+      "wheel_radius_cm": 34.39899826049805,
+      "wheel_width_cm": 28.0,
+      "wheel_mass_kg": 34.0
+    },
+    "V06": {
+      "mass_kg": 2100.0,
+      "center_of_mass": {
+        "x": 13.579,
+        "y": 0.0,
+        "z": 45.0
+      },
+      "chassis_width_cm": 220.01800537109375,
+      "chassis_height_cm": 128.0,
+      "chassis_floor_clearance_cm": 13.0,
+      "drag_coefficient": 0.3799999952316284,
+      "downforce_coefficient": 0.10000000149011612,
+      "max_engine_torque_nm": 700.0,
+      "max_engine_rpm": 6000.0,
+      "engine_idle_rpm": 900.0,
+      "max_brake_torque_nm": 4200.0,
+      "max_handbrake_torque_nm": 6000.0,
+      "front_tire_friction": 1.399999976158142,
+      "rear_tire_friction": 1.5,
+      "front_suspension_stiffness": 650.0,
+      "rear_suspension_stiffness": 700.0,
+      "front_suspension_damping": 0.699999988079071,
+      "rear_suspension_damping": 0.7300000190734863,
+      "wheel_load_ratio": 0.5,
+      "max_steering_angle_degrees": 30.0,
+      "front_left_wheel_offset": {
+        "x": 163.579,
+        "y": -84.98,
+        "z": 37.277
+      },
+      "front_right_wheel_offset": {
+        "x": 163.579,
+        "y": 84.98,
+        "z": 37.277
+      },
+      "rear_left_wheel_offset": {
+        "x": -136.421,
+        "y": -84.98,
+        "z": 37.277
+      },
+      "rear_right_wheel_offset": {
+        "x": -136.421,
+        "y": 84.98,
+        "z": 37.277
+      },
+      "wheel_radius_cm": 37.277000427246094,
+      "wheel_width_cm": 23.611000061035156,
+      "wheel_mass_kg": 34.0
+    },
+    "V07": {
+      "mass_kg": 2059.0,
+      "center_of_mass": {
+        "x": -175.0,
+        "y": 0.0,
+        "z": 45.0
+      },
+      "chassis_width_cm": 206.625,
+      "chassis_height_cm": 144.3249969482422,
+      "chassis_floor_clearance_cm": 13.0,
+      "drag_coefficient": 0.30000001192092896,
+      "downforce_coefficient": 0.07999999821186066,
+      "max_engine_torque_nm": 640.0,
+      "max_engine_rpm": 6000.0,
+      "engine_idle_rpm": 900.0,
+      "max_brake_torque_nm": 3800.0,
+      "max_handbrake_torque_nm": 4800.0,
+      "front_tire_friction": 1.850000023841858,
+      "rear_tire_friction": 1.850000023841858,
+      "front_suspension_stiffness": 360.0,
+      "rear_suspension_stiffness": 370.0,
+      "front_suspension_damping": 0.6399999856948853,
+      "rear_suspension_damping": 0.6600000262260437,
+      "wheel_load_ratio": 0.5,
+      "max_steering_angle_degrees": 35.0,
+      "front_left_wheel_offset": {
+        "x": -0.019,
+        "y": -79.059,
+        "z": 33.428
+      },
+      "front_right_wheel_offset": {
+        "x": 0.019,
+        "y": 79.107,
+        "z": 33.4
+      },
+      "rear_left_wheel_offset": {
+        "x": -286.667,
+        "y": -79.051,
+        "z": 33.4
+      },
+      "rear_right_wheel_offset": {
+        "x": -286.681,
+        "y": 79.145,
+        "z": 33.4
+      },
+      "wheel_radius_cm": 33.40000534057617,
+      "wheel_width_cm": 25.077007293701172,
+      "wheel_mass_kg": 32.0
+    }
+  }
+}
