@@ -1,0 +1,231 @@
+{
+  "status": "PASS",
+  "branch": "verify/b-s04-s05-a-integration-20261208",
+  "sourceCommit": "417afe15f37c62cb9998bd583251233091516e22",
+  "engineVersion": "5.8.4-58902052+++UE5+Release-5.8",
+  "checks": {
+    "registryContainsS03S04S05": true,
+    "s04Profile": true,
+    "s05Profile": true,
+    "s04Registered": true,
+    "s05Registered": true,
+    "s04RepeatLoad": true,
+    "s05RepeatLoad": true,
+    "s04Layout": true,
+    "s05Layout": true
+  },
+  "registrySceneIds": [
+    "S03",
+    "S04",
+    "S05"
+  ],
+  "scenes": {
+    "S04": {
+      "profile": {
+        "profilePath": "/Game/VehicleSim/Data/Scenes/DA_SceneProfile_S04.DA_SceneProfile_S04",
+        "sceneId": "S04",
+        "displayName": "S04 Bridge",
+        "sceneType": "<VehicleSceneType.OUTDOOR: 1>",
+        "owner": "B",
+        "levelPath": "/Game/VehicleSim/Art/Scenes/S04_Bridge/L_S04_Bridge.L_S04_Bridge",
+        "spawnTags": [
+          "S04_Spawn_Vehicle_A",
+          "S04_Spawn_Vehicle_B"
+        ],
+        "defaultSpawnTag": "S04_Spawn_Vehicle_A",
+        "defaultVehicleIds": [
+          "V04",
+          "V04"
+        ],
+        "lightingProfile": "S04_Outdoor",
+        "collisionProfileLabel": "EnvironmentStatic",
+        "status": "<VehicleAssetStatus.PENDING_REVIEW: 1>",
+        "enabled": true,
+        "checks": {
+          "sceneId": true,
+          "ownerB": true,
+          "outdoor": true,
+          "levelMatches": true,
+          "spawnTagsMatch": true,
+          "defaultSpawnMatches": true,
+          "defaultV04Pair": true,
+          "pendingReview": true,
+          "enabled": true
+        },
+        "registeredMatch": true
+      },
+      "level": {
+        "loadPassed": true,
+        "repeatLoadPassed": true,
+        "runs": [
+          {
+            "actorCount": 35,
+            "cameraCount": 5,
+            "spawns": [
+              {
+                "label": "S04_Spawn_Vehicle_A",
+                "found": true,
+                "class": "PlayerStart",
+                "tagMatches": true
+              },
+              {
+                "label": "S04_Spawn_Vehicle_B",
+                "found": true,
+                "class": "PlayerStart",
+                "tagMatches": true
+              }
+            ],
+            "visualActors": [
+              {
+                "label": "S04_Visual",
+                "found": true,
+                "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+                "collisionProfile": "NoCollision"
+              },
+              {
+                "label": "S04_Visual_2",
+                "found": true,
+                "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+                "collisionProfile": "NoCollision"
+              }
+            ]
+          },
+          {
+            "actorCount": 35,
+            "cameraCount": 5,
+            "spawns": [
+              {
+                "label": "S04_Spawn_Vehicle_A",
+                "found": true,
+                "class": "PlayerStart",
+                "tagMatches": true
+              },
+              {
+                "label": "S04_Spawn_Vehicle_B",
+                "found": true,
+                "class": "PlayerStart",
+                "tagMatches": true
+              }
+            ],
+            "visualActors": [
+              {
+                "label": "S04_Visual",
+                "found": true,
+                "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+                "collisionProfile": "NoCollision"
+              },
+              {
+                "label": "S04_Visual_2",
+                "found": true,
+                "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+                "collisionProfile": "NoCollision"
+              }
+            ]
+          }
+        ],
+        "actorCountsEqual": true,
+        "cameraCountsEqual": true,
+        "spawnsPassed": true,
+        "visualCollisionDisabled": true
+      }
+    },
+    "S05": {
+      "profile": {
+        "profilePath": "/Game/VehicleSim/Data/Scenes/DA_SceneProfile_S05.DA_SceneProfile_S05",
+        "sceneId": "S05",
+        "displayName": "S05 Test Track",
+        "sceneType": "<VehicleSceneType.OUTDOOR: 1>",
+        "owner": "B",
+        "levelPath": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/L_S05_TestTrack.L_S05_TestTrack",
+        "spawnTags": [
+          "S05_Spawn_Vehicle_A",
+          "S05_Spawn_Vehicle_B"
+        ],
+        "defaultSpawnTag": "S05_Spawn_Vehicle_A",
+        "defaultVehicleIds": [
+          "V04",
+          "V04"
+        ],
+        "lightingProfile": "S05_Outdoor",
+        "collisionProfileLabel": "EnvironmentStatic",
+        "status": "<VehicleAssetStatus.PENDING_REVIEW: 1>",
+        "enabled": true,
+        "checks": {
+          "sceneId": true,
+          "ownerB": true,
+          "outdoor": true,
+          "levelMatches": true,
+          "spawnTagsMatch": true,
+          "defaultSpawnMatches": true,
+          "defaultV04Pair": true,
+          "pendingReview": true,
+          "enabled": true
+        },
+        "registeredMatch": true
+      },
+      "level": {
+        "loadPassed": true,
+        "repeatLoadPassed": true,
+        "runs": [
+          {
+            "actorCount": 24,
+            "cameraCount": 5,
+            "spawns": [
+              {
+                "label": "S05_Spawn_Vehicle_A",
+                "found": true,
+                "class": "PlayerStart",
+                "tagMatches": true
+              },
+              {
+                "label": "S05_Spawn_Vehicle_B",
+                "found": true,
+                "class": "PlayerStart",
+                "tagMatches": true
+              }
+            ],
+            "visualActors": [
+              {
+                "label": "S05_Visual",
+                "found": true,
+                "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+                "collisionProfile": "NoCollision"
+              }
+            ]
+          },
+          {
+            "actorCount": 24,
+            "cameraCount": 5,
+            "spawns": [
+              {
+                "label": "S05_Spawn_Vehicle_A",
+                "found": true,
+                "class": "PlayerStart",
+                "tagMatches": true
+              },
+              {
+                "label": "S05_Spawn_Vehicle_B",
+                "found": true,
+                "class": "PlayerStart",
+                "tagMatches": true
+              }
+            ],
+            "visualActors": [
+              {
+                "label": "S05_Visual",
+                "found": true,
+                "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+                "collisionProfile": "NoCollision"
+              }
+            ]
+          }
+        ],
+        "actorCountsEqual": true,
+        "cameraCountsEqual": true,
+        "spawnsPassed": true,
+        "visualCollisionDisabled": true
+      }
+    }
+  },
+  "boundary": "A Data Asset registration and B visual/spawn/camera layout only. C collision channels, PIE vehicle spawning and cross-scene reset remain pending."
+}

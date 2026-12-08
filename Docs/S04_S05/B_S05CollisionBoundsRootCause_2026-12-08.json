@@ -1,0 +1,59 @@
+{
+  "status": "ROOT_CAUSE_IDENTIFIED",
+  "sourceCommit": "417afe15f37c62cb9998bd583251233091516e22",
+  "asset": "S05_TestTrack",
+  "sourceBounds": {
+    "minZ_m": -64.935783,
+    "maxZ_m": 57.181934,
+    "height_m": 122.117718,
+    "triangles": 218523
+  },
+  "ueBounds": {
+    "minZ_m": -14.81686,
+    "maxZ_m": 57.18194,
+    "height_m": 71.9988,
+    "triangles": 218523
+  },
+  "upperBoundPreserved": true,
+  "lowerBoundDeltaM": 50.118923,
+  "lowestSourceOnlyObjects": [
+    {
+      "name": "Object_42",
+      "triangles": 279,
+      "material": "advert_side_a_25",
+      "image": "Image_78.png",
+      "classification": "tree_alpha_card",
+      "minZM": -64.705,
+      "maxZM": 12.56
+    },
+    {
+      "name": "Object_43",
+      "triangles": 531,
+      "material": "advert_side_a_26",
+      "image": "Image_79.png",
+      "classification": "tree_alpha_card",
+      "minZM": -64.793,
+      "maxZM": 19.476
+    },
+    {
+      "name": "Object_44",
+      "triangles": 648,
+      "material": "advert_side_a_27",
+      "image": "Image_80.png",
+      "classification": "tree_alpha_card",
+      "minZM": -64.705,
+      "maxZM": 13.231
+    }
+  ],
+  "nextNonCardObject": {
+    "name": "Object_102",
+    "minZM": -14.8171,
+    "ueMinimumMatches": true
+  },
+  "conclusion": "The missing vertical extent is caused by three tree alpha-card meshes, not missing elevated structure tops. UE preserves the source maximum Z. Tree cards should not be used as vehicle collision surfaces; add simple trunk or prop colliders only where trees must block vehicles.",
+  "pendingC": [
+    "Assign formal collision channels.",
+    "Validate S05 track surface, shoulders, barriers, walls, paddock and buildings.",
+    "Run PIE cross-scene, double-V04 spawn and reset tests."
+  ]
+}
