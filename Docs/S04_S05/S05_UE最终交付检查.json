@@ -1,0 +1,147 @@
+{
+  "status": "PASS",
+  "assetId": "S05",
+  "levelPath": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/L_S05_TestTrack",
+  "levelActorCount": 24,
+  "levelLocalActorCount": 24,
+  "checks": {
+    "levelLoaded": true,
+    "visualScalePassed": true,
+    "visualMaterialSlotsPassed": true,
+    "visualCollisionDisabled": true,
+    "collisionProxyActorsPresent": true,
+    "collisionPreviewEnabled": true,
+    "spawnPointClassAndLabelsPassed": true,
+    "cameraCountAtLeastThree": true,
+    "actorScaleNormalized": true
+  },
+  "visualMeshes": {
+    "SM_S05_Visual": {
+      "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Meshes/SM_S05_Visual.SM_S05_Visual",
+      "triangles": 1366182,
+      "vertices": 2397885,
+      "dimensionsM": [
+        2000.0,
+        2200.0003,
+        121.975
+      ],
+      "expectedDimensionsM": [
+        2200.0,
+        2000.0,
+        121.9753
+      ],
+      "scaleRatio": 1.0,
+      "scalePassed": true,
+      "slotCount": 100,
+      "missingMaterialSlots": []
+    }
+  },
+  "collisionMeshes": {
+    "SM_S05_COL_Ground": {
+      "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_Ground.SM_S05_COL_Ground",
+      "triangles": 12,
+      "vertices": 28,
+      "dimensionsM": [
+        2000.0002,
+        2200.0002,
+        0.6
+      ],
+      "expectedDimensionsM": [
+        2200.0,
+        2000.0,
+        0.6
+      ],
+      "scaleRatio": 1.0,
+      "scalePassed": true,
+      "slotCount": 1,
+      "missingMaterialSlots": []
+    },
+    "SM_S05_COL_TrackAndStructures": {
+      "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_TrackAndStructures.SM_S05_COL_TrackAndStructures",
+      "triangles": 218523,
+      "vertices": 488923,
+      "dimensionsM": [
+        1377.6542,
+        1525.1513,
+        71.9988
+      ],
+      "expectedDimensionsM": [
+        1525.1511,
+        1377.6545,
+        122.1177
+      ],
+      "scaleRatio": 0.8632,
+      "scalePassed": false,
+      "slotCount": 1,
+      "missingMaterialSlots": []
+    }
+  },
+  "visualActors": [
+    {
+      "label": "S05_Visual",
+      "class": "StaticMeshActor",
+      "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Meshes/SM_S05_Visual.SM_S05_Visual",
+      "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+      "collisionProfile": "NoCollision",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "collisionActors": [
+    {
+      "label": "SM_S05_COL_Ground",
+      "class": "StaticMeshActor",
+      "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_Ground.SM_S05_COL_Ground",
+      "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+      "collisionProfile": "BlockAll",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "SM_S05_COL_TrackAndStructures",
+      "class": "StaticMeshActor",
+      "mesh": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Collision/SM_S05_COL_TrackAndStructures.SM_S05_COL_TrackAndStructures",
+      "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+      "collisionProfile": "BlockAll",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "spawnActors": [
+    {
+      "label": "S05_Spawn_Vehicle_A",
+      "class": "PlayerStart",
+      "location": [
+        -44500.0,
+        59000.0,
+        2653.53
+      ],
+      "tags": [
+        "S05_Spawn_Vehicle_A"
+      ]
+    },
+    {
+      "label": "S05_Spawn_Vehicle_B",
+      "class": "PlayerStart",
+      "location": [
+        -50000.0,
+        66000.0,
+        -130.0
+      ],
+      "tags": [
+        "S05_Spawn_Vehicle_B"
+      ]
+    }
+  ],
+  "cameraCount": 5,
+  "boundary": "B visual/proxy/layout verification only. C owns dedicated collision channels, physics validation and scene Data Assets."
+}
