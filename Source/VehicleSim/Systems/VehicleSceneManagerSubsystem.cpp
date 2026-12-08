@@ -8,6 +8,7 @@
 #include "Engine/StaticMeshActor.h"
 #include "Engine/World.h"
 #include "EngineUtils.h"
+#include "HAL/IConsoleManager.h"
 #include "Kismet/GameplayStatics.h"
 #include "Misc/PackageName.h"
 #include "TimerManager.h"
@@ -20,6 +21,12 @@ void UVehicleSceneManagerSubsystem::Initialize(
 	FSubsystemCollectionBase& Collection)
 {
 	Super::Initialize(Collection);
+
+	if (IConsoleVariable* ConstraintSuspension = IConsoleManager::Get()
+		.FindConsoleVariable(TEXT("p.Vehicle.DisableConstraintSuspension")))
+	{
+		ConstraintSuspension->Set(1, ECVF_SetByGameSetting);
+	}
 
 	if (RegistryAssetPath.IsNull())
 	{

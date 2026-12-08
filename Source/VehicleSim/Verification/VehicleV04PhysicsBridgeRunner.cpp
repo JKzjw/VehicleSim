@@ -38,8 +38,7 @@ namespace PhysicsBridgeValidation
 	constexpr float SteerStageTimeoutSeconds = 1.5f;
 	constexpr float PreDriveSettleSeconds = 2.0f;
 	constexpr float PostSteerSettleSeconds = 0.5f;
-	constexpr float BrakeSetupSeconds = 2.5f;
-	constexpr float ResetRecoverySeconds = 2.0f;
+	constexpr float BrakeSetupSeconds = 1.8f;
 	constexpr int32 RequiredGroundedWheels = 4;
 	// V04 suspension settling varies by roughly 0.1 cm between identical runs.
 	// Keep a stable tolerance while the four-wheel contact and pose checks stay strict.
@@ -49,6 +48,7 @@ namespace PhysicsBridgeValidation
 	constexpr float MaxAllowedAngularSpeedDegreesPerSecond = 360.0f;
 	constexpr float DefaultDriveThrottleRampSeconds = 1.0f;
 	constexpr float ResetCalibrationSeconds = 4.0f;
+	constexpr float ResetRecoverySeconds = 2.0f;
 	constexpr float ResetSettleSeconds = 2.0f;
 
 	AStaticMeshActor* FindPhysicsBridgeS03CollisionProxy(UWorld* World)
@@ -528,20 +528,47 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 				&& bFrontDampingAccepted
 				&& bRearDampingAccepted;
 
-			// The torque acceptance probe writes a fixed validation value.
-			// Restore the configured engine torque before driving so V05/V06
-			// are not measured with a lower, shared test torque.
-			if (UVehicleChaosPhysicsComponent* ChaosPhysics =
-				Cast<UVehicleChaosPhysicsComponent>(
-					TestVehicle->GetVehiclePhysicsComponent()))
+			// The acceptance probes mutate the live provider. Restore the
+			// configured Profile before the independent drive/brake stages.
+			if (TargetVehicleId == TEXT("V05")
+				|| TargetVehicleId == TEXT("V06"))
 			{
-				UVehiclePhysicsProfileDataAsset* Profile =
-					ChaosPhysics->PhysicsProfile;
-				if (Profile)
+				if (UVehicleChaosPhysicsComponent* ChaosPhysics =
+					Cast<UVehicleChaosPhysicsComponent>(
+						TestVehicle->GetVehiclePhysicsComponent()))
 				{
-					ChaosPhysics->SetPhysicsParameter_Implementation(
-						TEXT("max_engine_torque_nm"),
-						Profile->MaxEngineTorqueNm);
+					UVehiclePhysicsProfileDataAsset* Profile =
+						ChaosPhysics->PhysicsProfile;
+					if (Profile)
+					{
+						ChaosPhysics->SetPhysicsParameter_Implementation(
+							TEXT("mass_kg"),
+							Profile->MassKg);
+						ChaosPhysics->SetPhysicsParameter_Implementation(
+							TEXT("tire_friction_front"),
+							Profile->FrontTireFriction);
+						ChaosPhysics->SetPhysicsParameter_Implementation(
+							TEXT("tire_friction_rear"),
+							Profile->RearTireFriction);
+						ChaosPhysics->SetPhysicsParameter_Implementation(
+							TEXT("max_engine_torque_nm"),
+							Profile->MaxEngineTorqueNm);
+						ChaosPhysics->SetPhysicsParameter_Implementation(
+							TEXT("max_brake_torque_nm"),
+							Profile->MaxBrakeTorqueNm);
+						ChaosPhysics->SetPhysicsParameter_Implementation(
+							TEXT("suspension_stiffness_front"),
+							Profile->FrontSuspensionStiffness);
+						ChaosPhysics->SetPhysicsParameter_Implementation(
+							TEXT("suspension_stiffness_rear"),
+							Profile->RearSuspensionStiffness);
+						ChaosPhysics->SetPhysicsParameter_Implementation(
+							TEXT("suspension_damping_front"),
+							Profile->FrontSuspensionDamping);
+						ChaosPhysics->SetPhysicsParameter_Implementation(
+							TEXT("suspension_damping_rear"),
+							Profile->RearSuspensionDamping);
+					}
 				}
 			}
 		}
@@ -604,9 +631,16 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 				TEXT("V04_PHYSICS_BRIDGE_DIAGNOSTIC: injected root velocity -500 cm/s"));
 		}
 
-		IVehicleControlInterface::Execute_ResetVehicle(
-			TestVehicle,
-			ResetReferenceTransform);
+		if (TargetVehicleId == TEXT("V05")
+			|| TargetVehicleId == TEXT("V07"))
+		{
+			// V05/V07 can enter Chaos with the automatic stationary brake
+			// latched after profile application. Reset once before the drive
+			// stage while the configured Profile torque remains active.
+			IVehicleControlInterface::Execute_ResetVehicle(
+				TestVehicle,
+				ResetReferenceTransform);
+		}
 		SetDriveInput(0.0f, 0.0f, 0.0f, false);
 		Phase = 11;
 		PhaseElapsedSeconds = 0.0;
