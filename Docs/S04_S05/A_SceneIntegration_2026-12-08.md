@@ -10,6 +10,7 @@
 - B 基线：`9de6c32e7184424d5860016f6498ecdb2f030572`
 - A 集成基线：`feat/a-v09-v10-integration@003b66d`
 - A 集成分支：`feat/a-s04-s05-scene-integration`
+- A 数据接入提交：`c00afe5 feat(scene): integrate S04 and S05 scene profiles`
 - B 分支是基线的严格后继 `0/1`，已通过独立工作树 `--no-ff` 合并。
 
 ## 2. A 侧新增场景资料
