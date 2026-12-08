@@ -4,6 +4,10 @@
   "model": "2020 Honda Fit Hybrid",
   "status": "UE_STATIC_AND_BLUEPRINT_PASS_PHYSICS_PENDING_C",
   "date": "2026-12-08",
+  "git": {
+    "branch": "feat/b-v08-honda-fit",
+    "commit": "ea504ebcfbf49108dc50f05b0609c67739e47cf5"
+  },
   "author": "Nieve5677",
   "license": "CC Attribution",
   "sourceUrl": "https://sketchfab.com/3d-models/2020-honda-fit-hybrid-974385e940e84fd6bf47ca04c2e69313",
