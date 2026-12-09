@@ -32,11 +32,11 @@ DEFINE_LOG_CATEGORY_STATIC(LogCVehiclePhysicsUI, Log, All);
 
 namespace
 {
-	const FLinearColor PanelBackground(0.025f, 0.035f, 0.045f, 0.94f);
-	const FLinearColor PanelBorder(0.16f, 0.20f, 0.23f, 1.0f);
+	const FLinearColor PhysicsPanelBackground(0.025f, 0.035f, 0.045f, 0.94f);
+	const FLinearColor PhysicsPanelBorder(0.16f, 0.20f, 0.23f, 1.0f);
 	const FLinearColor AccentColor(0.16f, 0.72f, 0.82f, 1.0f);
-	const FLinearColor PrimaryText(0.92f, 0.95f, 0.96f, 1.0f);
-	const FLinearColor SecondaryText(0.58f, 0.66f, 0.70f, 1.0f);
+	const FLinearColor PhysicsPrimaryText(0.92f, 0.95f, 0.96f, 1.0f);
+	const FLinearColor PhysicsSecondaryText(0.58f, 0.66f, 0.70f, 1.0f);
 
 	UTextBlock* MakeText(
 		UWidgetTree* Tree,
@@ -99,7 +99,7 @@ void UVehiclePhysicsPanelWidget::BuildLayout()
 	SizeSlot->SetAutoSize(true);
 
 	UBorder* Panel = WidgetTree->ConstructWidget<UBorder>();
-	Panel->SetBrushColor(PanelBackground);
+	Panel->SetBrushColor(PhysicsPanelBackground);
 	Panel->SetPadding(FMargin(18.0f, 16.0f, 18.0f, 18.0f));
 	SizeBox->SetContent(Panel);
 
@@ -107,7 +107,7 @@ void UVehiclePhysicsPanelWidget::BuildLayout()
 	Panel->SetContent(Content);
 
 	UHorizontalBox* Header = WidgetTree->ConstructWidget<UHorizontalBox>();
-	TitleText = MakeText(WidgetTree, TEXT("VEHICLE PHYSICS"), 20, PrimaryText, true);
+	TitleText = MakeText(WidgetTree, TEXT("VEHICLE PHYSICS"), 20, PhysicsPrimaryText, true);
 	Header->AddChildToHorizontalBox(TitleText);
 	USpacer* HeaderSpacer = WidgetTree->ConstructWidget<USpacer>();
 	HeaderSpacer->SetSize(FVector2D(1.0f, 1.0f));
@@ -122,14 +122,14 @@ void UVehiclePhysicsPanelWidget::BuildLayout()
 		WidgetTree,
 		TEXT("VEHICLE TELEMETRY"),
 		11,
-		SecondaryText,
+		PhysicsSecondaryText,
 		true);
 	Content->AddChildToVerticalBox(TelemetryHeader);
 	TelemetryText = MakeText(
 		WidgetTree,
 		TEXT("Waiting for vehicle"),
 		13,
-		PrimaryText);
+		PhysicsPrimaryText);
 	UVerticalBoxSlot* TelemetrySlot = Content->AddChildToVerticalBox(TelemetryText);
 	TelemetrySlot->SetPadding(FMargin(0.0f, 4.0f, 0.0f, 6.0f));
 	AddSeparator(Content);
@@ -147,14 +147,14 @@ void UVehiclePhysicsPanelWidget::BuildLayout()
 	SuspensionSlider->OnValueChanged.AddDynamic(this, &UVehiclePhysicsPanelWidget::HandleSuspensionChanged);
 	AddSeparator(Content);
 
-	StatusText = MakeText(WidgetTree, TEXT("Ready"), 12, SecondaryText);
+	StatusText = MakeText(WidgetTree, TEXT("Ready"), 12, PhysicsSecondaryText);
 	UVerticalBoxSlot* StatusSlot = Content->AddChildToVerticalBox(StatusText);
 	StatusSlot->SetPadding(FMargin(0.0f, 6.0f, 0.0f, 10.0f));
 
 	ResetButton = WidgetTree->ConstructWidget<UButton>();
 	ResetButton->SetBackgroundColor(FLinearColor(0.08f, 0.44f, 0.50f, 1.0f));
 	ResetButton->OnClicked.AddDynamic(this, &UVehiclePhysicsPanelWidget::HandleResetClicked);
-	UTextBlock* ResetLabel = MakeText(WidgetTree, TEXT("Reset Vehicle"), 13, PrimaryText, true);
+	UTextBlock* ResetLabel = MakeText(WidgetTree, TEXT("Reset Vehicle"), 13, PhysicsPrimaryText, true);
 	ResetLabel->SetJustification(ETextJustify::Center);
 	ResetButton->AddChild(ResetLabel);
 	Content->AddChildToVerticalBox(ResetButton);
@@ -170,13 +170,13 @@ UTextBlock* UVehiclePhysicsPanelWidget::AddSliderRow(
 	TObjectPtr<USlider>& OutSlider)
 {
 	UHorizontalBox* LabelRow = WidgetTree->ConstructWidget<UHorizontalBox>();
-	UTextBlock* LabelText = MakeText(WidgetTree, Label, 12, PrimaryText, true);
+	UTextBlock* LabelText = MakeText(WidgetTree, Label, 12, PhysicsPrimaryText, true);
 	LabelRow->AddChildToHorizontalBox(LabelText);
 	USpacer* Spacer = WidgetTree->ConstructWidget<USpacer>();
 	Spacer->SetSize(FVector2D(1.0f, 1.0f));
 	UHorizontalBoxSlot* SpacerSlot = LabelRow->AddChildToHorizontalBox(Spacer);
 	SpacerSlot->SetSize(FSlateChildSize(ESlateSizeRule::Fill));
-	UTextBlock* ValueText = MakeText(WidgetTree, TEXT(""), 12, SecondaryText);
+	UTextBlock* ValueText = MakeText(WidgetTree, TEXT(""), 12, PhysicsSecondaryText);
 	LabelRow->AddChildToHorizontalBox(ValueText);
 	UVerticalBoxSlot* LabelSlot = Parent->AddChildToVerticalBox(LabelRow);
 	LabelSlot->SetPadding(FMargin(0.0f, 6.0f, 0.0f, 0.0f));
@@ -202,7 +202,7 @@ void UVehiclePhysicsPanelWidget::AddSectionLabel(
 		WidgetTree,
 		Label,
 		11,
-		SecondaryText,
+		PhysicsSecondaryText,
 		true);
 	UVerticalBoxSlot* SectionSlot = Parent->AddChildToVerticalBox(Section);
 	SectionSlot->SetPadding(FMargin(0.0f, 8.0f, 0.0f, 2.0f));
@@ -211,7 +211,7 @@ void UVehiclePhysicsPanelWidget::AddSectionLabel(
 void UVehiclePhysicsPanelWidget::AddSeparator(UVerticalBox* Parent)
 {
 	UBorder* Separator = WidgetTree->ConstructWidget<UBorder>();
-	Separator->SetBrushColor(PanelBorder);
+	Separator->SetBrushColor(PhysicsPanelBorder);
 	Separator->SetPadding(FMargin(0.0f, 1.0f));
 	UVerticalBoxSlot* SeparatorSlot = Parent->AddChildToVerticalBox(Separator);
 	SeparatorSlot->SetPadding(FMargin(0.0f, 8.0f));
@@ -428,7 +428,7 @@ void UVehiclePhysicsPanelWidget::HandleResetClicked()
 	if (StatusText)
 	{
 		StatusText->SetText(FText::FromString(TEXT("Vehicle reset")));
-		StatusText->SetColorAndOpacity(FSlateColor(SecondaryText));
+		StatusText->SetColorAndOpacity(FSlateColor(PhysicsSecondaryText));
 	}
 }
 

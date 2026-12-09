@@ -1,0 +1,285 @@
+{
+  "status": "PASS",
+  "failures": [],
+  "scenes": {
+    "S04": {
+      "runs": [
+        {
+          "actorCount": 19,
+          "cameraCount": 5,
+          "spawnPoints": [
+            {
+              "label": "S04_Spawn_Vehicle_A",
+              "found": true,
+              "class": "PlayerStart",
+              "location": [
+                -12500.0,
+                0.0,
+                55.0
+              ]
+            },
+            {
+              "label": "S04_Spawn_Vehicle_B",
+              "found": true,
+              "class": "PlayerStart",
+              "location": [
+                12500.0,
+                0.0,
+                55.0
+              ]
+            }
+          ],
+          "collisionProxyCount": 4,
+          "uniqueCollisionMeshes": 4,
+          "allCollisionProxiesUnique": true,
+          "lighting": {
+            "directionalLight": 1,
+            "skyLight": 1,
+            "skyAtmosphere": 1,
+            "heightFog": 1,
+            "postProcessVolume": 1
+          }
+        },
+        {
+          "actorCount": 19,
+          "cameraCount": 5,
+          "spawnPoints": [
+            {
+              "label": "S04_Spawn_Vehicle_A",
+              "found": true,
+              "class": "PlayerStart",
+              "location": [
+                -12500.0,
+                0.0,
+                55.0
+              ]
+            },
+            {
+              "label": "S04_Spawn_Vehicle_B",
+              "found": true,
+              "class": "PlayerStart",
+              "location": [
+                12500.0,
+                0.0,
+                55.0
+              ]
+            }
+          ],
+          "collisionProxyCount": 4,
+          "uniqueCollisionMeshes": 4,
+          "allCollisionProxiesUnique": true,
+          "lighting": {
+            "directionalLight": 1,
+            "skyLight": 1,
+            "skyAtmosphere": 1,
+            "heightFog": 1,
+            "postProcessVolume": 1
+          }
+        }
+      ],
+      "meshes": [
+        {
+          "path": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Meshes/SM_S04_Visual.SM_S04_Visual",
+          "exists": true,
+          "lodCount": 3,
+          "lodTriangles": [
+            448416,
+            201783,
+            67259
+          ],
+          "materialSlots": 6,
+          "missingMaterialSlots": [],
+          "lodPassed": true,
+          "materialsPassed": true
+        },
+        {
+          "path": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Meshes/SM_S04_Visual_2.SM_S04_Visual_2",
+          "exists": true,
+          "lodCount": 3,
+          "lodTriangles": [
+            558674,
+            232014,
+            57992
+          ],
+          "materialSlots": 12,
+          "missingMaterialSlots": [],
+          "lodPassed": true,
+          "materialsPassed": true
+        }
+      ],
+      "checks": {
+        "repeatLoadStable": true,
+        "actorCountExpected": true,
+        "cameraCountFive": true,
+        "spawnsPassed": true,
+        "collisionProxiesUnique": true,
+        "collisionProxyCountExpected": true,
+        "lightingComplete": true,
+        "meshLodsPassed": true,
+        "materialsPassed": true,
+        "blenderScreenshotsPassed": true
+      },
+      "renders": [],
+      "blenderRenders": [
+        {
+          "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\03_场景资产\\S04_桥梁\\05_渲染\\写实最终检查\\S04_Preview.png",
+          "exists": true,
+          "bytes": 2213586
+        },
+        {
+          "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\03_场景资产\\S04_桥梁\\05_渲染\\写实最终检查\\S04_Reverse.png",
+          "exists": true,
+          "bytes": 2097395
+        },
+        {
+          "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\03_场景资产\\S04_桥梁\\05_渲染\\写实最终检查\\S04_RoadLevel.png",
+          "exists": true,
+          "bytes": 2116929
+        },
+        {
+          "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\03_场景资产\\S04_桥梁\\05_渲染\\写实最终检查\\S04_Overview.png",
+          "exists": true,
+          "bytes": 2279782
+        },
+        {
+          "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\03_场景资产\\S04_桥梁\\05_渲染\\写实最终检查\\S04_CollisionTest.png",
+          "exists": true,
+          "bytes": 2435478
+        }
+      ]
+    },
+    "S05": {
+      "runs": [
+        {
+          "actorCount": 16,
+          "cameraCount": 5,
+          "spawnPoints": [
+            {
+              "label": "S05_Spawn_Vehicle_A",
+              "found": true,
+              "class": "PlayerStart",
+              "location": [
+                -25000.0,
+                48000.0,
+                400.534
+              ]
+            },
+            {
+              "label": "S05_Spawn_Vehicle_B",
+              "found": true,
+              "class": "PlayerStart",
+              "location": [
+                -50000.0,
+                66000.0,
+                -130.0
+              ]
+            }
+          ],
+          "collisionProxyCount": 2,
+          "uniqueCollisionMeshes": 2,
+          "allCollisionProxiesUnique": true,
+          "lighting": {
+            "directionalLight": 1,
+            "skyLight": 1,
+            "skyAtmosphere": 1,
+            "heightFog": 1,
+            "postProcessVolume": 1
+          }
+        },
+        {
+          "actorCount": 16,
+          "cameraCount": 5,
+          "spawnPoints": [
+            {
+              "label": "S05_Spawn_Vehicle_A",
+              "found": true,
+              "class": "PlayerStart",
+              "location": [
+                -25000.0,
+                48000.0,
+                400.534
+              ]
+            },
+            {
+              "label": "S05_Spawn_Vehicle_B",
+              "found": true,
+              "class": "PlayerStart",
+              "location": [
+                -50000.0,
+                66000.0,
+                -130.0
+              ]
+            }
+          ],
+          "collisionProxyCount": 2,
+          "uniqueCollisionMeshes": 2,
+          "allCollisionProxiesUnique": true,
+          "lighting": {
+            "directionalLight": 1,
+            "skyLight": 1,
+            "skyAtmosphere": 1,
+            "heightFog": 1,
+            "postProcessVolume": 1
+          }
+        }
+      ],
+      "meshes": [
+        {
+          "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Meshes/SM_S05_Visual.SM_S05_Visual",
+          "exists": true,
+          "lodCount": 3,
+          "lodTriangles": [
+            1366182,
+            614725,
+            204862
+          ],
+          "materialSlots": 100,
+          "missingMaterialSlots": [],
+          "lodPassed": true,
+          "materialsPassed": true
+        }
+      ],
+      "checks": {
+        "repeatLoadStable": true,
+        "actorCountExpected": true,
+        "cameraCountFive": true,
+        "spawnsPassed": true,
+        "collisionProxiesUnique": true,
+        "collisionProxyCountExpected": true,
+        "lightingComplete": true,
+        "meshLodsPassed": true,
+        "materialsPassed": true,
+        "blenderScreenshotsPassed": true
+      },
+      "renders": [],
+      "blenderRenders": [
+        {
+          "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\03_场景资产\\S05_测试场\\05_渲染\\写实最终检查\\S05_Preview.png",
+          "exists": true,
+          "bytes": 3023134
+        },
+        {
+          "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\03_场景资产\\S05_测试场\\05_渲染\\写实最终检查\\S05_RaceWide.png",
+          "exists": true,
+          "bytes": 2665946
+        },
+        {
+          "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\03_场景资产\\S05_测试场\\05_渲染\\写实最终检查\\S05_MainStraight.png",
+          "exists": true,
+          "bytes": 2269971
+        },
+        {
+          "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\03_场景资产\\S05_测试场\\05_渲染\\写实最终检查\\S05_Overview.png",
+          "exists": true,
+          "bytes": 2960794
+        },
+        {
+          "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\03_场景资产\\S05_测试场\\05_渲染\\写实最终检查\\S05_CollisionTest.png",
+          "exists": true,
+          "bytes": 2324200
+        }
+      ]
+    }
+  },
+  "boundary": "B visual/LOD/material/lighting/source-level cleanliness only. Blender 1600x900 renders are the visual evidence. UE command-line SceneCapture output was not used because exposure was not reliable. C physics PASS remains a separate provider result."
+}

@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "failures": [],
+  "assets": {
+    "S04_Visual": {
+      "path": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Meshes/SM_S04_Visual.SM_S04_Visual",
+      "lodCount": 3,
+      "lodTriangles": [
+        448416,
+        201783,
+        67259
+      ],
+      "lod1AssignedIndex": 1,
+      "lod2AssignedIndex": 2,
+      "expectedLod0Triangles": 448416,
+      "materialSlots": 6,
+      "missingMaterialSlots": [],
+      "passed": true
+    },
+    "S04_Visual_2": {
+      "path": "/Game/VehicleSim/Art/Scenes/S04_Bridge/Meshes/SM_S04_Visual_2.SM_S04_Visual_2",
+      "lodCount": 3,
+      "lodTriangles": [
+        558674,
+        232014,
+        57992
+      ],
+      "lod1AssignedIndex": 1,
+      "lod2AssignedIndex": 2,
+      "expectedLod0Triangles": 558674,
+      "materialSlots": 12,
+      "missingMaterialSlots": [],
+      "passed": true
+    },
+    "S05_Visual": {
+      "path": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/Meshes/SM_S05_Visual.SM_S05_Visual",
+      "lodCount": 3,
+      "lodTriangles": [
+        1366182,
+        614725,
+        204862
+      ],
+      "lod1AssignedIndex": 1,
+      "lod2AssignedIndex": 2,
+      "expectedLod0Triangles": 1366182,
+      "materialSlots": 100,
+      "missingMaterialSlots": [],
+      "passed": true
+    }
+  }
+}

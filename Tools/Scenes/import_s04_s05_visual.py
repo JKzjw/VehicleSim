@@ -208,9 +208,9 @@ def mesh_record(mesh, expected_group=None):
 
 
 def destroy_scene_actors(scene_id):
-    prefix = f"{scene_id}_"
+    prefixes = (f"{scene_id}_", f"SM_{scene_id}_")
     for actor in ACTOR_SUBSYSTEM.get_all_level_actors():
-        if actor.get_actor_label().startswith(prefix):
+        if actor.get_actor_label().startswith(prefixes):
             ACTOR_SUBSYSTEM.destroy_actor(actor)
 
 

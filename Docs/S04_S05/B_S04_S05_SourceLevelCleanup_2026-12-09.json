@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "cleanup": {
+    "S04": {
+      "level": "/Game/VehicleSim/Art/Scenes/S04_Bridge/L_S04_Bridge",
+      "uniqueProxyMeshes": 4,
+      "retainedActors": [
+        "SM_S04_COL_Bridge",
+        "SM_S04_COL_Buildings",
+        "SM_S04_COL_Ground",
+        "SM_S04_COL_Props"
+      ],
+      "removedDuplicates": 16
+    },
+    "S05": {
+      "level": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/L_S05_TestTrack",
+      "uniqueProxyMeshes": 2,
+      "retainedActors": [
+        "SM_S05_COL_Ground",
+        "SM_S05_COL_TrackAndStructures"
+      ],
+      "removedDuplicates": 8
+    }
+  },
+  "s05SpawnA": {
+    "oldLocationCm": [
+      -44500.0,
+      59000.0,
+      2653.53
+    ],
+    "newLocationCm": [
+      -25000.0,
+      48000.0,
+      400.534
+    ],
+    "traceHitActor": null,
+    "traceSurfaceZ": 330.534,
+    "offsetAboveSurfaceCm": 70.0
+  },
+  "verification": {
+    "S04": {
+      "actorCount": 19,
+      "collisionProxies": 4,
+      "uniqueProxyMeshes": 4,
+      "allProxiesUnique": true
+    },
+    "S05": {
+      "actorCount": 16,
+      "collisionProxies": 2,
+      "uniqueProxyMeshes": 2,
+      "allProxiesUnique": true
+    }
+  }
+}
