@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "testKind": "data_driven_scene_switch",
+  "route": ["S03", "S04", "S05"],
+  "vehicleId": "V04",
+  "detail": "S03 -> S04 -> S05 scene switching passed."
+}
