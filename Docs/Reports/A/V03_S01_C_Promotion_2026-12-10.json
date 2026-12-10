@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "checks": {
+    "officialVehicleIdsExact": true,
+    "officialSceneIdsExact": true,
+    "vehicleIdsUnique": true,
+    "sceneIdsUnique": true,
+    "v03StatusPass": true,
+    "v03ProfileOwnerA": true,
+    "v03BlueprintCorrect": true,
+    "v03RootUsesCollisionProxy": true,
+    "v03Has12Parts": true,
+    "v03PhysicsCollisionCorrect": true,
+    "v03Mass1450": true,
+    "v03WheelRadius32811": true,
+    "s01StatusPass": true,
+    "s01OwnerA": true,
+    "s01Indoor": true,
+    "s01LevelCorrect": true,
+    "s01SpawnTagsExact": true,
+    "s01DefaultsAValid": true
+  },
+  "sourceTestRegistry": "/Game/VehicleSim/Data/Systems/C_Audit/DA_VehicleSceneRegistry_C_V03S01",
+  "sourceTestSceneProfile": "/Game/VehicleSim/Data/Scenes/C_Audit/DA_SceneProfile_S01_C_Audit",
+  "officialRegistry": "/Game/VehicleSim/Data/Systems/DA_VehicleSceneRegistry",
+  "officialSceneProfile": "/Game/VehicleSim/Data/Scenes/DA_SceneProfile_S01",
+  "vehicleProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V03",
+  "vehiclePhysics": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V03",
+  "vehicleBlueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V03",
+  "vehicleRootMesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Collision/SM_V03_Collision.SM_V03_Collision",
+  "vehicleCollisionMesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Collision/SM_V03_Collision.SM_V03_Collision",
+  "massKg": 1450.0,
+  "wheelRadiusCm": 32.81100082397461,
+  "partComponents": {
+    "BODY": {
+      "component": "Body",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Body.SM_V03_Body"
+    },
+    "DOOR_FL": {
+      "component": "Door_FL",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Door_FL.SM_V03_Door_FL"
+    },
+    "DOOR_FR": {
+      "component": "Door_FR",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Door_FR.SM_V03_Door_FR"
+    },
+    "DOOR_RL": {
+      "component": "Door_RL",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Door_RL.SM_V03_Door_RL"
+    },
+    "DOOR_RR": {
+      "component": "Door_RR",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Door_RR.SM_V03_Door_RR"
+    },
+    "HOOD": {
+      "component": "Hood",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Hood.SM_V03_Hood"
+    },
+    "TRUNK": {
+      "component": "Trunk",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Trunk.SM_V03_Trunk"
+    },
+    "WHEEL_FL": {
+      "component": "Wheel_FL",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Wheel_FL.SM_V03_Wheel_FL"
+    },
+    "WHEEL_FR": {
+      "component": "Wheel_FR",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Wheel_FR.SM_V03_Wheel_FR"
+    },
+    "WHEEL_RL": {
+      "component": "Wheel_RL",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Wheel_RL.SM_V03_Wheel_RL"
+    },
+    "WHEEL_RR": {
+      "component": "Wheel_RR",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Wheel_RR.SM_V03_Wheel_RR"
+    },
+    "STEERING_WHEEL": {
+      "component": "SteeringWheel",
+      "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_SteeringWheel.SM_V03_SteeringWheel"
+    }
+  },
+  "registryVehicleIds": [
+    "V01",
+    "V03",
+    "V04",
+    "V05",
+    "V06",
+    "V07",
+    "V08",
+    "V09",
+    "V10"
+  ],
+  "registrySceneIds": [
+    "S01",
+    "S03",
+    "S04",
+    "S05"
+  ],
+  "s01LightingProfile": "S01_Garage",
+  "s01CollisionProfile": "EnvironmentStatic",
+  "runtimeBoundary": "A promoted C's audited scene and vehicle setup into the official registry. Runtime acceptance still needs a separate official-registry smoke test and scene-switch check."
+}

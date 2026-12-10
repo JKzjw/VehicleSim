@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "checks": {
+    "officialVehicleIdsExact": true,
+    "officialSceneIdsExact": true,
+    "vehicleIdsUnique": true,
+    "sceneIdsUnique": true,
+    "v03RegisteredPass": true,
+    "s01RegisteredPass": true,
+    "s01LevelLoaded": true,
+    "s01TwoSpawnTags": true,
+    "s01TwoPlayerStarts": true,
+    "s01FiveCameras": true,
+    "s01BothSpawnLabels": true,
+    "v03BlueprintPersisted": true,
+    "v03CollisionBindingPersisted": true
+  },
+  "registry": "/Game/VehicleSim/Data/Systems/DA_VehicleSceneRegistry",
+  "vehicleIds": [
+    "V01",
+    "V03",
+    "V04",
+    "V05",
+    "V06",
+    "V07",
+    "V08",
+    "V09",
+    "V10"
+  ],
+  "sceneIds": [
+    "S01",
+    "S03",
+    "S04",
+    "S05"
+  ],
+  "s01ActorCount": 13,
+  "s01ClassCounts": {
+    "StaticMeshActor": 2,
+    "PlayerStart": 2,
+    "CameraActor": 5,
+    "SkyLight": 1,
+    "DirectionalLight": 1,
+    "ExponentialHeightFog": 1,
+    "PostProcessVolume": 1
+  },
+  "s01SpawnPoints": [
+    {
+      "tag": "S01_Spawn_Vehicle_A",
+      "label": "S01_Spawn_Vehicle_A",
+      "locationCm": [
+        0.0,
+        0.0,
+        30.0
+      ]
+    },
+    {
+      "tag": "S01_Spawn_Vehicle_B",
+      "label": "S01_Spawn_Vehicle_B",
+      "locationCm": [
+        400.0,
+        0.0,
+        30.0
+      ]
+    }
+  ],
+  "s01LightingProfile": "S01_Garage",
+  "s01CollisionProfile": "EnvironmentStatic",
+  "v03MassKg": 1450.0,
+  "v03WheelRadiusCm": 32.81100082397461,
+  "runtimeBoundary": "Official registry persistence and S01 loading pass after restart. The following smoke test uses the official registry in runtime game mode; cross-scene GameInstance switching remains separately checked."
+}

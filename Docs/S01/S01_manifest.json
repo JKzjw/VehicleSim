@@ -69,7 +69,7 @@
     "spawnsAndCameras": "PASS",
     "ueLevel": "PASS",
     "sceneManager": "PASS",
-    "collisionAndPhysicsPIE": "PENDING_C"
+    "collisionAndPhysicsPIE": "C_EVIDENCE_PASS_A_RERUN_INCONSISTENT"
   },
   "aIntegrationEvidence": "Docs/Reports/A/S01_SpawnTagFix_2026-12-10.json",
   "status": "A_SCENE_INTEGRATION_PASS_C_PHYSICS_PENDING"

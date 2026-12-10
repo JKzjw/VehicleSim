@@ -1,0 +1,70 @@
+{
+  "status": "FAIL_REPRODUCIBILITY",
+  "date": "2026-12-10",
+  "sourceBranch": "github/codex/g2-v03-s01-physics",
+  "sourceCommit": "f18dedc6f7f5886cd2347d378b50b4ee7cd5a6b6",
+  "officialRegistry": "/Game/VehicleSim/Data/Systems/DA_VehicleSceneRegistry",
+  "auditRegistry": "/Game/VehicleSim/Data/Systems/C_Audit/DA_VehicleSceneRegistry_C_V03S01",
+  "vehicleId": "V03",
+  "sceneId": "S01",
+  "cReportedEvidence": {
+    "status": "PASS",
+    "peakDriveSpeedKmh": 8.918,
+    "steerYawDeltaDegrees": 3.004,
+    "groundedWheels": 4
+  },
+  "aRuns": [
+    {
+      "mode": "NullRHI",
+      "registry": "official",
+      "status": "FAIL",
+      "peakDriveSpeedKmh": 0.353,
+      "steerYawDeltaDegrees": 0.012,
+      "groundedWheels": 4,
+      "notes": "Drive and steering thresholds were not reached."
+    },
+    {
+      "mode": "NullRHI warm-cache retry",
+      "registry": "official",
+      "status": "FAIL",
+      "peakDriveSpeedKmh": 0.353,
+      "steerYawDeltaDegrees": 0.012,
+      "groundedWheels": 4,
+      "notes": "Repeat result was nearly identical, so this was not a one-off cold-cache delay."
+    },
+    {
+      "mode": "Windowed D3D12",
+      "registry": "official",
+      "status": "FAIL",
+      "peakDriveSpeedKmh": 19.644,
+      "steerYawDeltaDegrees": 0.002,
+      "groundedWheels": 4,
+      "notes": "Drive threshold passed, but steering remained effectively zero."
+    },
+    {
+      "mode": "NullRHI",
+      "registry": "C audit",
+      "status": "FAIL",
+      "peakDriveSpeedKmh": 0.353,
+      "steerYawDeltaDegrees": 0.012,
+      "groundedWheels": 4,
+      "notes": "The C audit registry reproduced the same failure, ruling out A's official registry entries as the sole cause."
+    }
+  ],
+  "checksRepeatedlyPassing": [
+    "sceneSpawn",
+    "spawnInsideSceneBounds",
+    "physicsReady",
+    "massTelemetry",
+    "frictionTelemetry",
+    "torqueAccepted",
+    "brakeAccepted",
+    "suspensionAccepted",
+    "brakeBehavior",
+    "resetBehavior",
+    "groundContact",
+    "poseStability"
+  ],
+  "conclusion": "A data promotion is complete, but the C PASS for drive and steering is not reproducible on the merged branch in this environment. V03/S01 runtime acceptance must remain open until C diagnoses the deterministic runner or physics input state.",
+  "boundary": "No source physics tuning was changed by A during this verification."
+}

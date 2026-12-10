@@ -75,12 +75,13 @@
     "blueprintBindings": "PASS",
     "previewLevel": "PASS",
     "registryAndLoad": "PASS",
-    "chaosPhysics": "PENDING_C"
+    "chaosPhysics": "C_EVIDENCE_PASS_A_RERUN_INCONSISTENT"
   },
   "aIntegrationEvidence": "Docs/Reports/A/V03_S01_A_PersistedVerify_2026-12-10.json",
   "knownIssues": [
     "The source has no independent hood mesh; Hood is extracted from the fused front-body region.",
     "PhysicsProfile is provisional and derived from V07; C must tune and validate it.",
+    "C reports PhysicsBridge PASS, but A's merged-branch rerun did not reproduce steering PASS.",
     "The source is restricted to private course use."
   ],
   "status": "A_INTEGRATION_PASS_C_PHYSICS_PENDING"
