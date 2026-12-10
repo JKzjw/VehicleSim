@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "S01",
+  "assetType": "scene",
+  "sceneType": "Garage",
+  "displayName": "Basement Parking Garage",
+  "owner": "A",
+  "producer": "B",
+  "engine": "Unreal Engine 5.8.4",
+  "dcc": "Blender 4.2.23 LTS",
+  "source": {
+    "title": "Basement Parking Garage Environment Underground",
+    "author": "PolyNeast",
+    "platform": "Sketchfab",
+    "license": "Sketchfab Free Standard",
+    "sourceBranch": "origin/source/a-v02-v03-s01-s02@facb52f",
+    "usageBoundary": "Course-internal use; public redistribution requires renewed platform-terms review."
+  },
+  "dimensionsM": [24.098736, 19.474756, 2.55746],
+  "sourceScaleCorrection": 0.1,
+  "excludedSourceCollections": [
+    "Door classic",
+    "Muscle car",
+    "Muscle car_hidden"
+  ],
+  "visual": {
+    "blenderTriangles": 35081,
+    "ueTriangles": 35069,
+    "materialSlots": 11,
+    "emptyMaterialSlots": 0
+  },
+  "collision": {
+    "triangles": 72,
+    "mesh": "/Game/VehicleSim/Art/Scenes/S01_Garage/Collision/SM_S01_Collision"
+  },
+  "spawnPoints": [
+    {
+      "name": "S01_Spawn_Vehicle_A",
+      "locationCm": [0, 0, 30]
+    },
+    {
+      "name": "S01_Spawn_Vehicle_B",
+      "locationCm": [400, 0, 30]
+    }
+  ],
+  "cameras": [
+    "S01_Camera_Overview",
+    "S01_Camera_Front",
+    "S01_Camera_Side",
+    "S01_Camera_Reverse",
+    "S01_Camera_CollisionTest"
+  ],
+  "unreal": {
+    "level": "/Game/VehicleSim/Art/Scenes/S01_Garage/L_S01_Garage",
+    "visualMesh": "/Game/VehicleSim/Art/Scenes/S01_Garage/Meshes/SM_S01_Garage",
+    "collisionMesh": "/Game/VehicleSim/Art/Scenes/S01_Garage/Collision/SM_S01_Collision",
+    "materials": "/Game/VehicleSim/Art/Scenes/S01_Garage/Materials",
+    "textures": "/Game/VehicleSim/Art/Scenes/S01_Garage/Textures"
+  },
+  "checks": {
+    "sourceAudit": "PASS",
+    "sourceCleanup": "PASS",
+    "scaleAndGround": "PASS",
+    "visualMesh": "PASS",
+    "collisionProxy": "PASS",
+    "renders": "PASS",
+    "ueImport": "PASS",
+    "materials": "PASS",
+    "spawnsAndCameras": "PASS",
+    "ueLevel": "PASS",
+    "sceneManager": "PENDING_A",
+    "collisionAndPhysicsPIE": "PENDING_C"
+  },
+  "status": "B_BLENDER_UE_PASS_INTEGRATION_PENDING"
+}
