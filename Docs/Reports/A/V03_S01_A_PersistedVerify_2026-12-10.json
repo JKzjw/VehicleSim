@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "checks": {
+    "v03ProfilePersisted": true,
+    "v03Registered": true,
+    "v03Has12Parts": true,
+    "v03ReferencesValid": true,
+    "v03CollisionTriangles": true,
+    "v03PhysicsBindingPersisted": true,
+    "s01ProfilePersisted": true,
+    "s01Registered": true,
+    "s01LevelReferenceValid": true,
+    "s01SpawnReferencesValid": true,
+    "s01DefaultsValid": true,
+    "s01LevelLoaded": true,
+    "s01SpawnsValid": true,
+    "s01FiveCameras": true,
+    "vehicleIdsUnique": true,
+    "sceneIdsUnique": true
+  },
+  "vehicleProfilePath": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V03.DA_VehicleProfile_V03",
+  "vehiclePhysicsPath": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V03.DA_VehiclePhysics_V03",
+  "vehicleBlueprintPath": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V03.BP_Vehicle_V03",
+  "vehicleBodyPath": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Body.SM_V03_Body",
+  "vehicleCollisionPath": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Collision/SM_V03_Collision.SM_V03_Collision",
+  "physicsCollisionPath": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Collision/SM_V03_Collision.SM_V03_Collision",
+  "sceneProfilePath": "/Game/VehicleSim/Data/Scenes/DA_SceneProfile_S01.DA_SceneProfile_S01",
+  "sceneLevelPath": "/Game/VehicleSim/Art/Scenes/S01_Garage/L_S01_Garage",
+  "partCount": 12,
+  "collisionTriangles": 48,
+  "spawnTags": [
+    "S01_Spawn_Vehicle_A",
+    "S01_Spawn_Vehicle_B"
+  ],
+  "spawnPointChecks": [
+    {
+      "tag": "S01_Spawn_Vehicle_A",
+      "locationCm": [
+        0.0,
+        0.0,
+        30.0
+      ]
+    },
+    {
+      "tag": "S01_Spawn_Vehicle_B",
+      "locationCm": [
+        400.0,
+        0.0,
+        30.0
+      ]
+    }
+  ],
+  "defaultVehicleIds": [
+    "V01",
+    "V03"
+  ],
+  "sceneActorCount": 13,
+  "sceneClassCounts": {
+    "StaticMeshActor": 2,
+    "PlayerStart": 2,
+    "CameraActor": 5,
+    "SkyLight": 1,
+    "DirectionalLight": 1,
+    "ExponentialHeightFog": 1,
+    "PostProcessVolume": 1
+  },
+  "registryVehicleIds": [
+    "V01",
+    "V03",
+    "V04",
+    "V05",
+    "V06",
+    "V07",
+    "V08",
+    "V09",
+    "V10"
+  ],
+  "registrySceneIds": [
+    "S01",
+    "S03",
+    "S04",
+    "S05"
+  ],
+  "runtimeBoundary": "Persistence is verified after process restart. C still owns Chaos physics, collisions, dual-vehicle PIE, scene switching, and reset acceptance."
+}

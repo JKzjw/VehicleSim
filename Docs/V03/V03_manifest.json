@@ -74,12 +74,14 @@
     "ueImport": "PASS",
     "blueprintBindings": "PASS",
     "previewLevel": "PASS",
+    "registryAndLoad": "PASS",
     "chaosPhysics": "PENDING_C"
   },
+  "aIntegrationEvidence": "Docs/Reports/A/V03_S01_A_PersistedVerify_2026-12-10.json",
   "knownIssues": [
     "The source has no independent hood mesh; Hood is extracted from the fused front-body region.",
     "PhysicsProfile is provisional and derived from V07; C must tune and validate it.",
     "The source is restricted to private course use."
   ],
-  "status": "BLENDER_AND_UE_PASS_PHYSICS_PENDING"
+  "status": "A_INTEGRATION_PASS_C_PHYSICS_PENDING"
 }
