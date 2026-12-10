@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "V03",
+  "assetType": "vehicle",
+  "displayName": "Volkswagen Golf GTI 2025",
+  "vehicleClass": "Hatchback",
+  "owner": "A",
+  "producer": "B",
+  "engine": "Unreal Engine 5.8.4",
+  "dcc": "Blender 4.2.23 LTS",
+  "source": {
+    "title": "Volkswagen Golf GTI 2025 Rigged",
+    "author": "3d_molier International",
+    "platform": "CGTrader",
+    "license": "CGTrader Royalty Free License (no AI)",
+    "usageBoundary": "Course-internal only; no commercial use, public repository or public release.",
+    "sourceBranch": "origin/source/a-v02-v03-s01-s02@facb52f",
+    "sourcePath": "SourceAssets/V02_SUV/02_SourceProject/golf_gti_my25_lights_on.glb"
+  },
+  "dimensionsM": {
+    "width": 2.095562,
+    "length": 4.291377,
+    "height": 1.488583
+  },
+  "axes": {
+    "blenderForward": "+Y",
+    "blenderRight": "+X",
+    "blenderUp": "+Z",
+    "unrealForward": "+X",
+    "unrealRight": "+Y",
+    "unrealUp": "+Z"
+  },
+  "parts": {
+    "Body": 324047,
+    "Door_FL": 15674,
+    "Door_FR": 14228,
+    "Door_RL": 10774,
+    "Door_RR": 11085,
+    "Hood": 12294,
+    "Trunk": 19834,
+    "SteeringWheel": 15652,
+    "Wheel_FL": 6660,
+    "Wheel_FR": 6660,
+    "Wheel_RL": 6660,
+    "Wheel_RR": 6660
+  },
+  "lods": {
+    "countPerPart": 3,
+    "lod1Ratio": 0.35,
+    "lod2Ratio": 0.08
+  },
+  "collision": {
+    "triangleCount": 48,
+    "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Collision/SM_V03_Collision"
+  },
+  "materials": {
+    "uniqueCount": 53,
+    "textureCount": 53,
+    "path": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Materials"
+  },
+  "unreal": {
+    "root": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback",
+    "level": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/L_V03_HatchbackPreview",
+    "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V03",
+    "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V03",
+    "physicsProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V03"
+  },
+  "checks": {
+    "sourcePreserved": true,
+    "blenderParts": "PASS",
+    "threeLods": "PASS",
+    "collisionProxy": "PASS",
+    "materialSlots": "PASS",
+    "ueImport": "PASS",
+    "blueprintBindings": "PASS",
+    "previewLevel": "PASS",
+    "chaosPhysics": "PENDING_C"
+  },
+  "knownIssues": [
+    "The source has no independent hood mesh; Hood is extracted from the fused front-body region.",
+    "PhysicsProfile is provisional and derived from V07; C must tune and validate it.",
+    "The source is restricted to private course use."
+  ],
+  "status": "BLENDER_AND_UE_PASS_PHYSICS_PENDING"
+}
