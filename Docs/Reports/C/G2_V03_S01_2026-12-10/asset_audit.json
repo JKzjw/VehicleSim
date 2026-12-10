@@ -1,0 +1,1948 @@
+{
+  "v03": {
+    "physics": {
+      "mass_kg": 1450.0,
+      "center_of_mass": [
+        10.0,
+        0.0,
+        45.0
+      ],
+      "chassis_width_cm": 196.98300170898438,
+      "chassis_height_cm": 119.0,
+      "chassis_floor_clearance_cm": 14.0,
+      "b_center_chassis_collision_x": {
+        "error": "VehiclePhysicsProfileDataAsset: Failed to find property 'b_center_chassis_collision_x' for attribute 'b_center_chassis_collision_x' on 'VehiclePhysicsProfileDataAsset'"
+      },
+      "chassis_collision_center_x_cm": 0.0,
+      "chassis_collision_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Collision/SM_V03_Collision.SM_V03_Collision' (0x0000019A1BD2D000) Class 'StaticMesh'>",
+      "drag_coefficient": 0.3100000023841858,
+      "downforce_coefficient": 0.05000000074505806,
+      "max_engine_torque_nm": 380.0,
+      "max_engine_rpm": 6500.0,
+      "engine_idle_rpm": 850.0,
+      "max_brake_torque_nm": 2200.0,
+      "max_handbrake_torque_nm": 3200.0,
+      "front_tire_friction": 1.7999999523162842,
+      "rear_tire_friction": 1.75,
+      "front_suspension_stiffness": 330.0,
+      "rear_suspension_stiffness": 310.0,
+      "front_suspension_damping": 0.6200000047683716,
+      "rear_suspension_damping": 0.6399999856948853,
+      "wheel_load_ratio": 0.5,
+      "max_steering_angle_degrees": 35.0,
+      "front_left_wheel_offset": [
+        131.542,
+        -76.483,
+        32.811
+      ],
+      "front_right_wheel_offset": [
+        131.589,
+        76.483,
+        32.811
+      ],
+      "rear_left_wheel_offset": [
+        -131.559,
+        -74.798,
+        32.811
+      ],
+      "rear_right_wheel_offset": [
+        -131.513,
+        74.798,
+        32.811
+      ],
+      "wheel_radius_cm": 32.81100082397461,
+      "wheel_width_cm": 22.5,
+      "wheel_mass_kg": 22.0
+    },
+    "profile": {
+      "asset_id": "V03",
+      "display_name": "Volkswagen Golf GTI 2025",
+      "vehicle_class": "Hatchback",
+      "owner": "A",
+      "vehicle_blueprint": "<Object '/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V03.BP_Vehicle_V03_C' (0x0000019A4A4B0700) Class 'BlueprintGeneratedClass'>",
+      "body_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Body.SM_V03_Body' (0x0000019A4A522800) Class 'StaticMesh'>",
+      "physics_profile": "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V03.DA_VehiclePhysics_V03' (0x0000019A48F47C80) Class 'VehiclePhysicsProfileDataAsset'>",
+      "b_enabled": {
+        "error": "VehicleProfileDataAsset: Failed to find property 'b_enabled' for attribute 'b_enabled' on 'VehicleProfileDataAsset'"
+      },
+      "status": "<VehicleAssetStatus.PASS: 2>"
+    },
+    "blueprint": {
+      "path": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V03.BP_Vehicle_V03",
+      "staticMeshComponents": [
+        {
+          "name": "VehicleRoot",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A560198) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Collision/SM_V03_Collision.SM_V03_Collision' (0x0000019A1BD2D000) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -208.5869140625,
+            -98.5430908203125,
+            13.999998092651367
+          ],
+          "localBoundsExtent": [
+            218.5508270263672,
+            98.4397201538086,
+            133.0
+          ]
+        },
+        {
+          "name": "Body",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A560B98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Body.SM_V03_Body' (0x0000019A4A522800) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -214.56887817382812,
+            -104.6072006225586,
+            0.0
+          ],
+          "localBoundsExtent": [
+            214.56887817382812,
+            104.94898223876953,
+            148.85830688476562
+          ]
+        },
+        {
+          "name": "Door_FL",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A561598) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Door_FL.SM_V03_Door_FL' (0x0000019A4A4DC800) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -122.33736419677734,
+            0.3431515395641327,
+            -55.90735626220703
+          ],
+          "localBoundsExtent": [
+            -0.06305207312107086,
+            47.684635162353516,
+            55.907344818115234
+          ]
+        },
+        {
+          "name": "Door_FR",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A561F98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Door_FR.SM_V03_Door_FR' (0x0000019A4A4DD000) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -122.16529846191406,
+            -47.623809814453125,
+            -55.90419006347656
+          ],
+          "localBoundsExtent": [
+            -0.001332929008640349,
+            -0.0013991063460707664,
+            55.904197692871094
+          ]
+        },
+        {
+          "name": "Door_RL",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A562998) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Door_RL.SM_V03_Door_RL' (0x0000019A4A4DB800) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -109.75680541992188,
+            -2.346282457210691e-07,
+            -54.766483306884766
+          ],
+          "localBoundsExtent": [
+            -1.6800381672510412e-06,
+            33.35892105102539,
+            54.76647186279297
+          ]
+        },
+        {
+          "name": "Door_RR",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A563398) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Door_RR.SM_V03_Door_RR' (0x0000019A4A4DC000) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -109.75688934326172,
+            -33.35895919799805,
+            -54.766517639160156
+          ],
+          "localBoundsExtent": [
+            -1.2992518350074533e-06,
+            -2.4076487534330226e-05,
+            54.766517639160156
+          ]
+        },
+        {
+          "name": "Hood",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A563D98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Hood.SM_V03_Hood' (0x0000019A4A521000) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -3.6128060401097173e-06,
+            -88.32164764404297,
+            -67.79878997802734
+          ],
+          "localBoundsExtent": [
+            92.47634887695312,
+            88.32164764404297,
+            0.0
+          ]
+        },
+        {
+          "name": "Trunk",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A564798) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Trunk.SM_V03_Trunk' (0x0000019A4A4D8000) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -57.00926208496094,
+            -71.80711364746094,
+            -76.36949157714844
+          ],
+          "localBoundsExtent": [
+            -5.886207077310246e-10,
+            71.80709838867188,
+            0.0
+          ]
+        },
+        {
+          "name": "SteeringWheel",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A565198) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_SteeringWheel.SM_V03_SteeringWheel' (0x0000019A4A525800) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -9.460747718811035,
+            -18.95510482788086,
+            -17.04882049560547
+          ],
+          "localBoundsExtent": [
+            9.460744857788086,
+            18.95510482788086,
+            17.0488224029541
+          ]
+        },
+        {
+          "name": "Wheel_FL",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A565B98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Wheel_FL.SM_V03_Wheel_FL' (0x0000019A4A4DF000) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -32.74703598022461,
+            -11.239456176757812,
+            -32.81111145019531
+          ],
+          "localBoundsExtent": [
+            32.74701690673828,
+            11.239458084106445,
+            32.81111145019531
+          ]
+        },
+        {
+          "name": "Wheel_FR",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A566598) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Wheel_FR.SM_V03_Wheel_FR' (0x0000019A4A4DF800) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -32.747032165527344,
+            -11.239456176757812,
+            -32.81111145019531
+          ],
+          "localBoundsExtent": [
+            32.74702453613281,
+            11.239453315734863,
+            32.81111145019531
+          ]
+        },
+        {
+          "name": "Wheel_RL",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A566F98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Wheel_RL.SM_V03_Wheel_RL' (0x0000019A4A520000) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -32.74703598022461,
+            -11.239456176757812,
+            -32.81111145019531
+          ],
+          "localBoundsExtent": [
+            32.74701690673828,
+            11.239458084106445,
+            32.81111145019531
+          ]
+        },
+        {
+          "name": "Wheel_RR",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A567998) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Wheel_RR.SM_V03_Wheel_RR' (0x0000019A4A520800) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -32.747032165527344,
+            -11.239452362060547,
+            -32.81111145019531
+          ],
+          "localBoundsExtent": [
+            32.74702453613281,
+            11.239465713500977,
+            32.81111145019531
+          ]
+        }
+      ],
+      "componentCount": 13,
+      "visualComponentCount": 12,
+      "sceneComponents": [
+        {
+          "name": "VehicleRoot",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A560198) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Collision/SM_V03_Collision.SM_V03_Collision' (0x0000019A1BD2D000) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -208.5869140625,
+            -98.5430908203125,
+            13.999998092651367
+          ],
+          "localBoundsExtent": [
+            218.5508270263672,
+            98.4397201538086,
+            133.0
+          ]
+        },
+        {
+          "name": "VisualRoot",
+          "class": "SceneComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A557098) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": {
+            "error": "SceneComponent: Failed to find property 'static_mesh' for attribute 'static_mesh' on 'SceneComponent'"
+          },
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsError": "'SceneComponent' object has no attribute 'get_local_bounds'"
+        },
+        {
+          "name": "PhysicsRoot",
+          "class": "SceneComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A557398) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": {
+            "error": "SceneComponent: Failed to find property 'static_mesh' for attribute 'static_mesh' on 'SceneComponent'"
+          },
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsError": "'SceneComponent' object has no attribute 'get_local_bounds'"
+        },
+        {
+          "name": "CameraRoot",
+          "class": "SceneComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A557698) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": {
+            "error": "SceneComponent: Failed to find property 'static_mesh' for attribute 'static_mesh' on 'SceneComponent'"
+          },
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsError": "'SceneComponent' object has no attribute 'get_local_bounds'"
+        },
+        {
+          "name": "AudioRoot",
+          "class": "SceneComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A557998) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": {
+            "error": "SceneComponent: Failed to find property 'static_mesh' for attribute 'static_mesh' on 'SceneComponent'"
+          },
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsError": "'SceneComponent' object has no attribute 'get_local_bounds'"
+        },
+        {
+          "name": "Body",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A560B98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Body.SM_V03_Body' (0x0000019A4A522800) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -214.56887817382812,
+            -104.6072006225586,
+            0.0
+          ],
+          "localBoundsExtent": [
+            214.56887817382812,
+            104.94898223876953,
+            148.85830688476562
+          ]
+        },
+        {
+          "name": "Hinge_Door_FL",
+          "class": "SceneComponent",
+          "relative_location": [
+            72.8638147397503,
+            -75.362,
+            80.631
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A557C98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": {
+            "error": "SceneComponent: Failed to find property 'static_mesh' for attribute 'static_mesh' on 'SceneComponent'"
+          },
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsError": "'SceneComponent' object has no attribute 'get_local_bounds'"
+        },
+        {
+          "name": "Door_FL",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A561598) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Door_FL.SM_V03_Door_FL' (0x0000019A4A4DC800) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -122.33736419677734,
+            0.3431515395641327,
+            -55.90735626220703
+          ],
+          "localBoundsExtent": [
+            -0.06305207312107086,
+            47.684635162353516,
+            55.907344818115234
+          ]
+        },
+        {
+          "name": "Hinge_Door_FR",
+          "class": "SceneComponent",
+          "relative_location": [
+            72.8638147397503,
+            75.362,
+            80.631
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A557F98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": {
+            "error": "SceneComponent: Failed to find property 'static_mesh' for attribute 'static_mesh' on 'SceneComponent'"
+          },
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsError": "'SceneComponent' object has no attribute 'get_local_bounds'"
+        },
+        {
+          "name": "Door_FR",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A561F98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Door_FR.SM_V03_Door_FR' (0x0000019A4A4DD000) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -122.16529846191406,
+            -47.623809814453125,
+            -55.90419006347656
+          ],
+          "localBoundsExtent": [
+            -0.001332929008640349,
+            -0.0013991063460707664,
+            55.904197692871094
+          ]
+        },
+        {
+          "name": "Hinge_Door_RL",
+          "class": "SceneComponent",
+          "relative_location": [
+            -23.4062588752804,
+            -74.588,
+            81.643
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A558298) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": {
+            "error": "SceneComponent: Failed to find property 'static_mesh' for attribute 'static_mesh' on 'SceneComponent'"
+          },
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsError": "'SceneComponent' object has no attribute 'get_local_bounds'"
+        },
+        {
+          "name": "Door_RL",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A562998) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Door_RL.SM_V03_Door_RL' (0x0000019A4A4DB800) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -109.75680541992188,
+            -2.346282457210691e-07,
+            -54.766483306884766
+          ],
+          "localBoundsExtent": [
+            -1.6800381672510412e-06,
+            33.35892105102539,
+            54.76647186279297
+          ]
+        },
+        {
+          "name": "Hinge_Door_RR",
+          "class": "SceneComponent",
+          "relative_location": [
+            -23.4062588752804,
+            74.588,
+            81.643
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A558598) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": {
+            "error": "SceneComponent: Failed to find property 'static_mesh' for attribute 'static_mesh' on 'SceneComponent'"
+          },
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsError": "'SceneComponent' object has no attribute 'get_local_bounds'"
+        },
+        {
+          "name": "Door_RR",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A563398) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Door_RR.SM_V03_Door_RR' (0x0000019A4A4DC000) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -109.75688934326172,
+            -33.35895919799805,
+            -54.766517639160156
+          ],
+          "localBoundsExtent": [
+            -1.2992518350074533e-06,
+            -2.4076487534330226e-05,
+            54.766517639160156
+          ]
+        },
+        {
+          "name": "Hinge_Hood",
+          "class": "SceneComponent",
+          "relative_location": [
+            74.02115186261409,
+            0.0,
+            98.469
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A558898) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": {
+            "error": "SceneComponent: Failed to find property 'static_mesh' for attribute 'static_mesh' on 'SceneComponent'"
+          },
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsError": "'SceneComponent' object has no attribute 'get_local_bounds'"
+        },
+        {
+          "name": "Hood",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A563D98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Hood.SM_V03_Hood' (0x0000019A4A521000) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -3.6128060401097173e-06,
+            -88.32164764404297,
+            -67.79878997802734
+          ],
+          "localBoundsExtent": [
+            92.47634887695312,
+            88.32164764404297,
+            0.0
+          ]
+        },
+        {
+          "name": "Hinge_Trunk",
+          "class": "SceneComponent",
+          "relative_location": [
+            -170.34493720239865,
+            0.0,
+            137.376
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A558B98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": {
+            "error": "SceneComponent: Failed to find property 'static_mesh' for attribute 'static_mesh' on 'SceneComponent'"
+          },
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsError": "'SceneComponent' object has no attribute 'get_local_bounds'"
+        },
+        {
+          "name": "Trunk",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A564798) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Trunk.SM_V03_Trunk' (0x0000019A4A4D8000) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -57.00926208496094,
+            -71.80711364746094,
+            -76.36949157714844
+          ],
+          "localBoundsExtent": [
+            -5.886207077310246e-10,
+            71.80709838867188,
+            0.0
+          ]
+        },
+        {
+          "name": "SteeringWheelPivot",
+          "class": "SceneComponent",
+          "relative_location": [
+            32.4377812339753,
+            -36.0,
+            96.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A558E98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": {
+            "error": "SceneComponent: Failed to find property 'static_mesh' for attribute 'static_mesh' on 'SceneComponent'"
+          },
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsError": "'SceneComponent' object has no attribute 'get_local_bounds'"
+        },
+        {
+          "name": "SteeringWheel",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A565198) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_SteeringWheel.SM_V03_SteeringWheel' (0x0000019A4A525800) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -9.460747718811035,
+            -18.95510482788086,
+            -17.04882049560547
+          ],
+          "localBoundsExtent": [
+            9.460744857788086,
+            18.95510482788086,
+            17.0488224029541
+          ]
+        },
+        {
+          "name": "WheelFL_Steer",
+          "class": "SceneComponent",
+          "relative_location": [
+            131.542,
+            -76.483,
+            32.811
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A559198) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": {
+            "error": "SceneComponent: Failed to find property 'static_mesh' for attribute 'static_mesh' on 'SceneComponent'"
+          },
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsError": "'SceneComponent' object has no attribute 'get_local_bounds'"
+        },
+        {
+          "name": "WheelFL_Spin",
+          "class": "SceneComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A559498) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": {
+            "error": "SceneComponent: Failed to find property 'static_mesh' for attribute 'static_mesh' on 'SceneComponent'"
+          },
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsError": "'SceneComponent' object has no attribute 'get_local_bounds'"
+        },
+        {
+          "name": "Wheel_FL",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A565B98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Wheel_FL.SM_V03_Wheel_FL' (0x0000019A4A4DF000) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -32.74703598022461,
+            -11.239456176757812,
+            -32.81111145019531
+          ],
+          "localBoundsExtent": [
+            32.74701690673828,
+            11.239458084106445,
+            32.81111145019531
+          ]
+        },
+        {
+          "name": "WheelFR_Steer",
+          "class": "SceneComponent",
+          "relative_location": [
+            131.589,
+            76.483,
+            32.811
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A559A98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": {
+            "error": "SceneComponent: Failed to find property 'static_mesh' for attribute 'static_mesh' on 'SceneComponent'"
+          },
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsError": "'SceneComponent' object has no attribute 'get_local_bounds'"
+        },
+        {
+          "name": "WheelFR_Spin",
+          "class": "SceneComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A559D98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": {
+            "error": "SceneComponent: Failed to find property 'static_mesh' for attribute 'static_mesh' on 'SceneComponent'"
+          },
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsError": "'SceneComponent' object has no attribute 'get_local_bounds'"
+        },
+        {
+          "name": "Wheel_FR",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A566598) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Wheel_FR.SM_V03_Wheel_FR' (0x0000019A4A4DF800) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -32.747032165527344,
+            -11.239456176757812,
+            -32.81111145019531
+          ],
+          "localBoundsExtent": [
+            32.74702453613281,
+            11.239453315734863,
+            32.81111145019531
+          ]
+        },
+        {
+          "name": "WheelRL_Spin",
+          "class": "SceneComponent",
+          "relative_location": [
+            -131.559,
+            -74.798,
+            32.811
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A55A098) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": {
+            "error": "SceneComponent: Failed to find property 'static_mesh' for attribute 'static_mesh' on 'SceneComponent'"
+          },
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsError": "'SceneComponent' object has no attribute 'get_local_bounds'"
+        },
+        {
+          "name": "Wheel_RL",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A566F98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Wheel_RL.SM_V03_Wheel_RL' (0x0000019A4A520000) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -32.74703598022461,
+            -11.239456176757812,
+            -32.81111145019531
+          ],
+          "localBoundsExtent": [
+            32.74701690673828,
+            11.239458084106445,
+            32.81111145019531
+          ]
+        },
+        {
+          "name": "WheelRR_Spin",
+          "class": "SceneComponent",
+          "relative_location": [
+            -131.513,
+            74.798,
+            32.811
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A55A398) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": {
+            "error": "SceneComponent: Failed to find property 'static_mesh' for attribute 'static_mesh' on 'SceneComponent'"
+          },
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsError": "'SceneComponent' object has no attribute 'get_local_bounds'"
+        },
+        {
+          "name": "Wheel_RR",
+          "class": "StaticMeshComponent",
+          "relative_location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_rotation": "<Struct 'Rotator' (0x0000019A4A567998) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Wheel_RR.SM_V03_Wheel_RR' (0x0000019A4A520800) Class 'StaticMesh'>",
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "localBoundsOrigin": [
+            -32.747032165527344,
+            -11.239452362060547,
+            -32.81111145019531
+          ],
+          "localBoundsExtent": [
+            32.74702453613281,
+            11.239465713500977,
+            32.81111145019531
+          ]
+        }
+      ]
+    },
+    "collision": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Collision/SM_V03_Collision.SM_V03_Collision",
+      "triangles": 48,
+      "vertices": 96,
+      "boundsMin": [
+        -208.5869140625,
+        -98.5430908203125,
+        13.999998092651367
+      ],
+      "boundsMax": [
+        218.5508270263672,
+        98.4397201538086,
+        133.0
+      ],
+      "dimensionsCm": [
+        427.1377410888672,
+        196.9828109741211,
+        119.00000190734863
+      ],
+      "simpleBoxes": 0,
+      "simpleConvex": 0,
+      "traceFlag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+    },
+    "checks": {
+      "twelveVisualComponents": true,
+      "collisionMeshPresent": true,
+      "physicsProfileLoaded": true,
+      "profileLoaded": true,
+      "blueprintGenerated": true
+    }
+  },
+  "s01": {
+    "level": "/Game/VehicleSim/Art/Scenes/S01_Garage/L_S01_Garage",
+    "actorCount": 13,
+    "spawns": [
+      {
+        "label": "S01_Spawn_Vehicle_A",
+        "class": "PlayerStart",
+        "location": [
+          0.0,
+          0.0,
+          30.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A6E8880) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [
+          "S01_Spawn_Vehicle_A"
+        ],
+        "bounds": {
+          "origin": [
+            100.0,
+            0.0,
+            30.0
+          ],
+          "extent": [
+            140.0,
+            80.0,
+            92.0
+          ]
+        }
+      },
+      {
+        "label": "S01_Spawn_Vehicle_B",
+        "class": "PlayerStart",
+        "location": [
+          400.0,
+          0.0,
+          30.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A6E8790) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [
+          "S01_Spawn_Vehicle_B"
+        ],
+        "bounds": {
+          "origin": [
+            500.0,
+            0.0,
+            30.0
+          ],
+          "extent": [
+            140.0,
+            80.0,
+            92.0
+          ]
+        }
+      }
+    ],
+    "cameras": [
+      {
+        "label": "S01_Camera_Overview",
+        "class": "CameraActor",
+        "location": [
+          320.0,
+          0.0,
+          200.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A6D34E0) {pitch: -7.206057, yaw: 180.000000, roll: 0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [],
+        "bounds": {
+          "origin": [
+            320.0,
+            0.0,
+            200.0
+          ],
+          "extent": [
+            1010.0,
+            1010.0,
+            1010.0
+          ]
+        }
+      },
+      {
+        "label": "S01_Camera_Front",
+        "class": "CameraActor",
+        "location": [
+          80.0,
+          0.0,
+          155.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A6D34E0) {pitch: -5.042451, yaw: 180.000000, roll: 0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [],
+        "bounds": {
+          "origin": [
+            80.0,
+            0.0,
+            155.0
+          ],
+          "extent": [
+            1010.0,
+            1010.0,
+            1010.0
+          ]
+        }
+      },
+      {
+        "label": "S01_Camera_Side",
+        "class": "CameraActor",
+        "location": [
+          50.0,
+          350.0,
+          160.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A6D0470) {pitch: -5.031752, yaw: -151.699244, roll: -0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [],
+        "bounds": {
+          "origin": [
+            50.0,
+            350.0,
+            160.0
+          ],
+          "extent": [
+            1010.0,
+            1010.0,
+            1010.0
+          ]
+        }
+      },
+      {
+        "label": "S01_Camera_Reverse",
+        "class": "CameraActor",
+        "location": [
+          50.0,
+          -350.0,
+          160.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A6D0470) {pitch: -5.031752, yaw: 151.699244, roll: 0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [],
+        "bounds": {
+          "origin": [
+            50.0,
+            -350.0,
+            160.0
+          ],
+          "extent": [
+            1010.0,
+            1010.0,
+            1010.0
+          ]
+        }
+      },
+      {
+        "label": "S01_Camera_CollisionTest",
+        "class": "CameraActor",
+        "location": [
+          80.0,
+          -200.0,
+          155.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A6D0470) {pitch: -7.662941, yaw: 156.194056, roll: 0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [],
+        "bounds": {
+          "origin": [
+            80.0,
+            -200.0,
+            155.0
+          ],
+          "extent": [
+            1010.0,
+            1010.0,
+            1010.0
+          ]
+        }
+      }
+    ],
+    "collisionActors": [
+      {
+        "label": "S01_Collision",
+        "class": "StaticMeshActor",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A713DF0) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [],
+        "bounds": {
+          "origin": [
+            0.0,
+            0.0,
+            127.87301635742188
+          ],
+          "extent": [
+            973.7379150390625,
+            1204.9368896484375,
+            137.87301635742188
+          ]
+        },
+        "mesh": "/Game/VehicleSim/Art/Scenes/S01_Garage/Collision/SM_S01_Collision.SM_S01_Collision",
+        "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+        "collisionProfile": "BlockAll"
+      }
+    ],
+    "actors": [
+      {
+        "label": "S01_Visual",
+        "class": "StaticMeshActor",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A713DF0) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [],
+        "bounds": {
+          "origin": [
+            0.0,
+            0.0001220703125,
+            127.8730167299509
+          ],
+          "extent": [
+            973.73779296875,
+            1204.9368896484375,
+            127.87301598489285
+          ]
+        },
+        "mesh": "/Game/VehicleSim/Art/Scenes/S01_Garage/Meshes/SM_S01_Garage.SM_S01_Garage",
+        "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+        "collisionProfile": "NoCollision"
+      },
+      {
+        "label": "S01_Collision",
+        "class": "StaticMeshActor",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A713DF0) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [],
+        "bounds": {
+          "origin": [
+            0.0,
+            0.0,
+            127.87301635742188
+          ],
+          "extent": [
+            973.7379150390625,
+            1204.9368896484375,
+            137.87301635742188
+          ]
+        },
+        "mesh": "/Game/VehicleSim/Art/Scenes/S01_Garage/Collision/SM_S01_Collision.SM_S01_Collision",
+        "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+        "collisionProfile": "BlockAll"
+      },
+      {
+        "label": "S01_Spawn_Vehicle_A",
+        "class": "PlayerStart",
+        "location": [
+          0.0,
+          0.0,
+          30.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A6E8880) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [
+          "S01_Spawn_Vehicle_A"
+        ],
+        "bounds": {
+          "origin": [
+            100.0,
+            0.0,
+            30.0
+          ],
+          "extent": [
+            140.0,
+            80.0,
+            92.0
+          ]
+        }
+      },
+      {
+        "label": "S01_Spawn_Vehicle_B",
+        "class": "PlayerStart",
+        "location": [
+          400.0,
+          0.0,
+          30.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A6E8790) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [
+          "S01_Spawn_Vehicle_B"
+        ],
+        "bounds": {
+          "origin": [
+            500.0,
+            0.0,
+            30.0
+          ],
+          "extent": [
+            140.0,
+            80.0,
+            92.0
+          ]
+        }
+      },
+      {
+        "label": "S01_Camera_Overview",
+        "class": "CameraActor",
+        "location": [
+          320.0,
+          0.0,
+          200.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A6D34E0) {pitch: -7.206057, yaw: 180.000000, roll: 0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [],
+        "bounds": {
+          "origin": [
+            320.0,
+            0.0,
+            200.0
+          ],
+          "extent": [
+            1010.0,
+            1010.0,
+            1010.0
+          ]
+        }
+      },
+      {
+        "label": "S01_Camera_Front",
+        "class": "CameraActor",
+        "location": [
+          80.0,
+          0.0,
+          155.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A6D34E0) {pitch: -5.042451, yaw: 180.000000, roll: 0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [],
+        "bounds": {
+          "origin": [
+            80.0,
+            0.0,
+            155.0
+          ],
+          "extent": [
+            1010.0,
+            1010.0,
+            1010.0
+          ]
+        }
+      },
+      {
+        "label": "S01_Camera_Side",
+        "class": "CameraActor",
+        "location": [
+          50.0,
+          350.0,
+          160.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A6D0470) {pitch: -5.031752, yaw: -151.699244, roll: -0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [],
+        "bounds": {
+          "origin": [
+            50.0,
+            350.0,
+            160.0
+          ],
+          "extent": [
+            1010.0,
+            1010.0,
+            1010.0
+          ]
+        }
+      },
+      {
+        "label": "S01_Camera_Reverse",
+        "class": "CameraActor",
+        "location": [
+          50.0,
+          -350.0,
+          160.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A6D0470) {pitch: -5.031752, yaw: 151.699244, roll: 0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [],
+        "bounds": {
+          "origin": [
+            50.0,
+            -350.0,
+            160.0
+          ],
+          "extent": [
+            1010.0,
+            1010.0,
+            1010.0
+          ]
+        }
+      },
+      {
+        "label": "S01_Camera_CollisionTest",
+        "class": "CameraActor",
+        "location": [
+          80.0,
+          -200.0,
+          155.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A6D0470) {pitch: -7.662941, yaw: 156.194056, roll: 0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [],
+        "bounds": {
+          "origin": [
+            80.0,
+            -200.0,
+            155.0
+          ],
+          "extent": [
+            1010.0,
+            1010.0,
+            1010.0
+          ]
+        }
+      },
+      {
+        "label": "S01_SkyLight",
+        "class": "SkyLight",
+        "location": [
+          0.0,
+          0.0,
+          250.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A6D3440) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [],
+        "bounds": {
+          "origin": [
+            0.0,
+            0.0,
+            124.5
+          ],
+          "extent": [
+            1.0,
+            1.0,
+            125.5
+          ]
+        }
+      },
+      {
+        "label": "S01_DirectionalLight",
+        "class": "DirectionalLight",
+        "location": [
+          0.0,
+          0.0,
+          600.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A6D2180) {pitch: -20.000000, yaw: -0.000000, roll: -35.000000}>",
+        "scale": [
+          2.5,
+          2.5,
+          2.5
+        ],
+        "tags": [],
+        "bounds": {
+          "origin": [
+            281.90778623577256,
+            0.0,
+            497.3939570022994
+          ],
+          "extent": [
+            377.1760251482219,
+            278.54569612800753,
+            364.35337820086335
+          ]
+        }
+      },
+      {
+        "label": "S01_HeightFog",
+        "class": "ExponentialHeightFog",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A6D2180) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [],
+        "bounds": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extent": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "label": "S01_PostProcess",
+        "class": "PostProcessVolume",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": "<Struct 'Rotator' (0x0000019A2A6D2180) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "tags": [],
+        "bounds": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extent": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    ],
+    "checks": {
+      "twoSpawns": true,
+      "spawnTagsPersisted": true,
+      "fiveCameras": true,
+      "collisionActorPresent": true
+    }
+  },
+  "status": "PASS"
+}

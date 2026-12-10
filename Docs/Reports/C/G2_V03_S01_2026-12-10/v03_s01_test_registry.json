@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "registry": "/Game/VehicleSim/Data/Systems/C_Audit/DA_VehicleSceneRegistry_C_V03S01.DA_VehicleSceneRegistry_C_V03S01",
+  "sceneProfile": "/Game/VehicleSim/Data/Scenes/C_Audit/DA_SceneProfile_S01_C_Audit.DA_SceneProfile_S01_C_Audit",
+  "vehicleProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V03.DA_VehicleProfile_V03",
+  "vehicleEntries": [
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V01.DA_VehicleProfile_V01' (0x0000019C15E20A80) Class 'VehicleProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V04.DA_VehicleProfile_V04' (0x0000019C15E21380) Class 'VehicleProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V05.DA_VehicleProfile_V05' (0x0000019C15E20180) Class 'VehicleProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V06.DA_VehicleProfile_V06' (0x0000019C15E21800) Class 'VehicleProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V07.DA_VehicleProfile_V07' (0x0000019C15E22280) Class 'VehicleProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V08.DA_VehicleProfile_V08' (0x0000019C15E22880) Class 'VehicleProfileDataAsset'>",
+    "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V03.DA_VehicleProfile_V03' (0x0000019C03E70C00) Class 'VehicleProfileDataAsset'>"
+  ],
+  "sceneEntries": [
+    "<Object '/Game/VehicleSim/Data/Scenes/C_Audit/DA_SceneProfile_S01_C_Audit.DA_SceneProfile_S01_C_Audit' (0x0000019C15996A40) Class 'SceneProfileDataAsset'>"
+  ],
+  "validationErrors": []
+}

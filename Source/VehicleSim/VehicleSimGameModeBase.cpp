@@ -8,6 +8,7 @@
 #include "Blueprint/UserWidget.h"
 #include "Camera/CameraActor.h"
 #include "Camera/CameraComponent.h"
+#include "Data/VehicleSceneRegistryDataAsset.h"
 #include "Engine/GameInstance.h"
 #include "GameFramework/PlayerController.h"
 #include "Player/VehicleDemoPlayerController.h"
@@ -87,6 +88,31 @@ void AVehicleSimGameModeBase::BeginPlay()
 			if (UVehicleSceneManagerSubsystem* Manager =
 				GameInstance->GetSubsystem<UVehicleSceneManagerSubsystem>())
 			{
+				FString RegistryPath;
+				if (FParse::Value(
+					CommandLine,
+					TEXT("CRegistryPath="),
+					RegistryPath)
+					&& !RegistryPath.IsEmpty())
+				{
+					if (UVehicleSceneRegistryDataAsset* AuditRegistry =
+						Cast<UVehicleSceneRegistryDataAsset>(
+							StaticLoadObject(
+								UVehicleSceneRegistryDataAsset::StaticClass(),
+								nullptr,
+								*RegistryPath)))
+					{
+						Manager->SetRegistry(AuditRegistry);
+					}
+				}
+				FString ConfiguredSceneId;
+				FParse::Value(
+					CommandLine,
+					TEXT("CSceneId="),
+					ConfiguredSceneId);
+				const FName SceneId = ConfiguredSceneId.IsEmpty()
+					? FName(TEXT("S03"))
+					: FName(*ConfiguredSceneId.ToUpper());
 				FString ConfiguredVehicleId;
 				FParse::Value(
 					CommandLine,
@@ -97,7 +123,7 @@ void AVehicleSimGameModeBase::BeginPlay()
 					: FName(*ConfiguredVehicleId.ToUpper());
 				FString Message;
 				const TArray<FName> VehicleIds = { VehicleId };
-				Manager->ActivateSceneInCurrentWorld(TEXT("S03"), VehicleIds, Message);
+				Manager->ActivateSceneInCurrentWorld(SceneId, VehicleIds, Message);
 			}
 		}
 		GetWorld()->GetTimerManager().SetTimer(

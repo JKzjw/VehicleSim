@@ -155,14 +155,14 @@ void AVehicleDemoPlayerController::StartInteractiveDemo()
 		return;
 	}
 
-	FString RequestedSceneId;
+	FString UrlSceneId;
 	FParse::Value(
 		FCommandLine::Get(),
 		TEXT("scene_id="),
-		RequestedSceneId);
-	if (!RequestedSceneId.IsEmpty())
+		UrlSceneId);
+	if (!UrlSceneId.IsEmpty())
 	{
-		ActiveSceneId = FName(*RequestedSceneId.ToUpper());
+		ActiveSceneId = FName(*UrlSceneId.ToUpper());
 		PendingSceneAdoptAttempts = 0;
 		GetWorldTimerManager().SetTimer(
 			PendingSceneAdoptTimer,
@@ -173,10 +173,30 @@ void AVehicleDemoPlayerController::StartInteractiveDemo()
 		return;
 	}
 
-	const TArray<FName> InitialVehicles = { FName(TEXT("V08")) };
+	FString ConfiguredSceneId;
+	FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CSceneId="),
+		ConfiguredSceneId);
+	if (!ConfiguredSceneId.IsEmpty())
+	{
+		ActiveSceneId = FName(*ConfiguredSceneId.ToUpper());
+	}
+
+	FString ConfiguredVehicleId;
+	FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CVehicleId="),
+		ConfiguredVehicleId);
+	const FName InitialVehicleId = ConfiguredVehicleId.IsEmpty()
+		? FName(TEXT("V08"))
+		: FName(*ConfiguredVehicleId.ToUpper());
+	const TArray<FName> InitialVehicles = { InitialVehicleId };
 	if (!SetVehicleRoster(InitialVehicles))
 	{
-		ShowStatus(TEXT("Unable to spawn the initial V08 vehicle."));
+		ShowStatus(FString::Printf(
+			TEXT("Unable to spawn the initial %s vehicle."),
+			*InitialVehicleId.ToString()));
 	}
 }
 

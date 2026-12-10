@@ -2,6 +2,7 @@
 
 #include "Components/StaticMeshComponent.h"
 #include "Core/Interfaces/VehicleControlInterface.h"
+#include "Data/VehicleSceneRegistryDataAsset.h"
 #include "Engine/GameInstance.h"
 #include "Engine/StaticMeshActor.h"
 #include "Engine/World.h"
@@ -34,7 +35,9 @@ namespace
 			return false;
 		}
 		const FString Label = Actor->GetActorNameOrLabel();
-		return Label.Contains(TEXT("_COL_"));
+		return Label.Contains(TEXT("_COL_"))
+			|| Label.EndsWith(TEXT("_Collision"))
+			|| Label == TEXT("S01_Visual");
 	}
 
 	bool IsGroundCollisionActor(const AActor* Actor)
@@ -54,6 +57,14 @@ void AVehicleSceneObstacleRunner::BeginPlay()
 	Super::BeginPlay();
 	TargetVehicleId = GetTargetVehicleId();
 	TargetSceneId = GetTargetSceneId();
+	FString ConfiguredObstacleActor;
+	FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CForceObstacleActor="),
+		ConfiguredObstacleActor);
+	ForcedObstacleActorLabel = ConfiguredObstacleActor.IsEmpty()
+		? NAME_None
+		: FName(*ConfiguredObstacleActor);
 	GetWorld()->GetTimerManager().SetTimerForNextTick(
 		this,
 		&AVehicleSceneObstacleRunner::StartScene);
@@ -93,6 +104,29 @@ void AVehicleSceneObstacleRunner::StartScene()
 	{
 		FinishAcceptance();
 		return;
+	}
+	FString RegistryPath;
+	if (FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CRegistryPath="),
+		RegistryPath)
+		&& !RegistryPath.IsEmpty())
+	{
+		UVehicleSceneRegistryDataAsset* AuditRegistry =
+			Cast<UVehicleSceneRegistryDataAsset>(
+				StaticLoadObject(
+					UVehicleSceneRegistryDataAsset::StaticClass(),
+					nullptr,
+					*RegistryPath));
+		if (!AuditRegistry)
+		{
+			UE_LOG(LogVehicleSceneObstacle, Error,
+				TEXT("C_SCENE_OBSTACLE: FAIL unable to load registry %s"),
+				*RegistryPath);
+			FinishAcceptance();
+			return;
+		}
+		Manager->SetRegistry(AuditRegistry);
 	}
 
 	ConfigureEnvironmentCollision();
@@ -298,7 +332,7 @@ float AVehicleSceneObstacleRunner::ResolveGroundZ(
 	FHitResult Hit;
 	const bool bGroundHit = World->LineTraceSingleByChannel(
 		Hit,
-		FVector(Location.X, Location.Y, Location.Z + 1000.0f),
+		FVector(Location.X, Location.Y, Location.Z + 150.0f),
 		FVector(Location.X, Location.Y, Location.Z - 5000.0f),
 		ECC_GameTraceChannel1,
 		Params);
@@ -354,6 +388,12 @@ bool AVehicleSceneObstacleRunner::FindObstacle()
 			{
 				continue;
 			}
+			if (!ForcedObstacleActorLabel.IsNone()
+				&& Hit.GetActor()->GetActorNameOrLabel()
+					!= ForcedObstacleActorLabel.ToString())
+			{
+				continue;
+			}
 			const float Distance = static_cast<float>(FVector::Dist2D(
 				Origin,
 				Hit.ImpactPoint));
@@ -384,6 +424,12 @@ bool AVehicleSceneObstacleRunner::FindObstacle()
 		{
 			if (!IsSceneCollisionActor(*It)
 				|| IsGroundCollisionActor(*It))
+			{
+				continue;
+			}
+			if (!ForcedObstacleActorLabel.IsNone()
+				&& It->GetActorNameOrLabel()
+					!= ForcedObstacleActorLabel.ToString())
 			{
 				continue;
 			}
@@ -695,13 +741,20 @@ void AVehicleSceneObstacleRunner::FinishAcceptance()
 		&& bResetPassed;
 	const FString SceneId = TargetSceneId.ToString();
 	const FString VehicleId = TargetVehicleId.ToString();
+	FString ReportSuffix;
+	FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CReportSuffix="),
+		ReportSuffix);
 	const FString ReportPath = FPaths::Combine(
 		FPaths::ProjectSavedDir(),
 		SceneId,
 		FString::Printf(
-			TEXT("C_%s%sObstacleCollision.json"),
+			TEXT("C_%s%sObstacleCollision%s%s.json"),
 			*VehicleId,
-			*SceneId));
+			*SceneId,
+			ReportSuffix.IsEmpty() ? TEXT("") : TEXT("_"),
+			*ReportSuffix));
 	IFileManager::Get().MakeDirectory(
 		*FPaths::GetPath(ReportPath),
 		true);

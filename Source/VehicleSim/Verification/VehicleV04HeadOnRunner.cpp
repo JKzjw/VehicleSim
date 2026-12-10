@@ -6,6 +6,7 @@
 #include "Camera/CameraComponent.h"
 #include "Components/PointLightComponent.h"
 #include "Core/Interfaces/VehicleControlInterface.h"
+#include "Data/VehicleSceneRegistryDataAsset.h"
 #include "Engine/GameInstance.h"
 #include "Engine/StaticMesh.h"
 #include "Engine/StaticMeshActor.h"
@@ -179,6 +180,14 @@ void AVehicleV04HeadOnRunner::BeginPlay()
 	bVisualizationMode = FParse::Param(
 		FCommandLine::Get(),
 		TEXT("VisualizeCHeadOnAcceptance"));
+	FString ConfiguredSceneId;
+	FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CSceneId="),
+		ConfiguredSceneId);
+	TargetSceneId = ConfiguredSceneId.IsEmpty()
+		? FName(TEXT("S03"))
+		: FName(*ConfiguredSceneId.ToUpper());
 	GetWorld()->GetTimerManager().SetTimerForNextTick(
 		this,
 		&AVehicleV04HeadOnRunner::StartScene);
@@ -209,7 +218,7 @@ FString AVehicleV04HeadOnRunner::GetReportPath() const
 			*VehicleBId);
 	return FPaths::Combine(
 		FPaths::ProjectSavedDir(),
-		TEXT("S03"),
+		TargetSceneId.ToString(),
 		ReportFilename);
 }
 
@@ -227,6 +236,29 @@ void AVehicleV04HeadOnRunner::StartScene()
 		FinishAcceptance();
 		return;
 	}
+	FString RegistryPath;
+	if (FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CRegistryPath="),
+		RegistryPath)
+		&& !RegistryPath.IsEmpty())
+	{
+		UVehicleSceneRegistryDataAsset* AuditRegistry =
+			Cast<UVehicleSceneRegistryDataAsset>(
+				StaticLoadObject(
+					UVehicleSceneRegistryDataAsset::StaticClass(),
+					nullptr,
+					*RegistryPath));
+		if (!AuditRegistry)
+		{
+			UE_LOG(LogCV04HeadOn, Error,
+				TEXT("C_V04_HEAD_ON: FAIL unable to load registry %s"),
+				*RegistryPath);
+			FinishAcceptance();
+			return;
+		}
+		Manager->SetRegistry(AuditRegistry);
+	}
 
 	FString Message;
 	const TArray<FName> VehicleIds = {
@@ -234,7 +266,7 @@ void AVehicleV04HeadOnRunner::StartScene()
 		TargetVehicleIdB
 	};
 	const EVehicleSceneOperationResult Result =
-		Manager->ActivateSceneInCurrentWorld(TEXT("S03"), VehicleIds, Message);
+		Manager->ActivateSceneInCurrentWorld(TargetSceneId, VehicleIds, Message);
 	const TArray<AVehicleActor*> Vehicles = Manager->GetSpawnedVehicles();
 	if (Result != EVehicleSceneOperationResult::Success
 		|| Vehicles.Num() != 2
@@ -247,7 +279,10 @@ void AVehicleV04HeadOnRunner::StartScene()
 		return;
 	}
 
-	EnsureHeadOnS03CollisionProxyRuntimeShape(World);
+	if (TargetSceneId == TEXT("S03"))
+	{
+		EnsureHeadOnS03CollisionProxyRuntimeShape(World);
+	}
 	VehicleA = Vehicles[0];
 	VehicleB = Vehicles[1];
 	VehicleA->EnsurePhysicsReadyForAcceptance();

@@ -51,6 +51,7 @@ private:
 	double TotalElapsedSeconds = 0.0;
 	double NextDriveTraceSeconds = 0.0;
 	int32 StageTickCount = 0;
+	int32 DriveWarmupResetCount = 0;
 	bool bCompleted = false;
 	bool bTraceDriveSamples = false;
 

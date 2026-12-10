@@ -1,0 +1,121 @@
+{
+  "status": "PASS_WITH_A_INTEGRATION_PENDING",
+  "date": "2026-12-10",
+  "owner": "C",
+  "baseBranch": "feat/b-g2-unstarted-20261210",
+  "baseCommits": {
+    "v03": "c0bc7cc0179f7cd21e939b270fab69c30bd4ef4f",
+    "s01": "65dfabb6396d2643c555c5777365f83b84bfdebf"
+  },
+  "build": {
+    "status": "PASS",
+    "engine": "UE 5.8.4",
+    "log": "Logs/UE58_UnityBuild.log"
+  },
+  "v03": {
+    "assetAudit": "PASS",
+    "profile": "PASS",
+    "visualComponents": 12,
+    "collisionMesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Collision/SM_V03_Collision",
+    "physicsProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V03",
+    "massKg": 1450.0,
+    "wheelRadiusCm": 32.811,
+    "physicsBridge": {
+      "status": "PASS",
+      "peakDriveSpeedKmh": 8.918,
+      "speedBeforeBrakeKmh": 12.634,
+      "speedAfterBrakeKmh": 0.0,
+      "yawDeltaDegrees": 3.004,
+      "groundedWheels": 4,
+      "resetGroundZ": 10.0,
+      "resetMaxContactDeltaZ": 0.0,
+      "report": "Stages/C_V03_S01_PhysicsBridge.json"
+    },
+    "parts": {
+      "status": "PASS",
+      "partsTested": 7,
+      "hoodCenterRiseCm": 39.1458,
+      "trunkCenterRiseCm": 119.2512,
+      "report": "v03_part_control.json"
+    },
+    "parameterUI": {
+      "status": "PASS",
+      "controls": 5,
+      "telemetryConfirmed": true,
+      "report": "Stages/C_V03_S01_ParameterUI.json",
+      "screenshot": "../../../Images/C/G2_V03_S01_2026-12-10/C_V03ParameterUI.png"
+    },
+    "fixes": [
+      "Profile vehicle_blueprint was corrected from BP_Vehicle_V07_C to BP_Vehicle_V03_C.",
+      "VehicleRoot was rebound from SM_V07_PhysicsProxy to SM_V03_Collision.",
+      "Door/hood/trunk/steering pivots were remapped from V07 wheelbase to V03 wheelbase.",
+      "Hood now opens upward at -65 degrees; trunk opens upward at +80 degrees.",
+      "The provisional V07-derived PhysicsProfile was replaced with V03 dimensions, mass, wheel offsets, tire and suspension values."
+    ]
+  },
+  "s01": {
+    "assetAudit": "PASS",
+    "spawns": 2,
+    "spawnTagsPersisted": true,
+    "cameras": 5,
+    "collisionActor": "S01_Collision",
+    "wallCollision": {
+      "status": "PASS",
+      "impulse": 1616392.375,
+      "speedBeforeKmh": 36.0,
+      "speedAfterKmh": 0.0,
+      "resetDeltaZCm": 3.311,
+      "report": "Stages/C_V03_S01_WallCollision.json"
+    },
+    "pillarCollision": {
+      "status": "PASS",
+      "targetActor": "S01_Visual",
+      "impactPoint": [-492.82, 204.018, 160.0],
+      "impulse": 2193968.25,
+      "speedBeforeKmh": 36.0,
+      "speedAfterKmh": 0.579,
+      "resetDeltaZCm": 3.31,
+      "report": "Stages/C_V03_S01_PillarCollision.json"
+    },
+    "headOn": {
+      "status": "PASS",
+      "vehicleIds": ["V03", "V03"],
+      "collisionEvents": 2,
+      "closingSpeedKmh": 61.2,
+      "impulseA": 1173329.75,
+      "impulseB": 1173329.75,
+      "resetPassed": true,
+      "report": "Stages/C_V03_S01_HeadOn.json"
+    },
+    "runtimeFallback": "S01_Visual complex-as-simple collision is enabled only for S01 to cover visible pillars until B supplies dedicated pillar proxies."
+  },
+  "integration": {
+    "testRegistry": "/Game/VehicleSim/Data/Systems/C_Audit/DA_VehicleSceneRegistry_C_V03S01",
+    "testSceneProfile": "/Game/VehicleSim/Data/Scenes/C_Audit/DA_SceneProfile_S01_C_Audit",
+    "officialRegistryModified": false,
+    "interactiveSmoke": "PASS; S01 loaded with one V03 vehicle",
+    "launcher": "Tools/C/VehicleSim_V03_Garage_PIE.cmd"
+  },
+  "boundaries": [
+    {
+      "id": "A_OFFICIAL_REGISTRY",
+      "status": "PENDING_A",
+      "detail": "A must promote the C test S01 SceneProfile and register V03/S01 in the official registry."
+    },
+    {
+      "id": "S01_PILLAR_PROXY",
+      "status": "PERFORMANCE_FOLLOWUP",
+      "detail": "Pillar collision currently uses S01_Visual complex geometry. Dedicated pillar proxies should replace this runtime fallback."
+    },
+    {
+      "id": "V03_LICENSE",
+      "status": "COURSE_INTERNAL_ONLY",
+      "detail": "CGTrader source is course-internal only and must not be publicly redistributed."
+    },
+    {
+      "id": "V03_HOOD_SEAM",
+      "status": "SOURCE_LIMITATION",
+      "detail": "Hood is extracted from fused front-body geometry; opening direction and center rise pass, but final seam/visual contact remains a B visual review item."
+    }
+  ]
+}

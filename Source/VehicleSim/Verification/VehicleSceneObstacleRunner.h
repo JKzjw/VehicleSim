@@ -51,6 +51,7 @@ private:
 
 	FName TargetVehicleId = NAME_None;
 	FName TargetSceneId = NAME_None;
+	FName ForcedObstacleActorLabel = NAME_None;
 	FTransform SceneSpawnTransform = FTransform::Identity;
 	FTransform ImpactStartTransform = FTransform::Identity;
 	FVector ImpactPoint = FVector::ZeroVector;

@@ -52,6 +52,7 @@ private:
 	int32 Phase = 0;
 	FName TargetVehicleIdA = TEXT("V04");
 	FName TargetVehicleIdB = TEXT("V04");
+	FName TargetSceneId = TEXT("S03");
 	double PhaseElapsedSeconds = 0.0;
 	int32 CollisionEvents = 0;
 	bool bCompleted = false;

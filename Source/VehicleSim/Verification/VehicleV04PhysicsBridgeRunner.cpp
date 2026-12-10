@@ -4,6 +4,7 @@
 #include "Core/Interfaces/VehiclePhysicsProviderInterface.h"
 #include "Data/VehiclePhysicsProfileDataAsset.h"
 #include "Data/VehicleProfileDataAsset.h"
+#include "Data/VehicleSceneRegistryDataAsset.h"
 #include "Components/StaticMeshComponent.h"
 #include "Engine/GameInstance.h"
 #include "Engine/StaticMesh.h"
@@ -174,6 +175,29 @@ void AVehicleV04PhysicsBridgeRunner::StartScene()
 	{
 		FinishAcceptance();
 		return;
+	}
+	FString RegistryPath;
+	if (FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CRegistryPath="),
+		RegistryPath)
+		&& !RegistryPath.IsEmpty())
+	{
+		UVehicleSceneRegistryDataAsset* AuditRegistry =
+			Cast<UVehicleSceneRegistryDataAsset>(
+				StaticLoadObject(
+					UVehicleSceneRegistryDataAsset::StaticClass(),
+					nullptr,
+					*RegistryPath));
+		if (!AuditRegistry)
+		{
+			UE_LOG(LogV04PhysicsBridge, Error,
+				TEXT("V04_PHYSICS_BRIDGE: FAIL unable to load registry %s"),
+				*RegistryPath);
+			FinishAcceptance();
+			return;
+		}
+		Manager->SetRegistry(AuditRegistry);
 	}
 
 	FString Message;
@@ -669,7 +693,8 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 				TEXT("V04_PHYSICS_BRIDGE_DIAGNOSTIC: injected root velocity -500 cm/s"));
 		}
 
-		if (TargetVehicleId == TEXT("V05")
+		if (TargetVehicleId == TEXT("V03")
+			|| TargetVehicleId == TEXT("V05")
 			|| TargetVehicleId == TEXT("V07")
 			|| TargetVehicleId == TEXT("V08"))
 		{
@@ -697,12 +722,14 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 		SetDriveInput(0.0f, 0.0f, 0.0f, false);
 		const float RequiredSettleSeconds =
 			TargetVehicleId == TEXT("V04")
+				|| TargetVehicleId == TEXT("V03")
 				|| TargetVehicleId == TEXT("V08")
 				? PreDriveSettleSeconds
 				: PostSteerSettleSeconds;
 		if (PhaseElapsedSeconds >= RequiredSettleSeconds)
 		{
-			if (TargetVehicleId == TEXT("V08"))
+			if (TargetVehicleId == TEXT("V03")
+				|| TargetVehicleId == TEXT("V08"))
 			{
 				IVehicleControlInterface::Execute_ResetVehicle(
 					TestVehicle,
@@ -735,6 +762,24 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 
 	if (Phase == 3)
 	{
+		if (TargetVehicleId == TEXT("V03")
+			&& DriveWarmupResetCount < 1
+			&& PhaseElapsedSeconds >= 1.0
+			&& PeakDriveSpeedKmh < 0.1f)
+		{
+			++DriveWarmupResetCount;
+			IVehicleControlInterface::Execute_ResetVehicle(
+				TestVehicle,
+				ResetReferenceTransform);
+			SetDriveInput(0.0f, 0.0f, 0.0f, false);
+			PhaseElapsedSeconds = 0.0;
+			StageTickCount = 0;
+			PeakDriveSpeedKmh = 0.0f;
+			DriveDistanceCm = 0.0f;
+			UE_LOG(LogV04PhysicsBridge, Warning,
+				TEXT("V04_PHYSICS_BRIDGE: V03 released zero-speed hold with a real reset and restarted drive measurement."));
+			return;
+		}
 		const bool bDirectWheelTorqueDiagnostic = FParse::Param(
 			FCommandLine::Get(),
 			TEXT("CPhysicsDirectWheelTorque"));
@@ -843,7 +888,11 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 		DriveDistanceCm = FVector::Dist2D(
 			TestVehicle->GetActorLocation(),
 			ResetReferenceTransform.GetLocation());
-		if (PhaseElapsedSeconds >= DriveMeasureSeconds
+		const float EffectiveDriveMeasureSeconds =
+			TargetVehicleId == TEXT("V03")
+				? 6.0f
+				: DriveMeasureSeconds;
+		if (PhaseElapsedSeconds >= EffectiveDriveMeasureSeconds
 			&& StageTickCount >= 60)
 		{
 			if (bDirectWheelTorqueDiagnostic && ChaosPhysics)

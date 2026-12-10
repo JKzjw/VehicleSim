@@ -151,6 +151,14 @@ void UVehicleInteractiveHUD::BuildLayout()
 
 	LeftContent->AddChildToVerticalBox(
 		MakeText(TEXT("SCENE"), 11, SecondaryText, true));
+	UButton* SceneS01Button = AddButton(
+		LeftContent,
+		TEXT("S01 Basement Garage  [READY]"),
+		ButtonColor,
+		true);
+	SceneS01Button->OnClicked.AddDynamic(
+		this,
+		&UVehicleInteractiveHUD::HandleSceneS01Clicked);
 	UButton* SceneButton = AddButton(
 		LeftContent,
 		TEXT("S03 Indoor Showroom  [READY]"),
@@ -176,7 +184,7 @@ void UVehicleInteractiveHUD::BuildLayout()
 		this,
 		&UVehicleInteractiveHUD::HandleSceneS05Clicked);
 	LeftContent->AddChildToVerticalBox(MakeText(
-		TEXT("S01/S02 pending"),
+		TEXT("S02 pending"),
 		10,
 		DisabledText));
 
@@ -187,7 +195,8 @@ void UVehicleInteractiveHUD::BuildLayout()
 	AddGridButton(Grid, TEXT("V01"), 0, 0, true)->OnClicked.AddDynamic(
 		this, &UVehicleInteractiveHUD::HandleV01Clicked);
 	AddGridButton(Grid, TEXT("V02 LOCKED"), 0, 1, false);
-	AddGridButton(Grid, TEXT("V03 LOCKED"), 1, 0, false);
+	AddGridButton(Grid, TEXT("V03"), 1, 0, true)->OnClicked.AddDynamic(
+		this, &UVehicleInteractiveHUD::HandleV03Clicked);
 	AddGridButton(Grid, TEXT("V04"), 1, 1, true)->OnClicked.AddDynamic(
 		this, &UVehicleInteractiveHUD::HandleV04Clicked);
 	AddGridButton(Grid, TEXT("V05"), 2, 0, true)->OnClicked.AddDynamic(
@@ -284,6 +293,7 @@ void UVehicleInteractiveHUD::SelectVehicle(FName VehicleId)
 FString UVehicleInteractiveHUD::GetVehicleDisplayName(FName VehicleId) const
 {
 	if (VehicleId == TEXT("V01")) return TEXT("V01 Sedan");
+	if (VehicleId == TEXT("V03")) return TEXT("V03 Hatchback");
 	if (VehicleId == TEXT("V04")) return TEXT("V04 Pickup");
 	if (VehicleId == TEXT("V05")) return TEXT("V05 Sports Car");
 	if (VehicleId == TEXT("V06")) return TEXT("V06 MPV");
@@ -392,6 +402,10 @@ void UVehicleInteractiveHUD::HandleSceneS03Clicked()
 {
 	if (DemoController) DemoController->SwitchScene(TEXT("S03"));
 }
+void UVehicleInteractiveHUD::HandleSceneS01Clicked()
+{
+	if (DemoController) DemoController->SwitchScene(TEXT("S01"));
+}
 void UVehicleInteractiveHUD::HandleSceneS04Clicked()
 {
 	if (DemoController) DemoController->SwitchScene(TEXT("S04"));
@@ -447,6 +461,10 @@ void UVehicleInteractiveHUD::HandleTrunkClicked()
 void UVehicleInteractiveHUD::HandleV01Clicked()
 {
 	SelectVehicle(TEXT("V01"));
+}
+void UVehicleInteractiveHUD::HandleV03Clicked()
+{
+	SelectVehicle(TEXT("V03"));
 }
 void UVehicleInteractiveHUD::HandleV04Clicked()
 {

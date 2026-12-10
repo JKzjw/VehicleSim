@@ -12,6 +12,8 @@
 #include "HAL/IConsoleManager.h"
 #include "Kismet/GameplayStatics.h"
 #include "Misc/PackageName.h"
+#include "Misc/CommandLine.h"
+#include "Misc/Parse.h"
 #include "PhysicsEngine/BodySetup.h"
 #include "TimerManager.h"
 #include "UObject/UObjectGlobals.h"
@@ -30,6 +32,15 @@ void UVehicleSceneManagerSubsystem::Initialize(
 		ConstraintSuspension->Set(1, ECVF_SetByGameSetting);
 	}
 
+	FString CommandLineRegistryPath;
+	if (FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CRegistryPath="),
+		CommandLineRegistryPath)
+		&& !CommandLineRegistryPath.IsEmpty())
+	{
+		RegistryAssetPath = FSoftObjectPath(CommandLineRegistryPath);
+	}
 	if (RegistryAssetPath.IsNull())
 	{
 		RegistryAssetPath = FSoftObjectPath(
@@ -458,7 +469,9 @@ void UVehicleSceneManagerSubsystem::RefreshRuntimeStaticCollision(
 		const FString ActorName = It->GetActorNameOrLabel();
 		if (!ActorName.EndsWith(TEXT("_SimpleFloorActor"))
 			&& !ActorName.EndsWith(TEXT("_Showroom_Visual"))
-			&& !ActorName.Contains(TEXT("_COL_")))
+			&& !ActorName.Contains(TEXT("_COL_"))
+			&& !ActorName.EndsWith(TEXT("_Collision"))
+			&& ActorName != TEXT("S01_Visual"))
 		{
 			continue;
 		}
@@ -472,7 +485,15 @@ void UVehicleSceneManagerSubsystem::RefreshRuntimeStaticCollision(
 
 		const bool bSimpleFloor =
 			ActorName.EndsWith(TEXT("_SimpleFloorActor"));
-		const bool bEnvironmentProxy = ActorName.Contains(TEXT("_COL_"));
+		const bool bCombinedCollisionActor =
+			!ActorName.Contains(TEXT("_COL_"))
+			&& ActorName.EndsWith(TEXT("_Collision"));
+		const bool bS01VisualCollisionFallback =
+			ActorName == TEXT("S01_Visual");
+		const bool bEnvironmentProxy =
+			ActorName.Contains(TEXT("_COL_"))
+			|| bCombinedCollisionActor
+			|| bS01VisualCollisionFallback;
 		if (bEnvironmentProxy)
 		{
 			const bool bGroundProxy =
@@ -491,6 +512,24 @@ void UVehicleSceneManagerSubsystem::RefreshRuntimeStaticCollision(
 					ECollisionEnabled::NoCollision);
 				Component->RecreatePhysicsState();
 				continue;
+			}
+			if (bCombinedCollisionActor
+				&& !bGroundBoundsCaptured)
+			{
+				const FBox CombinedBounds = Component->Bounds.GetBox();
+				const float FloorTopZ = CombinedBounds.Min.Z + 10.0f;
+				const FVector FloorCenter(
+					CombinedBounds.GetCenter().X,
+					CombinedBounds.GetCenter().Y,
+					FloorTopZ - 2.5f);
+				const FVector FloorExtent(
+					CombinedBounds.GetExtent().X,
+					CombinedBounds.GetExtent().Y,
+					2.5f);
+				RuntimeGroundBounds = FBox(
+					FloorCenter - FloorExtent,
+					FloorCenter + FloorExtent);
+				bGroundBoundsCaptured = true;
 			}
 			if (!MeshPath.IsEmpty()
 				&& ActiveEnvironmentMeshes.Contains(MeshPath))

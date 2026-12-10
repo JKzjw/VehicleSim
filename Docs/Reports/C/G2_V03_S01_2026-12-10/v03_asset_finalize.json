@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V03.BP_Vehicle_V03",
+  "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V03.DA_VehicleProfile_V03",
+  "physicsProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V03.DA_VehiclePhysics_V03",
+  "collisionMesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Collision/SM_V03_Collision.SM_V03_Collision",
+  "xScale": 0.9177931188452108,
+  "physics": {
+    "mass_kg": 1450.0,
+    "center_of_mass": [
+      10.0,
+      0.0,
+      45.0
+    ],
+    "chassis_width_cm": 196.983,
+    "chassis_height_cm": 119.0,
+    "chassis_floor_clearance_cm": 14.0,
+    "center_chassis_collision_x": false,
+    "chassis_collision_center_x_cm": 0.0,
+    "drag_coefficient": 0.31,
+    "downforce_coefficient": 0.05,
+    "max_engine_torque_nm": 380.0,
+    "max_engine_rpm": 6500.0,
+    "engine_idle_rpm": 850.0,
+    "max_brake_torque_nm": 2200.0,
+    "max_handbrake_torque_nm": 3200.0,
+    "front_tire_friction": 1.8,
+    "rear_tire_friction": 1.75,
+    "front_suspension_stiffness": 330.0,
+    "rear_suspension_stiffness": 310.0,
+    "front_suspension_damping": 0.62,
+    "rear_suspension_damping": 0.64,
+    "wheel_load_ratio": 0.5,
+    "max_steering_angle_degrees": 35.0,
+    "front_left_wheel_offset": [
+      131.542,
+      -76.483,
+      32.811
+    ],
+    "front_right_wheel_offset": [
+      131.589,
+      76.483,
+      32.811
+    ],
+    "rear_left_wheel_offset": [
+      -131.559,
+      -74.798,
+      32.811
+    ],
+    "rear_right_wheel_offset": [
+      -131.513,
+      74.798,
+      32.811
+    ],
+    "wheel_radius_cm": 32.811,
+    "wheel_width_cm": 22.5,
+    "wheel_mass_kg": 22.0
+  },
+  "pivots": {
+    "Hinge_Door_FL": [
+      72.8638147397503,
+      -75.362,
+      80.631
+    ],
+    "Hinge_Door_FR": [
+      72.8638147397503,
+      75.362,
+      80.631
+    ],
+    "Hinge_Door_RL": [
+      -23.4062588752804,
+      -74.588,
+      81.643
+    ],
+    "Hinge_Door_RR": [
+      -23.4062588752804,
+      74.588,
+      81.643
+    ],
+    "Hinge_Hood": [
+      74.0211518626141,
+      0.0,
+      98.469
+    ],
+    "Hinge_Trunk": [
+      -170.34493720239865,
+      0.0,
+      137.376
+    ],
+    "SteeringWheelPivot": [
+      32.4377812339753,
+      -36.0,
+      96.0
+    ],
+    "WheelFL_Steer": [
+      131.542,
+      -76.483,
+      32.811
+    ],
+    "WheelFR_Steer": [
+      131.589,
+      76.483,
+      32.811
+    ],
+    "WheelRL_Spin": [
+      -131.559,
+      -74.798,
+      32.811
+    ],
+    "WheelRR_Spin": [
+      -131.513,
+      74.798,
+      32.811
+    ]
+  },
+  "parts": {
+    "<VehiclePartId.DOOR_FL: 1>": {
+      "axis": "<VehicleMotionAxis.Z: 2>",
+      "maxAngleDegrees": 70.0
+    },
+    "<VehiclePartId.DOOR_FR: 2>": {
+      "axis": "<VehicleMotionAxis.Z: 2>",
+      "maxAngleDegrees": -70.0
+    },
+    "<VehiclePartId.DOOR_RL: 3>": {
+      "axis": "<VehicleMotionAxis.Z: 2>",
+      "maxAngleDegrees": 70.0
+    },
+    "<VehiclePartId.DOOR_RR: 4>": {
+      "axis": "<VehicleMotionAxis.Z: 2>",
+      "maxAngleDegrees": -70.0
+    },
+    "<VehiclePartId.HOOD: 5>": {
+      "axis": "<VehicleMotionAxis.Y: 1>",
+      "maxAngleDegrees": -65.0
+    },
+    "<VehiclePartId.TRUNK: 6>": {
+      "axis": "<VehicleMotionAxis.Y: 1>",
+      "maxAngleDegrees": 80.0
+    }
+  },
+  "partTargetsFound": 6
+}
