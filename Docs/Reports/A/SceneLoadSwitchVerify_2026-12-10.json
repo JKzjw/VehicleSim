@@ -1,0 +1,116 @@
+{
+  "status": "PASS",
+  "checks": {
+    "allScenesAndReloadLoaded": true,
+    "s01SpawnLabelsAndTags": true,
+    "s01ReloadHasTwoPlayerStarts": true,
+    "s01ReloadHasFiveCameras": true
+  },
+  "sequence": [
+    "S03",
+    "S01",
+    "S04",
+    "S05",
+    "S01"
+  ],
+  "results": [
+    {
+      "sceneId": "S03",
+      "level": "/Game/VehicleSim/Art/Scenes/S03_Showroom/L_S03_Showroom",
+      "loaded": true,
+      "actorCount": 16,
+      "classCounts": {
+        "StaticMeshActor": 3,
+        "TargetPoint": 3,
+        "CameraActor": 5,
+        "RectLight": 4,
+        "PostProcessVolume": 1
+      },
+      "playerStarts": 0,
+      "cameras": 5,
+      "hasExpectedSpawnLabels": true,
+      "hasExpectedSpawnTags": true
+    },
+    {
+      "sceneId": "S01",
+      "level": "/Game/VehicleSim/Art/Scenes/S01_Garage/L_S01_Garage",
+      "loaded": true,
+      "actorCount": 13,
+      "classCounts": {
+        "StaticMeshActor": 2,
+        "PlayerStart": 2,
+        "CameraActor": 5,
+        "SkyLight": 1,
+        "DirectionalLight": 1,
+        "ExponentialHeightFog": 1,
+        "PostProcessVolume": 1
+      },
+      "playerStarts": 2,
+      "cameras": 5,
+      "hasExpectedSpawnLabels": true,
+      "hasExpectedSpawnTags": true
+    },
+    {
+      "sceneId": "S04",
+      "level": "/Game/VehicleSim/Art/Scenes/S04_Bridge/L_S04_Bridge",
+      "loaded": true,
+      "actorCount": 19,
+      "classCounts": {
+        "StaticMeshActor": 6,
+        "DirectionalLight": 1,
+        "SkyLight": 1,
+        "SkyAtmosphere": 1,
+        "ExponentialHeightFog": 1,
+        "PostProcessVolume": 1,
+        "PlayerStart": 2,
+        "CameraActor": 5,
+        "TargetPoint": 1
+      },
+      "playerStarts": 2,
+      "cameras": 5,
+      "hasExpectedSpawnLabels": true,
+      "hasExpectedSpawnTags": true
+    },
+    {
+      "sceneId": "S05",
+      "level": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/L_S05_TestTrack",
+      "loaded": true,
+      "actorCount": 16,
+      "classCounts": {
+        "StaticMeshActor": 3,
+        "DirectionalLight": 1,
+        "SkyLight": 1,
+        "SkyAtmosphere": 1,
+        "ExponentialHeightFog": 1,
+        "PostProcessVolume": 1,
+        "PlayerStart": 2,
+        "CameraActor": 5,
+        "TargetPoint": 1
+      },
+      "playerStarts": 2,
+      "cameras": 5,
+      "hasExpectedSpawnLabels": true,
+      "hasExpectedSpawnTags": true
+    },
+    {
+      "sceneId": "S01_reload",
+      "level": "/Game/VehicleSim/Art/Scenes/S01_Garage/L_S01_Garage",
+      "loaded": true,
+      "actorCount": 13,
+      "classCounts": {
+        "StaticMeshActor": 2,
+        "PlayerStart": 2,
+        "CameraActor": 5,
+        "SkyLight": 1,
+        "DirectionalLight": 1,
+        "ExponentialHeightFog": 1,
+        "PostProcessVolume": 1
+      },
+      "playerStarts": 2,
+      "cameras": 5,
+      "hasExpectedSpawnLabels": true,
+      "hasExpectedSpawnTags": true
+    }
+  ],
+  "runtimeBoundary": "Direct editor level loading and S01 reload pass. Runtime GameInstance switching with spawned vehicles and physics remains for C PIE acceptance."
+}

@@ -39,6 +39,8 @@
 - 关卡实测 13 Actor、5 CameraActor，SkyLight、DirectionalLight、
   ExponentialHeightFog、PostProcessVolume 均存在。
 - S01 已加入统一场景注册表。
+- 编辑器关卡加载往返通过：S03 → S01 → S04 → S05 → S01；S01 重载后
+  仍为 13 Actor、2 个 PlayerStart、5 个 CameraActor。
 
 ## 持久化与加载验证
 
@@ -55,6 +57,7 @@ Unreal World 泄漏保护。
 - `Docs/Reports/A/V03_S01_A_Integration_2026-12-10.json`
 - `Docs/Reports/A/V03_S01_A_PersistedVerify_2026-12-10.json`
 - `Docs/Reports/A/S01_SpawnTagFix_2026-12-10.json`
+- `Docs/Reports/A/SceneLoadSwitchVerify_2026-12-10.json`
 
 ## 当前边界
 
