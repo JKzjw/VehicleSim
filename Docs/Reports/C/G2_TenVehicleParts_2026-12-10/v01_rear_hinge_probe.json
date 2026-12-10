@@ -1,0 +1,104 @@
+{
+  "status": "FAIL",
+  "recommended": null,
+  "tests": [
+    {
+      "candidateX": -100.0,
+      "leftDelta": [
+        17.9678,
+        12.5812,
+        0.0
+      ],
+      "rightDelta": [
+        -12.8841,
+        9.0215,
+        0.0
+      ],
+      "outwardPass": false
+    },
+    {
+      "candidateX": -80.0,
+      "leftDelta": [
+        17.9678,
+        12.5812,
+        0.0
+      ],
+      "rightDelta": [
+        -12.8841,
+        9.0215,
+        0.0
+      ],
+      "outwardPass": false
+    },
+    {
+      "candidateX": -60.0,
+      "leftDelta": [
+        17.9678,
+        12.5812,
+        0.0
+      ],
+      "rightDelta": [
+        -12.8841,
+        9.0215,
+        0.0
+      ],
+      "outwardPass": false
+    },
+    {
+      "candidateX": -40.0,
+      "leftDelta": [
+        17.9678,
+        12.5812,
+        0.0
+      ],
+      "rightDelta": [
+        -12.8841,
+        9.0215,
+        0.0
+      ],
+      "outwardPass": false
+    },
+    {
+      "candidateX": -20.0,
+      "leftDelta": [
+        17.9678,
+        12.5812,
+        0.0
+      ],
+      "rightDelta": [
+        -12.8841,
+        9.0215,
+        0.0
+      ],
+      "outwardPass": false
+    },
+    {
+      "candidateX": 0.0,
+      "leftDelta": [
+        17.9678,
+        12.5812,
+        0.0
+      ],
+      "rightDelta": [
+        -12.8841,
+        9.0215,
+        0.0
+      ],
+      "outwardPass": false
+    },
+    {
+      "candidateX": 20.0,
+      "leftDelta": [
+        17.9678,
+        12.5812,
+        0.0
+      ],
+      "rightDelta": [
+        -12.8841,
+        9.0215,
+        0.0
+      ],
+      "outwardPass": false
+    }
+  ]
+}

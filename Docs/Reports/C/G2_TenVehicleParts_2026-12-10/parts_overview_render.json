@@ -1,0 +1,1350 @@
+{
+  "status": "PARTIAL",
+  "scope": "Visual overview of available G2 vehicle door and hood assets",
+  "levelStagingPath": "/Game/VehicleSim/Art/Vehicles/G2_PartsAudit/L_PartsOverview",
+  "levelSaved": false,
+  "vehicleCountRendered": 9,
+  "availableVehicleStatus": [
+    {
+      "vehicleId": "V01",
+      "status": "PASS",
+      "failures": [],
+      "parts": {
+        "<VehiclePartId.DOOR_FL: 1>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -1192.2737,
+            -1289.1209,
+            18.9867
+          ],
+          "centerAfterWorld": [
+            -1105.4576,
+            -1374.8652,
+            18.9867
+          ],
+          "centerDeltaWorld": [
+            86.8161,
+            -85.7443,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.0,
+            0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_FR: 2>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -1192.2736,
+            -1153.3155,
+            18.9867
+          ],
+          "centerAfterWorld": [
+            -1145.3348,
+            -1039.6489,
+            18.9867
+          ],
+          "centerDeltaWorld": [
+            46.9388,
+            113.6667,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            -0.0,
+            0.0,
+            -0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_RL: 3>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -1319.4536,
+            -1289.121,
+            18.9867
+          ],
+          "centerAfterWorld": [
+            -1236.0473,
+            -1369.9956,
+            18.9867
+          ],
+          "centerDeltaWorld": [
+            83.4063,
+            -80.8746,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.0,
+            0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_RR: 4>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -1319.4536,
+            -1143.7109,
+            18.9867
+          ],
+          "centerAfterWorld": [
+            -1266.8992,
+            -1041.2336,
+            18.9867
+          ],
+          "centerDeltaWorld": [
+            52.5544,
+            102.4773,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            -0.0,
+            0.0,
+            -0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.HOOD: 5>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -1126.1696,
+            -1272.6176,
+            64.0613
+          ],
+          "centerAfterWorld": [
+            -1109.8368,
+            -1272.6176,
+            72.5636
+          ],
+          "centerDeltaWorld": [
+            16.3328,
+            0.0,
+            8.5023
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.461749,
+            0.0,
+            0.887011
+          ]
+        }
+      }
+    },
+    {
+      "vehicleId": "V03",
+      "status": "PASS",
+      "failures": [],
+      "parts": {
+        "<VehiclePartId.DOOR_FL: 1>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -1249.4735,
+            324.9812,
+            26.7236
+          ],
+          "centerAfterWorld": [
+            -1169.3005,
+            209.7958,
+            26.7236
+          ],
+          "centerDeltaWorld": [
+            80.1731,
+            -115.1853,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.0,
+            0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_FR: 2>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -1249.3015,
+            427.7382,
+            26.7268
+          ],
+          "centerAfterWorld": [
+            -1213.6709,
+            573.8715,
+            26.7268
+          ],
+          "centerDeltaWorld": [
+            35.6306,
+            146.1333,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            -0.0,
+            0.0,
+            -0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_RL: 3>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -1333.1631,
+            325.412,
+            28.8765
+          ],
+          "centerAfterWorld": [
+            -1260.9453,
+            222.2743,
+            28.8765
+          ],
+          "centerDeltaWorld": [
+            72.2178,
+            -103.1377,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.0,
+            0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_RR: 4>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -1333.1631,
+            441.229,
+            28.8765
+          ],
+          "centerAfterWorld": [
+            -1292.2925,
+            566.3163,
+            28.8765
+          ],
+          "centerDeltaWorld": [
+            40.8707,
+            125.0873,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            -0.0,
+            0.0,
+            -0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.HOOD: 5>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -1125.9789,
+            311.6784,
+            32.6702
+          ],
+          "centerAfterWorld": [
+            -1070.4413,
+            311.6784,
+            61.5812
+          ],
+          "centerDeltaWorld": [
+            55.5375,
+            0.0,
+            28.911
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.461749,
+            0.0,
+            0.887011
+          ]
+        }
+      }
+    },
+    {
+      "vehicleId": "V04",
+      "status": "PASS",
+      "failures": [],
+      "parts": {
+        "<VehiclePartId.DOOR_FL: 1>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -1391.6624,
+            1077.5329,
+            54.898
+          ],
+          "centerAfterWorld": [
+            -1311.1288,
+            962.0791,
+            54.898
+          ],
+          "centerDeltaWorld": [
+            80.5337,
+            -115.4539,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.0,
+            0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_FR: 2>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -1392.01,
+            1270.7902,
+            54.898
+          ],
+          "centerAfterWorld": [
+            -1360.7802,
+            1420.6025,
+            54.898
+          ],
+          "centerDeltaWorld": [
+            31.2298,
+            149.8123,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            -0.0,
+            0.0,
+            -0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_RL: 3>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -1491.7792,
+            1096.0242,
+            55.0218
+          ],
+          "centerAfterWorld": [
+            -1425.9562,
+            1001.9028,
+            55.0218
+          ],
+          "centerDeltaWorld": [
+            65.823,
+            -94.1215,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.0,
+            0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_RR: 4>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -1492.2525,
+            1270.707,
+            55.0218
+          ],
+          "centerAfterWorld": [
+            -1457.3918,
+            1386.5873,
+            55.0218
+          ],
+          "centerDeltaWorld": [
+            34.8607,
+            115.8803,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            -0.0,
+            0.0,
+            -0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.HOOD: 5>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -1245.282,
+            1111.1765,
+            126.7669
+          ],
+          "centerAfterWorld": [
+            -1224.0462,
+            1111.1765,
+            135.2375
+          ],
+          "centerDeltaWorld": [
+            21.2358,
+            0.0,
+            8.4706
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.461749,
+            0.0,
+            0.887011
+          ]
+        }
+      }
+    },
+    {
+      "vehicleId": "V05",
+      "status": "FAIL",
+      "failures": [
+        "<VehiclePartId.DOOR_RL: 3>: mesh is hidden",
+        "<VehiclePartId.DOOR_RL: 3>: no visible transform",
+        "<VehiclePartId.DOOR_RR: 4>: mesh is hidden",
+        "<VehiclePartId.DOOR_RR: 4>: no visible transform",
+        "<VehiclePartId.HOOD: 5>: mesh is hidden",
+        "<VehiclePartId.HOOD: 5>: no visible transform"
+      ],
+      "parts": {
+        "<VehiclePartId.DOOR_FL: 1>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -29.8237,
+            -1307.0849,
+            21.4071
+          ],
+          "centerAfterWorld": [
+            77.9182,
+            -1416.0466,
+            21.4071
+          ],
+          "centerDeltaWorld": [
+            107.742,
+            -108.9618,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.0,
+            0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_FR: 2>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -29.8228,
+            -1137.8249,
+            21.4071
+          ],
+          "centerAfterWorld": [
+            35.7172,
+            -999.3143,
+            21.4071
+          ],
+          "centerDeltaWorld": [
+            65.54,
+            138.5106,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            -0.0,
+            0.0,
+            -0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_RL: 3>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            0.0,
+            -1200.0,
+            2.0
+          ],
+          "centerAfterWorld": [
+            0.0,
+            -1200.0,
+            2.0
+          ],
+          "centerDeltaWorld": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "visible": false,
+          "pivotRotation": [
+            0.0,
+            -0.0,
+            0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_RR: 4>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            0.0,
+            -1200.0,
+            2.0
+          ],
+          "centerAfterWorld": [
+            0.0,
+            -1200.0,
+            2.0
+          ],
+          "centerDeltaWorld": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "visible": false,
+          "pivotRotation": [
+            -0.0,
+            0.0,
+            -0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.HOOD: 5>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            0.0,
+            -1200.0,
+            2.0
+          ],
+          "centerAfterWorld": [
+            0.0,
+            -1200.0,
+            2.0
+          ],
+          "centerDeltaWorld": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "visible": false,
+          "pivotRotation": [
+            0.0,
+            -0.461749,
+            0.0,
+            0.887011
+          ]
+        }
+      }
+    },
+    {
+      "vehicleId": "V06",
+      "status": "PASS",
+      "failures": [],
+      "parts": {
+        "<VehiclePartId.DOOR_FL: 1>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            0.7225,
+            -499.6509,
+            106.7703
+          ],
+          "centerAfterWorld": [
+            91.8578,
+            -600.8377,
+            106.7703
+          ],
+          "centerDeltaWorld": [
+            91.1352,
+            -101.1868,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.0,
+            0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_FR: 2>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            0.7225,
+            -329.3169,
+            106.7704
+          ],
+          "centerAfterWorld": [
+            64.6369,
+            -209.0698,
+            106.7704
+          ],
+          "centerDeltaWorld": [
+            63.9144,
+            120.2471,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            -0.0,
+            0.0,
+            -0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_RL: 3>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -62.6292,
+            -499.569,
+            108.2626
+          ],
+          "centerAfterWorld": [
+            2.8086,
+            -541.4558,
+            108.2626
+          ],
+          "centerDeltaWorld": [
+            65.4378,
+            -41.8868,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.0,
+            0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_RR: 4>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -62.6292,
+            -347.1909,
+            108.2627
+          ],
+          "centerAfterWorld": [
+            -43.3904,
+            -272.9552,
+            108.2627
+          ],
+          "centerDeltaWorld": [
+            19.2388,
+            74.2357,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            -0.0,
+            0.0,
+            -0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.HOOD: 5>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            155.197,
+            -489.0908,
+            164.8282
+          ],
+          "centerAfterWorld": [
+            178.9498,
+            -489.0908,
+            177.1931
+          ],
+          "centerDeltaWorld": [
+            23.7528,
+            0.0,
+            12.3649
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.461749,
+            0.0,
+            0.887011
+          ]
+        }
+      }
+    },
+    {
+      "vehicleId": "V07",
+      "status": "PASS",
+      "failures": [],
+      "parts": {
+        "<VehiclePartId.DOOR_FL: 1>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -188.0099,
+            307.532,
+            27.3211
+          ],
+          "centerAfterWorld": [
+            -90.296,
+            202.1942,
+            27.3211
+          ],
+          "centerDeltaWorld": [
+            97.7138,
+            -105.3377,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.0,
+            0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_FR: 2>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -188.0097,
+            458.256,
+            27.321
+          ],
+          "centerAfterWorld": [
+            -122.4448,
+            586.1044,
+            27.321
+          ],
+          "centerDeltaWorld": [
+            65.5649,
+            127.8484,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            -0.0,
+            0.0,
+            -0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_RL: 3>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -273.5271,
+            307.6079,
+            29.2167
+          ],
+          "centerAfterWorld": [
+            -187.9061,
+            220.9367,
+            29.2167
+          ],
+          "centerDeltaWorld": [
+            85.621,
+            -86.6712,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.0,
+            0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_RR: 4>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -273.5271,
+            456.7839,
+            29.2167
+          ],
+          "centerAfterWorld": [
+            -221.367,
+            566.8846,
+            29.2167
+          ],
+          "centerDeltaWorld": [
+            52.1602,
+            110.1007,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            -0.0,
+            0.0,
+            -0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.HOOD: 5>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -62.673,
+            320.5446,
+            72.8345
+          ],
+          "centerAfterWorld": [
+            -40.0361,
+            320.5446,
+            84.6185
+          ],
+          "centerDeltaWorld": [
+            22.6369,
+            0.0,
+            11.784
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.461749,
+            0.0,
+            0.887011
+          ]
+        }
+      }
+    },
+    {
+      "vehicleId": "V08",
+      "status": "PASS",
+      "failures": [],
+      "parts": {
+        "<VehiclePartId.DOOR_FL: 1>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -42.4856,
+            1101.1205,
+            33.1182
+          ],
+          "centerAfterWorld": [
+            70.3277,
+            984.0053,
+            33.1182
+          ],
+          "centerDeltaWorld": [
+            112.8134,
+            -117.1153,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.0,
+            0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_FR: 2>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -42.4949,
+            1250.3202,
+            33.1182
+          ],
+          "centerAfterWorld": [
+            24.7137,
+            1399.5157,
+            33.1182
+          ],
+          "centerDeltaWorld": [
+            67.2087,
+            149.1954,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            -0.0,
+            0.0,
+            -0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_RL: 3>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -173.1677,
+            1114.1143,
+            23.2774
+          ],
+          "centerAfterWorld": [
+            -66.0111,
+            991.9542,
+            23.2774
+          ],
+          "centerDeltaWorld": [
+            107.1566,
+            -122.1601,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.0,
+            0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_RR: 4>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            -173.1786,
+            1247.5965,
+            23.2774
+          ],
+          "centerAfterWorld": [
+            -102.0634,
+            1395.0085,
+            23.2774
+          ],
+          "centerDeltaWorld": [
+            71.1152,
+            147.4119,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            -0.0,
+            0.0,
+            -0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.HOOD: 5>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            65.414,
+            1114.1516,
+            65.2118
+          ],
+          "centerAfterWorld": [
+            117.6843,
+            1114.1516,
+            82.7999
+          ],
+          "centerDeltaWorld": [
+            52.2703,
+            0.0,
+            17.5881
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.461749,
+            0.0,
+            0.887011
+          ]
+        }
+      }
+    },
+    {
+      "vehicleId": "V09",
+      "status": "PASS",
+      "failures": [],
+      "parts": {
+        "<VehiclePartId.DOOR_FL: 1>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            1138.7466,
+            -1309.1603,
+            46.7758
+          ],
+          "centerAfterWorld": [
+            1274.9121,
+            -1464.1143,
+            46.7758
+          ],
+          "centerDeltaWorld": [
+            136.1656,
+            -154.954,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.0,
+            0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_FR: 2>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            1138.5485,
+            -1140.9123,
+            46.7759
+          ],
+          "centerAfterWorld": [
+            1225.1332,
+            -950.964,
+            46.7759
+          ],
+          "centerDeltaWorld": [
+            86.5847,
+            189.9483,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            -0.0,
+            0.0,
+            -0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_RL: 3>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            1111.9543,
+            -1296.9985,
+            46.7764
+          ],
+          "centerAfterWorld": [
+            1189.3107,
+            -1376.61,
+            46.7764
+          ],
+          "centerDeltaWorld": [
+            77.3564,
+            -79.6115,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.0,
+            0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_RR: 4>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            1112.1381,
+            -1149.639,
+            46.7761
+          ],
+          "centerAfterWorld": [
+            1141.4407,
+            -1036.6625,
+            46.7761
+          ],
+          "centerDeltaWorld": [
+            29.3026,
+            112.9765,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            -0.0,
+            0.0,
+            -0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.HOOD: 5>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            1316.0822,
+            -1286.5432,
+            63.4415
+          ],
+          "centerAfterWorld": [
+            1378.0398,
+            -1286.5432,
+            94.2351
+          ],
+          "centerDeltaWorld": [
+            61.9576,
+            0.0,
+            30.7936
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.461749,
+            0.0,
+            0.887011
+          ]
+        }
+      }
+    },
+    {
+      "vehicleId": "V10",
+      "status": "PASS",
+      "failures": [],
+      "parts": {
+        "<VehiclePartId.DOOR_FL: 1>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            1120.1642,
+            -520.824,
+            32.6967
+          ],
+          "centerAfterWorld": [
+            1295.0192,
+            -744.5267,
+            32.6967
+          ],
+          "centerDeltaWorld": [
+            174.8549,
+            -223.7027,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.0,
+            0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_FR: 2>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            1120.1643,
+            -312.0803,
+            32.6967
+          ],
+          "centerAfterWorld": [
+            1264.0992,
+            -66.7273,
+            32.6967
+          ],
+          "centerDeltaWorld": [
+            143.935,
+            245.353,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            -0.0,
+            0.0,
+            -0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_RL: 3>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            1024.3983,
+            -499.108,
+            32.7587
+          ],
+          "centerAfterWorld": [
+            1087.4071,
+            -584.986,
+            32.7587
+          ],
+          "centerDeltaWorld": [
+            63.0088,
+            -85.878,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.0,
+            0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.DOOR_RR: 4>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            1024.3983,
+            -307.4427,
+            32.3827
+          ],
+          "centerAfterWorld": [
+            1081.2516,
+            -217.2545,
+            32.3827
+          ],
+          "centerDeltaWorld": [
+            56.8533,
+            90.1882,
+            0.0
+          ],
+          "visible": true,
+          "pivotRotation": [
+            -0.0,
+            0.0,
+            -0.573576,
+            0.819152
+          ]
+        },
+        "<VehiclePartId.HOOD: 5>": {
+          "available": true,
+          "opened": true,
+          "current": 1.0,
+          "centerBeforeWorld": [
+            1272.4492,
+            -513.2244,
+            58.9844
+          ],
+          "centerAfterWorld": [
+            1357.1696,
+            -513.2244,
+            102.1971
+          ],
+          "centerDeltaWorld": [
+            84.7205,
+            0.0,
+            43.2127
+          ],
+          "visible": true,
+          "pivotRotation": [
+            0.0,
+            -0.461749,
+            0.0,
+            0.887011
+          ]
+        }
+      }
+    }
+  ],
+  "completeVehicles": [
+    "V01",
+    "V03",
+    "V04",
+    "V06",
+    "V07",
+    "V08",
+    "V09",
+    "V10"
+  ],
+  "incompleteVehicles": [
+    "V05"
+  ],
+  "missingVehicles": [
+    {
+      "vehicleId": "V02",
+      "reason": "Formal blueprint, profile, and vehicle assets do not exist"
+    }
+  ],
+  "tenVehicleTaskComplete": false,
+  "note": "Screenshot is honest evidence of the current asset state. It does not mark the ten-vehicle task as complete.",
+  "images": [
+    {
+      "view": "front_left",
+      "outputPath": "C:\\Users\\mali\\.codex\\worktrees\\g2-v03-s01-physics\\VehicleSim\\Docs\\Images\\C\\G2_TenVehicleParts_2026-12-10\\G2_parts_overview_front_left.png",
+      "exported": true,
+      "cameraLocationCm": [
+        3700.0,
+        -3900.0,
+        2700.0
+      ],
+      "cameraTargetCm": [
+        -100.0,
+        0.0,
+        90.0
+      ],
+      "fov": 43.0
+    },
+    {
+      "view": "front_right",
+      "outputPath": "C:\\Users\\mali\\.codex\\worktrees\\g2-v03-s01-physics\\VehicleSim\\Docs\\Images\\C\\G2_TenVehicleParts_2026-12-10\\G2_parts_overview_front_right.png",
+      "exported": true,
+      "cameraLocationCm": [
+        3700.0,
+        3900.0,
+        2700.0
+      ],
+      "cameraTargetCm": [
+        -100.0,
+        0.0,
+        90.0
+      ],
+      "fov": 43.0
+    }
+  ],
+  "annotatedImage": "C:\\Users\\mali\\.codex\\worktrees\\g2-v03-s01-physics\\VehicleSim\\Docs\\Images\\C\\G2_TenVehicleParts_2026-12-10\\G2_parts_overview_front_left_annotated.png"
+}

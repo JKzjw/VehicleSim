@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V01",
+  "targetPivotX": -20.0,
+  "saved": true,
+  "failures": [],
+  "results": [
+    {
+      "side": "L",
+      "pivotBefore": [
+        -119.4536,
+        -70.0,
+        82.0
+      ],
+      "pivotAfter": [
+        -20.0,
+        -70.0,
+        82.0
+      ],
+      "meshBefore": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "meshAfter": [
+        -99.4536,
+        0.0,
+        0.0
+      ],
+      "compensation": [
+        -99.4536,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "side": "R",
+      "pivotBefore": [
+        -119.4536,
+        70.0,
+        82.0
+      ],
+      "pivotAfter": [
+        -20.0,
+        70.0,
+        82.0
+      ],
+      "meshBefore": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "meshAfter": [
+        -99.4536,
+        0.0,
+        0.0
+      ],
+      "compensation": [
+        -99.4536,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

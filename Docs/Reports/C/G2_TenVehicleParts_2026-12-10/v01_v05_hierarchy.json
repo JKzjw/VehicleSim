@@ -1,0 +1,574 @@
+{
+  "vehicles": [
+    {
+      "vehicleId": "V01",
+      "parts": {
+        "Door_FL": {
+          "meshMissing": false,
+          "meshVisible": true,
+          "meshParent": "Hinge_Door_FL",
+          "meshRelativeTransform": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "meshBoundsCenterWorld": [
+            [
+              7.7263,
+              -89.1209,
+              10016.9867
+            ],
+            [
+              0.0,
+              23.3508,
+              40.8802
+            ]
+          ],
+          "pivot": "Hinge_Door_FL",
+          "pivotExists": true,
+          "pivotParent": "VisualRoot",
+          "pivotRelativeTransform": {
+            "location": [
+              112.3621,
+              -70.0,
+              82.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "Door_FR": {
+          "meshMissing": false,
+          "meshVisible": true,
+          "meshParent": "Hinge_Door_FR",
+          "meshRelativeTransform": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "meshBoundsCenterWorld": [
+            [
+              7.7264,
+              46.6845,
+              10016.9867
+            ],
+            [
+              0.0,
+              19.1563,
+              40.8802
+            ]
+          ],
+          "pivot": "Hinge_Door_FR",
+          "pivotExists": true,
+          "pivotParent": "VisualRoot",
+          "pivotRelativeTransform": {
+            "location": [
+              112.3622,
+              70.0,
+              82.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "Door_RL": {
+          "meshMissing": false,
+          "meshVisible": true,
+          "meshParent": "Hinge_Door_RL",
+          "meshRelativeTransform": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "meshBoundsCenterWorld": [
+            [
+              -119.4536,
+              -89.121,
+              10016.9867
+            ],
+            [
+              141.7284,
+              13.7463,
+              40.7062
+            ]
+          ],
+          "pivot": "Hinge_Door_RL",
+          "pivotExists": true,
+          "pivotParent": "VisualRoot",
+          "pivotRelativeTransform": {
+            "location": [
+              -119.4536,
+              -70.0,
+              82.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "Door_RR": {
+          "meshMissing": false,
+          "meshVisible": true,
+          "meshParent": "Hinge_Door_RR",
+          "meshRelativeTransform": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "meshBoundsCenterWorld": [
+            [
+              -119.4536,
+              56.2891,
+              10016.9867
+            ],
+            [
+              141.7284,
+              19.1563,
+              40.7061
+            ]
+          ],
+          "pivot": "Hinge_Door_RR",
+          "pivotExists": true,
+          "pivotParent": "VisualRoot",
+          "pivotRelativeTransform": {
+            "location": [
+              -119.4536,
+              70.0,
+              82.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "Hood": {
+          "meshMissing": false,
+          "meshVisible": true,
+          "meshParent": "Hinge_Hood",
+          "meshRelativeTransform": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "meshBoundsCenterWorld": [
+            [
+              73.8304,
+              -72.6176,
+              10062.0613
+            ],
+            [
+              124.5936,
+              72.6,
+              11.4772
+            ]
+          ],
+          "pivot": "Hinge_Hood",
+          "pivotExists": true,
+          "pivotParent": "VisualRoot",
+          "pivotRelativeTransform": {
+            "location": [
+              73.8304,
+              -0.0176,
+              82.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "vehicleId": "V05",
+      "parts": {
+        "Door_FL": {
+          "meshMissing": false,
+          "meshVisible": true,
+          "meshParent": "Hinge_Door_FL",
+          "meshRelativeTransform": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "meshBoundsCenterWorld": [
+            [
+              -29.8237,
+              -107.0849,
+              11019.4071
+            ],
+            [
+              0.0,
+              22.4549,
+              42.6589
+            ]
+          ],
+          "pivot": "Hinge_Door_FL",
+          "pivotExists": true,
+          "pivotParent": "VisualRoot",
+          "pivotRelativeTransform": {
+            "location": [
+              101.854,
+              -84.63,
+              62.066
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "Door_FR": {
+          "meshMissing": false,
+          "meshVisible": true,
+          "meshParent": "Hinge_Door_FR",
+          "meshRelativeTransform": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "meshBoundsCenterWorld": [
+            [
+              -29.8228,
+              62.1751,
+              11019.4071
+            ],
+            [
+              0.0,
+              22.4549,
+              42.6589
+            ]
+          ],
+          "pivot": "Hinge_Door_FR",
+          "pivotExists": true,
+          "pivotParent": "VisualRoot",
+          "pivotRelativeTransform": {
+            "location": [
+              101.854,
+              84.63,
+              62.066
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "Door_RL": {
+          "meshMissing": false,
+          "meshVisible": false,
+          "meshParent": "Hinge_Door_RL",
+          "meshRelativeTransform": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "meshBoundsCenterWorld": [
+            [
+              0.0,
+              0.0,
+              11000.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "pivot": "Hinge_Door_RL",
+          "pivotExists": true,
+          "pivotParent": "VisualRoot",
+          "pivotRelativeTransform": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "Door_RR": {
+          "meshMissing": false,
+          "meshVisible": false,
+          "meshParent": "Hinge_Door_RR",
+          "meshRelativeTransform": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "meshBoundsCenterWorld": [
+            [
+              0.0,
+              0.0,
+              11000.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "pivot": "Hinge_Door_RR",
+          "pivotExists": true,
+          "pivotParent": "VisualRoot",
+          "pivotRelativeTransform": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "Hood": {
+          "meshMissing": false,
+          "meshVisible": false,
+          "meshParent": "Hinge_Hood",
+          "meshRelativeTransform": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "meshBoundsCenterWorld": [
+            [
+              0.0,
+              0.0,
+              11000.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "pivot": "Hinge_Hood",
+          "pivotExists": true,
+          "pivotParent": "VisualRoot",
+          "pivotRelativeTransform": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

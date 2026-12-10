@@ -1,0 +1,1951 @@
+{
+  "status": "PASS",
+  "scope": "Persist four-door and hood hinge behavior on available vehicles",
+  "vehicleCount": 9,
+  "failures": [],
+  "vehicles": [
+    {
+      "vehicleId": "V01",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V01",
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V01",
+      "status": "PASS",
+      "failures": [],
+      "partsBefore": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -62.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 62.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -58.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 58.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": -58.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 58.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "partsAfter": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": -55.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 58.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "profileLinkedToBlueprint": true
+    },
+    {
+      "vehicleId": "V03",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V03",
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V03",
+      "status": "PASS",
+      "failures": [],
+      "partsBefore": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": -65.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 80.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "partsAfter": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": -55.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 80.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "profileLinkedToBlueprint": true
+    },
+    {
+      "vehicleId": "V04",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V04",
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V04",
+      "status": "PASS",
+      "failures": [],
+      "partsBefore": [],
+      "partsAfter": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": -55.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 80.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "profileLinkedToBlueprint": true
+    },
+    {
+      "vehicleId": "V05",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V05",
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V05",
+      "status": "PASS",
+      "failures": [],
+      "partsBefore": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -60.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 60.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 55.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": false
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": false
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": false
+        }
+      ],
+      "partsAfter": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": -55.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 55.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "profileLinkedToBlueprint": true
+    },
+    {
+      "vehicleId": "V06",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V06",
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V06",
+      "status": "PASS",
+      "failures": [],
+      "partsBefore": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.SLIDER: 2>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.SLIDER: 2>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 55.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 80.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "partsAfter": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": -55.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 80.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "profileLinkedToBlueprint": true
+    },
+    {
+      "vehicleId": "V07",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V07",
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V07",
+      "status": "PASS",
+      "failures": [],
+      "partsBefore": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 55.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 80.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "partsAfter": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": -55.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 80.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "profileLinkedToBlueprint": true
+    },
+    {
+      "vehicleId": "V08",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V08",
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V08",
+      "status": "PASS",
+      "failures": [],
+      "partsBefore": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": -55.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 80.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "partsAfter": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": -55.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 80.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "profileLinkedToBlueprint": true
+    },
+    {
+      "vehicleId": "V09",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V09",
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V09",
+      "status": "PASS",
+      "failures": [],
+      "partsBefore": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 55.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 80.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "partsAfter": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": -55.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 80.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "profileLinkedToBlueprint": true
+    },
+    {
+      "vehicleId": "V10",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V10",
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V10",
+      "status": "PASS",
+      "failures": [],
+      "partsBefore": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 55.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 80.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "partsAfter": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": -55.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 80.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "profileLinkedToBlueprint": true
+    }
+  ]
+}

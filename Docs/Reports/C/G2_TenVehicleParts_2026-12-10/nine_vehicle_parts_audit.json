@@ -1,0 +1,1025 @@
+{
+  "status": "FAIL",
+  "scope": "G2 ten-vehicle four-door and hood audit",
+  "expectedVehicleIds": [
+    "V01",
+    "V02",
+    "V03",
+    "V04",
+    "V05",
+    "V06",
+    "V07",
+    "V08",
+    "V09",
+    "V10"
+  ],
+  "availableVehicleIds": [
+    "V01",
+    "V03",
+    "V04",
+    "V05",
+    "V06",
+    "V07",
+    "V08",
+    "V09",
+    "V10"
+  ],
+  "availableVehiclesTested": 9,
+  "availableVehiclesPassed": 7,
+  "allAvailableVehiclesPassed": false,
+  "missingVehicleId": "V02",
+  "missingVehicle": {
+    "blueprintMissing": true,
+    "profileMissing": true
+  },
+  "tenVehicleAuditComplete": false,
+  "vehicles": [
+    {
+      "vehicleId": "V01",
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V01",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V01",
+      "status": "FAIL",
+      "failures": [
+        "<VehiclePartId.DOOR_RL: 3>: outward displacement wrong dY=12.5812, expected sign -1"
+      ],
+      "partResults": {
+        "<VehiclePartId.DOOR_FL: 1>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            86.8161,
+            -85.7443,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": 70.0,
+            "enabled": true,
+            "componentName": "Door_FL"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_FR: 2>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            46.9388,
+            113.6667,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": -70.0,
+            "enabled": true,
+            "componentName": "Door_FR"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_RL: 3>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            17.9678,
+            12.5812,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": 70.0,
+            "enabled": true,
+            "componentName": "Door_RL"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_RR: 4>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            -12.8841,
+            9.0215,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": -70.0,
+            "enabled": true,
+            "componentName": "Door_RR"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.HOOD: 5>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 55.0,
+          "centerDisplacementVehicleCm": [
+            16.3328,
+            0.0,
+            8.5023
+          ],
+          "centerRiseCm": 8.5023,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Y: 1>",
+            "maxAngleDegrees": -55.0,
+            "enabled": true,
+            "componentName": "Hood"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        }
+      }
+    },
+    {
+      "vehicleId": "V03",
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V03",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V03",
+      "status": "PASS",
+      "failures": [],
+      "partResults": {
+        "<VehiclePartId.DOOR_FL: 1>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            80.1731,
+            -115.1853,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": 70.0,
+            "enabled": true,
+            "componentName": "Door_FL"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_FR: 2>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            35.6306,
+            146.1333,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": -70.0,
+            "enabled": true,
+            "componentName": "Door_FR"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_RL: 3>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            72.2178,
+            -103.1377,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": 70.0,
+            "enabled": true,
+            "componentName": "Door_RL"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_RR: 4>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            40.8707,
+            125.0873,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": -70.0,
+            "enabled": true,
+            "componentName": "Door_RR"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.HOOD: 5>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 55.0,
+          "centerDisplacementVehicleCm": [
+            55.5375,
+            0.0,
+            28.911
+          ],
+          "centerRiseCm": 28.911,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Y: 1>",
+            "maxAngleDegrees": -55.0,
+            "enabled": true,
+            "componentName": "Hood"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        }
+      }
+    },
+    {
+      "vehicleId": "V04",
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V04",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V04",
+      "status": "PASS",
+      "failures": [],
+      "partResults": {
+        "<VehiclePartId.DOOR_FL: 1>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            80.5337,
+            -115.4539,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": 70.0,
+            "enabled": true,
+            "componentName": "Door_FL"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_FR: 2>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            31.2298,
+            149.8123,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": -70.0,
+            "enabled": true,
+            "componentName": "Door_FR"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_RL: 3>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            65.823,
+            -94.1215,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": 70.0,
+            "enabled": true,
+            "componentName": "Door_RL"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_RR: 4>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            34.8607,
+            115.8803,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": -70.0,
+            "enabled": true,
+            "componentName": "Door_RR"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.HOOD: 5>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 55.0,
+          "centerDisplacementVehicleCm": [
+            21.2358,
+            0.0,
+            8.4706
+          ],
+          "centerRiseCm": 8.4706,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Y: 1>",
+            "maxAngleDegrees": -55.0,
+            "enabled": true,
+            "componentName": "Hood"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        }
+      }
+    },
+    {
+      "vehicleId": "V05",
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V05",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V05",
+      "status": "FAIL",
+      "failures": [
+        "<VehiclePartId.DOOR_RL: 3>: outward displacement wrong dY=0.0000, expected sign -1",
+        "<VehiclePartId.DOOR_RR: 4>: outward displacement wrong dY=0.0000, expected sign +1",
+        "<VehiclePartId.HOOD: 5>: upward center rise 0.0000 <= 3 cm"
+      ],
+      "partResults": {
+        "<VehiclePartId.DOOR_FL: 1>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            107.742,
+            -108.9618,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": 70.0,
+            "enabled": true,
+            "componentName": "Door_FL"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_FR: 2>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            65.54,
+            138.5106,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": -70.0,
+            "enabled": true,
+            "componentName": "Door_FR"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_RL: 3>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": 70.0,
+            "enabled": true,
+            "componentName": "Door_RL"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_RR: 4>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": -70.0,
+            "enabled": true,
+            "componentName": "Door_RR"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.HOOD: 5>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 55.0,
+          "centerDisplacementVehicleCm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Y: 1>",
+            "maxAngleDegrees": -55.0,
+            "enabled": true,
+            "componentName": "Hood"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        }
+      }
+    },
+    {
+      "vehicleId": "V06",
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V06",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V06",
+      "status": "PASS",
+      "failures": [],
+      "partResults": {
+        "<VehiclePartId.DOOR_FL: 1>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            91.1352,
+            -101.1868,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": 70.0,
+            "enabled": true,
+            "componentName": "Door_FL"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_FR: 2>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            63.9144,
+            120.2471,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": -70.0,
+            "enabled": true,
+            "componentName": "Door_FR"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_RL: 3>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            65.4378,
+            -41.8868,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": 70.0,
+            "enabled": true,
+            "componentName": "Door_RL"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_RR: 4>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            19.2388,
+            74.2357,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": -70.0,
+            "enabled": true,
+            "componentName": "Door_RR"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.HOOD: 5>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 55.0,
+          "centerDisplacementVehicleCm": [
+            23.7528,
+            0.0,
+            12.3649
+          ],
+          "centerRiseCm": 12.3649,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Y: 1>",
+            "maxAngleDegrees": -55.0,
+            "enabled": true,
+            "componentName": "Hood"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        }
+      }
+    },
+    {
+      "vehicleId": "V07",
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V07",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V07",
+      "status": "PASS",
+      "failures": [],
+      "partResults": {
+        "<VehiclePartId.DOOR_FL: 1>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            97.7138,
+            -105.3377,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": 70.0,
+            "enabled": true,
+            "componentName": "Door_FL"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_FR: 2>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            65.5649,
+            127.8484,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": -70.0,
+            "enabled": true,
+            "componentName": "Door_FR"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_RL: 3>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            85.621,
+            -86.6712,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": 70.0,
+            "enabled": true,
+            "componentName": "Door_RL"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_RR: 4>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            52.1602,
+            110.1007,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": -70.0,
+            "enabled": true,
+            "componentName": "Door_RR"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.HOOD: 5>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 55.0,
+          "centerDisplacementVehicleCm": [
+            22.6369,
+            0.0,
+            11.784
+          ],
+          "centerRiseCm": 11.784,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Y: 1>",
+            "maxAngleDegrees": -55.0,
+            "enabled": true,
+            "componentName": "Hood"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        }
+      }
+    },
+    {
+      "vehicleId": "V08",
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V08",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V08",
+      "status": "PASS",
+      "failures": [],
+      "partResults": {
+        "<VehiclePartId.DOOR_FL: 1>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            112.8134,
+            -117.1153,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": 70.0,
+            "enabled": true,
+            "componentName": "Door_FL"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_FR: 2>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            67.2087,
+            149.1954,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": -70.0,
+            "enabled": true,
+            "componentName": "Door_FR"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_RL: 3>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            107.1566,
+            -122.1601,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": 70.0,
+            "enabled": true,
+            "componentName": "Door_RL"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_RR: 4>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            71.1152,
+            147.4119,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": -70.0,
+            "enabled": true,
+            "componentName": "Door_RR"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.HOOD: 5>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 55.0,
+          "centerDisplacementVehicleCm": [
+            52.2703,
+            0.0,
+            17.5881
+          ],
+          "centerRiseCm": 17.5881,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Y: 1>",
+            "maxAngleDegrees": -55.0,
+            "enabled": true,
+            "componentName": "Hood"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        }
+      }
+    },
+    {
+      "vehicleId": "V09",
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V09",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V09",
+      "status": "PASS",
+      "failures": [],
+      "partResults": {
+        "<VehiclePartId.DOOR_FL: 1>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            136.1656,
+            -154.954,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": 70.0,
+            "enabled": true,
+            "componentName": "Door_FL"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_FR: 2>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            86.5847,
+            189.9483,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": -70.0,
+            "enabled": true,
+            "componentName": "Door_FR"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_RL: 3>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            77.3564,
+            -79.6115,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": 70.0,
+            "enabled": true,
+            "componentName": "Door_RL"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_RR: 4>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            29.3026,
+            112.9765,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": -70.0,
+            "enabled": true,
+            "componentName": "Door_RR"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.HOOD: 5>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 55.0,
+          "centerDisplacementVehicleCm": [
+            61.9576,
+            0.0,
+            30.7936
+          ],
+          "centerRiseCm": 30.7936,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Y: 1>",
+            "maxAngleDegrees": -55.0,
+            "enabled": true,
+            "componentName": "Hood"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        }
+      }
+    },
+    {
+      "vehicleId": "V10",
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V10",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V10",
+      "status": "PASS",
+      "failures": [],
+      "partResults": {
+        "<VehiclePartId.DOOR_FL: 1>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            174.8549,
+            -223.7027,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": 70.0,
+            "enabled": true,
+            "componentName": "Door_FL"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_FR: 2>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            143.935,
+            245.353,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": -70.0,
+            "enabled": true,
+            "componentName": "Door_FR"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_RL: 3>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            63.0088,
+            -85.878,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": 70.0,
+            "enabled": true,
+            "componentName": "Door_RL"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.DOOR_RR: 4>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 70.0,
+          "centerDisplacementVehicleCm": [
+            56.8533,
+            90.1882,
+            0.0
+          ],
+          "centerRiseCm": 0.0,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Z: 2>",
+            "maxAngleDegrees": -70.0,
+            "enabled": true,
+            "componentName": "Door_RR"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        },
+        "<VehiclePartId.HOOD: 5>": {
+          "setTargetAccepted": true,
+          "current": 1.0,
+          "rotationDeltaDegrees": 55.0,
+          "centerDisplacementVehicleCm": [
+            84.7205,
+            0.0,
+            43.2127
+          ],
+          "centerRiseCm": 43.2127,
+          "profile": {
+            "motionType": "<VehiclePartMotionType.HINGE: 1>",
+            "motionAxis": "<VehicleMotionAxis.Y: 1>",
+            "maxAngleDegrees": -55.0,
+            "enabled": true,
+            "componentName": "Hood"
+          },
+          "resetCurrent": 0.0,
+          "resetRotationDeltaDegrees": 0.0
+        }
+      }
+    }
+  ]
+}
