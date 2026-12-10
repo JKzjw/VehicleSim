@@ -1,0 +1,186 @@
+{
+  "status": "PASS",
+  "checks": {
+    "v03ProfileConfigured": true,
+    "v03BlueprintHas12Parts": true,
+    "v03ThreeLods": true,
+    "v03PhysicsCollisionBinding": true,
+    "v03CollisionProxy48Triangles": true,
+    "v03NoEmptyMaterialSlots": true,
+    "v03Registered": true,
+    "s01ProfileConfigured": true,
+    "s01Registered": true,
+    "s01LevelAssetPresent": true,
+    "vehicleIdsUnique": true,
+    "sceneIdsUnique": true
+  },
+  "vehicleProfile": {
+    "path": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V03.DA_VehicleProfile_V03",
+    "assetId": "V03",
+    "displayName": "Volkswagen Golf GTI 2025",
+    "vehicleClass": "Hatchback",
+    "owner": "A",
+    "enabled": true,
+    "status": "<VehicleAssetStatus.PENDING_REVIEW: 1>",
+    "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V03.BP_Vehicle_V03_C",
+    "bodyMesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Body.SM_V03_Body",
+    "physicsProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V03.DA_VehiclePhysics_V03",
+    "partCount": 12
+  },
+  "sceneProfile": {
+    "path": "/Game/VehicleSim/Data/Scenes/DA_SceneProfile_S01.DA_SceneProfile_S01",
+    "sceneId": "S01",
+    "displayName": "S01 Underground Garage",
+    "sceneType": "<VehicleSceneType.INDOOR: 0>",
+    "owner": "A",
+    "level": "/Game/VehicleSim/Art/Scenes/S01_Garage/L_S01_Garage.L_S01_Garage",
+    "defaultSpawnTag": "S01_Spawn_Vehicle_A",
+    "spawnPointTags": [
+      "S01_Spawn_Vehicle_A",
+      "S01_Spawn_Vehicle_B"
+    ],
+    "defaultVehicleIds": [
+      "V01",
+      "V03"
+    ],
+    "lightingProfile": "S01_Indoor",
+    "collisionProfile": "EnvironmentStatic",
+    "enabled": true,
+    "status": "<VehicleAssetStatus.PENDING_REVIEW: 1>"
+  },
+  "vehicleValidation": {
+    "path": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V03.BP_Vehicle_V03",
+    "componentCount": 12,
+    "components": {
+      "BODY": {
+        "componentName": "Body",
+        "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Body.SM_V03_Body",
+        "materialSlots": 51,
+        "emptyMaterialSlots": 0,
+        "lodCount": 3
+      },
+      "DOOR_FL": {
+        "componentName": "Door_FL",
+        "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Door_FL.SM_V03_Door_FL",
+        "materialSlots": 12,
+        "emptyMaterialSlots": 0,
+        "lodCount": 3
+      },
+      "DOOR_FR": {
+        "componentName": "Door_FR",
+        "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Door_FR.SM_V03_Door_FR",
+        "materialSlots": 12,
+        "emptyMaterialSlots": 0,
+        "lodCount": 3
+      },
+      "DOOR_RL": {
+        "componentName": "Door_RL",
+        "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Door_RL.SM_V03_Door_RL",
+        "materialSlots": 9,
+        "emptyMaterialSlots": 0,
+        "lodCount": 3
+      },
+      "DOOR_RR": {
+        "componentName": "Door_RR",
+        "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Door_RR.SM_V03_Door_RR",
+        "materialSlots": 9,
+        "emptyMaterialSlots": 0,
+        "lodCount": 3
+      },
+      "HOOD": {
+        "componentName": "Hood",
+        "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Hood.SM_V03_Hood",
+        "materialSlots": 9,
+        "emptyMaterialSlots": 0,
+        "lodCount": 3
+      },
+      "TRUNK": {
+        "componentName": "Trunk",
+        "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Trunk.SM_V03_Trunk",
+        "materialSlots": 12,
+        "emptyMaterialSlots": 0,
+        "lodCount": 3
+      },
+      "WHEEL_FL": {
+        "componentName": "Wheel_FL",
+        "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Wheel_FL.SM_V03_Wheel_FL",
+        "materialSlots": 2,
+        "emptyMaterialSlots": 0,
+        "lodCount": 3
+      },
+      "WHEEL_FR": {
+        "componentName": "Wheel_FR",
+        "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Wheel_FR.SM_V03_Wheel_FR",
+        "materialSlots": 2,
+        "emptyMaterialSlots": 0,
+        "lodCount": 3
+      },
+      "WHEEL_RL": {
+        "componentName": "Wheel_RL",
+        "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Wheel_RL.SM_V03_Wheel_RL",
+        "materialSlots": 2,
+        "emptyMaterialSlots": 0,
+        "lodCount": 3
+      },
+      "WHEEL_RR": {
+        "componentName": "Wheel_RR",
+        "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_Wheel_RR.SM_V03_Wheel_RR",
+        "materialSlots": 2,
+        "emptyMaterialSlots": 0,
+        "lodCount": 3
+      },
+      "STEERING_WHEEL": {
+        "componentName": "SteeringWheel",
+        "mesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Meshes/SM_V03_SteeringWheel.SM_V03_SteeringWheel",
+        "materialSlots": 5,
+        "emptyMaterialSlots": 0,
+        "lodCount": 3
+      }
+    },
+    "emptyMaterialSlots": [],
+    "allPartsHaveThreeLods": true,
+    "lodCounts": {
+      "BODY": 3,
+      "DOOR_FL": 3,
+      "DOOR_FR": 3,
+      "DOOR_RL": 3,
+      "DOOR_RR": 3,
+      "HOOD": 3,
+      "TRUNK": 3,
+      "WHEEL_FL": 3,
+      "WHEEL_FR": 3,
+      "WHEEL_RL": 3,
+      "WHEEL_RR": 3,
+      "STEERING_WHEEL": 3
+    },
+    "collisionBinding": "PhysicsProfile.ChassisCollisionMesh",
+    "collisionMesh": "/Game/VehicleSim/Art/Vehicles/V03_Hatchback/Collision/SM_V03_Collision.SM_V03_Collision",
+    "collisionTriangles": 48
+  },
+  "sceneAssetValidation": {
+    "level": "/Game/VehicleSim/Art/Scenes/S01_Garage/L_S01_Garage",
+    "assetPresent": true
+  },
+  "registryVehicleIds": [
+    "V01",
+    "V03",
+    "V04",
+    "V05",
+    "V06",
+    "V07",
+    "V08",
+    "V09",
+    "V10"
+  ],
+  "registrySceneIds": [
+    "S01",
+    "S03",
+    "S04",
+    "S05"
+  ],
+  "defaultVehicleAssumption": [
+    "V01",
+    "V03"
+  ],
+  "runtimeBoundary": "Registry persistence and asset existence are verified here. Direct S01 level loading is checked in the separate verify pass. Cross-level GameInstance switching, spawned vehicle physics, collision, and reset remain for C PIE acceptance."
+}

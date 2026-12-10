@@ -68,8 +68,9 @@
     "materials": "PASS",
     "spawnsAndCameras": "PASS",
     "ueLevel": "PASS",
-    "sceneManager": "PENDING_A",
+    "sceneManager": "PASS",
     "collisionAndPhysicsPIE": "PENDING_C"
   },
-  "status": "B_BLENDER_UE_PASS_INTEGRATION_PENDING"
+  "aIntegrationEvidence": "Docs/Reports/A/S01_SpawnTagFix_2026-12-10.json",
+  "status": "A_SCENE_INTEGRATION_PASS_C_PHYSICS_PENDING"
 }

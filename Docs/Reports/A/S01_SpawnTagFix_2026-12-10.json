@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "level": "/Game/VehicleSim/Art/Scenes/S01_Garage/L_S01_Garage",
+  "spawns": [
+    {
+      "label": "S01_Spawn_Vehicle_A",
+      "class": "PlayerStart",
+      "tagsBefore": [],
+      "tagsAfter": [
+        "S01_Spawn_Vehicle_A"
+      ],
+      "changed": true
+    },
+    {
+      "label": "S01_Spawn_Vehicle_B",
+      "class": "PlayerStart",
+      "tagsBefore": [],
+      "tagsAfter": [
+        "S01_Spawn_Vehicle_B"
+      ],
+      "changed": true
+    }
+  ]
+}
