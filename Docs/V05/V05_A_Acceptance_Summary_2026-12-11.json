@@ -10,7 +10,9 @@
     "baseBranch": "feat/a-v02-impala-ue-20261211",
     "baseCommit": "ef26fa49159b75441b5b044072a98d47595d29bb",
     "branch": "feat/a-v05-maserati-integration",
-    "mergeCommit": "ea81a30cc7cd1b604e190e88e0ff7baebcb03d29"
+    "mergeCommit": "ea81a30cc7cd1b604e190e88e0ff7baebcb03d29",
+    "profileRepairCommit": "d48b35c78ce6e0f50fc34ed72d3fb9daed46d4a3",
+    "branchHead": "d48b35c78ce6e0f50fc34ed72d3fb9daed46d4a3"
   },
   "checks": {
     "parts12Of12": true,
