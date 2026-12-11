@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "testKind": "s01_s05_scene_switch_with_vehicle_spawn",
+  "route": ["S01", "S02", "S03", "S04", "S05", "S01"],
+  "vehicleId": "V04",
+  "s02CameraCount": 5,
+  "s02SpawnTag": "S02_Spawn_Vehicle_A",
+  "finalPreviousSceneResidualActors": 0,
+  "detail": "S01 -> S02 -> S03 -> S04 -> S05 -> S01 scene switch passed."
+}

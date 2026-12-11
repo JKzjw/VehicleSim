@@ -1,0 +1,40 @@
+{
+  "assetId": "V05",
+  "displayName": "2004 Maserati Quattroporte (M139)",
+  "status": "A_INTEGRATION_PASS",
+  "bSource": {
+    "branch": "feat/b-v05-maserati-20261211",
+    "commit": "5d88d35d0f34a7224a060a1a95c1450b4055ca6e"
+  },
+  "aIntegration": {
+    "baseBranch": "feat/a-v02-impala-ue-20261211",
+    "baseCommit": "ef26fa49159b75441b5b044072a98d47595d29bb",
+    "branch": "feat/a-v05-maserati-integration",
+    "mergeCommit": "ea81a30cc7cd1b604e190e88e0ff7baebcb03d29"
+  },
+  "checks": {
+    "parts12Of12": true,
+    "lod3Of3PerPart": true,
+    "materialsNoMissingSlots": true,
+    "collisionTriangles48": true,
+    "blueprintBindings12": true,
+    "allPreviewPartsVisible": true,
+    "registryResolvesV05": true,
+    "registryResolvesBlueprintClass": "BP_Vehicle_V05_C",
+    "vehicleGeneration": true,
+    "partMotionMapping": true,
+    "partReset": true,
+    "vehicleReset": true,
+    "sceneSwitch": "S01-S02-S03-S04-S05-S01 PASS"
+  },
+  "profileRepair": {
+    "reason": "B profile did not expose Door_RL, Door_RR and Hood to the shared controller",
+    "partCountAfterRepair": 12,
+    "allEnabled": true
+  },
+  "boundary": {
+    "chaosPhysics": "PENDING_C",
+    "finalPerformance": "PENDING",
+    "finalPass": "NOT_YET"
+  }
+}

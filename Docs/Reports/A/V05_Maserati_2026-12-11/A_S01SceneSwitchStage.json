@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "sceneId": "S01",
+  "map": "L_S01_Garage",
+  "spawnedVehicles": 1,
+  "cameraCount": 5,
+  "previousSceneResidualActors": 0,
+  "detail": "S01 loaded with one vehicle, five or more cameras, and no previous-scene residue."
+}

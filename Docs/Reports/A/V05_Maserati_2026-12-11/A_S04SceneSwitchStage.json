@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "sceneId": "S04",
+  "map": "L_S04_Bridge",
+  "spawnedVehicles": 1,
+  "cameraCount": 5,
+  "previousSceneResidualActors": 0,
+  "detail": "S04 loaded with one vehicle and no S03 residue."
+}

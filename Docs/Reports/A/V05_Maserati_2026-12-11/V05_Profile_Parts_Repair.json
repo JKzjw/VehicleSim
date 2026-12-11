@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V05.DA_VehicleProfile_V05",
+  "partCount": 12,
+  "partIds": [
+    "<VehiclePartId.BODY: 0>",
+    "<VehiclePartId.DOOR_FL: 1>",
+    "<VehiclePartId.DOOR_FR: 2>",
+    "<VehiclePartId.DOOR_RL: 3>",
+    "<VehiclePartId.DOOR_RR: 4>",
+    "<VehiclePartId.HOOD: 5>",
+    "<VehiclePartId.TRUNK: 6>",
+    "<VehiclePartId.WHEEL_FL: 7>",
+    "<VehiclePartId.WHEEL_FR: 8>",
+    "<VehiclePartId.WHEEL_RL: 9>",
+    "<VehiclePartId.WHEEL_RR: 10>",
+    "<VehiclePartId.STEERING_WHEEL: 11>"
+  ],
+  "allEnabled": true
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "sceneId": "S01 Return",
+  "map": "L_S01_Garage",
+  "spawnedVehicles": 1,
+  "cameraCount": 5,
+  "previousSceneResidualActors": 0,
+  "detail": "Returned to S01 without S05 actors remaining."
+}

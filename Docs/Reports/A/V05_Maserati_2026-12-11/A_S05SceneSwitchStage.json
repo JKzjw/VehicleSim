@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "sceneId": "S05",
+  "map": "L_S05_TestTrack",
+  "spawnedVehicles": 1,
+  "cameraCount": 5,
+  "previousSceneResidualActors": 0,
+  "detail": "S05 loaded with one vehicle and no S04 residue."
+}

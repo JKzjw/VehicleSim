@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "sceneId": "S02",
+  "map": "L_S02_CityRoad",
+  "spawnedVehicles": 1,
+  "cameraCount": 5,
+  "previousSceneResidualActors": 0,
+  "detail": "S02 loaded at S02_Spawn_Vehicle_A with one vehicle and five cameras; no S01 residue."
+}
