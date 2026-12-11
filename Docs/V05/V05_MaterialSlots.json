@@ -1,0 +1,401 @@
+{
+  "parts": {
+    "V05_Body": {
+      "slotCount": 20,
+      "usedSlots": [
+        {
+          "index": 0,
+          "material": "V05_black"
+        },
+        {
+          "index": 1,
+          "material": "V05_carpaint"
+        },
+        {
+          "index": 2,
+          "material": "V05_chrome"
+        },
+        {
+          "index": 3,
+          "material": "V05_interior_third"
+        },
+        {
+          "index": 4,
+          "material": "V05_white"
+        },
+        {
+          "index": 5,
+          "material": "V05_interior_fourth"
+        },
+        {
+          "index": 6,
+          "material": "V05_red"
+        },
+        {
+          "index": 7,
+          "material": "V05_clearglass"
+        },
+        {
+          "index": 8,
+          "material": "V05_interior_second"
+        },
+        {
+          "index": 9,
+          "material": "V05_gray"
+        },
+        {
+          "index": 10,
+          "material": "V05_blue"
+        },
+        {
+          "index": 11,
+          "material": "V05_green"
+        },
+        {
+          "index": 12,
+          "material": "V05_mirror"
+        },
+        {
+          "index": 13,
+          "material": "V05_orangeglass"
+        },
+        {
+          "index": 14,
+          "material": "V05_redglass"
+        },
+        {
+          "index": 15,
+          "material": "V05_LicPlate_white"
+        },
+        {
+          "index": 16,
+          "material": "V05_LicPlate_black"
+        },
+        {
+          "index": 17,
+          "material": "V05_LicPlate_blue"
+        },
+        {
+          "index": 18,
+          "material": "V05_LicPlate_yellow"
+        },
+        {
+          "index": 19,
+          "material": "V05_windowglass"
+        }
+      ]
+    },
+    "V05_Door_FL": {
+      "slotCount": 8,
+      "usedSlots": [
+        {
+          "index": 0,
+          "material": "V05_carpaint"
+        },
+        {
+          "index": 1,
+          "material": "V05_chrome"
+        },
+        {
+          "index": 2,
+          "material": "V05_black"
+        },
+        {
+          "index": 3,
+          "material": "V05_white"
+        },
+        {
+          "index": 4,
+          "material": "V05_interior_fourth"
+        },
+        {
+          "index": 5,
+          "material": "V05_interior_second"
+        },
+        {
+          "index": 6,
+          "material": "V05_mirror"
+        },
+        {
+          "index": 7,
+          "material": "V05_windowglass"
+        }
+      ]
+    },
+    "V05_Door_FR": {
+      "slotCount": 8,
+      "usedSlots": [
+        {
+          "index": 0,
+          "material": "V05_carpaint"
+        },
+        {
+          "index": 1,
+          "material": "V05_chrome"
+        },
+        {
+          "index": 2,
+          "material": "V05_black"
+        },
+        {
+          "index": 3,
+          "material": "V05_white"
+        },
+        {
+          "index": 4,
+          "material": "V05_interior_fourth"
+        },
+        {
+          "index": 5,
+          "material": "V05_interior_second"
+        },
+        {
+          "index": 6,
+          "material": "V05_mirror"
+        },
+        {
+          "index": 7,
+          "material": "V05_windowglass"
+        }
+      ]
+    },
+    "V05_Door_RL": {
+      "slotCount": 7,
+      "usedSlots": [
+        {
+          "index": 0,
+          "material": "V05_carpaint"
+        },
+        {
+          "index": 1,
+          "material": "V05_chrome"
+        },
+        {
+          "index": 2,
+          "material": "V05_black"
+        },
+        {
+          "index": 3,
+          "material": "V05_white"
+        },
+        {
+          "index": 4,
+          "material": "V05_interior_fourth"
+        },
+        {
+          "index": 5,
+          "material": "V05_interior_second"
+        },
+        {
+          "index": 6,
+          "material": "V05_windowglass"
+        }
+      ]
+    },
+    "V05_Door_RR": {
+      "slotCount": 7,
+      "usedSlots": [
+        {
+          "index": 0,
+          "material": "V05_chrome"
+        },
+        {
+          "index": 1,
+          "material": "V05_carpaint"
+        },
+        {
+          "index": 2,
+          "material": "V05_black"
+        },
+        {
+          "index": 3,
+          "material": "V05_white"
+        },
+        {
+          "index": 4,
+          "material": "V05_interior_fourth"
+        },
+        {
+          "index": 5,
+          "material": "V05_interior_second"
+        },
+        {
+          "index": 6,
+          "material": "V05_windowglass"
+        }
+      ]
+    },
+    "V05_Hood": {
+      "slotCount": 1,
+      "usedSlots": [
+        {
+          "index": 0,
+          "material": "V05_carpaint"
+        }
+      ]
+    },
+    "V05_Trunk": {
+      "slotCount": 3,
+      "usedSlots": [
+        {
+          "index": 0,
+          "material": "V05_chrome"
+        },
+        {
+          "index": 1,
+          "material": "V05_carpaint"
+        },
+        {
+          "index": 2,
+          "material": "V05_black"
+        }
+      ]
+    },
+    "V05_SteeringWheel": {
+      "slotCount": 4,
+      "usedSlots": [
+        {
+          "index": 0,
+          "material": "V05_chrome"
+        },
+        {
+          "index": 1,
+          "material": "V05_black"
+        },
+        {
+          "index": 2,
+          "material": "V05_white"
+        },
+        {
+          "index": 3,
+          "material": "V05_interior_third"
+        }
+      ]
+    },
+    "V05_Wheel_FL": {
+      "slotCount": 5,
+      "usedSlots": [
+        {
+          "index": 0,
+          "material": "V05_brakedisk"
+        },
+        {
+          "index": 1,
+          "material": "V05_black"
+        },
+        {
+          "index": 2,
+          "material": "V05_rim"
+        },
+        {
+          "index": 3,
+          "material": "V05_chrome"
+        },
+        {
+          "index": 4,
+          "material": "V05_tire"
+        }
+      ]
+    },
+    "V05_Wheel_FR": {
+      "slotCount": 5,
+      "usedSlots": [
+        {
+          "index": 0,
+          "material": "V05_brakedisk"
+        },
+        {
+          "index": 1,
+          "material": "V05_black"
+        },
+        {
+          "index": 2,
+          "material": "V05_chrome"
+        },
+        {
+          "index": 3,
+          "material": "V05_rim"
+        },
+        {
+          "index": 4,
+          "material": "V05_tire"
+        }
+      ]
+    },
+    "V05_Wheel_RL": {
+      "slotCount": 5,
+      "usedSlots": [
+        {
+          "index": 0,
+          "material": "V05_black"
+        },
+        {
+          "index": 1,
+          "material": "V05_brakedisk"
+        },
+        {
+          "index": 2,
+          "material": "V05_rim"
+        },
+        {
+          "index": 3,
+          "material": "V05_chrome"
+        },
+        {
+          "index": 4,
+          "material": "V05_tire"
+        }
+      ]
+    },
+    "V05_Wheel_RR": {
+      "slotCount": 5,
+      "usedSlots": [
+        {
+          "index": 0,
+          "material": "V05_black"
+        },
+        {
+          "index": 1,
+          "material": "V05_brakedisk"
+        },
+        {
+          "index": 2,
+          "material": "V05_rim"
+        },
+        {
+          "index": 3,
+          "material": "V05_chrome"
+        },
+        {
+          "index": 4,
+          "material": "V05_tire"
+        }
+      ]
+    }
+  },
+  "usedMaterialNames": [
+    "V05_LicPlate_black",
+    "V05_LicPlate_blue",
+    "V05_LicPlate_white",
+    "V05_LicPlate_yellow",
+    "V05_black",
+    "V05_blue",
+    "V05_brakedisk",
+    "V05_carpaint",
+    "V05_chrome",
+    "V05_clearglass",
+    "V05_gray",
+    "V05_green",
+    "V05_interior_fourth",
+    "V05_interior_second",
+    "V05_interior_third",
+    "V05_mirror",
+    "V05_orangeglass",
+    "V05_red",
+    "V05_redglass",
+    "V05_rim",
+    "V05_tire",
+    "V05_white",
+    "V05_windowglass"
+  ]
+}

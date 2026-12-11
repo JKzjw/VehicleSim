@@ -1,0 +1,649 @@
+{
+  "status": "PASS",
+  "failures": [],
+  "fbxFilesChecked": 37,
+  "records": {
+    "V05_Body": {
+      "expectedTriangles": 2513625,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 1299672,
+        "triangles": 2513625,
+        "materials": [
+          "V05_LicPlate_black",
+          "V05_LicPlate_blue",
+          "V05_LicPlate_white",
+          "V05_LicPlate_yellow",
+          "V05_black",
+          "V05_blue",
+          "V05_carpaint",
+          "V05_chrome",
+          "V05_clearglass",
+          "V05_gray",
+          "V05_green",
+          "V05_interior_fourth",
+          "V05_interior_second",
+          "V05_interior_third",
+          "V05_mirror",
+          "V05_orangeglass",
+          "V05_red",
+          "V05_redglass",
+          "V05_white",
+          "V05_windowglass"
+        ]
+      },
+      "passed": true
+    },
+    "V05_Door_FL": {
+      "expectedTriangles": 121792,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 62394,
+        "triangles": 121792,
+        "materials": [
+          "V05_black",
+          "V05_carpaint",
+          "V05_chrome",
+          "V05_interior_fourth",
+          "V05_interior_second",
+          "V05_mirror",
+          "V05_white",
+          "V05_windowglass"
+        ]
+      },
+      "passed": true
+    },
+    "V05_Door_FR": {
+      "expectedTriangles": 112688,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 57583,
+        "triangles": 112688,
+        "materials": [
+          "V05_black",
+          "V05_carpaint",
+          "V05_chrome",
+          "V05_interior_fourth",
+          "V05_interior_second",
+          "V05_mirror",
+          "V05_white",
+          "V05_windowglass"
+        ]
+      },
+      "passed": true
+    },
+    "V05_Door_RL": {
+      "expectedTriangles": 107608,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 55165,
+        "triangles": 107608,
+        "materials": [
+          "V05_black",
+          "V05_carpaint",
+          "V05_chrome",
+          "V05_interior_fourth",
+          "V05_interior_second",
+          "V05_white",
+          "V05_windowglass"
+        ]
+      },
+      "passed": true
+    },
+    "V05_Door_RR": {
+      "expectedTriangles": 106864,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 54777,
+        "triangles": 106864,
+        "materials": [
+          "V05_black",
+          "V05_carpaint",
+          "V05_chrome",
+          "V05_interior_fourth",
+          "V05_interior_second",
+          "V05_white",
+          "V05_windowglass"
+        ]
+      },
+      "passed": true
+    },
+    "V05_Hood": {
+      "expectedTriangles": 6480,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 3313,
+        "triangles": 6480,
+        "materials": [
+          "V05_carpaint"
+        ]
+      },
+      "passed": true
+    },
+    "V05_Trunk": {
+      "expectedTriangles": 27600,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 14156,
+        "triangles": 27600,
+        "materials": [
+          "V05_black",
+          "V05_carpaint",
+          "V05_chrome"
+        ]
+      },
+      "passed": true
+    },
+    "V05_SteeringWheel": {
+      "expectedTriangles": 141479,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 73105,
+        "triangles": 141479,
+        "materials": [
+          "V05_black",
+          "V05_chrome",
+          "V05_interior_third",
+          "V05_white"
+        ]
+      },
+      "passed": true
+    },
+    "V05_Wheel_FL": {
+      "expectedTriangles": 33936,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 17236,
+        "triangles": 33936,
+        "materials": [
+          "V05_black",
+          "V05_brakedisk",
+          "V05_chrome",
+          "V05_rim",
+          "V05_tire"
+        ]
+      },
+      "passed": true
+    },
+    "V05_Wheel_FR": {
+      "expectedTriangles": 33936,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 17236,
+        "triangles": 33936,
+        "materials": [
+          "V05_black",
+          "V05_brakedisk",
+          "V05_chrome",
+          "V05_rim",
+          "V05_tire"
+        ]
+      },
+      "passed": true
+    },
+    "V05_Wheel_RL": {
+      "expectedTriangles": 37176,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 18878,
+        "triangles": 37176,
+        "materials": [
+          "V05_black",
+          "V05_brakedisk",
+          "V05_chrome",
+          "V05_rim",
+          "V05_tire"
+        ]
+      },
+      "passed": true
+    },
+    "V05_Wheel_RR": {
+      "expectedTriangles": 37176,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 18878,
+        "triangles": 37176,
+        "materials": [
+          "V05_black",
+          "V05_brakedisk",
+          "V05_chrome",
+          "V05_rim",
+          "V05_tire"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Body_LOD1": {
+      "expectedTriangles": 879768,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 467884,
+        "triangles": 879768,
+        "materials": [
+          "V05_LicPlate_black",
+          "V05_LicPlate_blue",
+          "V05_LicPlate_white",
+          "V05_LicPlate_yellow",
+          "V05_black",
+          "V05_blue",
+          "V05_carpaint",
+          "V05_chrome",
+          "V05_clearglass",
+          "V05_gray",
+          "V05_green",
+          "V05_interior_fourth",
+          "V05_interior_second",
+          "V05_interior_third",
+          "V05_mirror",
+          "V05_orangeglass",
+          "V05_red",
+          "V05_redglass",
+          "V05_white",
+          "V05_windowglass"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Door_FL_LOD1": {
+      "expectedTriangles": 42626,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 22299,
+        "triangles": 42626,
+        "materials": [
+          "V05_black",
+          "V05_carpaint",
+          "V05_chrome",
+          "V05_interior_fourth",
+          "V05_interior_second",
+          "V05_mirror",
+          "V05_white",
+          "V05_windowglass"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Door_FR_LOD1": {
+      "expectedTriangles": 39439,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 20583,
+        "triangles": 39439,
+        "materials": [
+          "V05_black",
+          "V05_carpaint",
+          "V05_chrome",
+          "V05_interior_fourth",
+          "V05_interior_second",
+          "V05_mirror",
+          "V05_white",
+          "V05_windowglass"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Door_RL_LOD1": {
+      "expectedTriangles": 37661,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 19746,
+        "triangles": 37661,
+        "materials": [
+          "V05_black",
+          "V05_carpaint",
+          "V05_chrome",
+          "V05_interior_fourth",
+          "V05_interior_second",
+          "V05_white",
+          "V05_windowglass"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Door_RR_LOD1": {
+      "expectedTriangles": 37402,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 19615,
+        "triangles": 37402,
+        "materials": [
+          "V05_black",
+          "V05_carpaint",
+          "V05_chrome",
+          "V05_interior_fourth",
+          "V05_interior_second",
+          "V05_white",
+          "V05_windowglass"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Hood_LOD1": {
+      "expectedTriangles": 2267,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 1202,
+        "triangles": 2267,
+        "materials": [
+          "V05_carpaint"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Trunk_LOD1": {
+      "expectedTriangles": 9660,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 5150,
+        "triangles": 9660,
+        "materials": [
+          "V05_black",
+          "V05_carpaint",
+          "V05_chrome"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_SteeringWheel_LOD1": {
+      "expectedTriangles": 49516,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 26307,
+        "triangles": 49516,
+        "materials": [
+          "V05_black",
+          "V05_chrome",
+          "V05_interior_third",
+          "V05_white"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Wheel_FL_LOD1": {
+      "expectedTriangles": 11877,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 6088,
+        "triangles": 11877,
+        "materials": [
+          "V05_black",
+          "V05_brakedisk",
+          "V05_chrome",
+          "V05_rim",
+          "V05_tire"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Wheel_FR_LOD1": {
+      "expectedTriangles": 11876,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 6089,
+        "triangles": 11876,
+        "materials": [
+          "V05_black",
+          "V05_brakedisk",
+          "V05_chrome",
+          "V05_rim",
+          "V05_tire"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Wheel_RL_LOD1": {
+      "expectedTriangles": 13010,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 6664,
+        "triangles": 13010,
+        "materials": [
+          "V05_black",
+          "V05_brakedisk",
+          "V05_chrome",
+          "V05_rim",
+          "V05_tire"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Wheel_RR_LOD1": {
+      "expectedTriangles": 13011,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 6665,
+        "triangles": 13011,
+        "materials": [
+          "V05_black",
+          "V05_brakedisk",
+          "V05_chrome",
+          "V05_rim",
+          "V05_tire"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Body_LOD2": {
+      "expectedTriangles": 201089,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 114846,
+        "triangles": 201089,
+        "materials": [
+          "V05_LicPlate_black",
+          "V05_LicPlate_blue",
+          "V05_LicPlate_white",
+          "V05_LicPlate_yellow",
+          "V05_black",
+          "V05_blue",
+          "V05_carpaint",
+          "V05_chrome",
+          "V05_clearglass",
+          "V05_gray",
+          "V05_green",
+          "V05_interior_fourth",
+          "V05_interior_second",
+          "V05_interior_third",
+          "V05_mirror",
+          "V05_orangeglass",
+          "V05_red",
+          "V05_redglass",
+          "V05_white",
+          "V05_windowglass"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Door_FL_LOD2": {
+      "expectedTriangles": 9743,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 5425,
+        "triangles": 9743,
+        "materials": [
+          "V05_black",
+          "V05_carpaint",
+          "V05_chrome",
+          "V05_interior_fourth",
+          "V05_interior_second",
+          "V05_mirror",
+          "V05_white",
+          "V05_windowglass"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Door_FR_LOD2": {
+      "expectedTriangles": 9015,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 4988,
+        "triangles": 9015,
+        "materials": [
+          "V05_black",
+          "V05_carpaint",
+          "V05_chrome",
+          "V05_interior_fourth",
+          "V05_interior_second",
+          "V05_mirror",
+          "V05_white",
+          "V05_windowglass"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Door_RL_LOD2": {
+      "expectedTriangles": 8608,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 4822,
+        "triangles": 8608,
+        "materials": [
+          "V05_black",
+          "V05_carpaint",
+          "V05_chrome",
+          "V05_interior_fourth",
+          "V05_interior_second",
+          "V05_white",
+          "V05_windowglass"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Door_RR_LOD2": {
+      "expectedTriangles": 8548,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 4792,
+        "triangles": 8548,
+        "materials": [
+          "V05_black",
+          "V05_carpaint",
+          "V05_chrome",
+          "V05_interior_fourth",
+          "V05_interior_second",
+          "V05_white",
+          "V05_windowglass"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Hood_LOD2": {
+      "expectedTriangles": 518,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 304,
+        "triangles": 518,
+        "materials": [
+          "V05_carpaint"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Trunk_LOD2": {
+      "expectedTriangles": 2208,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 1284,
+        "triangles": 2208,
+        "materials": [
+          "V05_black",
+          "V05_carpaint",
+          "V05_chrome"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_SteeringWheel_LOD2": {
+      "expectedTriangles": 11318,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 6433,
+        "triangles": 11318,
+        "materials": [
+          "V05_black",
+          "V05_chrome",
+          "V05_interior_third",
+          "V05_white"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Wheel_FL_LOD2": {
+      "expectedTriangles": 2713,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 1430,
+        "triangles": 2713,
+        "materials": [
+          "V05_black",
+          "V05_brakedisk",
+          "V05_chrome",
+          "V05_rim",
+          "V05_tire"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Wheel_FR_LOD2": {
+      "expectedTriangles": 2713,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 1430,
+        "triangles": 2713,
+        "materials": [
+          "V05_black",
+          "V05_brakedisk",
+          "V05_chrome",
+          "V05_rim",
+          "V05_tire"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Wheel_RL_LOD2": {
+      "expectedTriangles": 2974,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 1568,
+        "triangles": 2974,
+        "materials": [
+          "V05_black",
+          "V05_brakedisk",
+          "V05_chrome",
+          "V05_rim",
+          "V05_tire"
+        ]
+      },
+      "passed": true
+    },
+    "EXPORT_SM_V05_Wheel_RR_LOD2": {
+      "expectedTriangles": 2974,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 1568,
+        "triangles": 2974,
+        "materials": [
+          "V05_black",
+          "V05_brakedisk",
+          "V05_chrome",
+          "V05_rim",
+          "V05_tire"
+        ]
+      },
+      "passed": true
+    },
+    "Collision": {
+      "expectedTriangles": 48,
+      "actual": {
+        "meshObjects": 1,
+        "vertices": 32,
+        "triangles": 48,
+        "materials": [
+          "V05_CollisionPreview"
+        ]
+      },
+      "passed": true
+    }
+  }
+}
