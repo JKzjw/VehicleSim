@@ -13,9 +13,9 @@
         0.052,
         0.0
       ],
-      "vertices": 35457,
-      "triangles": 60421,
-      "materials": 32
+      "vertices": 33487,
+      "triangles": 56907,
+      "materials": 31
     },
     "V08_Door_FL": {
       "objectName": "SM_V08_Door_FL",
@@ -30,9 +30,9 @@
         -76.88,
         92.794
       ],
-      "vertices": 4808,
-      "triangles": 7529,
-      "materials": 32
+      "vertices": 4750,
+      "triangles": 7450,
+      "materials": 31
     },
     "V08_Door_FR": {
       "objectName": "SM_V08_Door_FR",
@@ -47,9 +47,9 @@
         76.926,
         92.794
       ],
-      "vertices": 5063,
-      "triangles": 7999,
-      "materials": 32
+      "vertices": 5005,
+      "triangles": 7920,
+      "materials": 31
     },
     "V08_Door_RL": {
       "objectName": "SM_V08_Door_RL",
@@ -64,9 +64,9 @@
         -70.448,
         92.702
       ],
-      "vertices": 4859,
-      "triangles": 7795,
-      "materials": 32
+      "vertices": 4686,
+      "triangles": 7509,
+      "materials": 31
     },
     "V08_Door_RR": {
       "objectName": "SM_V08_Door_RR",
@@ -81,9 +81,9 @@
         70.521,
         92.702
       ],
-      "vertices": 4836,
-      "triangles": 7671,
-      "materials": 32
+      "vertices": 4663,
+      "triangles": 7385,
+      "materials": 31
     },
     "V08_Hood": {
       "objectName": "SM_V08_Hood",
@@ -100,7 +100,7 @@
       ],
       "vertices": 6332,
       "triangles": 10641,
-      "materials": 32
+      "materials": 31
     },
     "V08_Trunk": {
       "objectName": "SM_V08_Trunk",
@@ -117,7 +117,7 @@
       ],
       "vertices": 11048,
       "triangles": 18814,
-      "materials": 32
+      "materials": 31
     },
     "V08_SteeringWheel": {
       "objectName": "SM_V08_SteeringWheel",
@@ -149,9 +149,9 @@
         -76.359,
         30.775
       ],
-      "vertices": 1858,
-      "triangles": 3073,
-      "materials": 3
+      "vertices": 2326,
+      "triangles": 3937,
+      "materials": 4
     },
     "V08_Wheel_FR": {
       "objectName": "SM_V08_Wheel_FR",
@@ -166,9 +166,9 @@
         76.462,
         30.775
       ],
-      "vertices": 1858,
-      "triangles": 3073,
-      "materials": 3
+      "vertices": 2326,
+      "triangles": 3937,
+      "materials": 4
     },
     "V08_Wheel_RL": {
       "objectName": "SM_V08_Wheel_RL",
@@ -183,9 +183,9 @@
         -76.38,
         30.775
       ],
-      "vertices": 1858,
-      "triangles": 3073,
-      "materials": 3
+      "vertices": 2326,
+      "triangles": 3937,
+      "materials": 4
     },
     "V08_Wheel_RR": {
       "objectName": "SM_V08_Wheel_RR",
@@ -200,9 +200,9 @@
         76.484,
         30.775
       ],
-      "vertices": 1858,
-      "triangles": 3073,
-      "materials": 3
+      "vertices": 2326,
+      "triangles": 3937,
+      "materials": 4
     }
   },
   "lods": {
@@ -210,29 +210,29 @@
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_FL_LOD1.fbx",
       "source": "V08_Door_FL_LOD1",
       "level": "LOD1",
-      "vertices": 1951,
-      "triangles": 2635
+      "vertices": 1927,
+      "triangles": 2607
     },
     "SM_V08_Door_FR_LOD1": {
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_FR_LOD1.fbx",
       "source": "V08_Door_FR_LOD1",
       "level": "LOD1",
-      "vertices": 2052,
-      "triangles": 2798
+      "vertices": 2030,
+      "triangles": 2772
     },
     "SM_V08_Door_RL_LOD1": {
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_RL_LOD1.fbx",
       "source": "V08_Door_RL_LOD1",
       "level": "LOD1",
-      "vertices": 1911,
-      "triangles": 2729
+      "vertices": 1844,
+      "triangles": 2629
     },
     "SM_V08_Door_RR_LOD1": {
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_RR_LOD1.fbx",
       "source": "V08_Door_RR_LOD1",
       "level": "LOD1",
-      "vertices": 1898,
-      "triangles": 2685
+      "vertices": 1833,
+      "triangles": 2585
     },
     "SM_V08_Hood_LOD1": {
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Hood_LOD1.fbx",
@@ -252,36 +252,36 @@
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Body_LOD1.fbx",
       "source": "V08_Body_LOD1",
       "level": "LOD1",
-      "vertices": 13979,
-      "triangles": 21147
+      "vertices": 13275,
+      "triangles": 19918
     },
     "SM_V08_Wheel_RR_LOD1": {
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_RR_LOD1.fbx",
       "source": "V08_Wheel_RR_LOD1",
       "level": "LOD1",
-      "vertices": 688,
-      "triangles": 1075
+      "vertices": 872,
+      "triangles": 1377
     },
     "SM_V08_Wheel_RL_LOD1": {
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_RL_LOD1.fbx",
       "source": "V08_Wheel_RL_LOD1",
       "level": "LOD1",
-      "vertices": 688,
-      "triangles": 1075
+      "vertices": 871,
+      "triangles": 1376
     },
     "SM_V08_Wheel_FL_LOD1": {
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_FL_LOD1.fbx",
       "source": "V08_Wheel_FL_LOD1",
       "level": "LOD1",
-      "vertices": 694,
-      "triangles": 1075
+      "vertices": 876,
+      "triangles": 1376
     },
     "SM_V08_Wheel_FR_LOD1": {
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_FR_LOD1.fbx",
       "source": "V08_Wheel_FR_LOD1",
       "level": "LOD1",
-      "vertices": 691,
-      "triangles": 1075
+      "vertices": 874,
+      "triangles": 1377
     },
     "SM_V08_SteeringWheel_LOD1": {
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_SteeringWheel_LOD1.fbx",
@@ -294,29 +294,29 @@
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_FL_LOD2.fbx",
       "source": "V08_Door_FL_LOD2",
       "level": "LOD2",
-      "vertices": 597,
-      "triangles": 601
+      "vertices": 589,
+      "triangles": 595
     },
     "SM_V08_Door_FR_LOD2": {
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_FR_LOD2.fbx",
       "source": "V08_Door_FR_LOD2",
       "level": "LOD2",
-      "vertices": 629,
-      "triangles": 639
+      "vertices": 620,
+      "triangles": 632
     },
     "SM_V08_Door_RL_LOD2": {
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_RL_LOD2.fbx",
       "source": "V08_Door_RL_LOD2",
       "level": "LOD2",
-      "vertices": 554,
-      "triangles": 623
+      "vertices": 536,
+      "triangles": 600
     },
     "SM_V08_Door_RR_LOD2": {
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_RR_LOD2.fbx",
       "source": "V08_Door_RR_LOD2",
       "level": "LOD2",
-      "vertices": 554,
-      "triangles": 613
+      "vertices": 535,
+      "triangles": 590
     },
     "SM_V08_Hood_LOD2": {
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Hood_LOD2.fbx",
@@ -336,36 +336,36 @@
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Body_LOD2.fbx",
       "source": "V08_Body_LOD2",
       "level": "LOD2",
-      "vertices": 3931,
-      "triangles": 4828
+      "vertices": 3740,
+      "triangles": 4547
     },
     "SM_V08_Wheel_RR_LOD2": {
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_RR_LOD2.fbx",
       "source": "V08_Wheel_RR_LOD2",
       "level": "LOD2",
-      "vertices": 179,
-      "triangles": 245
+      "vertices": 222,
+      "triangles": 314
     },
     "SM_V08_Wheel_RL_LOD2": {
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_RL_LOD2.fbx",
       "source": "V08_Wheel_RL_LOD2",
       "level": "LOD2",
-      "vertices": 180,
-      "triangles": 245
+      "vertices": 223,
+      "triangles": 314
     },
     "SM_V08_Wheel_FL_LOD2": {
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_FL_LOD2.fbx",
       "source": "V08_Wheel_FL_LOD2",
       "level": "LOD2",
-      "vertices": 179,
-      "triangles": 244
+      "vertices": 224,
+      "triangles": 313
     },
     "SM_V08_Wheel_FR_LOD2": {
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_FR_LOD2.fbx",
       "source": "V08_Wheel_FR_LOD2",
       "level": "LOD2",
-      "vertices": 179,
-      "triangles": 245
+      "vertices": 222,
+      "triangles": 314
     },
     "SM_V08_SteeringWheel_LOD2": {
       "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_SteeringWheel_LOD2.fbx",

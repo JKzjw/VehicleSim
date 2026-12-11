@@ -5,35 +5,35 @@
     "Body": {
       "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Body.SM_V08_Body",
       "lodCount": 3,
-      "triangles": 60421,
+      "triangles": 56907,
       "materialSlots": 23,
       "missingMaterialSlots": []
     },
     "Door_FL": {
       "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_FL.SM_V08_Door_FL",
       "lodCount": 3,
-      "triangles": 7529,
+      "triangles": 7450,
       "materialSlots": 15,
       "missingMaterialSlots": []
     },
     "Door_FR": {
       "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_FR.SM_V08_Door_FR",
       "lodCount": 3,
-      "triangles": 7999,
+      "triangles": 7920,
       "materialSlots": 15,
       "missingMaterialSlots": []
     },
     "Door_RL": {
       "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_RL.SM_V08_Door_RL",
       "lodCount": 3,
-      "triangles": 7795,
+      "triangles": 7509,
       "materialSlots": 12,
       "missingMaterialSlots": []
     },
     "Door_RR": {
       "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_RR.SM_V08_Door_RR",
       "lodCount": 3,
-      "triangles": 7671,
+      "triangles": 7385,
       "materialSlots": 12,
       "missingMaterialSlots": []
     },
@@ -61,29 +61,29 @@
     "Wheel_FL": {
       "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_FL.SM_V08_Wheel_FL",
       "lodCount": 3,
-      "triangles": 3073,
-      "materialSlots": 3,
+      "triangles": 3937,
+      "materialSlots": 4,
       "missingMaterialSlots": []
     },
     "Wheel_FR": {
       "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_FR.SM_V08_Wheel_FR",
       "lodCount": 3,
-      "triangles": 3073,
-      "materialSlots": 3,
+      "triangles": 3937,
+      "materialSlots": 4,
       "missingMaterialSlots": []
     },
     "Wheel_RL": {
       "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_RL.SM_V08_Wheel_RL",
       "lodCount": 3,
-      "triangles": 3073,
-      "materialSlots": 3,
+      "triangles": 3937,
+      "materialSlots": 4,
       "missingMaterialSlots": []
     },
     "Wheel_RR": {
       "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_RR.SM_V08_Wheel_RR",
       "lodCount": 3,
-      "triangles": 3073,
-      "materialSlots": 3,
+      "triangles": 3937,
+      "materialSlots": 4,
       "missingMaterialSlots": []
     }
   },
@@ -108,8 +108,8 @@
     "display_name": "2020 Honda Fit Hybrid",
     "vehicle_class": "CompactCar",
     "owner": "C",
-    "body_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Body.SM_V08_Body' (0x000001BDDBAB4000) Class 'StaticMesh'>",
-    "physics_profile": "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V08.DA_VehiclePhysics_V08' (0x000001BDDC6F9180) Class 'VehiclePhysicsProfileDataAsset'>"
+    "body_mesh": "<Object '/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Body.SM_V08_Body' (0x00000250B1266800) Class 'StaticMesh'>",
+    "physics_profile": "<Object '/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V08.DA_VehiclePhysics_V08' (0x00000250B0F6A680) Class 'VehiclePhysicsProfileDataAsset'>"
   },
   "physics": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V08",
   "previewLevel": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/L_V08_CompactCarPreview",

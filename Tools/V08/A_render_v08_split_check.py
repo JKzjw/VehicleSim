@@ -12,7 +12,7 @@ from mathutils import Vector
 PROJECT_DIR = Path(__file__).resolve().parents[2]
 V08_DIR = PROJECT_DIR / "Docs" / "V08" / "A_Remesh_2026-12-11"
 BLEND = V08_DIR / "V08_CompactCar_A_Remesh.blend"
-OUTPUT = V08_DIR / "Renders" / "V08_RightDoorsOpen.png"
+OUTPUT = V08_DIR / "Renders" / "V08_LeftDoorsOpen.png"
 
 
 def look_at(obj, target):
@@ -23,8 +23,8 @@ def look_at(obj, target):
 
 bpy.ops.wm.open_mainfile(filepath=str(BLEND))
 for name, degrees in (
-    ("V08_Door_FR", 66.0),
-    ("V08_Door_RR", 58.0),
+    ("V08_Door_FL", -66.0),
+    ("V08_Door_RL", -58.0),
 ):
     control = bpy.data.objects.get(name)
     if control is None:
@@ -42,7 +42,7 @@ camera = bpy.data.objects.get("V08_Preview_Camera")
 root = bpy.data.objects.get("V08_Root")
 if camera is None or root is None:
     raise RuntimeError("Missing preview camera or V08 root")
-camera.location = (6.1, root.location.y + 5.1, 3.0)
+camera.location = (-6.1, root.location.y + 5.1, 3.0)
 camera.data.lens = 52.0
 look_at(camera, (0.0, root.location.y - 1.9, 0.75))
 

@@ -393,6 +393,34 @@ wheel_objects = set()
 for root in wheel_roots.values():
     wheel_objects.update(descendants(root))
 
+wheel_extras = {name: [] for name in wheel_roots}
+for source in all_source_meshes:
+    if source in wheel_objects:
+        continue
+    material_names = {
+        slot.material.name.lower()
+        for slot in source.material_slots
+        if slot.material is not None
+    }
+    if not any("tire" in name or "tyre" in name for name in material_names):
+        continue
+    source_min, source_max = world_bounds([source])
+    source_center = (source_min + source_max) * 0.5
+    nearest_name = None
+    nearest_distance = math.inf
+    for name, root in wheel_roots.items():
+        meshes = [
+            obj for obj in descendants(root) if obj.type == "MESH"
+        ]
+        minimum, maximum = world_bounds(meshes)
+        center = (minimum + maximum) * 0.5
+        distance = (center - source_center).length
+        if distance < nearest_distance:
+            nearest_name = name
+            nearest_distance = distance
+    wheel_extras[nearest_name].append(source)
+    wheel_objects.add(source)
+
 body_sources = [
     obj for obj in all_source_meshes if obj not in wheel_objects
 ]
@@ -505,6 +533,7 @@ for original_name, wheel_root in wheel_roots.items():
     wheel_meshes = [
         obj for obj in descendants(wheel_root) if obj.type == "MESH"
     ]
+    wheel_meshes.extend(wheel_extras[original_name])
     bounds_min, bounds_max = world_bounds(wheel_meshes)
     center = (bounds_min + bounds_max) * 0.5
     if center.y > vehicle_center.y:

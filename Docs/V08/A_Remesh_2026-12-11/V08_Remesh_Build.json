@@ -38,7 +38,7 @@
         -1.050982,
         0.927942
       ],
-      "triangles": 7529
+      "triangles": 7450
     },
     "V08_Door_FR": {
       "control": "V08_Door_FR",
@@ -47,7 +47,7 @@
         -1.050026,
         0.927942
       ],
-      "triangles": 7999
+      "triangles": 7920
     },
     "V08_Door_RL": {
       "control": "V08_Door_RL",
@@ -56,7 +56,7 @@
         -2.350064,
         0.927024
       ],
-      "triangles": 7798
+      "triangles": 7512
     },
     "V08_Door_RR": {
       "control": "V08_Door_RR",
@@ -65,7 +65,7 @@
         -2.350064,
         0.927024
       ],
-      "triangles": 7672
+      "triangles": 7386
     },
     "V08_Hood": {
       "control": "V08_Hood",
@@ -92,7 +92,7 @@
         -2.026482,
         0.0
       ],
-      "triangles": 60424
+      "triangles": 56910
     },
     "V08_Wheel_RR": {
       "control": "V08_Wheel_RR",
@@ -101,7 +101,7 @@
         -3.382556,
         0.307748
       ],
-      "triangles": 3073
+      "triangles": 3937
     },
     "V08_Wheel_RL": {
       "control": "V08_Wheel_RL",
@@ -110,7 +110,7 @@
         -3.382555,
         0.307748
       ],
-      "triangles": 3073
+      "triangles": 3937
     },
     "V08_Wheel_FL": {
       "control": "V08_Wheel_FL",
@@ -119,7 +119,7 @@
         -0.81808,
         0.307749
       ],
-      "triangles": 3073
+      "triangles": 3937
     },
     "V08_Wheel_FR": {
       "control": "V08_Wheel_FR",
@@ -128,7 +128,7 @@
         -0.81808,
         0.307749
       ],
-      "triangles": 3073
+      "triangles": 3937
     },
     "V08_SteeringWheel": {
       "control": "V08_SteeringWheel",
@@ -141,10 +141,10 @@
     }
   },
   "regionFaceCounts": {
-    "V08_Door_FL": 6333,
-    "V08_Door_FR": 6767,
-    "V08_Door_RL": 6209,
-    "V08_Door_RR": 6114,
+    "V08_Door_FL": 6278,
+    "V08_Door_FR": 6712,
+    "V08_Door_RL": 6013,
+    "V08_Door_RR": 5918,
     "V08_Hood": 9212,
     "V08_Trunk": 15797
   },
@@ -193,31 +193,31 @@
   },
   "lodTriangles": {
     "LOD1": {
-      "V08_Door_FL_LOD1": 2635,
-      "V08_Door_FR_LOD1": 2798,
-      "V08_Door_RL_LOD1": 2729,
-      "V08_Door_RR_LOD1": 2685,
+      "V08_Door_FL_LOD1": 2607,
+      "V08_Door_FR_LOD1": 2772,
+      "V08_Door_RL_LOD1": 2629,
+      "V08_Door_RR_LOD1": 2585,
       "V08_Hood_LOD1": 3723,
       "V08_Trunk_LOD1": 6586,
-      "V08_Body_LOD1": 21147,
-      "V08_Wheel_RR_LOD1": 1075,
-      "V08_Wheel_RL_LOD1": 1075,
-      "V08_Wheel_FL_LOD1": 1075,
-      "V08_Wheel_FR_LOD1": 1075,
+      "V08_Body_LOD1": 19918,
+      "V08_Wheel_RR_LOD1": 1377,
+      "V08_Wheel_RL_LOD1": 1376,
+      "V08_Wheel_FL_LOD1": 1376,
+      "V08_Wheel_FR_LOD1": 1377,
       "V08_SteeringWheel_LOD1": 446
     },
     "LOD2": {
-      "V08_Door_FL_LOD2": 601,
-      "V08_Door_FR_LOD2": 639,
-      "V08_Door_RL_LOD2": 623,
-      "V08_Door_RR_LOD2": 613,
+      "V08_Door_FL_LOD2": 595,
+      "V08_Door_FR_LOD2": 632,
+      "V08_Door_RL_LOD2": 600,
+      "V08_Door_RR_LOD2": 590,
       "V08_Hood_LOD2": 851,
       "V08_Trunk_LOD2": 1505,
-      "V08_Body_LOD2": 4833,
-      "V08_Wheel_RR_LOD2": 245,
-      "V08_Wheel_RL_LOD2": 245,
-      "V08_Wheel_FL_LOD2": 244,
-      "V08_Wheel_FR_LOD2": 245,
+      "V08_Body_LOD2": 4552,
+      "V08_Wheel_RR_LOD2": 314,
+      "V08_Wheel_RL_LOD2": 314,
+      "V08_Wheel_FL_LOD2": 313,
+      "V08_Wheel_FR_LOD2": 314,
       "V08_SteeringWheel_LOD2": 102
     }
   },

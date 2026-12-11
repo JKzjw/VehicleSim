@@ -3,12 +3,12 @@
   "baseAssets": {
     "Body": {
       "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Body.SM_V08_Body",
-      "triangles": 60421,
-      "vertices": 130423,
+      "triangles": 56907,
+      "vertices": 122405,
       "boundsMin": [
         -202.5443115234375,
         -85.90034484863281,
-        2.3049040009937016e-06
+        9.324565887451172
       ],
       "boundsMax": [
         202.54432678222656,
@@ -135,8 +135,8 @@
     },
     "Door_FL": {
       "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_FL.SM_V08_Door_FL",
-      "triangles": 7529,
-      "vertices": 15477,
+      "triangles": 7450,
+      "vertices": 15288,
       "boundsMin": [
         -129.90179443359375,
         -21.999479293823242,
@@ -227,8 +227,8 @@
     },
     "Door_FR": {
       "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_FR.SM_V08_Door_FR",
-      "triangles": 7999,
-      "vertices": 16825,
+      "triangles": 7920,
+      "vertices": 16636,
       "boundsMin": [
         -129.9973907470703,
         -21.92589569091797,
@@ -319,8 +319,8 @@
     },
     "Door_RL": {
       "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_RL.SM_V08_Door_RL",
-      "triangles": 7795,
-      "vertices": 15954,
+      "triangles": 7509,
+      "vertices": 15320,
       "boundsMin": [
         -104.99360656738281,
         -15.437644958496094,
@@ -396,8 +396,8 @@
     },
     "Door_RR": {
       "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_RR.SM_V08_Door_RR",
-      "triangles": 7671,
-      "vertices": 15839,
+      "triangles": 7385,
+      "vertices": 15205,
       "boundsMin": [
         -104.99360656738281,
         -15.521198272705078,
@@ -694,17 +694,17 @@
     },
     "Wheel_FL": {
       "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_FL.SM_V08_Wheel_FL",
-      "triangles": 3073,
-      "vertices": 5421,
+      "triangles": 3937,
+      "vertices": 7573,
       "boundsMin": [
-        -18.870454788208008,
-        -7.038064479827881,
-        -18.71564292907715
+        -31.048328399658203,
+        -9.261113166809082,
+        -30.774879455566406
       ],
       "boundsMax": [
-        18.870426177978516,
-        7.038136005401611,
-        18.71555519104004
+        30.011802673339844,
+        10.236102104187012,
+        30.275768280029297
       ],
       "materials": [
         {
@@ -721,22 +721,27 @@
           "slot": 2,
           "name": "MI_V08_Color_008",
           "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_008.MI_V08_Color_008"
+        },
+        {
+          "slot": 3,
+          "name": "WorldGridMaterial",
+          "path": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
         }
       ]
     },
     "Wheel_FR": {
       "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_FR.SM_V08_Wheel_FR",
-      "triangles": 3073,
-      "vertices": 5421,
+      "triangles": 3937,
+      "vertices": 7573,
       "boundsMin": [
-        -18.870479583740234,
-        -7.038043975830078,
-        -18.71564292907715
+        -31.048351287841797,
+        -10.236024856567383,
+        -30.774879455566406
       ],
       "boundsMax": [
-        18.87040138244629,
-        7.038140296936035,
-        18.71555519104004
+        30.01177978515625,
+        9.261205673217773,
+        30.275768280029297
       ],
       "materials": [
         {
@@ -753,22 +758,27 @@
           "slot": 2,
           "name": "MI_V08_Material22",
           "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Material22.MI_V08_Material22"
+        },
+        {
+          "slot": 3,
+          "name": "WorldGridMaterial",
+          "path": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
         }
       ]
     },
     "Wheel_RL": {
       "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_RL.SM_V08_Wheel_RL",
-      "triangles": 3073,
-      "vertices": 5421,
+      "triangles": 3937,
+      "vertices": 7573,
       "boundsMin": [
-        -18.87049674987793,
-        -7.03811502456665,
-        -18.715560913085938
+        -31.04839324951172,
+        -9.261155128479004,
+        -30.774799346923828
       ],
       "boundsMax": [
-        18.87040138244629,
-        7.0380940437316895,
-        18.715635299682617
+        30.01177215576172,
+        10.236072540283203,
+        30.27585220336914
       ],
       "materials": [
         {
@@ -785,22 +795,27 @@
           "slot": 2,
           "name": "MI_V08_Color_008",
           "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_008.MI_V08_Color_008"
+        },
+        {
+          "slot": 3,
+          "name": "WorldGridMaterial",
+          "path": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
         }
       ]
     },
     "Wheel_RR": {
       "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_RR.SM_V08_Wheel_RR",
-      "triangles": 3073,
-      "vertices": 5421,
+      "triangles": 3937,
+      "vertices": 7573,
       "boundsMin": [
-        -18.870426177978516,
-        -7.038088798522949,
-        -18.715560913085938
+        -31.048320770263672,
+        -10.236069679260254,
+        -30.774799346923828
       ],
       "boundsMax": [
-        18.870471954345703,
-        7.038086891174316,
-        18.715635299682617
+        30.011844635009766,
+        9.261160850524902,
+        30.27585220336914
       ],
       "materials": [
         {
@@ -817,6 +832,11 @@
           "slot": 2,
           "name": "MI_V08_Color_008",
           "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_008.MI_V08_Color_008"
+        },
+        {
+          "slot": 3,
+          "name": "WorldGridMaterial",
+          "path": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
         }
       ]
     }
