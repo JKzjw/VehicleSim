@@ -189,7 +189,7 @@ void AVehicleDemoPlayerController::StartInteractiveDemo()
 		TEXT("CVehicleId="),
 		ConfiguredVehicleId);
 	const FName InitialVehicleId = ConfiguredVehicleId.IsEmpty()
-		? FName(TEXT("V08"))
+		? FName(TEXT("V02"))
 		: FName(*ConfiguredVehicleId.ToUpper());
 	const TArray<FName> InitialVehicles = { InitialVehicleId };
 	if (!SetVehicleRoster(InitialVehicles))
@@ -214,6 +214,30 @@ bool AVehicleDemoPlayerController::IsSceneAvailable(FName SceneId) const
 	{
 		const USceneProfileDataAsset* Scene = SoftScene.LoadSynchronous();
 		if (Scene && Scene->SceneId == SceneId)
+		{
+			return true;
+		}
+	}
+	return false;
+}
+
+bool AVehicleDemoPlayerController::IsVehicleAvailable(FName VehicleId) const
+{
+	UVehicleSceneManagerSubsystem* Manager = GetSceneManager();
+	UVehicleSceneRegistryDataAsset* Registry =
+		Manager ? Manager->GetRegistry() : nullptr;
+	if (!Registry)
+	{
+		return false;
+	}
+	for (const TSoftObjectPtr<UVehicleProfileDataAsset>& SoftVehicle
+		: Registry->VehicleProfiles)
+	{
+		const UVehicleProfileDataAsset* Vehicle =
+			SoftVehicle.LoadSynchronous();
+		if (Vehicle
+			&& Vehicle->AssetId == VehicleId
+			&& Vehicle->bEnabled)
 		{
 			return true;
 		}

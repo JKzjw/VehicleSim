@@ -46,6 +46,7 @@ private:
 		bool bEnabled);
 	void SelectVehicle(FName VehicleId);
 	void RefreshHUD();
+	void RefreshVehicleButtons();
 	FString GetVehicleDisplayName(FName VehicleId) const;
 	FString GetPartState(EVehiclePartId PartId) const;
 
@@ -85,6 +86,8 @@ private:
 	UFUNCTION()
 	void HandleV01Clicked();
 	UFUNCTION()
+	void HandleV02Clicked();
+	UFUNCTION()
 	void HandleV03Clicked();
 	UFUNCTION()
 	void HandleV04Clicked();
@@ -115,6 +118,9 @@ private:
 	UPROPERTY(Transient)
 	TObjectPtr<UTextBlock> PartStateText;
 
-	FName SelectedVehicleId = TEXT("V08");
+	UPROPERTY(Transient)
+	TMap<FName, TObjectPtr<UButton>> VehicleButtons;
+
+	FName SelectedVehicleId = TEXT("V02");
 	float RefreshElapsedSeconds = 0.0f;
 };

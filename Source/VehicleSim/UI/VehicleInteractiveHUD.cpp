@@ -195,25 +195,48 @@ void UVehicleInteractiveHUD::BuildLayout()
 		MakeText(TEXT("VEHICLES"), 11, SecondaryText, true));
 	UUniformGridPanel* Grid = WidgetTree->ConstructWidget<UUniformGridPanel>();
 	LeftContent->AddChildToVerticalBox(Grid);
-	AddGridButton(Grid, TEXT("V01"), 0, 0, true)->OnClicked.AddDynamic(
+	VehicleButtons.Add(TEXT("V01"), AddGridButton(
+		Grid, TEXT("V01"), 0, 0, false));
+	VehicleButtons.Add(TEXT("V02"), AddGridButton(
+		Grid, TEXT("V02"), 0, 1, false));
+	VehicleButtons.Add(TEXT("V03"), AddGridButton(
+		Grid, TEXT("V03"), 1, 0, false));
+	VehicleButtons.Add(TEXT("V04"), AddGridButton(
+		Grid, TEXT("V04"), 1, 1, false));
+	VehicleButtons.Add(TEXT("V05"), AddGridButton(
+		Grid, TEXT("V05"), 2, 0, false));
+	VehicleButtons.Add(TEXT("V06"), AddGridButton(
+		Grid, TEXT("V06"), 2, 1, false));
+	VehicleButtons.Add(TEXT("V07"), AddGridButton(
+		Grid, TEXT("V07"), 3, 0, false));
+	VehicleButtons.Add(TEXT("V08"), AddGridButton(
+		Grid, TEXT("V08"), 3, 1, false));
+	VehicleButtons.Add(TEXT("V09"), AddGridButton(
+		Grid, TEXT("V09"), 4, 0, false));
+	VehicleButtons.Add(TEXT("V10"), AddGridButton(
+		Grid, TEXT("V10"), 4, 1, false));
+	VehicleButtons[TEXT("V01")]->OnClicked.AddDynamic(
 		this, &UVehicleInteractiveHUD::HandleV01Clicked);
-	AddGridButton(Grid, TEXT("V02 LOCKED"), 0, 1, false);
-	AddGridButton(Grid, TEXT("V03"), 1, 0, true)->OnClicked.AddDynamic(
+	VehicleButtons[TEXT("V02")]->OnClicked.AddDynamic(
+		this, &UVehicleInteractiveHUD::HandleV02Clicked);
+	VehicleButtons[TEXT("V03")]->OnClicked.AddDynamic(
 		this, &UVehicleInteractiveHUD::HandleV03Clicked);
-	AddGridButton(Grid, TEXT("V04"), 1, 1, true)->OnClicked.AddDynamic(
+	VehicleButtons[TEXT("V04")]->OnClicked.AddDynamic(
 		this, &UVehicleInteractiveHUD::HandleV04Clicked);
-	AddGridButton(Grid, TEXT("V05"), 2, 0, true)->OnClicked.AddDynamic(
+	VehicleButtons[TEXT("V05")]->OnClicked.AddDynamic(
 		this, &UVehicleInteractiveHUD::HandleV05Clicked);
-	AddGridButton(Grid, TEXT("V06"), 2, 1, true)->OnClicked.AddDynamic(
+	VehicleButtons[TEXT("V06")]->OnClicked.AddDynamic(
 		this, &UVehicleInteractiveHUD::HandleV06Clicked);
-	AddGridButton(Grid, TEXT("V07"), 3, 0, true)->OnClicked.AddDynamic(
+	VehicleButtons[TEXT("V07")]->OnClicked.AddDynamic(
 		this, &UVehicleInteractiveHUD::HandleV07Clicked);
-	AddGridButton(Grid, TEXT("V08"), 3, 1, true)->OnClicked.AddDynamic(
+	VehicleButtons[TEXT("V08")]->OnClicked.AddDynamic(
 		this, &UVehicleInteractiveHUD::HandleV08Clicked);
-	AddGridButton(Grid, TEXT("V09 LOCKED"), 4, 0, false);
-	AddGridButton(Grid, TEXT("V10 LOCKED"), 4, 1, false);
+	VehicleButtons[TEXT("V09")]->OnClicked.AddDynamic(
+		this, &UVehicleInteractiveHUD::HandleV09Clicked);
+	VehicleButtons[TEXT("V10")]->OnClicked.AddDynamic(
+		this, &UVehicleInteractiveHUD::HandleV10Clicked);
 
-	SelectedVehicleText = MakeText(TEXT("Selected: V08"), 12, Accent, true);
+	SelectedVehicleText = MakeText(TEXT("Selected: V02"), 12, Accent, true);
 	LeftContent->AddChildToVerticalBox(SelectedVehicleText);
 	ActiveRosterText = MakeText(TEXT("Active: none"), 11, SecondaryText);
 	LeftContent->AddChildToVerticalBox(ActiveRosterText);
@@ -301,6 +324,7 @@ void UVehicleInteractiveHUD::SelectVehicle(FName VehicleId)
 FString UVehicleInteractiveHUD::GetVehicleDisplayName(FName VehicleId) const
 {
 	if (VehicleId == TEXT("V01")) return TEXT("V01 Sedan");
+	if (VehicleId == TEXT("V02")) return TEXT("V02 Sedan");
 	if (VehicleId == TEXT("V03")) return TEXT("V03 Hatchback");
 	if (VehicleId == TEXT("V04")) return TEXT("V04 Pickup");
 	if (VehicleId == TEXT("V05")) return TEXT("V05 Sports Car");
@@ -373,6 +397,35 @@ void UVehicleInteractiveHUD::RefreshHUD()
 			*GetPartState(EVehiclePartId::DoorRr),
 			*GetPartState(EVehiclePartId::Hood),
 			*GetPartState(EVehiclePartId::Trunk))));
+	}
+	RefreshVehicleButtons();
+}
+
+void UVehicleInteractiveHUD::RefreshVehicleButtons()
+{
+	for (const TPair<FName, TObjectPtr<UButton>>& Entry : VehicleButtons)
+	{
+		UButton* Button = Entry.Value;
+		if (!Button)
+		{
+			continue;
+		}
+		const bool bAvailable = DemoController
+			&& DemoController->IsVehicleAvailable(Entry.Key);
+		Button->SetIsEnabled(bAvailable);
+		Button->SetBackgroundColor(
+			bAvailable ? ButtonColor : ButtonDisabled);
+		if (UTextBlock* Label = Cast<UTextBlock>(Button->GetChildAt(0)))
+		{
+			Label->SetText(FText::FromString(
+				bAvailable
+					? Entry.Key.ToString()
+					: FString::Printf(
+						TEXT("%s LOCKED"),
+						*Entry.Key.ToString())));
+			Label->SetColorAndOpacity(FSlateColor(
+				bAvailable ? PrimaryText : DisabledText));
+		}
 	}
 }
 
@@ -473,6 +526,10 @@ void UVehicleInteractiveHUD::HandleTrunkClicked()
 void UVehicleInteractiveHUD::HandleV01Clicked()
 {
 	SelectVehicle(TEXT("V01"));
+}
+void UVehicleInteractiveHUD::HandleV02Clicked()
+{
+	SelectVehicle(TEXT("V02"));
 }
 void UVehicleInteractiveHUD::HandleV03Clicked()
 {
