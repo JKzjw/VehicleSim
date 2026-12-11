@@ -1,0 +1,7733 @@
+{
+  "status": "PASS",
+  "vehicles": {
+    "V04": {
+      "assetId": "V04",
+      "failures": [],
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V04",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V04",
+      "components": {
+        "Body": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Door_FL": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Door_FL"
+        },
+        "Door_FR": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Door_FR"
+        },
+        "Door_RL": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Door_RL"
+        },
+        "Door_RR": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Door_RR"
+        },
+        "Hood": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Hood"
+        },
+        "Trunk": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Trunk"
+        },
+        "SteeringWheel": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "SteeringWheelPivot"
+        },
+        "Wheel_FL": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelFL_Spin"
+        },
+        "Wheel_FR": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelFR_Spin"
+        },
+        "Wheel_RL": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelRL_Spin"
+        },
+        "Wheel_RR": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelRR_Spin"
+        }
+      },
+      "pivots": {
+        "Hinge_Door_FL": {
+          "relativeLocation": [
+            -68.953,
+            -122.687,
+            123.117
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Door_FR": {
+          "relativeLocation": [
+            -69.418,
+            123.396,
+            123.117
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Door_RL": {
+          "relativeLocation": [
+            -191.658,
+            -104.034,
+            123.287
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Door_RR": {
+          "relativeLocation": [
+            -192.075,
+            103.754,
+            123.287
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Hood": {
+          "relativeLocation": [
+            -42.8,
+            0.489,
+            149.399
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Trunk": {
+          "relativeLocation": [
+            -503.067,
+            -2.406,
+            77.656
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "SteeringWheelPivot": {
+          "relativeLocation": [
+            -114.685,
+            -45.23,
+            141.177
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "WheelFL_Steer": {
+          "relativeLocation": [
+            -0.246,
+            -90.609,
+            47.686
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "WheelFL_Spin": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelFL_Steer"
+        },
+        "WheelFR_Steer": {
+          "relativeLocation": [
+            -0.246,
+            90.609,
+            47.686
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "WheelFR_Spin": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelFR_Steer"
+        },
+        "WheelRL_Spin": {
+          "relativeLocation": [
+            -374.867,
+            -90.633,
+            47.686
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "WheelRR_Spin": {
+          "relativeLocation": [
+            -375.315,
+            89.711,
+            47.686
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "VisualRoot": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VehicleRoot"
+        },
+        "PhysicsRoot": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VehicleRoot"
+        }
+      },
+      "visualMeshes": {
+        "Body": "/Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Body.SM_V04_Body",
+        "Door_FL": "/Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Door_FL.SM_V04_Door_FL",
+        "Door_FR": "/Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Door_FR.SM_V04_Door_FR",
+        "Door_RL": "/Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Door_RL.SM_V04_Door_RL",
+        "Door_RR": "/Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Door_RR.SM_V04_Door_RR",
+        "Hood": "/Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Hood.SM_V04_Hood",
+        "Trunk": "/Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Trunk.SM_V04_Trunk",
+        "SteeringWheel": "/Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_SteeringWheel.SM_V04_SteeringWheel",
+        "Wheel_FL": "/Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Wheel_FL.SM_V04_Wheel_FL",
+        "Wheel_FR": "/Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Wheel_FR.SM_V04_Wheel_FR",
+        "Wheel_RL": "/Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Wheel_RL.SM_V04_Wheel_RL",
+        "Wheel_RR": "/Game/VehicleSim/Art/Vehicles/V04_Pickup/Meshes/SM_V04_Wheel_RR.SM_V04_Wheel_RR"
+      },
+      "visibility": {
+        "Body": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -512.067566,
+              -108.847145,
+              27.886129
+            ],
+            "localMax": [
+              99.267136,
+              109.614662,
+              225.819199
+            ],
+            "localCenter": [
+              -206.400215,
+              0.383759,
+              126.852664
+            ],
+            "worldCenter": [
+              -206.400215,
+              0.383759,
+              126.852664
+            ]
+          }
+        },
+        "Door_FL": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -122.70945,
+              0.219917,
+              -70.219009
+            ],
+            "localMax": [
+              2.440418,
+              52.459923,
+              70.21891
+            ],
+            "localCenter": [
+              -60.134516,
+              26.33992,
+              -5e-05
+            ],
+            "worldCenter": [
+              -60.134516,
+              26.33992,
+              -5e-05
+            ]
+          }
+        },
+        "Door_FR": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -122.591988,
+              -52.605797,
+              -70.218964
+            ],
+            "localMax": [
+              2.435524,
+              -0.079298,
+              70.218941
+            ],
+            "localCenter": [
+              -60.078232,
+              -26.342547,
+              -1.1e-05
+            ],
+            "worldCenter": [
+              -60.078232,
+              -26.342547,
+              -1.1e-05
+            ]
+          }
+        },
+        "Door_RL": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -100.121216,
+              0.058244,
+              -70.265221
+            ],
+            "localMax": [
+              2.491126,
+              33.252831,
+              70.265205
+            ],
+            "localCenter": [
+              -48.815045,
+              16.655537,
+              -8e-06
+            ],
+            "worldCenter": [
+              -48.815045,
+              16.655537,
+              -8e-06
+            ]
+          }
+        },
+        "Door_RR": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -100.177513,
+              -33.04702,
+              -70.265228
+            ],
+            "localMax": [
+              2.429773,
+              -0.184925,
+              70.265198
+            ],
+            "localCenter": [
+              -48.87387,
+              -16.615972,
+              -1.5e-05
+            ],
+            "worldCenter": [
+              -48.87387,
+              -16.615972,
+              -1.5e-05
+            ]
+          }
+        },
+        "Hood": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -2.481999,
+              -89.312508,
+              -24.632069
+            ],
+            "localMax": [
+              132.306213,
+              89.081322,
+              1.499955
+            ],
+            "localCenter": [
+              64.912107,
+              -0.115593,
+              -11.566057
+            ],
+            "worldCenter": [
+              64.912107,
+              -0.115593,
+              -11.566057
+            ]
+          }
+        },
+        "Trunk": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -1.315778,
+              -79.569862,
+              -1.5
+            ],
+            "localMax": [
+              16.84907,
+              79.568184,
+              65.494682
+            ],
+            "localCenter": [
+              7.766646,
+              -0.000839,
+              31.997341
+            ],
+            "worldCenter": [
+              7.766646,
+              -0.000839,
+              31.997341
+            ]
+          }
+        },
+        "SteeringWheel": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -9.401663,
+              -17.77861,
+              -17.205751
+            ],
+            "localMax": [
+              9.401588,
+              17.768589,
+              17.205826
+            ],
+            "localCenter": [
+              -3.7e-05,
+              -0.005011,
+              3.7e-05
+            ],
+            "worldCenter": [
+              -3.7e-05,
+              -0.005011,
+              3.7e-05
+            ]
+          }
+        },
+        "Wheel_FL": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -47.734787,
+              -22.333418,
+              -47.68615
+            ],
+            "localMax": [
+              47.720005,
+              22.332798,
+              47.686146
+            ],
+            "localCenter": [
+              -0.007391,
+              -0.00031,
+              -2e-06
+            ],
+            "worldCenter": [
+              -0.007391,
+              -0.00031,
+              -2e-06
+            ]
+          }
+        },
+        "Wheel_FR": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -47.734791,
+              -22.3328,
+              -47.686161
+            ],
+            "localMax": [
+              47.720024,
+              22.333422,
+              47.686153
+            ],
+            "localCenter": [
+              -0.007383,
+              0.000311,
+              -4e-06
+            ],
+            "worldCenter": [
+              -0.007383,
+              0.000311,
+              -4e-06
+            ]
+          }
+        },
+        "Wheel_RL": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -47.720016,
+              -22.333424,
+              -47.686157
+            ],
+            "localMax": [
+              47.734791,
+              22.332777,
+              47.686157
+            ],
+            "localCenter": [
+              0.007387,
+              -0.000323,
+              0.0
+            ],
+            "worldCenter": [
+              0.007387,
+              -0.000323,
+              0.0
+            ]
+          }
+        },
+        "Wheel_RR": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -47.734825,
+              -22.3328,
+              -47.686249
+            ],
+            "localMax": [
+              47.71999,
+              22.333422,
+              47.686062
+            ],
+            "localCenter": [
+              -0.007418,
+              0.000311,
+              -9.3e-05
+            ],
+            "worldCenter": [
+              -0.007418,
+              0.000311,
+              -9.3e-05
+            ]
+          }
+        }
+      },
+      "profileParts": [],
+      "root": {
+        "relativeLocation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relativeRotation": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "relativeScale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "worldLocation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parent": null
+      },
+      "rootBounds": {
+        "localMin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "localMax": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "localCenter": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "worldCenter": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "runtime": {
+        "actorLocation": [
+          0.0,
+          0.0,
+          1000.0
+        ],
+        "actorRotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "actorScale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "components": {
+          "Body": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                0.0,
+                0.0,
+                1000.0
+              ],
+              "parent": "VisualRoot"
+            },
+            "bounds": {
+              "localMin": [
+                -512.067566,
+                -108.847145,
+                27.886129
+              ],
+              "localMax": [
+                99.267136,
+                109.614662,
+                225.819199
+              ],
+              "localCenter": [
+                -206.400215,
+                0.383759,
+                126.852664
+              ],
+              "worldCenter": [
+                -206.400215,
+                0.383759,
+                1126.852664
+              ]
+            },
+            "visible": true
+          },
+          "Door_FL": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -68.953,
+                -122.687,
+                1123.117
+              ],
+              "parent": "Hinge_Door_FL"
+            },
+            "bounds": {
+              "localMin": [
+                -122.70945,
+                0.219917,
+                -70.219009
+              ],
+              "localMax": [
+                2.440418,
+                52.459923,
+                70.21891
+              ],
+              "localCenter": [
+                -60.134516,
+                26.33992,
+                -5e-05
+              ],
+              "worldCenter": [
+                -129.087516,
+                -96.34708,
+                1123.11695
+              ]
+            },
+            "visible": true
+          },
+          "Door_FR": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -69.418,
+                123.396,
+                1123.117
+              ],
+              "parent": "Hinge_Door_FR"
+            },
+            "bounds": {
+              "localMin": [
+                -122.591988,
+                -52.605797,
+                -70.218964
+              ],
+              "localMax": [
+                2.435524,
+                -0.079298,
+                70.218941
+              ],
+              "localCenter": [
+                -60.078232,
+                -26.342547,
+                -1.1e-05
+              ],
+              "worldCenter": [
+                -129.496232,
+                97.053453,
+                1123.116989
+              ]
+            },
+            "visible": true
+          },
+          "Door_RL": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -191.658,
+                -104.034,
+                1123.287
+              ],
+              "parent": "Hinge_Door_RL"
+            },
+            "bounds": {
+              "localMin": [
+                -100.121216,
+                0.058244,
+                -70.265221
+              ],
+              "localMax": [
+                2.491126,
+                33.252831,
+                70.265205
+              ],
+              "localCenter": [
+                -48.815045,
+                16.655537,
+                -8e-06
+              ],
+              "worldCenter": [
+                -240.473045,
+                -87.378463,
+                1123.286992
+              ]
+            },
+            "visible": true
+          },
+          "Door_RR": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -192.075,
+                103.754,
+                1123.287
+              ],
+              "parent": "Hinge_Door_RR"
+            },
+            "bounds": {
+              "localMin": [
+                -100.177513,
+                -33.04702,
+                -70.265228
+              ],
+              "localMax": [
+                2.429773,
+                -0.184925,
+                70.265198
+              ],
+              "localCenter": [
+                -48.87387,
+                -16.615972,
+                -1.5e-05
+              ],
+              "worldCenter": [
+                -240.94887,
+                87.138028,
+                1123.286985
+              ]
+            },
+            "visible": true
+          },
+          "Hood": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -42.8,
+                0.489,
+                1149.399
+              ],
+              "parent": "Hinge_Hood"
+            },
+            "bounds": {
+              "localMin": [
+                -2.481999,
+                -89.312508,
+                -24.632069
+              ],
+              "localMax": [
+                132.306213,
+                89.081322,
+                1.499955
+              ],
+              "localCenter": [
+                64.912107,
+                -0.115593,
+                -11.566057
+              ],
+              "worldCenter": [
+                22.112107,
+                0.373407,
+                1137.832943
+              ]
+            },
+            "visible": true
+          },
+          "Trunk": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -503.067,
+                -2.406,
+                1077.656
+              ],
+              "parent": "Hinge_Trunk"
+            },
+            "bounds": {
+              "localMin": [
+                -1.315778,
+                -79.569862,
+                -1.5
+              ],
+              "localMax": [
+                16.84907,
+                79.568184,
+                65.494682
+              ],
+              "localCenter": [
+                7.766646,
+                -0.000839,
+                31.997341
+              ],
+              "worldCenter": [
+                -495.300354,
+                -2.406839,
+                1109.653341
+              ]
+            },
+            "visible": true
+          },
+          "SteeringWheel": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -114.685,
+                -45.23,
+                1141.177
+              ],
+              "parent": "SteeringWheelPivot"
+            },
+            "bounds": {
+              "localMin": [
+                -9.401663,
+                -17.77861,
+                -17.205751
+              ],
+              "localMax": [
+                9.401588,
+                17.768589,
+                17.205826
+              ],
+              "localCenter": [
+                -3.7e-05,
+                -0.005011,
+                3.7e-05
+              ],
+              "worldCenter": [
+                -114.685037,
+                -45.235011,
+                1141.177037
+              ]
+            },
+            "visible": true
+          },
+          "Wheel_FL": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -0.246,
+                -90.609,
+                1047.686
+              ],
+              "parent": "WheelFL_Spin"
+            },
+            "bounds": {
+              "localMin": [
+                -47.734787,
+                -22.333418,
+                -47.68615
+              ],
+              "localMax": [
+                47.720005,
+                22.332798,
+                47.686146
+              ],
+              "localCenter": [
+                -0.007391,
+                -0.00031,
+                -2e-06
+              ],
+              "worldCenter": [
+                -0.253391,
+                -90.60931,
+                1047.685998
+              ]
+            },
+            "visible": true
+          },
+          "Wheel_FR": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -0.246,
+                90.609,
+                1047.686
+              ],
+              "parent": "WheelFR_Spin"
+            },
+            "bounds": {
+              "localMin": [
+                -47.734791,
+                -22.3328,
+                -47.686161
+              ],
+              "localMax": [
+                47.720024,
+                22.333422,
+                47.686153
+              ],
+              "localCenter": [
+                -0.007383,
+                0.000311,
+                -4e-06
+              ],
+              "worldCenter": [
+                -0.253383,
+                90.609311,
+                1047.685996
+              ]
+            },
+            "visible": true
+          },
+          "Wheel_RL": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -374.867,
+                -90.633,
+                1047.686
+              ],
+              "parent": "WheelRL_Spin"
+            },
+            "bounds": {
+              "localMin": [
+                -47.720016,
+                -22.333424,
+                -47.686157
+              ],
+              "localMax": [
+                47.734791,
+                22.332777,
+                47.686157
+              ],
+              "localCenter": [
+                0.007387,
+                -0.000323,
+                0.0
+              ],
+              "worldCenter": [
+                -374.859613,
+                -90.633323,
+                1047.686
+              ]
+            },
+            "visible": true
+          },
+          "Wheel_RR": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -375.315,
+                89.711,
+                1047.686
+              ],
+              "parent": "WheelRR_Spin"
+            },
+            "bounds": {
+              "localMin": [
+                -47.734825,
+                -22.3328,
+                -47.686249
+              ],
+              "localMax": [
+                47.71999,
+                22.333422,
+                47.686062
+              ],
+              "localCenter": [
+                -0.007418,
+                0.000311,
+                -9.3e-05
+              ],
+              "worldCenter": [
+                -375.322418,
+                89.711311,
+                1047.685907
+              ]
+            },
+            "visible": true
+          }
+        },
+        "openMoves": {
+          "door_fl": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              -0.0,
+              0.0,
+              74.999999
+            ],
+            "pivotLocation": [
+              -68.953,
+              -122.687,
+              123.117
+            ],
+            "beforeCenter": [
+              -129.087516,
+              -96.34708,
+              1123.11695
+            ],
+            "afterCenter": [
+              -109.959368,
+              -173.955208,
+              1123.11695
+            ]
+          },
+          "door_fr": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              0.0,
+              0.0,
+              -74.999999
+            ],
+            "pivotLocation": [
+              -69.418,
+              123.396,
+              123.117
+            ],
+            "beforeCenter": [
+              -129.496232,
+              97.053453,
+              1123.116989
+            ],
+            "afterCenter": [
+              -110.412338,
+              174.609162,
+              1123.116989
+            ]
+          },
+          "door_rl": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              -0.0,
+              0.0,
+              74.999999
+            ],
+            "pivotLocation": [
+              -191.658,
+              -104.034,
+              123.287
+            ],
+            "beforeCenter": [
+              -240.473045,
+              -87.378463,
+              1123.286992
+            ],
+            "afterCenter": [
+              -220.380278,
+              -146.874942,
+              1123.286992
+            ]
+          },
+          "door_rr": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              0.0,
+              0.0,
+              -74.999999
+            ],
+            "pivotLocation": [
+              -192.075,
+              103.754,
+              123.287
+            ],
+            "beforeCenter": [
+              -240.94887,
+              87.138028,
+              1123.286985
+            ],
+            "afterCenter": [
+              -220.774286,
+              146.662003,
+              1123.286985
+            ]
+          },
+          "hood": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              -0.0,
+              -65.000001,
+              0.0
+            ],
+            "pivotLocation": [
+              -42.8,
+              0.489,
+              149.399
+            ],
+            "beforeCenter": [
+              22.112107,
+              0.373407,
+              1137.832943
+            ],
+            "afterCenter": [
+              -25.849366,
+              0.373407,
+              1085.680625
+            ]
+          },
+          "trunk": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              -0.0,
+              70.0,
+              0.0
+            ],
+            "pivotLocation": [
+              -503.067,
+              -2.406,
+              77.656
+            ],
+            "beforeCenter": [
+              -495.300354,
+              -2.406839,
+              1109.653341
+            ],
+            "afterCenter": [
+              -530.478316,
+              -2.406839,
+              1095.897995
+            ]
+          },
+          "steering_wheel": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              179.999995,
+              0.0,
+              0.0
+            ],
+            "pivotLocation": [
+              -114.685,
+              -45.23,
+              141.177
+            ],
+            "beforeCenter": [
+              -114.685037,
+              -45.235011,
+              1141.177037
+            ],
+            "afterCenter": [
+              -114.685037,
+              -45.224989,
+              1141.176963
+            ]
+          }
+        }
+      }
+    },
+    "V05": {
+      "assetId": "V05",
+      "failures": [],
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V05",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V05",
+      "components": {
+        "Body": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Door_FL": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Door_FL"
+        },
+        "Door_FR": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Door_FR"
+        },
+        "Door_RL": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Door_RL"
+        },
+        "Door_RR": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Door_RR"
+        },
+        "Hood": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Hood"
+        },
+        "Trunk": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Trunk"
+        },
+        "SteeringWheel": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "SteeringWheelPivot"
+        },
+        "Wheel_FL": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelFL_Spin"
+        },
+        "Wheel_FR": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelFR_Spin"
+        },
+        "Wheel_RL": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelRL_Spin"
+        },
+        "Wheel_RR": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelRR_Spin"
+        }
+      },
+      "pivots": {
+        "Hinge_Door_FL": {
+          "relativeLocation": [
+            101.854,
+            -84.63,
+            62.066
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Door_FR": {
+          "relativeLocation": [
+            101.854,
+            84.63,
+            62.066
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Door_RL": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Door_RR": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Hood": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Trunk": {
+          "relativeLocation": [
+            109.177,
+            0.0,
+            79.259
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "SteeringWheelPivot": {
+          "relativeLocation": [
+            64.2,
+            -38.297,
+            73.38
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "WheelFL_Steer": {
+          "relativeLocation": [
+            140.365,
+            -85.677,
+            33.689
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "WheelFL_Spin": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelFL_Steer"
+        },
+        "WheelFR_Steer": {
+          "relativeLocation": [
+            140.365,
+            85.677,
+            33.689
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "WheelFR_Spin": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelFR_Steer"
+        },
+        "WheelRL_Spin": {
+          "relativeLocation": [
+            -125.71,
+            -81.994,
+            35.109
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "WheelRR_Spin": {
+          "relativeLocation": [
+            -125.71,
+            81.994,
+            35.109
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "VisualRoot": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VehicleRoot"
+        },
+        "PhysicsRoot": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VehicleRoot"
+        }
+      },
+      "visualMeshes": {
+        "Body": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Body.SM_V05_Body",
+        "Door_FL": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Door_FL.SM_V05_Door_FL",
+        "Door_FR": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Door_FR.SM_V05_Door_FR",
+        "Door_RL": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Door_RL.SM_V05_Door_RL",
+        "Door_RR": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Door_RR.SM_V05_Door_RR",
+        "Hood": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Hood.SM_V05_Hood",
+        "Trunk": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Trunk.SM_V05_Trunk",
+        "SteeringWheel": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_SteeringWheel.SM_V05_SteeringWheel",
+        "Wheel_FL": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Wheel_FL.SM_V05_Wheel_FL",
+        "Wheel_FR": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Wheel_FR.SM_V05_Wheel_FR",
+        "Wheel_RL": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Wheel_RL.SM_V05_Wheel_RL",
+        "Wheel_RR": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Wheel_RR.SM_V05_Wheel_RR"
+      },
+      "visibility": {
+        "Body": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -413.55249,
+              -93.472099,
+              17.7656
+            ],
+            "localMax": [
+              89.59433,
+              93.429886,
+              153.379898
+            ],
+            "localCenter": [
+              -161.97908,
+              -0.021107,
+              85.572749
+            ],
+            "worldCenter": [
+              -161.97908,
+              -0.021107,
+              85.572749
+            ]
+          }
+        },
+        "Door_FL": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -127.715408,
+              -1.3e-05,
+              -53.634548
+            ],
+            "localMax": [
+              -2e-06,
+              44.186466,
+              53.634548
+            ],
+            "localCenter": [
+              -63.857705,
+              22.093226,
+              0.0
+            ],
+            "worldCenter": [
+              -63.857705,
+              22.093226,
+              0.0
+            ]
+          }
+        },
+        "Door_FR": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -127.715385,
+              -44.186527,
+              -53.634548
+            ],
+            "localMax": [
+              2e-06,
+              -1.3e-05,
+              53.634548
+            ],
+            "localCenter": [
+              -63.857692,
+              -22.09327,
+              0.0
+            ],
+            "worldCenter": [
+              -63.857692,
+              -22.09327,
+              0.0
+            ]
+          }
+        },
+        "Door_RL": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -105.574097,
+              -2.3e-05,
+              -53.3773
+            ],
+            "localMax": [
+              -2e-06,
+              36.520092,
+              53.3773
+            ],
+            "localCenter": [
+              -52.787049,
+              18.260034,
+              0.0
+            ],
+            "worldCenter": [
+              -52.787049,
+              18.260034,
+              0.0
+            ]
+          }
+        },
+        "Door_RR": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -105.574097,
+              -36.520119,
+              -53.3773
+            ],
+            "localMax": [
+              -1e-06,
+              -2.3e-05,
+              53.3773
+            ],
+            "localCenter": [
+              -52.787049,
+              -18.260071,
+              0.0
+            ],
+            "worldCenter": [
+              -52.787049,
+              -18.260071,
+              0.0
+            ]
+          }
+        },
+        "Hood": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -1.4e-05,
+              -74.123642,
+              -26.71681
+            ],
+            "localMax": [
+              147.655304,
+              74.123642,
+              0.0
+            ],
+            "localCenter": [
+              73.827645,
+              0.0,
+              -13.358405
+            ],
+            "worldCenter": [
+              73.827645,
+              0.0,
+              -13.358405
+            ]
+          }
+        },
+        "Trunk": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -67.772499,
+              -63.612495,
+              -42.363297
+            ],
+            "localMax": [
+              0.0,
+              63.612495,
+              0.0
+            ],
+            "localCenter": [
+              -33.886249,
+              0.0,
+              -21.181648
+            ],
+            "worldCenter": [
+              -33.886249,
+              0.0,
+              -21.181648
+            ]
+          }
+        },
+        "SteeringWheel": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -22.997654,
+              -21.388601,
+              -21.442348
+            ],
+            "localMax": [
+              22.997648,
+              21.388597,
+              21.442354
+            ],
+            "localCenter": [
+              -3e-06,
+              -2e-06,
+              3e-06
+            ],
+            "worldCenter": [
+              -3e-06,
+              -2e-06,
+              3e-06
+            ]
+          }
+        },
+        "Wheel_FL": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -34.896202,
+              -14.628911,
+              -34.896198
+            ],
+            "localMax": [
+              34.896202,
+              14.628903,
+              34.896198
+            ],
+            "localCenter": [
+              0.0,
+              -4e-06,
+              0.0
+            ],
+            "worldCenter": [
+              0.0,
+              -4e-06,
+              0.0
+            ]
+          }
+        },
+        "Wheel_FR": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -34.896198,
+              -14.628911,
+              -34.896198
+            ],
+            "localMax": [
+              34.896202,
+              14.628898,
+              34.896198
+            ],
+            "localCenter": [
+              2e-06,
+              -7e-06,
+              0.0
+            ],
+            "worldCenter": [
+              2e-06,
+              -7e-06,
+              0.0
+            ]
+          }
+        },
+        "Wheel_RL": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -167.932343,
+              -14.628937,
+              -34.896149
+            ],
+            "localMax": [
+              167.932358,
+              14.628879,
+              34.896149
+            ],
+            "localCenter": [
+              8e-06,
+              -2.9e-05,
+              0.0
+            ],
+            "worldCenter": [
+              8e-06,
+              -2.9e-05,
+              0.0
+            ]
+          }
+        },
+        "Wheel_RR": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -167.932343,
+              -14.628938,
+              -34.896198
+            ],
+            "localMax": [
+              167.932358,
+              14.628871,
+              34.896198
+            ],
+            "localCenter": [
+              8e-06,
+              -3.3e-05,
+              0.0
+            ],
+            "worldCenter": [
+              8e-06,
+              -3.3e-05,
+              0.0
+            ]
+          }
+        }
+      },
+      "profileParts": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -68.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 68.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -68.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 68.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": -65.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 80.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "root": {
+        "relativeLocation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relativeRotation": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "relativeScale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "worldLocation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parent": null
+      },
+      "rootBounds": {
+        "localMin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "localMax": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "localCenter": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "worldCenter": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "runtime": {
+        "actorLocation": [
+          0.0,
+          0.0,
+          1000.0
+        ],
+        "actorRotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "actorScale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "components": {
+          "Body": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                0.0,
+                0.0,
+                1000.0
+              ],
+              "parent": "VisualRoot"
+            },
+            "bounds": {
+              "localMin": [
+                -413.55249,
+                -93.472099,
+                17.7656
+              ],
+              "localMax": [
+                89.59433,
+                93.429886,
+                153.379898
+              ],
+              "localCenter": [
+                -161.97908,
+                -0.021107,
+                85.572749
+              ],
+              "worldCenter": [
+                -161.97908,
+                -0.021107,
+                1085.572749
+              ]
+            },
+            "visible": true
+          },
+          "Door_FL": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                101.854,
+                -84.63,
+                1062.066
+              ],
+              "parent": "Hinge_Door_FL"
+            },
+            "bounds": {
+              "localMin": [
+                -127.715408,
+                -1.3e-05,
+                -53.634548
+              ],
+              "localMax": [
+                -2e-06,
+                44.186466,
+                53.634548
+              ],
+              "localCenter": [
+                -63.857705,
+                22.093226,
+                0.0
+              ],
+              "worldCenter": [
+                37.996295,
+                -62.536774,
+                1062.066
+              ]
+            },
+            "visible": true
+          },
+          "Door_FR": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                101.854,
+                84.63,
+                1062.066
+              ],
+              "parent": "Hinge_Door_FR"
+            },
+            "bounds": {
+              "localMin": [
+                -127.715385,
+                -44.186527,
+                -53.634548
+              ],
+              "localMax": [
+                2e-06,
+                -1.3e-05,
+                53.634548
+              ],
+              "localCenter": [
+                -63.857692,
+                -22.09327,
+                0.0
+              ],
+              "worldCenter": [
+                37.996308,
+                62.53673,
+                1062.066
+              ]
+            },
+            "visible": true
+          },
+          "Door_RL": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                0.0,
+                0.0,
+                1000.0
+              ],
+              "parent": "Hinge_Door_RL"
+            },
+            "bounds": {
+              "localMin": [
+                -105.574097,
+                -2.3e-05,
+                -53.3773
+              ],
+              "localMax": [
+                -2e-06,
+                36.520092,
+                53.3773
+              ],
+              "localCenter": [
+                -52.787049,
+                18.260034,
+                0.0
+              ],
+              "worldCenter": [
+                -52.787049,
+                18.260034,
+                1000.0
+              ]
+            },
+            "visible": true
+          },
+          "Door_RR": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                0.0,
+                0.0,
+                1000.0
+              ],
+              "parent": "Hinge_Door_RR"
+            },
+            "bounds": {
+              "localMin": [
+                -105.574097,
+                -36.520119,
+                -53.3773
+              ],
+              "localMax": [
+                -1e-06,
+                -2.3e-05,
+                53.3773
+              ],
+              "localCenter": [
+                -52.787049,
+                -18.260071,
+                0.0
+              ],
+              "worldCenter": [
+                -52.787049,
+                -18.260071,
+                1000.0
+              ]
+            },
+            "visible": true
+          },
+          "Hood": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                0.0,
+                0.0,
+                1000.0
+              ],
+              "parent": "Hinge_Hood"
+            },
+            "bounds": {
+              "localMin": [
+                -1.4e-05,
+                -74.123642,
+                -26.71681
+              ],
+              "localMax": [
+                147.655304,
+                74.123642,
+                0.0
+              ],
+              "localCenter": [
+                73.827645,
+                0.0,
+                -13.358405
+              ],
+              "worldCenter": [
+                73.827645,
+                0.0,
+                986.641595
+              ]
+            },
+            "visible": true
+          },
+          "Trunk": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                109.177,
+                0.0,
+                1079.259
+              ],
+              "parent": "Hinge_Trunk"
+            },
+            "bounds": {
+              "localMin": [
+                -67.772499,
+                -63.612495,
+                -42.363297
+              ],
+              "localMax": [
+                0.0,
+                63.612495,
+                0.0
+              ],
+              "localCenter": [
+                -33.886249,
+                0.0,
+                -21.181648
+              ],
+              "worldCenter": [
+                75.290751,
+                0.0,
+                1058.077352
+              ]
+            },
+            "visible": true
+          },
+          "SteeringWheel": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                64.2,
+                -38.297,
+                1073.38
+              ],
+              "parent": "SteeringWheelPivot"
+            },
+            "bounds": {
+              "localMin": [
+                -22.997654,
+                -21.388601,
+                -21.442348
+              ],
+              "localMax": [
+                22.997648,
+                21.388597,
+                21.442354
+              ],
+              "localCenter": [
+                -3e-06,
+                -2e-06,
+                3e-06
+              ],
+              "worldCenter": [
+                64.199997,
+                -38.297002,
+                1073.380003
+              ]
+            },
+            "visible": true
+          },
+          "Wheel_FL": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                140.365,
+                -85.677,
+                1033.689
+              ],
+              "parent": "WheelFL_Spin"
+            },
+            "bounds": {
+              "localMin": [
+                -34.896202,
+                -14.628911,
+                -34.896198
+              ],
+              "localMax": [
+                34.896202,
+                14.628903,
+                34.896198
+              ],
+              "localCenter": [
+                0.0,
+                -4e-06,
+                0.0
+              ],
+              "worldCenter": [
+                140.365,
+                -85.677004,
+                1033.689
+              ]
+            },
+            "visible": true
+          },
+          "Wheel_FR": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                140.365,
+                85.677,
+                1033.689
+              ],
+              "parent": "WheelFR_Spin"
+            },
+            "bounds": {
+              "localMin": [
+                -34.896198,
+                -14.628911,
+                -34.896198
+              ],
+              "localMax": [
+                34.896202,
+                14.628898,
+                34.896198
+              ],
+              "localCenter": [
+                2e-06,
+                -7e-06,
+                0.0
+              ],
+              "worldCenter": [
+                140.365002,
+                85.676993,
+                1033.689
+              ]
+            },
+            "visible": true
+          },
+          "Wheel_RL": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -125.71,
+                -81.994,
+                1035.109
+              ],
+              "parent": "WheelRL_Spin"
+            },
+            "bounds": {
+              "localMin": [
+                -167.932343,
+                -14.628937,
+                -34.896149
+              ],
+              "localMax": [
+                167.932358,
+                14.628879,
+                34.896149
+              ],
+              "localCenter": [
+                8e-06,
+                -2.9e-05,
+                0.0
+              ],
+              "worldCenter": [
+                -125.709992,
+                -81.994029,
+                1035.109
+              ]
+            },
+            "visible": true
+          },
+          "Wheel_RR": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -125.71,
+                81.994,
+                1035.109
+              ],
+              "parent": "WheelRR_Spin"
+            },
+            "bounds": {
+              "localMin": [
+                -167.932343,
+                -14.628938,
+                -34.896198
+              ],
+              "localMax": [
+                167.932358,
+                14.628871,
+                34.896198
+              ],
+              "localCenter": [
+                8e-06,
+                -3.3e-05,
+                0.0
+              ],
+              "worldCenter": [
+                -125.709992,
+                81.993967,
+                1035.109
+              ]
+            },
+            "visible": true
+          }
+        },
+        "openMoves": {
+          "door_fl": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              0.0,
+              0.0,
+              -67.999997
+            ],
+            "pivotLocation": [
+              101.854,
+              -84.63,
+              62.066
+            ],
+            "beforeCenter": [
+              37.996295,
+              -62.536774,
+              1062.066
+            ],
+            "afterCenter": [
+              98.416962,
+              -17.145899,
+              1062.066
+            ]
+          },
+          "door_fr": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              -0.0,
+              0.0,
+              67.999997
+            ],
+            "pivotLocation": [
+              101.854,
+              84.63,
+              62.066
+            ],
+            "beforeCenter": [
+              37.996308,
+              62.53673,
+              1062.066
+            ],
+            "afterCenter": [
+              98.417008,
+              17.145895,
+              1062.066
+            ]
+          },
+          "door_rl": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              0.0,
+              0.0,
+              -67.999997
+            ],
+            "pivotLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeCenter": [
+              -52.787049,
+              18.260034,
+              1000.0
+            ],
+            "afterCenter": [
+              -2.84397,
+              55.783629,
+              1000.0
+            ]
+          },
+          "door_rr": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              -0.0,
+              0.0,
+              67.999997
+            ],
+            "pivotLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeCenter": [
+              -52.787049,
+              -18.260071,
+              1000.0
+            ],
+            "afterCenter": [
+              -2.843936,
+              -55.783642,
+              1000.0
+            ]
+          },
+          "hood": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              -0.0,
+              65.000001,
+              0.0
+            ],
+            "pivotLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeCenter": [
+              73.827645,
+              0.0,
+              986.641595
+            ],
+            "afterCenter": [
+              43.307737,
+              0.0,
+              1061.265064
+            ]
+          },
+          "trunk": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              -0.0,
+              -79.999998,
+              0.0
+            ],
+            "pivotLocation": [
+              109.177,
+              0.0,
+              79.259
+            ],
+            "beforeCenter": [
+              75.290751,
+              0.0,
+              1058.077352
+            ],
+            "afterCenter": [
+              82.432862,
+              0.0,
+              1108.952285
+            ]
+          },
+          "steering_wheel": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              179.999995,
+              0.0,
+              0.0
+            ],
+            "pivotLocation": [
+              64.2,
+              -38.297,
+              73.38
+            ],
+            "beforeCenter": [
+              64.199997,
+              -38.297002,
+              1073.380003
+            ],
+            "afterCenter": [
+              64.199997,
+              -38.296998,
+              1073.379997
+            ]
+          }
+        }
+      }
+    },
+    "V09": {
+      "assetId": "V09",
+      "failures": [],
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V09",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V09",
+      "components": {
+        "Body": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Door_FL": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Door_FL"
+        },
+        "Door_FR": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Door_FR"
+        },
+        "Door_RL": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Door_RL"
+        },
+        "Door_RR": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Door_RR"
+        },
+        "Hood": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Hood"
+        },
+        "Trunk": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Trunk"
+        },
+        "SteeringWheel": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "SteeringWheelPivot"
+        },
+        "Wheel_FL": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelFL_Spin"
+        },
+        "Wheel_FR": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelFR_Spin"
+        },
+        "Wheel_RL": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelRL_Spin"
+        },
+        "Wheel_RR": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelRR_Spin"
+        }
+      },
+      "pivots": {
+        "Hinge_Door_FL": {
+          "relativeLocation": [
+            117.478,
+            -89.405,
+            112.783
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Door_FR": {
+          "relativeLocation": [
+            117.478,
+            92.234,
+            112.692
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Door_RL": {
+          "relativeLocation": [
+            7.481,
+            -81.566,
+            112.779
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Door_RR": {
+          "relativeLocation": [
+            7.463,
+            85.925,
+            112.693
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Hood": {
+          "relativeLocation": [
+            117.484,
+            0.034,
+            136.348
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Trunk": {
+          "relativeLocation": [
+            -184.647,
+            0.0,
+            171.999
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "SteeringWheelPivot": {
+          "relativeLocation": [
+            129.482,
+            -38.0,
+            105.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "WheelFL_Steer": {
+          "relativeLocation": [
+            169.084,
+            -74.348,
+            38.406
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "WheelFL_Spin": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelFL_Steer"
+        },
+        "WheelFR_Steer": {
+          "relativeLocation": [
+            168.206,
+            82.748,
+            38.406
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "WheelFR_Spin": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelFR_Steer"
+        },
+        "WheelRL_Spin": {
+          "relativeLocation": [
+            -106.403,
+            -74.348,
+            37.955
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "WheelRR_Spin": {
+          "relativeLocation": [
+            -107.281,
+            82.748,
+            37.955
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "VisualRoot": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VehicleRoot"
+        },
+        "PhysicsRoot": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VehicleRoot"
+        }
+      },
+      "visualMeshes": {
+        "Body": "/Game/VehicleSim/Art/Vehicles/V09_OffroadSUV/Meshes/SM_V09_Body.SM_V09_Body",
+        "Door_FL": "/Game/VehicleSim/Art/Vehicles/V09_OffroadSUV/Meshes/SM_V09_Door_FL.SM_V09_Door_FL",
+        "Door_FR": "/Game/VehicleSim/Art/Vehicles/V09_OffroadSUV/Meshes/SM_V09_Door_FR.SM_V09_Door_FR",
+        "Door_RL": "/Game/VehicleSim/Art/Vehicles/V09_OffroadSUV/Meshes/SM_V09_Door_RL.SM_V09_Door_RL",
+        "Door_RR": "/Game/VehicleSim/Art/Vehicles/V09_OffroadSUV/Meshes/SM_V09_Door_RR.SM_V09_Door_RR",
+        "Hood": "/Game/VehicleSim/Art/Vehicles/V09_OffroadSUV/Meshes/SM_V09_Hood.SM_V09_Hood",
+        "Trunk": "/Game/VehicleSim/Art/Vehicles/V09_OffroadSUV/Meshes/SM_V09_Trunk.SM_V09_Trunk",
+        "SteeringWheel": "/Game/VehicleSim/Art/Vehicles/V09_OffroadSUV/Meshes/SM_V09_SteeringWheel.SM_V09_SteeringWheel",
+        "Wheel_FL": "/Game/VehicleSim/Art/Vehicles/V09_OffroadSUV/Meshes/SM_V09_Wheel_FL.SM_V09_Wheel_FL",
+        "Wheel_FR": "/Game/VehicleSim/Art/Vehicles/V09_OffroadSUV/Meshes/SM_V09_Wheel_FR.SM_V09_Wheel_FR",
+        "Wheel_RL": "/Game/VehicleSim/Art/Vehicles/V09_OffroadSUV/Meshes/SM_V09_Wheel_RL.SM_V09_Wheel_RL",
+        "Wheel_RR": "/Game/VehicleSim/Art/Vehicles/V09_OffroadSUV/Meshes/SM_V09_Wheel_RR.SM_V09_Wheel_RR"
+      },
+      "visibility": {
+        "Body": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -217.257172,
+              -99.882317,
+              10.872208
+            ],
+            "localMax": [
+              224.531761,
+              102.229652,
+              227.076218
+            ],
+            "localCenter": [
+              3.637295,
+              1.173668,
+              118.974213
+            ],
+            "worldCenter": [
+              3.637295,
+              1.173668,
+              118.974213
+            ]
+          }
+        },
+        "Door_FL": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -178.731445,
+              -19.755286,
+              -68.007172
+            ],
+            "localMax": [
+              8.332489,
+              20.95324,
+              67.789902
+            ],
+            "localCenter": [
+              -85.199478,
+              0.598977,
+              -0.108635
+            ],
+            "worldCenter": [
+              -85.199478,
+              0.598977,
+              -0.108635
+            ]
+          }
+        },
+        "Door_FR": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -178.92952,
+              -33.146302,
+              -67.91608
+            ],
+            "localMax": [
+              8.134445,
+              22.470005,
+              79.532864
+            ],
+            "localCenter": [
+              -85.397537,
+              -5.338149,
+              5.808392
+            ],
+            "worldCenter": [
+              -85.397537,
+              -5.338149,
+              5.808392
+            ]
+          }
+        },
+        "Door_RL": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -95.526726,
+              -15.432469,
+              -68.002609
+            ],
+            "localMax": [
+              1.269417,
+              13.460804,
+              67.6604
+            ],
+            "localCenter": [
+              -47.128654,
+              -0.985832,
+              -0.171104
+            ],
+            "worldCenter": [
+              -47.128654,
+              -0.985832,
+              -0.171104
+            ]
+          }
+        },
+        "Door_RR": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -95.324905,
+              -35.564045,
+              -67.916889
+            ],
+            "localMax": [
+              1.829933,
+              19.077011,
+              67.772198
+            ],
+            "localCenter": [
+              -46.747486,
+              -8.243517,
+              -0.072346
+            ],
+            "worldCenter": [
+              -46.747486,
+              -8.243517,
+              -0.072346
+            ]
+          }
+        },
+        "Hood": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -1.40184,
+              -86.577248,
+              -74.906525
+            ],
+            "localMax": [
+              104.504501,
+              89.838451,
+              0.441658
+            ],
+            "localCenter": [
+              51.551331,
+              1.630602,
+              -37.232433
+            ],
+            "worldCenter": [
+              51.551331,
+              1.630602,
+              -37.232433
+            ]
+          }
+        },
+        "Trunk": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -39.857651,
+              -81.296017,
+              -120.121696
+            ],
+            "localMax": [
+              1.474506,
+              89.083897,
+              2.837059
+            ],
+            "localCenter": [
+              -19.191572,
+              3.89394,
+              -58.642319
+            ],
+            "worldCenter": [
+              -19.191572,
+              3.89394,
+              -58.642319
+            ]
+          }
+        },
+        "SteeringWheel": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -20.860202,
+              -20.61874,
+              -20.500002
+            ],
+            "localMax": [
+              20.5118,
+              20.594559,
+              20.500002
+            ],
+            "localCenter": [
+              -0.174201,
+              -0.012091,
+              0.0
+            ],
+            "worldCenter": [
+              -0.174201,
+              -0.012091,
+              0.0
+            ]
+          }
+        },
+        "Wheel_FL": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -38.101921,
+              -12.513852,
+              -37.955154
+            ],
+            "localMax": [
+              38.225464,
+              12.351945,
+              37.955154
+            ],
+            "localCenter": [
+              0.061771,
+              -0.080954,
+              0.0
+            ],
+            "worldCenter": [
+              0.061771,
+              -0.080954,
+              0.0
+            ]
+          }
+        },
+        "Wheel_FR": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -38.303514,
+              -12.444953,
+              -37.955156
+            ],
+            "localMax": [
+              37.955158,
+              12.619874,
+              38.225468
+            ],
+            "localCenter": [
+              -0.174178,
+              0.08746,
+              0.135156
+            ],
+            "worldCenter": [
+              -0.174178,
+              0.08746,
+              0.135156
+            ]
+          }
+        },
+        "Wheel_RL": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -37.955154,
+              -12.574858,
+              -38.192335
+            ],
+            "localMax": [
+              38.096838,
+              12.262913,
+              37.955154
+            ],
+            "localCenter": [
+              0.070842,
+              -0.155972,
+              -0.11859
+            ],
+            "worldCenter": [
+              0.070842,
+              -0.155972,
+              -0.11859
+            ]
+          }
+        },
+        "Wheel_RR": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -37.955156,
+              -12.439692,
+              -37.955154
+            ],
+            "localMax": [
+              37.955153,
+              12.543188,
+              37.955154
+            ],
+            "localCenter": [
+              -2e-06,
+              0.051748,
+              0.0
+            ],
+            "worldCenter": [
+              -2e-06,
+              0.051748,
+              0.0
+            ]
+          }
+        }
+      },
+      "profileParts": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 55.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 80.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "root": {
+        "relativeLocation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relativeRotation": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "relativeScale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "worldLocation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parent": null
+      },
+      "rootBounds": {
+        "localMin": [
+          -303.979218,
+          -101.32476,
+          14.999998
+        ],
+        "localMax": [
+          141.015228,
+          106.86898,
+          133.0
+        ],
+        "localCenter": [
+          -81.481995,
+          2.77211,
+          73.999999
+        ],
+        "worldCenter": [
+          -81.481995,
+          2.77211,
+          73.999999
+        ]
+      },
+      "runtime": {
+        "actorLocation": [
+          0.0,
+          0.0,
+          1000.0
+        ],
+        "actorRotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "actorScale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "components": {
+          "Body": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                0.0,
+                0.0,
+                1000.0
+              ],
+              "parent": "VisualRoot"
+            },
+            "bounds": {
+              "localMin": [
+                -217.257172,
+                -99.882317,
+                10.872208
+              ],
+              "localMax": [
+                224.531761,
+                102.229652,
+                227.076218
+              ],
+              "localCenter": [
+                3.637295,
+                1.173668,
+                118.974213
+              ],
+              "worldCenter": [
+                3.637295,
+                1.173668,
+                1118.974213
+              ]
+            },
+            "visible": true
+          },
+          "Door_FL": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                117.478,
+                -89.405,
+                1112.783
+              ],
+              "parent": "Hinge_Door_FL"
+            },
+            "bounds": {
+              "localMin": [
+                -178.731445,
+                -19.755286,
+                -68.007172
+              ],
+              "localMax": [
+                8.332489,
+                20.95324,
+                67.789902
+              ],
+              "localCenter": [
+                -85.199478,
+                0.598977,
+                -0.108635
+              ],
+              "worldCenter": [
+                32.278522,
+                -88.806023,
+                1112.674365
+              ]
+            },
+            "visible": true
+          },
+          "Door_FR": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                117.478,
+                92.234,
+                1112.692
+              ],
+              "parent": "Hinge_Door_FR"
+            },
+            "bounds": {
+              "localMin": [
+                -178.92952,
+                -33.146302,
+                -67.91608
+              ],
+              "localMax": [
+                8.134445,
+                22.470005,
+                79.532864
+              ],
+              "localCenter": [
+                -85.397537,
+                -5.338149,
+                5.808392
+              ],
+              "worldCenter": [
+                32.080463,
+                86.895851,
+                1118.500392
+              ]
+            },
+            "visible": true
+          },
+          "Door_RL": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                7.481,
+                -81.566,
+                1112.779
+              ],
+              "parent": "Hinge_Door_RL"
+            },
+            "bounds": {
+              "localMin": [
+                -95.526726,
+                -15.432469,
+                -68.002609
+              ],
+              "localMax": [
+                1.269417,
+                13.460804,
+                67.6604
+              ],
+              "localCenter": [
+                -47.128654,
+                -0.985832,
+                -0.171104
+              ],
+              "worldCenter": [
+                -39.647654,
+                -82.551832,
+                1112.607896
+              ]
+            },
+            "visible": true
+          },
+          "Door_RR": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                7.463,
+                85.925,
+                1112.693
+              ],
+              "parent": "Hinge_Door_RR"
+            },
+            "bounds": {
+              "localMin": [
+                -95.324905,
+                -35.564045,
+                -67.916889
+              ],
+              "localMax": [
+                1.829933,
+                19.077011,
+                67.772198
+              ],
+              "localCenter": [
+                -46.747486,
+                -8.243517,
+                -0.072346
+              ],
+              "worldCenter": [
+                -39.284486,
+                77.681483,
+                1112.620654
+              ]
+            },
+            "visible": true
+          },
+          "Hood": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                117.484,
+                0.034,
+                1136.348
+              ],
+              "parent": "Hinge_Hood"
+            },
+            "bounds": {
+              "localMin": [
+                -1.40184,
+                -86.577248,
+                -74.906525
+              ],
+              "localMax": [
+                104.504501,
+                89.838451,
+                0.441658
+              ],
+              "localCenter": [
+                51.551331,
+                1.630602,
+                -37.232433
+              ],
+              "worldCenter": [
+                169.035331,
+                1.664602,
+                1099.115567
+              ]
+            },
+            "visible": true
+          },
+          "Trunk": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -184.647,
+                0.0,
+                1171.999
+              ],
+              "parent": "Hinge_Trunk"
+            },
+            "bounds": {
+              "localMin": [
+                -39.857651,
+                -81.296017,
+                -120.121696
+              ],
+              "localMax": [
+                1.474506,
+                89.083897,
+                2.837059
+              ],
+              "localCenter": [
+                -19.191572,
+                3.89394,
+                -58.642319
+              ],
+              "worldCenter": [
+                -203.838572,
+                3.89394,
+                1113.356681
+              ]
+            },
+            "visible": true
+          },
+          "SteeringWheel": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                129.482,
+                -38.0,
+                1105.0
+              ],
+              "parent": "SteeringWheelPivot"
+            },
+            "bounds": {
+              "localMin": [
+                -20.860202,
+                -20.61874,
+                -20.500002
+              ],
+              "localMax": [
+                20.5118,
+                20.594559,
+                20.500002
+              ],
+              "localCenter": [
+                -0.174201,
+                -0.012091,
+                0.0
+              ],
+              "worldCenter": [
+                129.307799,
+                -38.012091,
+                1105.0
+              ]
+            },
+            "visible": true
+          },
+          "Wheel_FL": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                169.084,
+                -74.348,
+                1038.406
+              ],
+              "parent": "WheelFL_Spin"
+            },
+            "bounds": {
+              "localMin": [
+                -38.101921,
+                -12.513852,
+                -37.955154
+              ],
+              "localMax": [
+                38.225464,
+                12.351945,
+                37.955154
+              ],
+              "localCenter": [
+                0.061771,
+                -0.080954,
+                0.0
+              ],
+              "worldCenter": [
+                169.145771,
+                -74.428954,
+                1038.406
+              ]
+            },
+            "visible": true
+          },
+          "Wheel_FR": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                168.206,
+                82.748,
+                1038.406
+              ],
+              "parent": "WheelFR_Spin"
+            },
+            "bounds": {
+              "localMin": [
+                -38.303514,
+                -12.444953,
+                -37.955156
+              ],
+              "localMax": [
+                37.955158,
+                12.619874,
+                38.225468
+              ],
+              "localCenter": [
+                -0.174178,
+                0.08746,
+                0.135156
+              ],
+              "worldCenter": [
+                168.031822,
+                82.83546,
+                1038.541156
+              ]
+            },
+            "visible": true
+          },
+          "Wheel_RL": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -106.403,
+                -74.348,
+                1037.955
+              ],
+              "parent": "WheelRL_Spin"
+            },
+            "bounds": {
+              "localMin": [
+                -37.955154,
+                -12.574858,
+                -38.192335
+              ],
+              "localMax": [
+                38.096838,
+                12.262913,
+                37.955154
+              ],
+              "localCenter": [
+                0.070842,
+                -0.155972,
+                -0.11859
+              ],
+              "worldCenter": [
+                -106.332158,
+                -74.503972,
+                1037.83641
+              ]
+            },
+            "visible": true
+          },
+          "Wheel_RR": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -107.281,
+                82.748,
+                1037.955
+              ],
+              "parent": "WheelRR_Spin"
+            },
+            "bounds": {
+              "localMin": [
+                -37.955156,
+                -12.439692,
+                -37.955154
+              ],
+              "localMax": [
+                37.955153,
+                12.543188,
+                37.955154
+              ],
+              "localCenter": [
+                -2e-06,
+                0.051748,
+                0.0
+              ],
+              "worldCenter": [
+                -107.281002,
+                82.799748,
+                1037.955
+              ]
+            },
+            "visible": true
+          }
+        },
+        "openMoves": {
+          "door_fl": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              0.0,
+              0.0,
+              -70.0
+            ],
+            "pivotLocation": [
+              117.478,
+              -89.405,
+              112.783
+            ],
+            "beforeCenter": [
+              32.278522,
+              -88.806023,
+              1112.674365
+            ],
+            "afterCenter": [
+              88.900916,
+              -9.138817,
+              1112.674365
+            ]
+          },
+          "door_fr": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              -0.0,
+              0.0,
+              70.0
+            ],
+            "pivotLocation": [
+              117.478,
+              92.234,
+              112.692
+            ],
+            "beforeCenter": [
+              32.080463,
+              86.895851,
+              1118.500392
+            ],
+            "afterCenter": [
+              93.28654,
+              10.16081,
+              1118.500392
+            ]
+          },
+          "door_rl": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              0.0,
+              0.0,
+              -70.0
+            ],
+            "pivotLocation": [
+              7.481,
+              -81.566,
+              112.779
+            ],
+            "beforeCenter": [
+              -39.647654,
+              -82.551832,
+              1112.607896
+            ],
+            "afterCenter": [
+              -9.564329,
+              -37.616726,
+              1112.607896
+            ]
+          },
+          "door_rr": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              -0.0,
+              0.0,
+              70.0
+            ],
+            "pivotLocation": [
+              7.463,
+              85.925,
+              112.693
+            ],
+            "beforeCenter": [
+              -39.284486,
+              77.681483,
+              1112.620654
+            ],
+            "afterCenter": [
+              -0.77921,
+              39.177283,
+              1112.620654
+            ]
+          },
+          "hood": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              -54.999999,
+              0.0,
+              0.0
+            ],
+            "pivotLocation": [
+              117.484,
+              0.034,
+              136.348
+            ],
+            "beforeCenter": [
+              169.035331,
+              1.664602,
+              1099.115567
+            ],
+            "afterCenter": [
+              169.035331,
+              31.468298,
+              1116.328064
+            ]
+          },
+          "trunk": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              -79.999998,
+              0.0,
+              0.0
+            ],
+            "pivotLocation": [
+              -184.647,
+              0.0,
+              171.999
+            ],
+            "beforeCenter": [
+              -203.838572,
+              3.89394,
+              1113.356681
+            ],
+            "afterCenter": [
+              -203.838572,
+              58.427585,
+              1165.650648
+            ]
+          },
+          "steering_wheel": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              179.999995,
+              0.0,
+              0.0
+            ],
+            "pivotLocation": [
+              129.482,
+              -38.0,
+              105.0
+            ],
+            "beforeCenter": [
+              129.307799,
+              -38.012091,
+              1105.0
+            ],
+            "afterCenter": [
+              129.307799,
+              -37.987909,
+              1105.0
+            ]
+          }
+        }
+      }
+    },
+    "V10": {
+      "assetId": "V10",
+      "failures": [],
+      "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V10",
+      "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V10",
+      "components": {
+        "Body": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Door_FL": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Door_FL"
+        },
+        "Door_FR": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Door_FR"
+        },
+        "Door_RL": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Door_RL"
+        },
+        "Door_RR": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Door_RR"
+        },
+        "Hood": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Hood"
+        },
+        "Trunk": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "Hinge_Trunk"
+        },
+        "SteeringWheel": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "SteeringWheelPivot"
+        },
+        "Wheel_FL": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelFL_Spin"
+        },
+        "Wheel_FR": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelFR_Spin"
+        },
+        "Wheel_RL": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelRL_Spin"
+        },
+        "Wheel_RR": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelRR_Spin"
+        }
+      },
+      "pivots": {
+        "Hinge_Door_FL": {
+          "relativeLocation": [
+            167.332,
+            -107.816,
+            90.941
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Door_FR": {
+          "relativeLocation": [
+            167.332,
+            107.816,
+            90.941
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Door_RL": {
+          "relativeLocation": [
+            -82.774,
+            -97.054,
+            76.852
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Door_RR": {
+          "relativeLocation": [
+            -82.774,
+            97.054,
+            76.844
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Hood": {
+          "relativeLocation": [
+            73.304,
+            0.0,
+            159.964
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "Hinge_Trunk": {
+          "relativeLocation": [
+            -236.135,
+            0.0,
+            179.493
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "SteeringWheelPivot": {
+          "relativeLocation": [
+            117.219,
+            -45.864,
+            142.389
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "WheelFL_Steer": {
+          "relativeLocation": [
+            156.318,
+            -66.986,
+            36.66
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "WheelFL_Spin": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelFL_Steer"
+        },
+        "WheelFR_Steer": {
+          "relativeLocation": [
+            156.318,
+            66.986,
+            36.66
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "WheelFR_Spin": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "WheelFR_Steer"
+        },
+        "WheelRL_Spin": {
+          "relativeLocation": [
+            -153.557,
+            -66.986,
+            36.66
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "WheelRR_Spin": {
+          "relativeLocation": [
+            -153.557,
+            66.986,
+            36.66
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VisualRoot"
+        },
+        "VisualRoot": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VehicleRoot"
+        },
+        "PhysicsRoot": {
+          "relativeLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relativeRotation": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "relativeScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldLocation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent": "VehicleRoot"
+        }
+      },
+      "visualMeshes": {
+        "Body": "/Game/VehicleSim/Art/Vehicles/V10_Van/Meshes/SM_V10_Body.SM_V10_Body",
+        "Door_FL": "/Game/VehicleSim/Art/Vehicles/V10_Van/Meshes/SM_V10_Door_FL.SM_V10_Door_FL",
+        "Door_FR": "/Game/VehicleSim/Art/Vehicles/V10_Van/Meshes/SM_V10_Door_FR.SM_V10_Door_FR",
+        "Door_RL": "/Game/VehicleSim/Art/Vehicles/V10_Van/Meshes/SM_V10_Door_RL.SM_V10_Door_RL",
+        "Door_RR": "/Game/VehicleSim/Art/Vehicles/V10_Van/Meshes/SM_V10_Door_RR.SM_V10_Door_RR",
+        "Hood": "/Game/VehicleSim/Art/Vehicles/V10_Van/Meshes/SM_V10_Hood.SM_V10_Hood",
+        "Trunk": "/Game/VehicleSim/Art/Vehicles/V10_Van/Meshes/SM_V10_Trunk.SM_V10_Trunk",
+        "SteeringWheel": "/Game/VehicleSim/Art/Vehicles/V10_Van/Meshes/SM_V10_SteeringWheel.SM_V10_SteeringWheel",
+        "Wheel_FL": "/Game/VehicleSim/Art/Vehicles/V10_Van/Meshes/SM_V10_Wheel_FL.SM_V10_Wheel_FL",
+        "Wheel_FR": "/Game/VehicleSim/Art/Vehicles/V10_Van/Meshes/SM_V10_Wheel_FR.SM_V10_Wheel_FR",
+        "Wheel_RL": "/Game/VehicleSim/Art/Vehicles/V10_Van/Meshes/SM_V10_Wheel_RL.SM_V10_Wheel_RL",
+        "Wheel_RR": "/Game/VehicleSim/Art/Vehicles/V10_Van/Meshes/SM_V10_Wheel_RR.SM_V10_Wheel_RR"
+      },
+      "visibility": {
+        "Body": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -238.023247,
+              -99.108364,
+              29.067139
+            ],
+            "localMax": [
+              255.329842,
+              99.108341,
+              208.969025
+            ],
+            "localCenter": [
+              8.653297,
+              -1.1e-05,
+              119.018082
+            ],
+            "worldCenter": [
+              8.653297,
+              -1.1e-05,
+              119.018082
+            ]
+          }
+        },
+        "Door_FL": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -247.167755,
+              -13.00802,
+              -60.244329
+            ],
+            "localMax": [
+              2.525284,
+              19.896322,
+              60.178766
+            ],
+            "localCenter": [
+              -122.321236,
+              3.444151,
+              -0.032782
+            ],
+            "worldCenter": [
+              -122.321236,
+              3.444151,
+              -0.032782
+            ]
+          }
+        },
+        "Door_FR": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -247.167709,
+              -19.896311,
+              -60.244339
+            ],
+            "localMax": [
+              2.525299,
+              13.008054,
+              59.859636
+            ],
+            "localCenter": [
+              -122.321205,
+              -3.444129,
+              -0.192351
+            ],
+            "worldCenter": [
+              -122.321205,
+              -3.444129,
+              -0.192351
+            ]
+          }
+        },
+        "Door_RL": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -92.827675,
+              -2.053953,
+              -46.093321
+            ],
+            "localMax": [
+              2.938148,
+              3.936114,
+              46.72513
+            ],
+            "localCenter": [
+              -44.944763,
+              0.941081,
+              0.315905
+            ],
+            "worldCenter": [
+              -44.944763,
+              0.941081,
+              0.315905
+            ]
+          }
+        },
+        "Door_RR": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -92.82766,
+              -4.496656,
+              -46.461288
+            ],
+            "localMax": [
+              2.938164,
+              2.085738,
+              46.732552
+            ],
+            "localCenter": [
+              -44.944748,
+              -1.205459,
+              0.135632
+            ],
+            "worldCenter": [
+              -44.944748,
+              -1.205459,
+              0.135632
+            ]
+          }
+        },
+        "Hood": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -0.854828,
+              -113.224354,
+              -102.979591
+            ],
+            "localMax": [
+              178.257416,
+              113.224346,
+              2.916862
+            ],
+            "localCenter": [
+              88.701294,
+              -4e-06,
+              -50.031364
+            ],
+            "worldCenter": [
+              88.701294,
+              -4e-06,
+              -50.031364
+            ]
+          }
+        },
+        "Trunk": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -19.213053,
+              -89.861767,
+              -148.779984
+            ],
+            "localMax": [
+              2.112501,
+              89.861805,
+              0.841858
+            ],
+            "localCenter": [
+              -8.550276,
+              1.9e-05,
+              -73.969063
+            ],
+            "worldCenter": [
+              -8.550276,
+              1.9e-05,
+              -73.969063
+            ]
+          }
+        },
+        "SteeringWheel": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -18.343319,
+              -20.37706,
+              -19.776215
+            ],
+            "localMax": [
+              18.167286,
+              20.377056,
+              19.855042
+            ],
+            "localCenter": [
+              -0.088017,
+              -2e-06,
+              0.039414
+            ],
+            "worldCenter": [
+              -0.088017,
+              -2e-06,
+              0.039414
+            ]
+          }
+        },
+        "Wheel_FL": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -36.659588,
+              -31.591554,
+              -36.659569
+            ],
+            "localMax": [
+              36.764633,
+              31.591554,
+              36.763462
+            ],
+            "localCenter": [
+              0.052523,
+              0.0,
+              0.051947
+            ],
+            "worldCenter": [
+              0.052523,
+              0.0,
+              0.051947
+            ]
+          }
+        },
+        "Wheel_FR": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -36.796124,
+              -31.591564,
+              -36.746391
+            ],
+            "localMax": [
+              36.873013,
+              31.591553,
+              36.664558
+            ],
+            "localCenter": [
+              0.038445,
+              -6e-06,
+              -0.040916
+            ],
+            "worldCenter": [
+              0.038445,
+              -6e-06,
+              -0.040916
+            ]
+          }
+        },
+        "Wheel_RL": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -36.767738,
+              -31.591553,
+              -36.812687
+            ],
+            "localMax": [
+              36.763435,
+              31.591554,
+              36.767719
+            ],
+            "localCenter": [
+              -0.002151,
+              0.0,
+              -0.022484
+            ],
+            "worldCenter": [
+              -0.002151,
+              0.0,
+              -0.022484
+            ]
+          }
+        },
+        "Wheel_RR": {
+          "componentVisible": true,
+          "ownerNoSee": false,
+          "onlyOwnerSee": false,
+          "hiddenInGame": false,
+          "bounds": {
+            "localMin": [
+              -36.76771,
+              -31.591547,
+              -36.737051
+            ],
+            "localMax": [
+              36.754934,
+              31.591547,
+              36.659632
+            ],
+            "localCenter": [
+              -0.006388,
+              0.0,
+              -0.03871
+            ],
+            "worldCenter": [
+              -0.006388,
+              0.0,
+              -0.03871
+            ]
+          }
+        }
+      },
+      "profileParts": [
+        {
+          "partId": "<VehiclePartId.BODY: 0>",
+          "componentName": "Body",
+          "motionType": "<VehiclePartMotionType.STATIC: 0>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FL: 1>",
+          "componentName": "Door_FL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_FR: 2>",
+          "componentName": "Door_FR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RL: 3>",
+          "componentName": "Door_RL",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": -70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.DOOR_RR: 4>",
+          "componentName": "Door_RR",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.Z: 2>",
+          "maxAngleDegrees": 70.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.HOOD: 5>",
+          "componentName": "Hood",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 55.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.TRUNK: 6>",
+          "componentName": "Trunk",
+          "motionType": "<VehiclePartMotionType.HINGE: 1>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 80.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FL: 7>",
+          "componentName": "Wheel_FL",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_FR: 8>",
+          "componentName": "Wheel_FR",
+          "motionType": "<VehiclePartMotionType.STEER_SPIN: 3>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RL: 9>",
+          "componentName": "Wheel_RL",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.WHEEL_RR: 10>",
+          "componentName": "Wheel_RR",
+          "motionType": "<VehiclePartMotionType.SPIN: 4>",
+          "motionAxis": "<VehicleMotionAxis.Y: 1>",
+          "maxAngleDegrees": 0.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        },
+        {
+          "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+          "componentName": "SteeringWheel",
+          "motionType": "<VehiclePartMotionType.ROTATE: 5>",
+          "motionAxis": "<VehicleMotionAxis.X: 0>",
+          "maxAngleDegrees": 180.0,
+          "defaultTarget": 0.0,
+          "enabled": true
+        }
+      ],
+      "root": {
+        "relativeLocation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relativeRotation": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "relativeScale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "worldLocation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parent": null
+      },
+      "rootBounds": {
+        "localMin": [
+          -119.196236,
+          -112.241676,
+          14.999998
+        ],
+        "localMax": [
+          387.463501,
+          112.24173,
+          133.0
+        ],
+        "localCenter": [
+          134.133633,
+          2.7e-05,
+          73.999999
+        ],
+        "worldCenter": [
+          134.133633,
+          2.7e-05,
+          73.999999
+        ]
+      },
+      "runtime": {
+        "actorLocation": [
+          0.0,
+          0.0,
+          1000.0
+        ],
+        "actorRotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "actorScale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "components": {
+          "Body": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                0.0,
+                0.0,
+                1000.0
+              ],
+              "parent": "VisualRoot"
+            },
+            "bounds": {
+              "localMin": [
+                -238.023247,
+                -99.108364,
+                29.067139
+              ],
+              "localMax": [
+                255.329842,
+                99.108341,
+                208.969025
+              ],
+              "localCenter": [
+                8.653297,
+                -1.1e-05,
+                119.018082
+              ],
+              "worldCenter": [
+                8.653297,
+                -1.1e-05,
+                1119.018082
+              ]
+            },
+            "visible": true
+          },
+          "Door_FL": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                167.332,
+                -107.816,
+                1090.941
+              ],
+              "parent": "Hinge_Door_FL"
+            },
+            "bounds": {
+              "localMin": [
+                -247.167755,
+                -13.00802,
+                -60.244329
+              ],
+              "localMax": [
+                2.525284,
+                19.896322,
+                60.178766
+              ],
+              "localCenter": [
+                -122.321236,
+                3.444151,
+                -0.032782
+              ],
+              "worldCenter": [
+                45.010764,
+                -104.371849,
+                1090.908218
+              ]
+            },
+            "visible": true
+          },
+          "Door_FR": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                167.332,
+                107.816,
+                1090.941
+              ],
+              "parent": "Hinge_Door_FR"
+            },
+            "bounds": {
+              "localMin": [
+                -247.167709,
+                -19.896311,
+                -60.244339
+              ],
+              "localMax": [
+                2.525299,
+                13.008054,
+                59.859636
+              ],
+              "localCenter": [
+                -122.321205,
+                -3.444129,
+                -0.192351
+              ],
+              "worldCenter": [
+                45.010795,
+                104.371871,
+                1090.748649
+              ]
+            },
+            "visible": true
+          },
+          "Door_RL": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -82.774,
+                -97.054,
+                1076.852
+              ],
+              "parent": "Hinge_Door_RL"
+            },
+            "bounds": {
+              "localMin": [
+                -92.827675,
+                -2.053953,
+                -46.093321
+              ],
+              "localMax": [
+                2.938148,
+                3.936114,
+                46.72513
+              ],
+              "localCenter": [
+                -44.944763,
+                0.941081,
+                0.315905
+              ],
+              "worldCenter": [
+                -127.718763,
+                -96.112919,
+                1077.167905
+              ]
+            },
+            "visible": true
+          },
+          "Door_RR": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -82.774,
+                97.054,
+                1076.844
+              ],
+              "parent": "Hinge_Door_RR"
+            },
+            "bounds": {
+              "localMin": [
+                -92.82766,
+                -4.496656,
+                -46.461288
+              ],
+              "localMax": [
+                2.938164,
+                2.085738,
+                46.732552
+              ],
+              "localCenter": [
+                -44.944748,
+                -1.205459,
+                0.135632
+              ],
+              "worldCenter": [
+                -127.718748,
+                95.848541,
+                1076.979632
+              ]
+            },
+            "visible": true
+          },
+          "Hood": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                73.304,
+                0.0,
+                1159.964
+              ],
+              "parent": "Hinge_Hood"
+            },
+            "bounds": {
+              "localMin": [
+                -0.854828,
+                -113.224354,
+                -102.979591
+              ],
+              "localMax": [
+                178.257416,
+                113.224346,
+                2.916862
+              ],
+              "localCenter": [
+                88.701294,
+                -4e-06,
+                -50.031364
+              ],
+              "worldCenter": [
+                162.005294,
+                -4e-06,
+                1109.932636
+              ]
+            },
+            "visible": true
+          },
+          "Trunk": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -236.135,
+                0.0,
+                1179.493
+              ],
+              "parent": "Hinge_Trunk"
+            },
+            "bounds": {
+              "localMin": [
+                -19.213053,
+                -89.861767,
+                -148.779984
+              ],
+              "localMax": [
+                2.112501,
+                89.861805,
+                0.841858
+              ],
+              "localCenter": [
+                -8.550276,
+                1.9e-05,
+                -73.969063
+              ],
+              "worldCenter": [
+                -244.685276,
+                1.9e-05,
+                1105.523937
+              ]
+            },
+            "visible": true
+          },
+          "SteeringWheel": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                117.219,
+                -45.864,
+                1142.389
+              ],
+              "parent": "SteeringWheelPivot"
+            },
+            "bounds": {
+              "localMin": [
+                -18.343319,
+                -20.37706,
+                -19.776215
+              ],
+              "localMax": [
+                18.167286,
+                20.377056,
+                19.855042
+              ],
+              "localCenter": [
+                -0.088017,
+                -2e-06,
+                0.039414
+              ],
+              "worldCenter": [
+                117.130983,
+                -45.864002,
+                1142.428414
+              ]
+            },
+            "visible": true
+          },
+          "Wheel_FL": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                156.318,
+                -66.986,
+                1036.66
+              ],
+              "parent": "WheelFL_Spin"
+            },
+            "bounds": {
+              "localMin": [
+                -36.659588,
+                -31.591554,
+                -36.659569
+              ],
+              "localMax": [
+                36.764633,
+                31.591554,
+                36.763462
+              ],
+              "localCenter": [
+                0.052523,
+                0.0,
+                0.051947
+              ],
+              "worldCenter": [
+                156.370523,
+                -66.986,
+                1036.711947
+              ]
+            },
+            "visible": true
+          },
+          "Wheel_FR": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                156.318,
+                66.986,
+                1036.66
+              ],
+              "parent": "WheelFR_Spin"
+            },
+            "bounds": {
+              "localMin": [
+                -36.796124,
+                -31.591564,
+                -36.746391
+              ],
+              "localMax": [
+                36.873013,
+                31.591553,
+                36.664558
+              ],
+              "localCenter": [
+                0.038445,
+                -6e-06,
+                -0.040916
+              ],
+              "worldCenter": [
+                156.356445,
+                66.985994,
+                1036.619084
+              ]
+            },
+            "visible": true
+          },
+          "Wheel_RL": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -153.557,
+                -66.986,
+                1036.66
+              ],
+              "parent": "WheelRL_Spin"
+            },
+            "bounds": {
+              "localMin": [
+                -36.767738,
+                -31.591553,
+                -36.812687
+              ],
+              "localMax": [
+                36.763435,
+                31.591554,
+                36.767719
+              ],
+              "localCenter": [
+                -0.002151,
+                0.0,
+                -0.022484
+              ],
+              "worldCenter": [
+                -153.559151,
+                -66.986,
+                1036.637516
+              ]
+            },
+            "visible": true
+          },
+          "Wheel_RR": {
+            "transform": {
+              "relativeLocation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "relativeRotation": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "relativeScale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "worldLocation": [
+                -153.557,
+                66.986,
+                1036.66
+              ],
+              "parent": "WheelRR_Spin"
+            },
+            "bounds": {
+              "localMin": [
+                -36.76771,
+                -31.591547,
+                -36.737051
+              ],
+              "localMax": [
+                36.754934,
+                31.591547,
+                36.659632
+              ],
+              "localCenter": [
+                -0.006388,
+                0.0,
+                -0.03871
+              ],
+              "worldCenter": [
+                -153.563388,
+                66.986,
+                1036.62129
+              ]
+            },
+            "visible": true
+          }
+        },
+        "openMoves": {
+          "door_fl": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              0.0,
+              0.0,
+              -70.0
+            ],
+            "pivotLocation": [
+              167.332,
+              -107.816,
+              90.941
+            ],
+            "beforeCenter": [
+              45.010764,
+              -104.371849,
+              1090.908218
+            ],
+            "afterCenter": [
+              128.732116,
+              8.306331,
+              1090.908218
+            ]
+          },
+          "door_fr": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              -0.0,
+              0.0,
+              70.0
+            ],
+            "pivotLocation": [
+              167.332,
+              107.816,
+              90.941
+            ],
+            "beforeCenter": [
+              45.010795,
+              104.371871,
+              1090.748649
+            ],
+            "afterCenter": [
+              128.732105,
+              -8.306295,
+              1090.748649
+            ]
+          },
+          "door_rl": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              0.0,
+              0.0,
+              -70.0
+            ],
+            "pivotLocation": [
+              -82.774,
+              -97.054,
+              76.852
+            ],
+            "beforeCenter": [
+              -127.718763,
+              -96.112919,
+              1077.167905
+            ],
+            "afterCenter": [
+              -97.261688,
+              -54.497869,
+              1077.167905
+            ]
+          },
+          "door_rr": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              -0.0,
+              0.0,
+              70.0
+            ],
+            "pivotLocation": [
+              -82.774,
+              97.054,
+              76.844
+            ],
+            "beforeCenter": [
+              -127.718748,
+              95.848541,
+              1076.979632
+            ],
+            "afterCenter": [
+              -97.013249,
+              54.407461,
+              1076.979632
+            ]
+          },
+          "hood": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              -54.999999,
+              0.0,
+              0.0
+            ],
+            "pivotLocation": [
+              73.304,
+              0.0,
+              159.964
+            ],
+            "beforeCenter": [
+              162.005294,
+              -4e-06,
+              1109.932636
+            ],
+            "afterCenter": [
+              162.005294,
+              40.983292,
+              1131.267185
+            ]
+          },
+          "trunk": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              -79.999998,
+              0.0,
+              0.0
+            ],
+            "pivotLocation": [
+              -236.135,
+              0.0,
+              179.493
+            ],
+            "beforeCenter": [
+              -244.685276,
+              1.9e-05,
+              1105.523937
+            ],
+            "afterCenter": [
+              -244.685276,
+              72.845309,
+              1166.648423
+            ]
+          },
+          "steering_wheel": {
+            "deltaLocation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "beforeRotation": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "afterRotation": [
+              179.999995,
+              0.0,
+              0.0
+            ],
+            "pivotLocation": [
+              117.219,
+              -45.864,
+              142.389
+            ],
+            "beforeCenter": [
+              117.130983,
+              -45.864002,
+              1142.428414
+            ],
+            "afterCenter": [
+              117.130983,
+              -45.863998,
+              1142.349586
+            ]
+          }
+        }
+      }
+    }
+  },
+  "failures": {}
+}

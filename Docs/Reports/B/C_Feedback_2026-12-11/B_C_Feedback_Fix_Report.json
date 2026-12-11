@@ -1,0 +1,589 @@
+{
+  "status": "PASS",
+  "blueprints": {
+    "V04": {
+      "pivotChanges": {
+        "VisualRoot": [
+          0.0,
+          0.0,
+          47.18
+        ]
+      },
+      "visibility": {
+        "Body": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Door_FL": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Door_FR": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Door_RL": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Door_RR": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Hood": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Trunk": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "SteeringWheel": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Wheel_FL": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Wheel_FR": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Wheel_RL": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Wheel_RR": {
+          "visible": true,
+          "hiddenInGame": false
+        }
+      }
+    },
+    "V05": {
+      "pivotChanges": {
+        "Hinge_Door_FL": [
+          -72.973,
+          -84.63,
+          85.902
+        ],
+        "Hinge_Door_FR": [
+          -72.973,
+          84.63,
+          85.902
+        ],
+        "Hinge_Door_RL": [
+          -180.217,
+          -84.63,
+          86.169
+        ],
+        "Hinge_Door_RR": [
+          -180.217,
+          84.63,
+          86.169
+        ],
+        "Hinge_Hood": [
+          -71.219,
+          0.021,
+          100.838
+        ],
+        "Hinge_Trunk": [
+          -341.025,
+          0.021,
+          111.718
+        ],
+        "SteeringWheelPivot": [
+          -109.087,
+          39.562,
+          90.516
+        ],
+        "WheelFL_Steer": [
+          3.309,
+          75.714,
+          34.896
+        ],
+        "WheelFR_Steer": [
+          3.309,
+          -75.672,
+          34.896
+        ],
+        "WheelRL_Spin": [
+          -169.805,
+          75.714,
+          34.896
+        ],
+        "WheelRR_Spin": [
+          -169.805,
+          -75.672,
+          34.896
+        ]
+      },
+      "visibility": {
+        "Body": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Door_FL": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Door_FR": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Door_RL": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Door_RR": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Hood": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Trunk": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "SteeringWheel": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Wheel_FL": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Wheel_FR": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Wheel_RL": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Wheel_RR": {
+          "visible": true,
+          "hiddenInGame": false
+        }
+      }
+    },
+    "V09": {
+      "pivotChanges": {},
+      "visibility": {
+        "Body": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Door_FL": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Door_FR": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Door_RL": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Door_RR": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Hood": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Trunk": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "SteeringWheel": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Wheel_FL": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Wheel_FR": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Wheel_RL": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Wheel_RR": {
+          "visible": true,
+          "hiddenInGame": false
+        }
+      }
+    },
+    "V10": {
+      "pivotChanges": {},
+      "visibility": {
+        "Body": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Door_FL": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Door_FR": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Door_RL": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Door_RR": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Hood": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Trunk": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "SteeringWheel": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Wheel_FL": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Wheel_FR": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Wheel_RL": {
+          "visible": true,
+          "hiddenInGame": false
+        },
+        "Wheel_RR": {
+          "visible": true,
+          "hiddenInGame": false
+        }
+      }
+    }
+  },
+  "profiles": {
+    "V04": [
+      {
+        "partId": "<VehiclePartId.BODY: 0>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.DOOR_FL: 1>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": 75.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.DOOR_FR: 2>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": -75.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.DOOR_RL: 3>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": 75.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.DOOR_RR: 4>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": -75.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.HOOD: 5>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": -65.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.TRUNK: 6>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": -70.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.WHEEL_FL: 7>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.WHEEL_FR: 8>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.WHEEL_RL: 9>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.WHEEL_RR: 10>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+        "axis": "<VehicleMotionAxis.X: 0>",
+        "maxAngleDegrees": 180.0,
+        "enabled": true
+      }
+    ],
+    "V05": [
+      {
+        "partId": "<VehiclePartId.BODY: 0>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.DOOR_FL: 1>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": 70.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.DOOR_FR: 2>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": -70.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.DOOR_RL: 3>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": 70.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.DOOR_RR: 4>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": -70.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.HOOD: 5>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": -65.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.TRUNK: 6>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 80.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.WHEEL_FL: 7>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.WHEEL_FR: 8>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.WHEEL_RL: 9>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.WHEEL_RR: 10>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+        "axis": "<VehicleMotionAxis.X: 0>",
+        "maxAngleDegrees": 180.0,
+        "enabled": true
+      }
+    ],
+    "V09": [
+      {
+        "partId": "<VehiclePartId.BODY: 0>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.DOOR_FL: 1>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": 70.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.DOOR_FR: 2>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": -70.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.DOOR_RL: 3>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": 70.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.DOOR_RR: 4>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": -70.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.HOOD: 5>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": -55.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.TRUNK: 6>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 80.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.WHEEL_FL: 7>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.WHEEL_FR: 8>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.WHEEL_RL: 9>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.WHEEL_RR: 10>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+        "axis": "<VehicleMotionAxis.X: 0>",
+        "maxAngleDegrees": 180.0,
+        "enabled": true
+      }
+    ],
+    "V10": [
+      {
+        "partId": "<VehiclePartId.BODY: 0>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.DOOR_FL: 1>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": 70.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.DOOR_FR: 2>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": -70.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.DOOR_RL: 3>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": 70.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.DOOR_RR: 4>",
+        "axis": "<VehicleMotionAxis.Z: 2>",
+        "maxAngleDegrees": -70.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.HOOD: 5>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": -55.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.TRUNK: 6>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 80.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.WHEEL_FL: 7>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.WHEEL_FR: 8>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.WHEEL_RL: 9>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.WHEEL_RR: 10>",
+        "axis": "<VehicleMotionAxis.Y: 1>",
+        "maxAngleDegrees": 0.0,
+        "enabled": true
+      },
+      {
+        "partId": "<VehiclePartId.STEERING_WHEEL: 11>",
+        "axis": "<VehicleMotionAxis.X: 0>",
+        "maxAngleDegrees": 180.0,
+        "enabled": true
+      }
+    ]
+  },
+  "collisionRepairs": {
+    "V09": {
+      "collision": "/Game/VehicleSim/Art/Vehicles/V09_OffroadSUV/Collision/SM_V09_Collision",
+      "material": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_CollisionPreview.MI_V05_CollisionPreview",
+      "slot0": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_CollisionPreview.MI_V05_CollisionPreview"
+    },
+    "V10": {
+      "collision": "/Game/VehicleSim/Art/Vehicles/V10_Van/Collision/SM_V10_Collision",
+      "material": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_CollisionPreview.MI_V05_CollisionPreview",
+      "slot0": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_CollisionPreview.MI_V05_CollisionPreview"
+    }
+  }
+}
