@@ -159,6 +159,14 @@ void UVehicleInteractiveHUD::BuildLayout()
 	SceneS01Button->OnClicked.AddDynamic(
 		this,
 		&UVehicleInteractiveHUD::HandleSceneS01Clicked);
+	UButton* SceneS02Button = AddButton(
+		LeftContent,
+		TEXT("S02 London City Road  [READY]"),
+		ButtonColor,
+		true);
+	SceneS02Button->OnClicked.AddDynamic(
+		this,
+		&UVehicleInteractiveHUD::HandleSceneS02Clicked);
 	UButton* SceneButton = AddButton(
 		LeftContent,
 		TEXT("S03 Indoor Showroom  [READY]"),
@@ -183,11 +191,6 @@ void UVehicleInteractiveHUD::BuildLayout()
 	SceneS05Button->OnClicked.AddDynamic(
 		this,
 		&UVehicleInteractiveHUD::HandleSceneS05Clicked);
-	LeftContent->AddChildToVerticalBox(MakeText(
-		TEXT("S02 pending"),
-		10,
-		DisabledText));
-
 	LeftContent->AddChildToVerticalBox(
 		MakeText(TEXT("VEHICLES"), 11, SecondaryText, true));
 	UUniformGridPanel* Grid = WidgetTree->ConstructWidget<UUniformGridPanel>();
@@ -405,6 +408,10 @@ void UVehicleInteractiveHUD::HandleSceneS03Clicked()
 void UVehicleInteractiveHUD::HandleSceneS01Clicked()
 {
 	if (DemoController) DemoController->SwitchScene(TEXT("S01"));
+}
+void UVehicleInteractiveHUD::HandleSceneS02Clicked()
+{
+	if (DemoController) DemoController->SwitchScene(TEXT("S02"));
 }
 void UVehicleInteractiveHUD::HandleSceneS04Clicked()
 {

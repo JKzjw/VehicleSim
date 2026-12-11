@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "date": "2026-12-11T15:33:38+08:00",
+  "testKind": "S02_A_formal_integration",
+  "branch": "feat/a-s02-accucities-integration",
+  "mergedSourceCommit": "dd1ad46134f1e02e1e5bda77992403c641fb8a86",
+  "mergeCommit": "f652878d888b0334bb9699504553efb3ccf8d21e",
+  "unityBuild": {
+    "status": "PASS",
+    "result": "Succeeded"
+  },
+  "sceneProfile": {
+    "path": "/Game/VehicleSim/Data/Scenes/DA_SceneProfile_S02",
+    "sceneId": "S02",
+    "sceneType": "OUTDOOR",
+    "level": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/L_S02_CityRoad",
+    "owner": "B",
+    "defaultSpawnTag": "S02_Spawn_Vehicle_A",
+    "spawnPointTags": [
+      "S02_Spawn_Vehicle_A",
+      "S02_Spawn_Vehicle_B"
+    ],
+    "defaultVehicleIds": [
+      "V04"
+    ],
+    "lightingProfile": "Outdoor_City_Day",
+    "collisionProfile": "None",
+    "collisionPolicy": "NOT_FROZEN_PENDING_C_EXPLICIT_CHANNEL_OR_PROXY_SPLIT"
+  },
+  "registry": {
+    "path": "/Game/VehicleSim/Data/Systems/DA_VehicleSceneRegistry",
+    "sceneIds": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05"
+    ],
+    "vehicleIds": [
+      "V01",
+      "V03",
+      "V04",
+      "V05",
+      "V06",
+      "V07",
+      "V08",
+      "V09",
+      "V10"
+    ]
+  },
+  "editorVerification": {
+    "status": "PASS",
+    "s02ActorCount": 14,
+    "s02PlayerStarts": 2,
+    "s02CameraActors": 5,
+    "s02VisualTriangles": 181057,
+    "s02CollisionTriangles": 14276,
+    "s02VisualMaterialSlots": 77,
+    "s02MissingVisualMaterials": 0,
+    "s02CollisionMaterialSlots": 1,
+    "s02MissingCollisionMaterials": 0,
+    "sequence": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S01"
+    ],
+    "allScenesLoaded": true,
+    "allPreviousSceneResidualActorsZero": true
+  },
+  "runtimeVerification": {
+    "status": "PASS",
+    "route": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S01"
+    ],
+    "vehicleId": "V04",
+    "spawnTag": "S02_Spawn_Vehicle_A",
+    "spawnedVehiclesPerScene": 1,
+    "s02SceneCameraActors": 5,
+    "previousSceneResidualActorsOnEveryTransition": 0,
+    "returnedToS01": true
+  },
+  "persistence": {
+    "profileLoadedInRestartedEditorProcess": true,
+    "registryContainsS02AfterRestart": true
+  },
+  "collisionBoundary": {
+    "blockAllFrozen": false,
+    "requiresCReview": true,
+    "note": "Awaiting C confirmation of an explicit collision channel or collision proxy split."
+  },
+  "risks": [
+    "S02 Chaos driving, braking, building collision and reset remain for C acceptance.",
+    "S02 1080p performance remains pending a foreground GPU run.",
+    "The source scene still uses its B-provided static collision mesh; its final collision channel is intentionally not frozen."
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "status": "PASS",
+  "checks": {
+    "s02ProfileExists": true,
+    "s02ProfileId": true,
+    "s02Outdoor": true,
+    "s02Level": true,
+    "s02DefaultSpawn": true,
+    "s02SpawnTags": true,
+    "s02DefaultVehicle": true,
+    "s02Lighting": true,
+    "s02CollisionNotFrozen": true,
+    "s02Registered": true,
+    "sceneIdsUnique": true,
+    "vehicleIdsUnique": true,
+    "s02Loaded": true,
+    "s02TwoPlayerStarts": true,
+    "s02FiveCameras": true,
+    "s02SpawnTagsPresent": true,
+    "s02VisualMaterials": true,
+    "s02CollisionMaterial": true,
+    "allScenesAndReturnLoaded": true,
+    "allSceneCallsHaveNoPriorSceneActors": true
+  },
+  "sceneProfile": "/Game/VehicleSim/Data/Scenes/DA_SceneProfile_S02",
+  "sceneType": "<VehicleSceneType.OUTDOOR: 1>",
+  "defaultSpawnTag": "S02_Spawn_Vehicle_A",
+  "spawnPointTags": [
+    "S02_Spawn_Vehicle_A",
+    "S02_Spawn_Vehicle_B"
+  ],
+  "defaultVehicleIds": [
+    "V04"
+  ],
+  "lightingProfile": "Outdoor_City_Day",
+  "collisionProfile": "None",
+  "collisionPolicy": "NOT_FROZEN_PENDING_C_EXPLICIT_CHANNEL_OR_PROXY_SPLIT",
+  "registrySceneIds": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05"
+  ],
+  "visualTriangles": 181057,
+  "collisionTriangles": 14276,
+  "visualMaterialSlots": {
+    "count": 77,
+    "missing": []
+  },
+  "collisionMaterialSlots": {
+    "count": 1,
+    "missing": []
+  },
+  "sequence": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S01"
+  ],
+  "results": [
+    {
+      "sceneId": "S01",
+      "level": "/Game/VehicleSim/Art/Scenes/S01_Garage/L_S01_Garage",
+      "loaded": true,
+      "actorCount": 13,
+      "classCounts": {
+        "StaticMeshActor": 2,
+        "PlayerStart": 2,
+        "CameraActor": 5,
+        "SkyLight": 1,
+        "DirectionalLight": 1,
+        "ExponentialHeightFog": 1,
+        "PostProcessVolume": 1
+      },
+      "playerStarts": 2,
+      "cameraCount": 5,
+      "previousSceneResidualActors": 0,
+      "labels": [
+        "S01_Camera_CollisionTest",
+        "S01_Camera_Front",
+        "S01_Camera_Overview",
+        "S01_Camera_Reverse",
+        "S01_Camera_Side",
+        "S01_Collision",
+        "S01_DirectionalLight",
+        "S01_HeightFog",
+        "S01_PostProcess",
+        "S01_SkyLight",
+        "S01_Spawn_Vehicle_A",
+        "S01_Spawn_Vehicle_B",
+        "S01_Visual"
+      ],
+      "hasExpectedSpawnTags": true
+    },
+    {
+      "sceneId": "S02",
+      "level": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/L_S02_CityRoad",
+      "loaded": true,
+      "actorCount": 14,
+      "classCounts": {
+        "StaticMeshActor": 2,
+        "DirectionalLight": 1,
+        "SkyLight": 1,
+        "SkyAtmosphere": 1,
+        "ExponentialHeightFog": 1,
+        "PostProcessVolume": 1,
+        "PlayerStart": 2,
+        "CameraActor": 5
+      },
+      "playerStarts": 2,
+      "cameraCount": 5,
+      "previousSceneResidualActors": 0,
+      "labels": [
+        "S02_Camera_CollisionTest",
+        "S02_Camera_Front",
+        "S02_Camera_Overview",
+        "S02_Camera_Reverse",
+        "S02_Camera_Side",
+        "S02_HeightFog",
+        "S02_Light_Sky",
+        "S02_Light_Sun",
+        "S02_PostProcess",
+        "S02_SkyAtmosphere",
+        "S02_Spawn_Vehicle_A",
+        "S02_Spawn_Vehicle_B",
+        "S02_Visual",
+        "SM_S02_Collision"
+      ],
+      "hasExpectedSpawnTags": true
+    },
+    {
+      "sceneId": "S03",
+      "level": "/Game/VehicleSim/Art/Scenes/S03_Showroom/L_S03_Showroom",
+      "loaded": true,
+      "actorCount": 16,
+      "classCounts": {
+        "StaticMeshActor": 3,
+        "TargetPoint": 3,
+        "CameraActor": 5,
+        "RectLight": 4,
+        "PostProcessVolume": 1
+      },
+      "playerStarts": 0,
+      "cameraCount": 5,
+      "previousSceneResidualActors": 0,
+      "labels": [
+        "S03_COL_Proxy",
+        "S03_COL_SimpleFloorActor",
+        "S03_Camera_CollisionTest",
+        "S03_Camera_Front",
+        "S03_Camera_OrbitCenter",
+        "S03_Camera_Overview",
+        "S03_Camera_Preview",
+        "S03_Camera_Side",
+        "S03_Light_Fill",
+        "S03_Light_Front",
+        "S03_Light_Key",
+        "S03_Light_Rim",
+        "S03_PostProcess",
+        "S03_Showroom_Visual",
+        "S03_Spawn_Vehicle_A",
+        "S03_Spawn_Vehicle_B"
+      ]
+    },
+    {
+      "sceneId": "S04",
+      "level": "/Game/VehicleSim/Art/Scenes/S04_Bridge/L_S04_Bridge",
+      "loaded": true,
+      "actorCount": 19,
+      "classCounts": {
+        "StaticMeshActor": 6,
+        "DirectionalLight": 1,
+        "SkyLight": 1,
+        "SkyAtmosphere": 1,
+        "ExponentialHeightFog": 1,
+        "PostProcessVolume": 1,
+        "PlayerStart": 2,
+        "CameraActor": 5,
+        "TargetPoint": 1
+      },
+      "playerStarts": 2,
+      "cameraCount": 5,
+      "previousSceneResidualActors": 0,
+      "labels": [
+        "S04_Camera_CollisionTest",
+        "S04_Camera_OrbitCenter",
+        "S04_Camera_Overview",
+        "S04_Camera_Preview",
+        "S04_Camera_Reverse",
+        "S04_Camera_RoadLevel",
+        "S04_HeightFog",
+        "S04_Light_Sky",
+        "S04_Light_Sun",
+        "S04_PostProcess",
+        "S04_SkyAtmosphere",
+        "S04_Spawn_Vehicle_A",
+        "S04_Spawn_Vehicle_B",
+        "S04_Visual",
+        "S04_Visual_2",
+        "SM_S04_COL_Bridge",
+        "SM_S04_COL_Buildings",
+        "SM_S04_COL_Ground",
+        "SM_S04_COL_Props"
+      ]
+    },
+    {
+      "sceneId": "S05",
+      "level": "/Game/VehicleSim/Art/Scenes/S05_TestTrack/L_S05_TestTrack",
+      "loaded": true,
+      "actorCount": 16,
+      "classCounts": {
+        "StaticMeshActor": 3,
+        "DirectionalLight": 1,
+        "SkyLight": 1,
+        "SkyAtmosphere": 1,
+        "ExponentialHeightFog": 1,
+        "PostProcessVolume": 1,
+        "PlayerStart": 2,
+        "CameraActor": 5,
+        "TargetPoint": 1
+      },
+      "playerStarts": 2,
+      "cameraCount": 5,
+      "previousSceneResidualActors": 0,
+      "labels": [
+        "S05_Camera_CollisionTest",
+        "S05_Camera_MainStraight",
+        "S05_Camera_OrbitCenter",
+        "S05_Camera_Overview",
+        "S05_Camera_Preview",
+        "S05_Camera_RaceWide",
+        "S05_HeightFog",
+        "S05_Light_Sky",
+        "S05_Light_Sun",
+        "S05_PostProcess",
+        "S05_SkyAtmosphere",
+        "S05_Spawn_Vehicle_A",
+        "S05_Spawn_Vehicle_B",
+        "S05_Visual",
+        "SM_S05_COL_Ground",
+        "SM_S05_COL_TrackAndStructures"
+      ]
+    },
+    {
+      "sceneId": "S01_Return",
+      "level": "/Game/VehicleSim/Art/Scenes/S01_Garage/L_S01_Garage",
+      "loaded": true,
+      "actorCount": 13,
+      "classCounts": {
+        "StaticMeshActor": 2,
+        "PlayerStart": 2,
+        "CameraActor": 5,
+        "SkyLight": 1,
+        "DirectionalLight": 1,
+        "ExponentialHeightFog": 1,
+        "PostProcessVolume": 1
+      },
+      "playerStarts": 2,
+      "cameraCount": 5,
+      "previousSceneResidualActors": 0,
+      "labels": [
+        "S01_Camera_CollisionTest",
+        "S01_Camera_Front",
+        "S01_Camera_Overview",
+        "S01_Camera_Reverse",
+        "S01_Camera_Side",
+        "S01_Collision",
+        "S01_DirectionalLight",
+        "S01_HeightFog",
+        "S01_PostProcess",
+        "S01_SkyLight",
+        "S01_Spawn_Vehicle_A",
+        "S01_Spawn_Vehicle_B",
+        "S01_Visual"
+      ],
+      "hasExpectedSpawnTags": true
+    }
+  ],
+  "runtimeVehicleSpawnBoundary": "Vehicle spawn is verified separately by the runtime S01-S05 scene switch runner."
+}

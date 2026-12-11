@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "checks": {
+    "profileExists": true,
+    "profileSceneId": true,
+    "profileOutdoor": true,
+    "levelReference": true,
+    "defaultSpawn": true,
+    "spawnTags": true,
+    "defaultVehicle": true,
+    "lightingProfile": true,
+    "collisionNotFrozen": true,
+    "registered": true,
+    "sceneIdsUnique": true,
+    "vehicleIdsUnique": true
+  },
+  "sceneProfile": "/Game/VehicleSim/Data/Scenes/DA_SceneProfile_S02",
+  "sceneLevel": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/L_S02_CityRoad",
+  "sceneId": "S02",
+  "sceneType": "<VehicleSceneType.OUTDOOR: 1>",
+  "owner": "B",
+  "defaultSpawnTag": "S02_Spawn_Vehicle_A",
+  "spawnPointTags": [
+    "S02_Spawn_Vehicle_A",
+    "S02_Spawn_Vehicle_B"
+  ],
+  "defaultVehicleIds": [
+    "V04"
+  ],
+  "lightingProfile": "Outdoor_City_Day",
+  "collisionProfile": "None",
+  "collisionPolicy": "NOT_FROZEN_PENDING_C_EXPLICIT_CHANNEL_OR_PROXY_SPLIT",
+  "registryVehicleIds": [
+    "V01",
+    "V03",
+    "V04",
+    "V05",
+    "V06",
+    "V07",
+    "V08",
+    "V09",
+    "V10"
+  ],
+  "registrySceneIds": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05"
+  ]
+}

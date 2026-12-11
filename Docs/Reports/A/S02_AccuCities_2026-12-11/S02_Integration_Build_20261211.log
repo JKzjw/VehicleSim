@@ -1,0 +1,35 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" VehicleSimEditor Win64 Development -Project=C:\Users\zhujingwen\.codex\worktrees\S02_AccuCities_Integration\VehicleSim\VehicleSim.uproject -WaitMutex -NoHotReloadFromIDE -ForceUnity -DisableAdaptiveUnity -NoUBA -UBARootDir=C:\Users\zhujingwen\AppData\Local\Temp\VehicleSim_S02_UBA_20261211
+Deprecated setting found in "C:\Users\zhujingwen\Documents\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml":
+The setting "bAllowUBALocalExecutor" is deprecated. Support for this setting will be removed in a future version of Unreal Engine.
+Log file: C:\Users\zhujingwen\AppData\Local\UnrealBuildTool\Log.txt
+Deprecated setting found in "C:\Users\zhujingwen\Documents\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml":
+The setting "bAllowUBALocalExecutor" is deprecated. Support for this setting will be removed in a future version of Unreal Engine.
+Determining max actions to execute in parallel (24 physical cores, 24 logical cores)
+  Executing up to 24 processes, one per physical core
+  Requested 1.5 GB memory per action, 31.43 GB available: limiting max parallel actions to 20
+Using 'git status' to determine working set for adaptive non-unity build (C:\Users\zhujingwen\.codex\worktrees\S02_AccuCities_Integration\VehicleSim).
+UbaSessionServer - Disable remote execution (remote sessions will finish current processes)
+UHT compiled-in object format Default
+Building VehicleSimEditor...
+===== Toolchain Information =====
+Using ISPC compiler (E:\UE\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.50.35729 toolchain (D:\Program Files (x86)\Vistual Studio Installer\VC\Tools\MSVC\14.50.35717) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 4 action(s)
+  CPU 24 physical cores, 24 logical cores
+  Memory 31.43 GB physical, 23.74 GB/33.43 GB committed
+  UBA Storage capacity 40 GB
+[1/4] Compile [x64] Module.VehicleSim.cpp [NoUba]
+[2/4] Link [x64] UnrealEditor-VehicleSim.lib [NoUba]
+  ￕ�ￔￚﾴﾴﾽﾨ﾿￢ C:/Users/zhujingwen/.codex/worktrees/S02_AccuCities_Integration/VehicleSim/Intermediate/Build/Win64/x64/UnrealEditor/Development/VehicleSim/UnrealEditor-VehicleSim.lib ﾺￍﾶￔￏ￳ C:/Users/zhujingwen/.codex/worktrees/S02_AccuCities_Integration/VehicleSim/Intermediate/Build/Win64/x64/UnrealEditor/Development/VehicleSim/UnrealEditor-VehicleSim.exp
+[3/4] Link [x64] UnrealEditor-VehicleSim.dll [NoUba]
+[4/4] WriteMetadata VehicleSimEditor.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 10.56 seconds
+Output binary: E:\UE\UE_5.8\Engine\Binaries\Win64\UnrealEditor.exe
+
+Result: Succeeded
+Total execution time: 12.61 seconds
+Trace written to file C:\Users\zhujingwen\AppData\Local\UnrealBuildTool\Trace.uba with size 4.3kb

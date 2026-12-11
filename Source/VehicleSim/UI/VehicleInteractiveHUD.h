@@ -52,6 +52,8 @@ private:
 	UFUNCTION()
 	void HandleSceneS01Clicked();
 	UFUNCTION()
+	void HandleSceneS02Clicked();
+	UFUNCTION()
 	void HandleSceneS03Clicked();
 	UFUNCTION()
 	void HandleSceneS04Clicked();

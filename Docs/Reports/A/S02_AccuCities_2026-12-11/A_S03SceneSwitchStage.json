@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "sceneId": "S03",
+  "map": "L_S03_Showroom",
+  "spawnedVehicles": 1,
+  "cameraCount": 5,
+  "previousSceneResidualActors": 0,
+  "detail": "S03 loaded with one vehicle and no S02 residue."
+}
