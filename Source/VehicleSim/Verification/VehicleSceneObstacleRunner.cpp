@@ -402,9 +402,9 @@ bool AVehicleSceneObstacleRunner::FindObstacle()
 				Params)
 				|| !IsSceneCollisionActor(Hit.GetActor())
 				|| IsGroundCollisionActor(Hit.GetActor())
-				|| (!RequestedTargetActorLabel.IsEmpty()
+				|| (!ForcedObstacleActorLabel.IsNone()
 					&& Hit.GetActor()->GetActorNameOrLabel()
-						!= RequestedTargetActorLabel))
+						!= ForcedObstacleActorLabel.ToString()))
 			{
 				continue;
 			}
@@ -444,9 +444,9 @@ bool AVehicleSceneObstacleRunner::FindObstacle()
 		{
 			if (!IsSceneCollisionActor(*It)
 				|| IsGroundCollisionActor(*It)
-				|| (!RequestedTargetActorLabel.IsEmpty()
+				|| (!ForcedObstacleActorLabel.IsNone()
 					&& It->GetActorNameOrLabel()
-						!= RequestedTargetActorLabel))
+						!= ForcedObstacleActorLabel.ToString()))
 			{
 				continue;
 			}
@@ -811,7 +811,7 @@ void AVehicleSceneObstacleRunner::FinishAcceptance()
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
 		*SceneId,
 		*VehicleId,
-		*RequestedTargetActorLabel,
+		*ForcedObstacleActorLabel.ToString(),
 		*TargetActorName,
 		*TargetComponentName,
 		ImpactPoint.X,

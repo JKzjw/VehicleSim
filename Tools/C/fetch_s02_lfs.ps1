@@ -1,5 +1,5 @@
 param(
-    [string]$Path = "Content/VehicleSim/Art/Scenes/S02_CityRoad",
+    [string[]]$Path = @("Content/VehicleSim/Art/Scenes/S02_CityRoad"),
     [string]$RemoteUrl = "https://github.com/JKzjw/VehicleSim.git"
 )
 
@@ -11,9 +11,15 @@ if (-not [System.IO.Path]::IsPathRooted($commonGitDir)) {
 }
 $objectRoot = Join-Path $commonGitDir "lfs\objects"
 
-$pointerFiles = Get-ChildItem -LiteralPath (
-    Join-Path $projectRoot $Path
-) -Recurse -File
+$pointerFiles = foreach ($item in $Path) {
+    $resolvedPath = Join-Path $projectRoot $item
+    if (Test-Path -LiteralPath $resolvedPath -PathType Container) {
+        Get-ChildItem -LiteralPath $resolvedPath -Recurse -File
+    }
+    elseif (Test-Path -LiteralPath $resolvedPath -PathType Leaf) {
+        Get-Item -LiteralPath $resolvedPath
+    }
+}
 $objects = foreach ($file in $pointerFiles) {
     $header = Get-Content -LiteralPath $file.FullName -TotalCount 3
     if ($header.Count -lt 3 -or $header[0] -notlike "version https://git-lfs*") {
@@ -67,7 +73,7 @@ $addresses = @(
 
 $batchUri = $RemoteUrl.TrimEnd("/") + "/info/lfs/objects/batch"
 $downloadRows = @()
-$batchSize = 1
+$batchSize = 4
 $preferredAddress = $null
 for ($offset = 0; $offset -lt $objects.Count; $offset += $batchSize) {
     $chunk = @(
@@ -135,7 +141,7 @@ $downloadRows | Select-Object oid, @{
     $target = Join-Path $targetDirectory $oid
     $downloaded = $false
     for ($attempt = 1; $attempt -le 6; $attempt++) {
-        curl.exe -sS -L --http1.1 `
+        curl.exe -sS -L --http1.1 --continue-at - `
             --retry 3 --retry-delay 2 --retry-all-errors `
             --connect-timeout 30 `
             --output $target $_.href
