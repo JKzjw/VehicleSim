@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "assetId": "V02",
+  "displayName": "V02 Sedan",
+  "formalVehicleName": "1967 Chevrolet Impala",
+  "renderer": "Blender 4.2 EEVEE Next",
+  "samples": 64,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "sourceBlend": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\V02_Sedan_Impala.blend",
+  "closed": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\05_正式预览_2026-12-11\\V02_Sedan_Formal_Closed_1080p.png",
+  "partsOpen": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\05_正式预览_2026-12-11\\V02_Sedan_Formal_PartsOpen_1080p.png",
+  "note": "Formal offline preview rendered from the same PBR workfile and validated part pivots. UE UnrealEditor-Cmd SceneCapture returned black frames in this headless environment."
+}

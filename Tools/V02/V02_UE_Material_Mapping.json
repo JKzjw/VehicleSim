@@ -1,0 +1,296 @@
+{
+  "assetId": "V02",
+  "status": "PASS",
+  "parts": {
+    "Body": {
+      "meshObject": "V02_Body_Mesh",
+      "slotCount": 6,
+      "usedSlots": [
+        {
+          "index": 0,
+          "blenderMaterial": "V02_Indoor_M.001",
+          "sourceMaterial": "Indoor_M",
+          "polygons": 11986
+        },
+        {
+          "index": 1,
+          "blenderMaterial": "V02_Chrome_M.001",
+          "sourceMaterial": "Chrome_M",
+          "polygons": 6212
+        },
+        {
+          "index": 2,
+          "blenderMaterial": "V02_Window_M.001",
+          "sourceMaterial": "Window_M",
+          "polygons": 2232
+        },
+        {
+          "index": 3,
+          "blenderMaterial": "V02_FrontChromes_M.001",
+          "sourceMaterial": "FrontChromes_M",
+          "polygons": 5864
+        },
+        {
+          "index": 4,
+          "blenderMaterial": "V02_wheel_M.001",
+          "sourceMaterial": "wheel_M",
+          "polygons": 400
+        },
+        {
+          "index": 5,
+          "blenderMaterial": "V02_UpCar_M1.001",
+          "sourceMaterial": "UpCar_M1",
+          "polygons": 2305
+        }
+      ]
+    },
+    "Door_FL": {
+      "meshObject": "V02_Door_FL_Mesh",
+      "slotCount": 4,
+      "usedSlots": [
+        {
+          "index": 0,
+          "blenderMaterial": "V02_Indoor_M.001",
+          "sourceMaterial": "Indoor_M",
+          "polygons": 1092
+        },
+        {
+          "index": 1,
+          "blenderMaterial": "V02_Chrome_M.001",
+          "sourceMaterial": "Chrome_M",
+          "polygons": 1010
+        },
+        {
+          "index": 2,
+          "blenderMaterial": "V02_Window_M.001",
+          "sourceMaterial": "Window_M",
+          "polygons": 28
+        },
+        {
+          "index": 3,
+          "blenderMaterial": "V02_UpCar_M1.001",
+          "sourceMaterial": "UpCar_M1",
+          "polygons": 93
+        }
+      ]
+    },
+    "Door_FR": {
+      "meshObject": "V02_Door_FR_Mesh",
+      "slotCount": 4,
+      "usedSlots": [
+        {
+          "index": 0,
+          "blenderMaterial": "V02_Indoor_M.001",
+          "sourceMaterial": "Indoor_M",
+          "polygons": 1092
+        },
+        {
+          "index": 1,
+          "blenderMaterial": "V02_Chrome_M.001",
+          "sourceMaterial": "Chrome_M",
+          "polygons": 1010
+        },
+        {
+          "index": 2,
+          "blenderMaterial": "V02_Window_M.001",
+          "sourceMaterial": "Window_M",
+          "polygons": 28
+        },
+        {
+          "index": 3,
+          "blenderMaterial": "V02_UpCar_M1.001",
+          "sourceMaterial": "UpCar_M1",
+          "polygons": 93
+        }
+      ]
+    },
+    "Door_RL": {
+      "meshObject": "V02_Door_RL_Mesh",
+      "slotCount": 3,
+      "usedSlots": [
+        {
+          "index": 0,
+          "blenderMaterial": "V02_Indoor_M.001",
+          "sourceMaterial": "Indoor_M",
+          "polygons": 472
+        },
+        {
+          "index": 1,
+          "blenderMaterial": "V02_Chrome_M.001",
+          "sourceMaterial": "Chrome_M",
+          "polygons": 240
+        },
+        {
+          "index": 2,
+          "blenderMaterial": "V02_UpCar_M1.001",
+          "sourceMaterial": "UpCar_M1",
+          "polygons": 79
+        }
+      ]
+    },
+    "Door_RR": {
+      "meshObject": "V02_Door_RR_Mesh",
+      "slotCount": 3,
+      "usedSlots": [
+        {
+          "index": 0,
+          "blenderMaterial": "V02_Indoor_M.001",
+          "sourceMaterial": "Indoor_M",
+          "polygons": 472
+        },
+        {
+          "index": 1,
+          "blenderMaterial": "V02_Chrome_M.001",
+          "sourceMaterial": "Chrome_M",
+          "polygons": 240
+        },
+        {
+          "index": 2,
+          "blenderMaterial": "V02_UpCar_M1.001",
+          "sourceMaterial": "UpCar_M1",
+          "polygons": 79
+        }
+      ]
+    },
+    "Hood": {
+      "meshObject": "V02_Hood_Mesh",
+      "slotCount": 1,
+      "usedSlots": [
+        {
+          "index": 0,
+          "blenderMaterial": "V02_UpCar_M1.001",
+          "sourceMaterial": "UpCar_M1",
+          "polygons": 192
+        }
+      ]
+    },
+    "Trunk": {
+      "meshObject": "V02_Trunk_Mesh",
+      "slotCount": 3,
+      "usedSlots": [
+        {
+          "index": 0,
+          "blenderMaterial": "V02_Chrome_M.001",
+          "sourceMaterial": "Chrome_M",
+          "polygons": 160
+        },
+        {
+          "index": 1,
+          "blenderMaterial": "V02_FrontChromes_M.001",
+          "sourceMaterial": "FrontChromes_M",
+          "polygons": 584
+        },
+        {
+          "index": 2,
+          "blenderMaterial": "V02_UpCar_M1.001",
+          "sourceMaterial": "UpCar_M1",
+          "polygons": 51
+        }
+      ]
+    },
+    "SteeringWheel": {
+      "meshObject": "V02_SteeringWheel_Mesh",
+      "slotCount": 1,
+      "usedSlots": [
+        {
+          "index": 0,
+          "blenderMaterial": "V02_Indoor_M.001",
+          "sourceMaterial": "Indoor_M",
+          "polygons": 940
+        }
+      ]
+    },
+    "Wheel_FL": {
+      "meshObject": "V02_Wheel_FL_Mesh",
+      "slotCount": 1,
+      "usedSlots": [
+        {
+          "index": 0,
+          "blenderMaterial": "V02_wheel_M.001",
+          "sourceMaterial": "wheel_M",
+          "polygons": 4948
+        }
+      ]
+    },
+    "Wheel_FR": {
+      "meshObject": "V02_Wheel_FR_Mesh",
+      "slotCount": 1,
+      "usedSlots": [
+        {
+          "index": 0,
+          "blenderMaterial": "V02_wheel_M.001",
+          "sourceMaterial": "wheel_M",
+          "polygons": 4948
+        }
+      ]
+    },
+    "Wheel_RL": {
+      "meshObject": "V02_Wheel_RL_Mesh",
+      "slotCount": 1,
+      "usedSlots": [
+        {
+          "index": 0,
+          "blenderMaterial": "V02_wheel_M.001",
+          "sourceMaterial": "wheel_M",
+          "polygons": 4948
+        }
+      ]
+    },
+    "Wheel_RR": {
+      "meshObject": "V02_Wheel_RR_Mesh",
+      "slotCount": 1,
+      "usedSlots": [
+        {
+          "index": 0,
+          "blenderMaterial": "V02_wheel_M.001",
+          "sourceMaterial": "wheel_M",
+          "polygons": 4948
+        }
+      ]
+    }
+  },
+  "textureSets": {
+    "Chrome_M": {
+      "materialInstance": "MI_V02_Chrome_M",
+      "parentMaterial": "MM_VehicleMetal",
+      "baseColor": "Chrome_M_baseColor.png",
+      "metallicRoughness": "Chrome_M_metallicRoughness.png",
+      "normal": "Chrome_M_normal.png"
+    },
+    "FrontChromes_M": {
+      "materialInstance": "MI_V02_FrontChromes_M",
+      "parentMaterial": "MM_VehicleMetal",
+      "baseColor": "FrontChromes_M_baseColor.png",
+      "metallicRoughness": "FrontChromes_M_metallicRoughness.png",
+      "normal": "FrontChromes_M_normal.png"
+    },
+    "Indoor_M": {
+      "materialInstance": "MI_V02_Indoor_M",
+      "parentMaterial": "MM_VehicleInterior",
+      "baseColor": "Indoor_M_baseColor.png",
+      "metallicRoughness": "Indoor_M_metallicRoughness.png",
+      "normal": "Indoor_M_normal.png"
+    },
+    "UpCar_M1": {
+      "materialInstance": "MI_V02_UpCar_M1",
+      "parentMaterial": "MM_VehiclePaint",
+      "baseColor": "UpCar_M1_baseColor.png",
+      "metallicRoughness": "UpCar_M1_metallicRoughness.png",
+      "normal": "UpCar_M1_normal.png"
+    },
+    "Window_M": {
+      "materialInstance": "MI_V02_Window_M",
+      "parentMaterial": "MM_VehicleGlass",
+      "baseColor": "Window_M_baseColor.png",
+      "metallicRoughness": "Window_M_metallicRoughness.png",
+      "normal": "Window_M_normal.png"
+    },
+    "wheel_M": {
+      "materialInstance": "MI_V02_wheel_M",
+    "parentMaterial": "MM_VehicleMetal",
+      "baseColor": "wheel_M_baseColor.png",
+      "metallicRoughness": "wheel_M_metallicRoughness.png",
+      "normal": "wheel_M_normal.png"
+    }
+  }
+}

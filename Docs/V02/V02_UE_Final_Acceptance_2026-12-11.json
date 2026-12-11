@@ -1,0 +1,67 @@
+{
+  "assetId": "V02",
+  "displayName": "V02 Sedan",
+  "formalVehicleName": "1967 Chevrolet Impala",
+  "status": "PASS",
+  "scope": "A_SIDE_UE_INTEGRATION",
+  "engine": "Unreal Engine 5.8.4",
+  "baseBranch": "feat/a-s02-accucities-integration",
+  "baseCommit": "24eb75f6a4d23aab4214b5790b62a7287952b025",
+  "content": {
+    "basePath": "/Game/VehicleSim/Art/Vehicles/V02_Impala",
+    "staticMeshes": 12,
+    "lodsPerPart": 3,
+    "materialInstances": 6,
+    "materialSlots": 29,
+    "textures": 19,
+    "collisionTriangles": 48,
+    "simpleCollisionBoxes": 4
+  },
+  "data": {
+    "profile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V02",
+    "physicsProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V02",
+    "blueprint": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V02",
+    "registry": "/Game/VehicleSim/Data/Systems/DA_VehicleSceneRegistry",
+    "registryVehicleIds": [
+      "V01",
+      "V02",
+      "V03",
+      "V04",
+      "V05",
+      "V06",
+      "V07",
+      "V08",
+      "V09",
+      "V10"
+    ],
+    "profileStatus": "PASS"
+  },
+  "checks": {
+    "parts12Of12": true,
+    "lod3Of3PerPart": true,
+    "materialSlotsNoMissing": true,
+    "collisionTriangles48": true,
+    "collisionBoxes4": true,
+    "blueprintBindings12": true,
+    "profileBlueprintReference": true,
+    "physicsReference": true,
+    "registryLoadedWithoutErrors": true,
+    "registryV02Unique": true,
+    "partOpen": true,
+    "partReset": true,
+    "vehicleReset": true,
+    "profilePassPersistedInNewProcess": true
+  },
+  "preview": {
+    "resolution": [1920, 1080],
+    "renderer": "Blender 4.2 EEVEE Next",
+    "samples": 64,
+    "closed": "V02_Sedan_Formal_Closed_1080p.png",
+    "partsOpen": "V02_Sedan_Formal_PartsOpen_1080p.png",
+    "ueHeadlessCaptureLimitation": "SceneCapture2D and editor HighResShot produced black frames"
+  },
+  "remainingOwners": {
+    "B": "Final visual review",
+    "C": "Collision channel and final collision profile validation"
+  }
+}

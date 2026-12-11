@@ -1,0 +1,1133 @@
+{
+  "assetId": "V02",
+  "status": "PASS",
+  "fileCount": 37,
+  "passCount": 37,
+  "failures": [],
+  "results": {
+    "V02_Body": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Body.fbx",
+      "meshCount": 1,
+      "expectedVertices": 19937,
+      "expectedTriangles": 29162,
+      "expectedMaterials": 6,
+      "status": "PASS",
+      "objectName": "SM_V02_Body",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 19937,
+      "triangles": 29162,
+      "materials": 6,
+      "materialNames": [
+        "V02_Indoor_M.001",
+        "V02_Chrome_M.001",
+        "V02_Window_M.001",
+        "V02_FrontChromes_M.001",
+        "V02_wheel_M.001",
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        574.536987,
+        222.827393,
+        180.896454
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "V02_Door_FL": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_FL.fbx",
+      "meshCount": 1,
+      "expectedVertices": 1581,
+      "expectedTriangles": 2271,
+      "expectedMaterials": 4,
+      "status": "PASS",
+      "objectName": "SM_V02_Door_FL",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 1581,
+      "triangles": 2271,
+      "materials": 4,
+      "materialNames": [
+        "V02_Indoor_M.001",
+        "V02_Chrome_M.001",
+        "V02_Window_M.001",
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        114.047836,
+        33.950001,
+        112.862968
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "V02_Door_FR": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_FR.fbx",
+      "meshCount": 1,
+      "expectedVertices": 1581,
+      "expectedTriangles": 2271,
+      "expectedMaterials": 4,
+      "status": "PASS",
+      "objectName": "SM_V02_Door_FR",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 1581,
+      "triangles": 2271,
+      "materials": 4,
+      "materialNames": [
+        "V02_Indoor_M.001",
+        "V02_Chrome_M.001",
+        "V02_Window_M.001",
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        114.047829,
+        33.949982,
+        112.862968
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "V02_Door_RL": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_RL.fbx",
+      "meshCount": 1,
+      "expectedVertices": 642,
+      "expectedTriangles": 830,
+      "expectedMaterials": 3,
+      "status": "PASS",
+      "objectName": "SM_V02_Door_RL",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 642,
+      "triangles": 830,
+      "materials": 3,
+      "materialNames": [
+        "V02_Indoor_M.001",
+        "V02_Chrome_M.001",
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        104.985497,
+        30.860912,
+        82.868317
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "V02_Door_RR": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_RR.fbx",
+      "meshCount": 1,
+      "expectedVertices": 642,
+      "expectedTriangles": 830,
+      "expectedMaterials": 3,
+      "status": "PASS",
+      "objectName": "SM_V02_Door_RR",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 642,
+      "triangles": 830,
+      "materials": 3,
+      "materialNames": [
+        "V02_Indoor_M.001",
+        "V02_Chrome_M.001",
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        104.985497,
+        30.860882,
+        82.868317
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "V02_Hood": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Hood.fbx",
+      "meshCount": 1,
+      "expectedVertices": 130,
+      "expectedTriangles": 192,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_Hood",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 130,
+      "triangles": 192,
+      "materials": 1,
+      "materialNames": [
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        184.293564,
+        170.528351,
+        35.466629
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "V02_Trunk": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Trunk.fbx",
+      "meshCount": 1,
+      "expectedVertices": 591,
+      "expectedTriangles": 816,
+      "expectedMaterials": 3,
+      "status": "PASS",
+      "objectName": "SM_V02_Trunk",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 591,
+      "triangles": 816,
+      "materials": 3,
+      "materialNames": [
+        "V02_Chrome_M.001",
+        "V02_FrontChromes_M.001",
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        109.103279,
+        170.351318,
+        32.523556
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "V02_SteeringWheel": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_SteeringWheel.fbx",
+      "meshCount": 1,
+      "expectedVertices": 594,
+      "expectedTriangles": 940,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_SteeringWheel",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 594,
+      "triangles": 940,
+      "materials": 1,
+      "materialNames": [
+        "V02_Indoor_M.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        21.430996,
+        43.417007,
+        39.272011
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "V02_Wheel_FL": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_FL.fbx",
+      "meshCount": 1,
+      "expectedVertices": 3000,
+      "expectedTriangles": 4948,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_Wheel_FL",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 3000,
+      "triangles": 4948,
+      "materials": 1,
+      "materialNames": [
+        "V02_wheel_M.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        72.626007,
+        24.264053,
+        72.770004
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "V02_Wheel_FR": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_FR.fbx",
+      "meshCount": 1,
+      "expectedVertices": 3000,
+      "expectedTriangles": 4948,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_Wheel_FR",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 3000,
+      "triangles": 4948,
+      "materials": 1,
+      "materialNames": [
+        "V02_wheel_M.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        72.626007,
+        24.264053,
+        72.770004
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "V02_Wheel_RL": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_RL.fbx",
+      "meshCount": 1,
+      "expectedVertices": 3000,
+      "expectedTriangles": 4948,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_Wheel_RL",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 3000,
+      "triangles": 4948,
+      "materials": 1,
+      "materialNames": [
+        "V02_wheel_M.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        72.626007,
+        24.264053,
+        72.770004
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "V02_Wheel_RR": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_RR.fbx",
+      "meshCount": 1,
+      "expectedVertices": 3000,
+      "expectedTriangles": 4948,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_Wheel_RR",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 3000,
+      "triangles": 4948,
+      "materials": 1,
+      "materialNames": [
+        "V02_wheel_M.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        72.626007,
+        24.264053,
+        72.770004
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Body_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Body_LOD1.fbx",
+      "meshCount": 1,
+      "expectedVertices": 9126,
+      "expectedTriangles": 10205,
+      "expectedMaterials": 6,
+      "status": "PASS",
+      "objectName": "SM_V02_Body_LOD1",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 9126,
+      "triangles": 10205,
+      "materials": 6,
+      "materialNames": [
+        "V02_Indoor_M.001",
+        "V02_Chrome_M.001",
+        "V02_Window_M.001",
+        "V02_FrontChromes_M.001",
+        "V02_wheel_M.001",
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        574.52771,
+        222.786835,
+        180.87413
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Door_FL_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_FL_LOD1.fbx",
+      "meshCount": 1,
+      "expectedVertices": 711,
+      "expectedTriangles": 794,
+      "expectedMaterials": 4,
+      "status": "PASS",
+      "objectName": "SM_V02_Door_FL_LOD1",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 711,
+      "triangles": 794,
+      "materials": 4,
+      "materialNames": [
+        "V02_Indoor_M.001",
+        "V02_Chrome_M.001",
+        "V02_Window_M.001",
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        114.047836,
+        33.950001,
+        112.862968
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Door_FR_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_FR_LOD1.fbx",
+      "meshCount": 1,
+      "expectedVertices": 711,
+      "expectedTriangles": 794,
+      "expectedMaterials": 4,
+      "status": "PASS",
+      "objectName": "SM_V02_Door_FR_LOD1",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 711,
+      "triangles": 794,
+      "materials": 4,
+      "materialNames": [
+        "V02_Indoor_M.001",
+        "V02_Chrome_M.001",
+        "V02_Window_M.001",
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        114.047829,
+        33.949982,
+        112.862968
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Door_RL_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_RL_LOD1.fbx",
+      "meshCount": 1,
+      "expectedVertices": 292,
+      "expectedTriangles": 289,
+      "expectedMaterials": 3,
+      "status": "PASS",
+      "objectName": "SM_V02_Door_RL_LOD1",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 292,
+      "triangles": 289,
+      "materials": 3,
+      "materialNames": [
+        "V02_Indoor_M.001",
+        "V02_Chrome_M.001",
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        105.341545,
+        30.851795,
+        82.882294
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Door_RR_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_RR_LOD1.fbx",
+      "meshCount": 1,
+      "expectedVertices": 293,
+      "expectedTriangles": 290,
+      "expectedMaterials": 3,
+      "status": "PASS",
+      "objectName": "SM_V02_Door_RR_LOD1",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 293,
+      "triangles": 290,
+      "materials": 3,
+      "materialNames": [
+        "V02_Indoor_M.001",
+        "V02_Chrome_M.001",
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        105.341591,
+        30.851757,
+        82.882294
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Hood_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Hood_LOD1.fbx",
+      "meshCount": 1,
+      "expectedVertices": 55,
+      "expectedTriangles": 67,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_Hood_LOD1",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 55,
+      "triangles": 67,
+      "materials": 1,
+      "materialNames": [
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        184.277115,
+        170.528351,
+        35.068382
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_SteeringWheel_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_SteeringWheel_LOD1.fbx",
+      "meshCount": 1,
+      "expectedVertices": 258,
+      "expectedTriangles": 328,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_SteeringWheel_LOD1",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 258,
+      "triangles": 328,
+      "materials": 1,
+      "materialNames": [
+        "V02_Indoor_M.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        21.470974,
+        44.09185,
+        39.368996
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Trunk_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Trunk_LOD1.fbx",
+      "meshCount": 1,
+      "expectedVertices": 228,
+      "expectedTriangles": 285,
+      "expectedMaterials": 3,
+      "status": "PASS",
+      "objectName": "SM_V02_Trunk_LOD1",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 228,
+      "triangles": 285,
+      "materials": 3,
+      "materialNames": [
+        "V02_Chrome_M.001",
+        "V02_FrontChromes_M.001",
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        109.117844,
+        170.352203,
+        32.51976
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Wheel_FL_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_FL_LOD1.fbx",
+      "meshCount": 1,
+      "expectedVertices": 1229,
+      "expectedTriangles": 1731,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_Wheel_FL_LOD1",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 1229,
+      "triangles": 1731,
+      "materials": 1,
+      "materialNames": [
+        "V02_wheel_M.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        72.430588,
+        24.264322,
+        72.767487
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Wheel_FR_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_FR_LOD1.fbx",
+      "meshCount": 1,
+      "expectedVertices": 1230,
+      "expectedTriangles": 1731,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_Wheel_FR_LOD1",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 1230,
+      "triangles": 1731,
+      "materials": 1,
+      "materialNames": [
+        "V02_wheel_M.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        72.430588,
+        24.264309,
+        72.767487
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Wheel_RL_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_RL_LOD1.fbx",
+      "meshCount": 1,
+      "expectedVertices": 1229,
+      "expectedTriangles": 1730,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_Wheel_RL_LOD1",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 1229,
+      "triangles": 1730,
+      "materials": 1,
+      "materialNames": [
+        "V02_wheel_M.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        72.430588,
+        24.264322,
+        72.767487
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Wheel_RR_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_RR_LOD1.fbx",
+      "meshCount": 1,
+      "expectedVertices": 1230,
+      "expectedTriangles": 1731,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_Wheel_RR_LOD1",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 1230,
+      "triangles": 1731,
+      "materials": 1,
+      "materialNames": [
+        "V02_wheel_M.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        72.430588,
+        24.264309,
+        72.767487
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Body_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Body_LOD2.fbx",
+      "meshCount": 1,
+      "expectedVertices": 3506,
+      "expectedTriangles": 2332,
+      "expectedMaterials": 6,
+      "status": "PASS",
+      "objectName": "SM_V02_Body_LOD2",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 3506,
+      "triangles": 2332,
+      "materials": 6,
+      "materialNames": [
+        "V02_Indoor_M.001",
+        "V02_Chrome_M.001",
+        "V02_Window_M.001",
+        "V02_FrontChromes_M.001",
+        "V02_wheel_M.001",
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        573.440613,
+        223.230042,
+        181.172302
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Door_FL_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_FL_LOD2.fbx",
+      "meshCount": 1,
+      "expectedVertices": 247,
+      "expectedTriangles": 180,
+      "expectedMaterials": 4,
+      "status": "PASS",
+      "objectName": "SM_V02_Door_FL_LOD2",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 247,
+      "triangles": 180,
+      "materials": 4,
+      "materialNames": [
+        "V02_Indoor_M.001",
+        "V02_Chrome_M.001",
+        "V02_Window_M.001",
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        113.995949,
+        34.720062,
+        112.862968
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Door_FR_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_FR_LOD2.fbx",
+      "meshCount": 1,
+      "expectedVertices": 245,
+      "expectedTriangles": 180,
+      "expectedMaterials": 4,
+      "status": "PASS",
+      "objectName": "SM_V02_Door_FR_LOD2",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 245,
+      "triangles": 180,
+      "materials": 4,
+      "materialNames": [
+        "V02_Indoor_M.001",
+        "V02_Chrome_M.001",
+        "V02_Window_M.001",
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        114.047829,
+        34.514709,
+        112.862968
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Door_RL_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_RL_LOD2.fbx",
+      "meshCount": 1,
+      "expectedVertices": 106,
+      "expectedTriangles": 66,
+      "expectedMaterials": 3,
+      "status": "PASS",
+      "objectName": "SM_V02_Door_RL_LOD2",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 106,
+      "triangles": 66,
+      "materials": 3,
+      "materialNames": [
+        "V02_Indoor_M.001",
+        "V02_Chrome_M.001",
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        104.838768,
+        31.322481,
+        83.114975
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Door_RR_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_RR_LOD2.fbx",
+      "meshCount": 1,
+      "expectedVertices": 105,
+      "expectedTriangles": 66,
+      "expectedMaterials": 3,
+      "status": "PASS",
+      "objectName": "SM_V02_Door_RR_LOD2",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 105,
+      "triangles": 66,
+      "materials": 3,
+      "materialNames": [
+        "V02_Indoor_M.001",
+        "V02_Chrome_M.001",
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        105.350433,
+        31.320786,
+        83.114899
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Hood_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Hood_LOD2.fbx",
+      "meshCount": 1,
+      "expectedVertices": 17,
+      "expectedTriangles": 15,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_Hood_LOD2",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 17,
+      "triangles": 15,
+      "materials": 1,
+      "materialNames": [
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        183.908081,
+        170.1987,
+        38.157066
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_SteeringWheel_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_SteeringWheel_LOD2.fbx",
+      "meshCount": 1,
+      "expectedVertices": 83,
+      "expectedTriangles": 75,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_SteeringWheel_LOD2",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 83,
+      "triangles": 75,
+      "materials": 1,
+      "materialNames": [
+        "V02_Indoor_M.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        21.192978,
+        44.063194,
+        38.80928
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Trunk_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Trunk_LOD2.fbx",
+      "meshCount": 1,
+      "expectedVertices": 83,
+      "expectedTriangles": 65,
+      "expectedMaterials": 3,
+      "status": "PASS",
+      "objectName": "SM_V02_Trunk_LOD2",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 83,
+      "triangles": 65,
+      "materials": 3,
+      "materialNames": [
+        "V02_Chrome_M.001",
+        "V02_FrontChromes_M.001",
+        "V02_UpCar_M1.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        109.100586,
+        170.421143,
+        32.509163
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Wheel_FL_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_FL_LOD2.fbx",
+      "meshCount": 1,
+      "expectedVertices": 338,
+      "expectedTriangles": 395,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_Wheel_FL_LOD2",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 338,
+      "triangles": 395,
+      "materials": 1,
+      "materialNames": [
+        "V02_wheel_M.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        72.208282,
+        23.892475,
+        72.176682
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Wheel_FR_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_FR_LOD2.fbx",
+      "meshCount": 1,
+      "expectedVertices": 337,
+      "expectedTriangles": 394,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_Wheel_FR_LOD2",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 337,
+      "triangles": 394,
+      "materials": 1,
+      "materialNames": [
+        "V02_wheel_M.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        72.208267,
+        23.892475,
+        72.176697
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Wheel_RL_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_RL_LOD2.fbx",
+      "meshCount": 1,
+      "expectedVertices": 338,
+      "expectedTriangles": 395,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_Wheel_RL_LOD2",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 338,
+      "triangles": 395,
+      "materials": 1,
+      "materialNames": [
+        "V02_wheel_M.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        72.208282,
+        23.892475,
+        72.176682
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "SM_V02_Wheel_RR_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_RR_LOD2.fbx",
+      "meshCount": 1,
+      "expectedVertices": 337,
+      "expectedTriangles": 395,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_Wheel_RR_LOD2",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 337,
+      "triangles": 395,
+      "materials": 1,
+      "materialNames": [
+        "V02_wheel_M.001"
+      ],
+      "boundsDimensionsUnrealCm": [
+        72.208267,
+        23.892475,
+        72.176697
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    },
+    "Collision": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Collision.fbx",
+      "meshCount": 1,
+      "expectedVertices": 32,
+      "expectedTriangles": 48,
+      "expectedMaterials": 1,
+      "status": "PASS",
+      "objectName": "SM_V02_Collision",
+      "objectLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 32,
+      "triangles": 48,
+      "materials": 1,
+      "materialNames": [
+        "V02_CollisionPreview"
+      ],
+      "boundsDimensionsUnrealCm": [
+        572.536987,
+        210.055511,
+        119.000031
+      ],
+      "dimensionsMatchExpected": true,
+      "materialsMatchExpected": true,
+      "trianglesMatchExpected": true,
+      "originAtExportPivot": true
+    }
+  }
+}

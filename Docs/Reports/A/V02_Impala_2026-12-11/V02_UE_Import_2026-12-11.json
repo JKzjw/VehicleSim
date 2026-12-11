@@ -1,0 +1,781 @@
+{
+  "assetId": "V02",
+  "engineVersion": "5.8.4-58902052+++UE5+Release-5.8",
+  "sourceDirectory": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型",
+  "basePath": "/Game/VehicleSim/Art/Vehicles/V02_Impala",
+  "meshes": {
+    "Body": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Meshes/SM_V02_Body.SM_V02_Body",
+      "vertices": 19970,
+      "triangles": 29127,
+      "materials": 6,
+      "lodCount": 3,
+      "boundsCm": {
+        "min": [
+          -286.93,
+          -111.431,
+          25.29
+        ],
+        "max": [
+          287.607,
+          111.396,
+          206.186
+        ]
+      }
+    },
+    "Door_FL": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Meshes/SM_V02_Door_FL.SM_V02_Door_FL",
+      "vertices": 1604,
+      "triangles": 2270,
+      "materials": 4,
+      "lodCount": 3,
+      "boundsCm": {
+        "min": [
+          -114.014,
+          -10.322,
+          -68.476
+        ],
+        "max": [
+          0.034,
+          23.628,
+          44.387
+        ]
+      }
+    },
+    "Door_FR": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Meshes/SM_V02_Door_FR.SM_V02_Door_FR",
+      "vertices": 1603,
+      "triangles": 2270,
+      "materials": 4,
+      "lodCount": 3,
+      "boundsCm": {
+        "min": [
+          -114.013,
+          -29.616,
+          -59.063
+        ],
+        "max": [
+          0.034,
+          4.334,
+          53.8
+        ]
+      }
+    },
+    "Door_RL": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Meshes/SM_V02_Door_RL.SM_V02_Door_RL",
+      "vertices": 653,
+      "triangles": 830,
+      "materials": 3,
+      "lodCount": 3,
+      "boundsCm": {
+        "min": [
+          -107.149,
+          -3.862,
+          -63.94
+        ],
+        "max": [
+          -2.163,
+          26.999,
+          18.929
+        ]
+      }
+    },
+    "Door_RR": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Meshes/SM_V02_Door_RR.SM_V02_Door_RR",
+      "vertices": 653,
+      "triangles": 830,
+      "materials": 3,
+      "lodCount": 3,
+      "boundsCm": {
+        "min": [
+          -107.149,
+          -26.986,
+          -63.94
+        ],
+        "max": [
+          -2.163,
+          3.875,
+          18.929
+        ]
+      }
+    },
+    "Hood": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Meshes/SM_V02_Hood.SM_V02_Hood",
+      "vertices": 130,
+      "triangles": 192,
+      "materials": 1,
+      "lodCount": 3,
+      "boundsCm": {
+        "min": [
+          0.0,
+          -85.264,
+          -35.467
+        ],
+        "max": [
+          184.294,
+          85.264,
+          -0.0
+        ]
+      }
+    },
+    "Trunk": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Meshes/SM_V02_Trunk.SM_V02_Trunk",
+      "vertices": 594,
+      "triangles": 816,
+      "materials": 3,
+      "lodCount": 3,
+      "boundsCm": {
+        "min": [
+          -109.103,
+          -85.176,
+          -32.524
+        ],
+        "max": [
+          -0.0,
+          85.176,
+          -0.0
+        ]
+      }
+    },
+    "SteeringWheel": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Meshes/SM_V02_SteeringWheel.SM_V02_SteeringWheel",
+      "vertices": 600,
+      "triangles": 940,
+      "materials": 1,
+      "lodCount": 3,
+      "boundsCm": {
+        "min": [
+          -10.715,
+          -21.708,
+          -19.636
+        ],
+        "max": [
+          10.715,
+          21.708,
+          19.636
+        ]
+      }
+    },
+    "Wheel_FL": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Meshes/SM_V02_Wheel_FL.SM_V02_Wheel_FL",
+      "vertices": 3006,
+      "triangles": 4948,
+      "materials": 1,
+      "lodCount": 3,
+      "boundsCm": {
+        "min": [
+          -36.313,
+          -12.132,
+          -36.385
+        ],
+        "max": [
+          36.313,
+          12.132,
+          36.385
+        ]
+      }
+    },
+    "Wheel_FR": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Meshes/SM_V02_Wheel_FR.SM_V02_Wheel_FR",
+      "vertices": 3006,
+      "triangles": 4948,
+      "materials": 1,
+      "lodCount": 3,
+      "boundsCm": {
+        "min": [
+          -36.313,
+          -12.132,
+          -36.385
+        ],
+        "max": [
+          36.313,
+          12.132,
+          36.385
+        ]
+      }
+    },
+    "Wheel_RL": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Meshes/SM_V02_Wheel_RL.SM_V02_Wheel_RL",
+      "vertices": 3006,
+      "triangles": 4948,
+      "materials": 1,
+      "lodCount": 3,
+      "boundsCm": {
+        "min": [
+          -36.313,
+          -12.132,
+          -36.385
+        ],
+        "max": [
+          36.313,
+          12.132,
+          36.385
+        ]
+      }
+    },
+    "Wheel_RR": {
+      "path": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Meshes/SM_V02_Wheel_RR.SM_V02_Wheel_RR",
+      "vertices": 3006,
+      "triangles": 4948,
+      "materials": 1,
+      "lodCount": 3,
+      "boundsCm": {
+        "min": [
+          -36.313,
+          -12.132,
+          -36.385
+        ],
+        "max": [
+          36.313,
+          12.132,
+          36.385
+        ]
+      }
+    }
+  },
+  "lods": {
+    "Body": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Body_LOD1.fbx",
+        "assignedIndex": 1,
+        "triangles": 10184
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Body_LOD2.fbx",
+        "assignedIndex": 2,
+        "triangles": 2313
+      },
+      "lodCount": 3
+    },
+    "Door_FL": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Door_FL_LOD1.fbx",
+        "assignedIndex": 1,
+        "triangles": 794
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Door_FL_LOD2.fbx",
+        "assignedIndex": 2,
+        "triangles": 180
+      },
+      "lodCount": 3
+    },
+    "Door_FR": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Door_FR_LOD1.fbx",
+        "assignedIndex": 1,
+        "triangles": 794
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Door_FR_LOD2.fbx",
+        "assignedIndex": 2,
+        "triangles": 180
+      },
+      "lodCount": 3
+    },
+    "Door_RL": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Door_RL_LOD1.fbx",
+        "assignedIndex": 1,
+        "triangles": 289
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Door_RL_LOD2.fbx",
+        "assignedIndex": 2,
+        "triangles": 66
+      },
+      "lodCount": 3
+    },
+    "Door_RR": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Door_RR_LOD1.fbx",
+        "assignedIndex": 1,
+        "triangles": 290
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Door_RR_LOD2.fbx",
+        "assignedIndex": 2,
+        "triangles": 66
+      },
+      "lodCount": 3
+    },
+    "Hood": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Hood_LOD1.fbx",
+        "assignedIndex": 1,
+        "triangles": 67
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Hood_LOD2.fbx",
+        "assignedIndex": 2,
+        "triangles": 15
+      },
+      "lodCount": 3
+    },
+    "Trunk": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Trunk_LOD1.fbx",
+        "assignedIndex": 1,
+        "triangles": 285
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Trunk_LOD2.fbx",
+        "assignedIndex": 2,
+        "triangles": 65
+      },
+      "lodCount": 3
+    },
+    "SteeringWheel": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_SteeringWheel_LOD1.fbx",
+        "assignedIndex": 1,
+        "triangles": 328
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_SteeringWheel_LOD2.fbx",
+        "assignedIndex": 2,
+        "triangles": 75
+      },
+      "lodCount": 3
+    },
+    "Wheel_FL": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Wheel_FL_LOD1.fbx",
+        "assignedIndex": 1,
+        "triangles": 1731
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Wheel_FL_LOD2.fbx",
+        "assignedIndex": 2,
+        "triangles": 395
+      },
+      "lodCount": 3
+    },
+    "Wheel_FR": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Wheel_FR_LOD1.fbx",
+        "assignedIndex": 1,
+        "triangles": 1731
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Wheel_FR_LOD2.fbx",
+        "assignedIndex": 2,
+        "triangles": 394
+      },
+      "lodCount": 3
+    },
+    "Wheel_RL": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Wheel_RL_LOD1.fbx",
+        "assignedIndex": 1,
+        "triangles": 1730
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Wheel_RL_LOD2.fbx",
+        "assignedIndex": 2,
+        "triangles": 395
+      },
+      "lodCount": 3
+    },
+    "Wheel_RR": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Wheel_RR_LOD1.fbx",
+        "assignedIndex": 1,
+        "triangles": 1731
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\UnrealParts\\SM_V02_Wheel_RR_LOD2.fbx",
+        "assignedIndex": 2,
+        "triangles": 395
+      },
+      "lodCount": 3
+    }
+  },
+  "materialAssignments": {
+    "Body": [
+      {
+        "slot": 0,
+        "sourceMaterial": "Indoor_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_Indoor_M.MI_V02_Indoor_M"
+      },
+      {
+        "slot": 1,
+        "sourceMaterial": "Chrome_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_Chrome_M.MI_V02_Chrome_M"
+      },
+      {
+        "slot": 2,
+        "sourceMaterial": "Window_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_Window_M.MI_V02_Window_M"
+      },
+      {
+        "slot": 3,
+        "sourceMaterial": "FrontChromes_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_FrontChromes_M.MI_V02_FrontChromes_M"
+      },
+      {
+        "slot": 4,
+        "sourceMaterial": "wheel_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_wheel_M.MI_V02_wheel_M"
+      },
+      {
+        "slot": 5,
+        "sourceMaterial": "UpCar_M1",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_UpCar_M1.MI_V02_UpCar_M1"
+      }
+    ],
+    "Door_FL": [
+      {
+        "slot": 0,
+        "sourceMaterial": "Indoor_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_Indoor_M.MI_V02_Indoor_M"
+      },
+      {
+        "slot": 1,
+        "sourceMaterial": "Chrome_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_Chrome_M.MI_V02_Chrome_M"
+      },
+      {
+        "slot": 2,
+        "sourceMaterial": "Window_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_Window_M.MI_V02_Window_M"
+      },
+      {
+        "slot": 3,
+        "sourceMaterial": "UpCar_M1",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_UpCar_M1.MI_V02_UpCar_M1"
+      }
+    ],
+    "Door_FR": [
+      {
+        "slot": 0,
+        "sourceMaterial": "Indoor_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_Indoor_M.MI_V02_Indoor_M"
+      },
+      {
+        "slot": 1,
+        "sourceMaterial": "Chrome_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_Chrome_M.MI_V02_Chrome_M"
+      },
+      {
+        "slot": 2,
+        "sourceMaterial": "Window_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_Window_M.MI_V02_Window_M"
+      },
+      {
+        "slot": 3,
+        "sourceMaterial": "UpCar_M1",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_UpCar_M1.MI_V02_UpCar_M1"
+      }
+    ],
+    "Door_RL": [
+      {
+        "slot": 0,
+        "sourceMaterial": "Indoor_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_Indoor_M.MI_V02_Indoor_M"
+      },
+      {
+        "slot": 1,
+        "sourceMaterial": "Chrome_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_Chrome_M.MI_V02_Chrome_M"
+      },
+      {
+        "slot": 2,
+        "sourceMaterial": "UpCar_M1",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_UpCar_M1.MI_V02_UpCar_M1"
+      }
+    ],
+    "Door_RR": [
+      {
+        "slot": 0,
+        "sourceMaterial": "Indoor_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_Indoor_M.MI_V02_Indoor_M"
+      },
+      {
+        "slot": 1,
+        "sourceMaterial": "Chrome_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_Chrome_M.MI_V02_Chrome_M"
+      },
+      {
+        "slot": 2,
+        "sourceMaterial": "UpCar_M1",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_UpCar_M1.MI_V02_UpCar_M1"
+      }
+    ],
+    "Hood": [
+      {
+        "slot": 0,
+        "sourceMaterial": "UpCar_M1",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_UpCar_M1.MI_V02_UpCar_M1"
+      }
+    ],
+    "Trunk": [
+      {
+        "slot": 0,
+        "sourceMaterial": "Chrome_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_Chrome_M.MI_V02_Chrome_M"
+      },
+      {
+        "slot": 1,
+        "sourceMaterial": "FrontChromes_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_FrontChromes_M.MI_V02_FrontChromes_M"
+      },
+      {
+        "slot": 2,
+        "sourceMaterial": "UpCar_M1",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_UpCar_M1.MI_V02_UpCar_M1"
+      }
+    ],
+    "SteeringWheel": [
+      {
+        "slot": 0,
+        "sourceMaterial": "Indoor_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_Indoor_M.MI_V02_Indoor_M"
+      }
+    ],
+    "Wheel_FL": [
+      {
+        "slot": 0,
+        "sourceMaterial": "wheel_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_wheel_M.MI_V02_wheel_M"
+      }
+    ],
+    "Wheel_FR": [
+      {
+        "slot": 0,
+        "sourceMaterial": "wheel_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_wheel_M.MI_V02_wheel_M"
+      }
+    ],
+    "Wheel_RL": [
+      {
+        "slot": 0,
+        "sourceMaterial": "wheel_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_wheel_M.MI_V02_wheel_M"
+      }
+    ],
+    "Wheel_RR": [
+      {
+        "slot": 0,
+        "sourceMaterial": "wheel_M",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_wheel_M.MI_V02_wheel_M"
+      }
+    ]
+  },
+  "materials": [
+    {
+      "sourceMaterial": "Chrome_M",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_Chrome_M.MI_V02_Chrome_M",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_Chrome_M_baseColor.T_V02_Chrome_M_baseColor",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_Chrome_M_normal.T_V02_Chrome_M_normal",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_Chrome_M_metallicRoughness.T_V02_Chrome_M_metallicRoughness"
+      }
+    },
+    {
+      "sourceMaterial": "FrontChromes_M",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_FrontChromes_M.MI_V02_FrontChromes_M",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_FrontChromes_M_baseColor.T_V02_FrontChromes_M_baseColor",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_FrontChromes_M_normal.T_V02_FrontChromes_M_normal",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_FrontChromes_M_metallicRoughness.T_V02_FrontChromes_M_metallicRoughness"
+      }
+    },
+    {
+      "sourceMaterial": "Indoor_M",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_Indoor_M.MI_V02_Indoor_M",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_Indoor_M_baseColor.T_V02_Indoor_M_baseColor",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_Indoor_M_normal.T_V02_Indoor_M_normal",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_Indoor_M_metallicRoughness.T_V02_Indoor_M_metallicRoughness"
+      }
+    },
+    {
+      "sourceMaterial": "UpCar_M1",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_UpCar_M1.MI_V02_UpCar_M1",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_UpCar_M1_baseColor.T_V02_UpCar_M1_baseColor",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_UpCar_M1_normal.T_V02_UpCar_M1_normal",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_UpCar_M1_metallicRoughness.T_V02_UpCar_M1_metallicRoughness"
+      }
+    },
+    {
+      "sourceMaterial": "Window_M",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_Window_M.MI_V02_Window_M",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_Window_M_baseColor.T_V02_Window_M_baseColor",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_Window_M_normal.T_V02_Window_M_normal"
+      }
+    },
+    {
+      "sourceMaterial": "wheel_M",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Materials/MI_V02_wheel_M.MI_V02_wheel_M",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "textures": {
+        "BaseColorTexture": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_wheel_M_baseColor.T_V02_wheel_M_baseColor",
+        "NormalTexture": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_wheel_M_normal.T_V02_wheel_M_normal",
+        "ORMTexture": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_wheel_M_metallicRoughness.T_V02_wheel_M_metallicRoughness"
+      }
+    }
+  ],
+  "textures": [
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\Chrome_M_baseColor.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_Chrome_M_baseColor.T_V02_Chrome_M_baseColor"
+    },
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\Chrome_M_metallicRoughness.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_Chrome_M_metallicRoughness.T_V02_Chrome_M_metallicRoughness"
+    },
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\Chrome_M_normal.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_Chrome_M_normal.T_V02_Chrome_M_normal"
+    },
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\FrontChromes_M_baseColor.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_FrontChromes_M_baseColor.T_V02_FrontChromes_M_baseColor"
+    },
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\FrontChromes_M_metallicRoughness.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_FrontChromes_M_metallicRoughness.T_V02_FrontChromes_M_metallicRoughness"
+    },
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\FrontChromes_M_normal.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_FrontChromes_M_normal.T_V02_FrontChromes_M_normal"
+    },
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\Indoor_M_baseColor.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_Indoor_M_baseColor.T_V02_Indoor_M_baseColor"
+    },
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\Indoor_M_metallicRoughness.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_Indoor_M_metallicRoughness.T_V02_Indoor_M_metallicRoughness"
+    },
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\Indoor_M_normal.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_Indoor_M_normal.T_V02_Indoor_M_normal"
+    },
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\internal_ground_ao_texture.jpeg",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_internal_ground_ao_texture.T_V02_internal_ground_ao_texture"
+    },
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\UpCar_M1_baseColor.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_UpCar_M1_baseColor.T_V02_UpCar_M1_baseColor"
+    },
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\UpCar_M1_metallicRoughness.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_UpCar_M1_metallicRoughness.T_V02_UpCar_M1_metallicRoughness"
+    },
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\UpCar_M1_normal.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_UpCar_M1_normal.T_V02_UpCar_M1_normal"
+    },
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\wheel_M_baseColor.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_wheel_M_baseColor.T_V02_wheel_M_baseColor"
+    },
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\wheel_M_metallicRoughness.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_wheel_M_metallicRoughness.T_V02_wheel_M_metallicRoughness"
+    },
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\wheel_M_normal.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_wheel_M_normal.T_V02_wheel_M_normal"
+    },
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\Window_M_baseColor.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_Window_M_baseColor.T_V02_Window_M_baseColor"
+    },
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\Window_M_metallicRoughness.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_Window_M_metallicRoughness.T_V02_Window_M_metallicRoughness"
+    },
+    {
+      "source": "C:\\Users\\zhujingwen\\Desktop\\游戏设计与开发实践任务A\\03_车辆资产\\V02_Impala\\04_加工模型\\Textures\\Window_M_normal.png",
+      "asset": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Textures/T_V02_Window_M_normal.T_V02_Window_M_normal"
+    }
+  ],
+  "collision": {
+    "path": "/Game/VehicleSim/Art/Vehicles/V02_Impala/Collision/SM_V02_Collision.SM_V02_Collision",
+    "vertices": 96,
+    "triangles": 48,
+    "materials": 1,
+    "lodCount": 1,
+    "boundsCm": {
+      "min": [
+        -311.259,
+        -101.866,
+        14.0
+      ],
+      "max": [
+        261.278,
+        108.19,
+        133.0
+      ]
+    },
+    "simpleBoxes": [
+      {
+        "name": "V02_COL_Chassis",
+        "center": [
+          0.338,
+          0.0,
+          48.0
+        ],
+        "dimensions": [
+          540.065,
+          210.055,
+          68.0
+        ]
+      },
+      {
+        "name": "V02_COL_Cabin",
+        "center": [
+          -9.662,
+          0.0,
+          102.0
+        ],
+        "dimensions": [
+          258.543,
+          183.24,
+          62.0
+        ]
+      },
+      {
+        "name": "V02_COL_Front",
+        "center": [
+          257.607,
+          0.0,
+          46.0
+        ],
+        "dimensions": [
+          58.0,
+          201.117,
+          58.0
+        ]
+      },
+      {
+        "name": "V02_COL_Rear",
+        "center": [
+          -256.93,
+          0.0,
+          51.0
+        ],
+        "dimensions": [
+          58.0,
+          205.536,
+          66.0
+        ]
+      }
+    ],
+    "simpleBoxCount": 4,
+    "collisionPolicy": "TECHNICAL_PROXY_PENDING_C_VALIDATION"
+  },
+  "status": "PASS",
+  "failures": []
+}

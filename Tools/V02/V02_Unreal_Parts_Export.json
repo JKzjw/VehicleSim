@@ -1,0 +1,1188 @@
+{
+  "assetId": "V02",
+  "displayName": "V02 Sedan",
+  "model": "1967 Chevrolet Impala",
+  "status": "PASS",
+  "exportType": "UnrealStaticPartFBX",
+  "blenderWorkfile": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\V02_Sedan_Impala.blend",
+  "exportDirectory": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts",
+  "parts": {
+    "V02_Body": {
+      "objectName": "SM_V02_Body",
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Body.fbx",
+      "blenderPivotMeters": [
+        0.031621,
+        -0.25329,
+        0.0
+      ],
+      "unrealActorLocationCm": [
+        0.0,
+        3.162,
+        0.0
+      ],
+      "vertices": 19937,
+      "triangles": 29162,
+      "materials": 6,
+      "localBoundsCm": {
+        "minimum": [
+          -286.93,
+          -111.396,
+          25.29
+        ],
+        "maximum": [
+          287.607,
+          111.431,
+          206.186
+        ],
+        "dimensions": [
+          574.537,
+          222.827,
+          180.896
+        ]
+      }
+    },
+    "V02_Door_FL": {
+      "objectName": "SM_V02_Door_FL",
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_FL.fbx",
+      "blenderPivotMeters": [
+        -0.981423,
+        0.798692,
+        1.05692
+      ],
+      "unrealActorLocationCm": [
+        105.198,
+        -98.142,
+        105.692
+      ],
+      "vertices": 1581,
+      "triangles": 2271,
+      "materials": 4,
+      "localBoundsCm": {
+        "minimum": [
+          -114.014,
+          -23.628,
+          -68.476
+        ],
+        "maximum": [
+          0.034,
+          10.322,
+          44.387
+        ],
+        "dimensions": [
+          114.048,
+          33.95,
+          112.863
+        ]
+      }
+    },
+    "V02_Door_FR": {
+      "objectName": "SM_V02_Door_FR",
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_FR.fbx",
+      "blenderPivotMeters": [
+        1.104423,
+        0.79869,
+        0.962792
+      ],
+      "unrealActorLocationCm": [
+        105.198,
+        110.442,
+        96.279
+      ],
+      "vertices": 1581,
+      "triangles": 2271,
+      "materials": 4,
+      "localBoundsCm": {
+        "minimum": [
+          -114.013,
+          -4.334,
+          -59.063
+        ],
+        "maximum": [
+          0.034,
+          29.616,
+          53.8
+        ],
+        "dimensions": [
+          114.048,
+          33.95,
+          112.863
+        ]
+      }
+    },
+    "V02_Door_RL": {
+      "objectName": "SM_V02_Door_RL",
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_RL.fbx",
+      "blenderPivotMeters": [
+        -1.047078,
+        -0.253326,
+        1.035904
+      ],
+      "unrealActorLocationCm": [
+        -0.004,
+        -104.708,
+        103.59
+      ],
+      "vertices": 642,
+      "triangles": 830,
+      "materials": 3,
+      "localBoundsCm": {
+        "minimum": [
+          -107.149,
+          -26.999,
+          -63.94
+        ],
+        "maximum": [
+          -2.163,
+          3.862,
+          18.929
+        ],
+        "dimensions": [
+          104.985,
+          30.861,
+          82.868
+        ]
+      }
+    },
+    "V02_Door_RR": {
+      "objectName": "SM_V02_Door_RR",
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_RR.fbx",
+      "blenderPivotMeters": [
+        1.110192,
+        -0.253325,
+        1.035905
+      ],
+      "unrealActorLocationCm": [
+        -0.003,
+        111.019,
+        103.59
+      ],
+      "vertices": 642,
+      "triangles": 830,
+      "materials": 3,
+      "localBoundsCm": {
+        "minimum": [
+          -107.149,
+          -3.875,
+          -63.94
+        ],
+        "maximum": [
+          -2.163,
+          26.986,
+          18.929
+        ],
+        "dimensions": [
+          104.985,
+          30.861,
+          82.868
+        ]
+      }
+    },
+    "V02_Hood": {
+      "objectName": "SM_V02_Hood",
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Hood.fbx",
+      "blenderPivotMeters": [
+        0.031563,
+        0.76346,
+        1.150311
+      ],
+      "unrealActorLocationCm": [
+        101.675,
+        3.156,
+        115.031
+      ],
+      "vertices": 130,
+      "triangles": 192,
+      "materials": 1,
+      "localBoundsCm": {
+        "minimum": [
+          0.0,
+          -85.264,
+          -35.467
+        ],
+        "maximum": [
+          184.294,
+          85.264,
+          -0.0
+        ],
+        "dimensions": [
+          184.294,
+          170.528,
+          35.467
+        ]
+      }
+    },
+    "V02_Trunk": {
+      "objectName": "SM_V02_Trunk",
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Trunk.fbx",
+      "blenderPivotMeters": [
+        0.030898,
+        -2.017053,
+        1.23007
+      ],
+      "unrealActorLocationCm": [
+        -176.376,
+        3.09,
+        123.007
+      ],
+      "vertices": 591,
+      "triangles": 816,
+      "materials": 3,
+      "localBoundsCm": {
+        "minimum": [
+          -109.103,
+          -85.176,
+          -32.524
+        ],
+        "maximum": [
+          -0.0,
+          85.176,
+          -0.0
+        ],
+        "dimensions": [
+          109.103,
+          170.351,
+          32.524
+        ]
+      }
+    },
+    "V02_SteeringWheel": {
+      "objectName": "SM_V02_SteeringWheel",
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_SteeringWheel.fbx",
+      "blenderPivotMeters": [
+        -0.381133,
+        0.337791,
+        1.032232
+      ],
+      "unrealActorLocationCm": [
+        59.108,
+        -38.113,
+        103.223
+      ],
+      "vertices": 594,
+      "triangles": 940,
+      "materials": 1,
+      "localBoundsCm": {
+        "minimum": [
+          -10.715,
+          -21.708,
+          -19.636
+        ],
+        "maximum": [
+          10.715,
+          21.708,
+          19.636
+        ],
+        "dimensions": [
+          21.431,
+          43.417,
+          39.272
+        ]
+      }
+    },
+    "V02_Wheel_FL": {
+      "objectName": "SM_V02_Wheel_FL",
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_FL.fbx",
+      "blenderPivotMeters": [
+        -0.889601,
+        1.645756,
+        0.36385
+      ],
+      "unrealActorLocationCm": [
+        189.905,
+        -88.96,
+        36.385
+      ],
+      "vertices": 3000,
+      "triangles": 4948,
+      "materials": 1,
+      "localBoundsCm": {
+        "minimum": [
+          -36.313,
+          -12.132,
+          -36.385
+        ],
+        "maximum": [
+          36.313,
+          12.132,
+          36.385
+        ],
+        "dimensions": [
+          72.626,
+          24.264,
+          72.77
+        ]
+      }
+    },
+    "V02_Wheel_FR": {
+      "objectName": "SM_V02_Wheel_FR",
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_FR.fbx",
+      "blenderPivotMeters": [
+        0.948811,
+        1.645755,
+        0.363851
+      ],
+      "unrealActorLocationCm": [
+        189.905,
+        94.881,
+        36.385
+      ],
+      "vertices": 3000,
+      "triangles": 4948,
+      "materials": 1,
+      "localBoundsCm": {
+        "minimum": [
+          -36.313,
+          -12.132,
+          -36.385
+        ],
+        "maximum": [
+          36.313,
+          12.132,
+          36.385
+        ],
+        "dimensions": [
+          72.626,
+          24.264,
+          72.77
+        ]
+      }
+    },
+    "V02_Wheel_RL": {
+      "objectName": "SM_V02_Wheel_RL",
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_RL.fbx",
+      "blenderPivotMeters": [
+        -0.889602,
+        -1.59782,
+        0.36556
+      ],
+      "unrealActorLocationCm": [
+        -134.453,
+        -88.96,
+        36.556
+      ],
+      "vertices": 3000,
+      "triangles": 4948,
+      "materials": 1,
+      "localBoundsCm": {
+        "minimum": [
+          -36.313,
+          -12.132,
+          -36.385
+        ],
+        "maximum": [
+          36.313,
+          12.132,
+          36.385
+        ],
+        "dimensions": [
+          72.626,
+          24.264,
+          72.77
+        ]
+      }
+    },
+    "V02_Wheel_RR": {
+      "objectName": "SM_V02_Wheel_RR",
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_RR.fbx",
+      "blenderPivotMeters": [
+        0.94881,
+        -1.59782,
+        0.365561
+      ],
+      "unrealActorLocationCm": [
+        -134.453,
+        94.881,
+        36.556
+      ],
+      "vertices": 3000,
+      "triangles": 4948,
+      "materials": 1,
+      "localBoundsCm": {
+        "minimum": [
+          -36.313,
+          -12.132,
+          -36.385
+        ],
+        "maximum": [
+          36.313,
+          12.132,
+          36.385
+        ],
+        "dimensions": [
+          72.626,
+          24.264,
+          72.77
+        ]
+      }
+    }
+  },
+  "lods": {
+    "SM_V02_Body_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Body_LOD1.fbx",
+      "source": "SM_V02_Body_LOD1",
+      "level": "LOD1",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 9126,
+      "triangles": 10205,
+      "materials": 6,
+      "localBoundsCm": {
+        "minimum": [
+          -286.884,
+          -111.382,
+          25.312
+        ],
+        "maximum": [
+          287.643,
+          111.405,
+          206.186
+        ],
+        "dimensions": [
+          574.528,
+          222.787,
+          180.874
+        ]
+      }
+    },
+    "SM_V02_Door_FL_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_FL_LOD1.fbx",
+      "source": "SM_V02_Door_FL_LOD1",
+      "level": "LOD1",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 711,
+      "triangles": 794,
+      "materials": 4,
+      "localBoundsCm": {
+        "minimum": [
+          -114.014,
+          -23.628,
+          -68.476
+        ],
+        "maximum": [
+          0.034,
+          10.322,
+          44.387
+        ],
+        "dimensions": [
+          114.048,
+          33.95,
+          112.863
+        ]
+      }
+    },
+    "SM_V02_Door_FR_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_FR_LOD1.fbx",
+      "source": "SM_V02_Door_FR_LOD1",
+      "level": "LOD1",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 711,
+      "triangles": 794,
+      "materials": 4,
+      "localBoundsCm": {
+        "minimum": [
+          -114.013,
+          -4.334,
+          -59.063
+        ],
+        "maximum": [
+          0.034,
+          29.616,
+          53.8
+        ],
+        "dimensions": [
+          114.048,
+          33.95,
+          112.863
+        ]
+      }
+    },
+    "SM_V02_Door_RL_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_RL_LOD1.fbx",
+      "source": "SM_V02_Door_RL_LOD1",
+      "level": "LOD1",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 292,
+      "triangles": 289,
+      "materials": 3,
+      "localBoundsCm": {
+        "minimum": [
+          -107.505,
+          -26.999,
+          -63.94
+        ],
+        "maximum": [
+          -2.163,
+          3.853,
+          18.943
+        ],
+        "dimensions": [
+          105.342,
+          30.852,
+          82.882
+        ]
+      }
+    },
+    "SM_V02_Door_RR_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_RR_LOD1.fbx",
+      "source": "SM_V02_Door_RR_LOD1",
+      "level": "LOD1",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 293,
+      "triangles": 290,
+      "materials": 3,
+      "localBoundsCm": {
+        "minimum": [
+          -107.505,
+          -3.865,
+          -63.94
+        ],
+        "maximum": [
+          -2.163,
+          26.986,
+          18.943
+        ],
+        "dimensions": [
+          105.342,
+          30.852,
+          82.882
+        ]
+      }
+    },
+    "SM_V02_Hood_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Hood_LOD1.fbx",
+      "source": "SM_V02_Hood_LOD1",
+      "level": "LOD1",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 55,
+      "triangles": 67,
+      "materials": 1,
+      "localBoundsCm": {
+        "minimum": [
+          0.0,
+          -85.264,
+          -35.467
+        ],
+        "maximum": [
+          184.277,
+          85.264,
+          -0.398
+        ],
+        "dimensions": [
+          184.277,
+          170.528,
+          35.068
+        ]
+      }
+    },
+    "SM_V02_SteeringWheel_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_SteeringWheel_LOD1.fbx",
+      "source": "SM_V02_SteeringWheel_LOD1",
+      "level": "LOD1",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 258,
+      "triangles": 328,
+      "materials": 1,
+      "localBoundsCm": {
+        "minimum": [
+          -10.634,
+          -22.021,
+          -19.494
+        ],
+        "maximum": [
+          10.837,
+          22.071,
+          19.875
+        ],
+        "dimensions": [
+          21.471,
+          44.092,
+          39.369
+        ]
+      }
+    },
+    "SM_V02_Trunk_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Trunk_LOD1.fbx",
+      "source": "SM_V02_Trunk_LOD1",
+      "level": "LOD1",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 228,
+      "triangles": 285,
+      "materials": 3,
+      "localBoundsCm": {
+        "minimum": [
+          -109.122,
+          -85.177,
+          -32.52
+        ],
+        "maximum": [
+          -0.004,
+          85.176,
+          -0.0
+        ],
+        "dimensions": [
+          109.118,
+          170.352,
+          32.52
+        ]
+      }
+    },
+    "SM_V02_Wheel_FL_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_FL_LOD1.fbx",
+      "source": "SM_V02_Wheel_FL_LOD1",
+      "level": "LOD1",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 1229,
+      "triangles": 1731,
+      "materials": 1,
+      "localBoundsCm": {
+        "minimum": [
+          -36.215,
+          -12.132,
+          -36.385
+        ],
+        "maximum": [
+          36.215,
+          12.132,
+          36.383
+        ],
+        "dimensions": [
+          72.431,
+          24.264,
+          72.767
+        ]
+      }
+    },
+    "SM_V02_Wheel_FR_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_FR_LOD1.fbx",
+      "source": "SM_V02_Wheel_FR_LOD1",
+      "level": "LOD1",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 1230,
+      "triangles": 1731,
+      "materials": 1,
+      "localBoundsCm": {
+        "minimum": [
+          -36.215,
+          -12.132,
+          -36.384
+        ],
+        "maximum": [
+          36.215,
+          12.132,
+          36.383
+        ],
+        "dimensions": [
+          72.431,
+          24.264,
+          72.767
+        ]
+      }
+    },
+    "SM_V02_Wheel_RL_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_RL_LOD1.fbx",
+      "source": "SM_V02_Wheel_RL_LOD1",
+      "level": "LOD1",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 1229,
+      "triangles": 1730,
+      "materials": 1,
+      "localBoundsCm": {
+        "minimum": [
+          -36.215,
+          -12.132,
+          -36.385
+        ],
+        "maximum": [
+          36.215,
+          12.132,
+          36.383
+        ],
+        "dimensions": [
+          72.431,
+          24.264,
+          72.767
+        ]
+      }
+    },
+    "SM_V02_Wheel_RR_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_RR_LOD1.fbx",
+      "source": "SM_V02_Wheel_RR_LOD1",
+      "level": "LOD1",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 1230,
+      "triangles": 1731,
+      "materials": 1,
+      "localBoundsCm": {
+        "minimum": [
+          -36.215,
+          -12.132,
+          -36.384
+        ],
+        "maximum": [
+          36.215,
+          12.132,
+          36.383
+        ],
+        "dimensions": [
+          72.431,
+          24.264,
+          72.767
+        ]
+      }
+    },
+    "SM_V02_Body_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Body_LOD2.fbx",
+      "source": "SM_V02_Body_LOD2",
+      "level": "LOD2",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 3506,
+      "triangles": 2332,
+      "materials": 6,
+      "localBoundsCm": {
+        "minimum": [
+          -287.15,
+          -111.471,
+          25.014
+        ],
+        "maximum": [
+          286.29,
+          111.759,
+          206.186
+        ],
+        "dimensions": [
+          573.441,
+          223.23,
+          181.172
+        ]
+      }
+    },
+    "SM_V02_Door_FL_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_FL_LOD2.fbx",
+      "source": "SM_V02_Door_FL_LOD2",
+      "level": "LOD2",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 247,
+      "triangles": 180,
+      "materials": 4,
+      "localBoundsCm": {
+        "minimum": [
+          -113.962,
+          -24.193,
+          -68.476
+        ],
+        "maximum": [
+          0.034,
+          10.527,
+          44.387
+        ],
+        "dimensions": [
+          113.996,
+          34.72,
+          112.863
+        ]
+      }
+    },
+    "SM_V02_Door_FR_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_FR_LOD2.fbx",
+      "source": "SM_V02_Door_FR_LOD2",
+      "level": "LOD2",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 245,
+      "triangles": 180,
+      "materials": 4,
+      "localBoundsCm": {
+        "minimum": [
+          -114.013,
+          -4.334,
+          -59.063
+        ],
+        "maximum": [
+          0.034,
+          30.181,
+          53.8
+        ],
+        "dimensions": [
+          114.048,
+          34.515,
+          112.863
+        ]
+      }
+    },
+    "SM_V02_Door_RL_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_RL_LOD2.fbx",
+      "source": "SM_V02_Door_RL_LOD2",
+      "level": "LOD2",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 106,
+      "triangles": 66,
+      "materials": 3,
+      "localBoundsCm": {
+        "minimum": [
+          -107.149,
+          -26.999,
+          -64.663
+        ],
+        "maximum": [
+          -2.31,
+          4.323,
+          18.452
+        ],
+        "dimensions": [
+          104.839,
+          31.322,
+          83.115
+        ]
+      }
+    },
+    "SM_V02_Door_RR_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Door_RR_LOD2.fbx",
+      "source": "SM_V02_Door_RR_LOD2",
+      "level": "LOD2",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 105,
+      "triangles": 66,
+      "materials": 3,
+      "localBoundsCm": {
+        "minimum": [
+          -107.149,
+          -4.334,
+          -64.663
+        ],
+        "maximum": [
+          -1.798,
+          26.986,
+          18.452
+        ],
+        "dimensions": [
+          105.35,
+          31.321,
+          83.115
+        ]
+      }
+    },
+    "SM_V02_Hood_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Hood_LOD2.fbx",
+      "source": "SM_V02_Hood_LOD2",
+      "level": "LOD2",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 17,
+      "triangles": 15,
+      "materials": 1,
+      "localBoundsCm": {
+        "minimum": [
+          0.369,
+          -85.138,
+          -35.467
+        ],
+        "maximum": [
+          184.277,
+          85.061,
+          2.69
+        ],
+        "dimensions": [
+          183.908,
+          170.199,
+          38.157
+        ]
+      }
+    },
+    "SM_V02_SteeringWheel_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_SteeringWheel_LOD2.fbx",
+      "source": "SM_V02_SteeringWheel_LOD2",
+      "level": "LOD2",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 83,
+      "triangles": 75,
+      "materials": 1,
+      "localBoundsCm": {
+        "minimum": [
+          -10.508,
+          -21.822,
+          -19.235
+        ],
+        "maximum": [
+          10.685,
+          22.241,
+          19.574
+        ],
+        "dimensions": [
+          21.193,
+          44.063,
+          38.809
+        ]
+      }
+    },
+    "SM_V02_Trunk_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Trunk_LOD2.fbx",
+      "source": "SM_V02_Trunk_LOD2",
+      "level": "LOD2",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 83,
+      "triangles": 65,
+      "materials": 3,
+      "localBoundsCm": {
+        "minimum": [
+          -109.105,
+          -85.245,
+          -32.509
+        ],
+        "maximum": [
+          -0.004,
+          85.176,
+          -0.0
+        ],
+        "dimensions": [
+          109.101,
+          170.421,
+          32.509
+        ]
+      }
+    },
+    "SM_V02_Wheel_FL_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_FL_LOD2.fbx",
+      "source": "SM_V02_Wheel_FL_LOD2",
+      "level": "LOD2",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 338,
+      "triangles": 395,
+      "materials": 1,
+      "localBoundsCm": {
+        "minimum": [
+          -36.318,
+          -12.131,
+          -36.572
+        ],
+        "maximum": [
+          35.89,
+          11.761,
+          35.605
+        ],
+        "dimensions": [
+          72.208,
+          23.892,
+          72.177
+        ]
+      }
+    },
+    "SM_V02_Wheel_FR_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_FR_LOD2.fbx",
+      "source": "SM_V02_Wheel_FR_LOD2",
+      "level": "LOD2",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 337,
+      "triangles": 394,
+      "materials": 1,
+      "localBoundsCm": {
+        "minimum": [
+          -36.318,
+          -11.761,
+          -36.572
+        ],
+        "maximum": [
+          35.89,
+          12.131,
+          35.605
+        ],
+        "dimensions": [
+          72.208,
+          23.892,
+          72.177
+        ]
+      }
+    },
+    "SM_V02_Wheel_RL_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_RL_LOD2.fbx",
+      "source": "SM_V02_Wheel_RL_LOD2",
+      "level": "LOD2",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 338,
+      "triangles": 395,
+      "materials": 1,
+      "localBoundsCm": {
+        "minimum": [
+          -36.318,
+          -12.131,
+          -36.572
+        ],
+        "maximum": [
+          35.89,
+          11.761,
+          35.605
+        ],
+        "dimensions": [
+          72.208,
+          23.892,
+          72.177
+        ]
+      }
+    },
+    "SM_V02_Wheel_RR_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Wheel_RR_LOD2.fbx",
+      "source": "SM_V02_Wheel_RR_LOD2",
+      "level": "LOD2",
+      "unrealActorLocationCm": [
+        25.329,
+        0.0,
+        0.0
+      ],
+      "vertices": 337,
+      "triangles": 395,
+      "materials": 1,
+      "localBoundsCm": {
+        "minimum": [
+          -36.318,
+          -11.761,
+          -36.572
+        ],
+        "maximum": [
+          35.89,
+          12.131,
+          35.605
+        ],
+        "dimensions": [
+          72.208,
+          23.892,
+          72.177
+        ]
+      }
+    }
+  },
+  "collision": {
+    "objectName": "SM_V02_Collision",
+    "file": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\V02_Impala_processing_20261211\\Exports\\UnrealParts\\SM_V02_Collision.fbx",
+    "blenderPivotMeters": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unrealActorLocationCm": [
+      25.329,
+      0.0,
+      0.0
+    ],
+    "vertices": 32,
+    "triangles": 48,
+    "materials": 1,
+    "localBoundsCm": {
+      "minimum": [
+        -311.259,
+        -108.19,
+        14.0
+      ],
+      "maximum": [
+        261.278,
+        101.866,
+        133.0
+      ],
+      "dimensions": [
+        572.537,
+        210.055,
+        119.0
+      ]
+    }
+  },
+  "source": {
+    "author": "Eques_inferno; upload by Frigon Tech",
+    "license": "CC BY 4.0",
+    "licenseCreditRequired": "Eques_inferno and Frigon Tech",
+    "sourceFbx": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\vehicle_source_audit_20261207\\V03\\source\\Chevy Impala Rigged by FrigonTech.fbx",
+    "sourceZip": "C:\\Users\\zhujingwen\\Documents\\ChatGPT\\游戏设计与开发\\source_branch_update_A_20261207\\SourceAssets\\V03_Hatchback\\01_Original\\chevy-impala-rigged-by-frigon-tech.zip"
+  },
+  "counts": {
+    "parts": 12,
+    "lods": 24,
+    "collision": 1,
+    "fbxFiles": 37
+  }
+}
