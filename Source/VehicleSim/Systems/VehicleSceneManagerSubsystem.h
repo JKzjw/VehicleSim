@@ -105,7 +105,9 @@ private:
 		UWorld* World,
 		FString& OutMessage);
 
-	void RefreshRuntimeStaticCollision(UWorld* World) const;
+	void RefreshRuntimeStaticCollision(
+		UWorld* World,
+		const FVector* PreferredGroundLocation) const;
 
 	void ClearSpawnedVehicles();
 

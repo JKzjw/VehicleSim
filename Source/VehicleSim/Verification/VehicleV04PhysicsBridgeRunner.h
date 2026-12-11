@@ -26,6 +26,7 @@ private:
 	void FinishAcceptance();
 	void SaveStageReports();
 	void SetDriveInput(float Throttle, float Brake, float Steering, bool bHandbrake);
+	void PrepareAcceptanceDrive();
 	bool ApplyProviderParameter(FName ParameterId, float Value);
 	float GetForwardSpeedKmh() const;
 	int32 GetGroundedWheelCount() const;
@@ -54,6 +55,7 @@ private:
 	int32 DriveWarmupResetCount = 0;
 	bool bCompleted = false;
 	bool bTraceDriveSamples = false;
+	bool bAcceptanceDrivePrepared = false;
 
 	bool bSceneSpawned = false;
 	bool bSpawnInsideSceneBounds = false;

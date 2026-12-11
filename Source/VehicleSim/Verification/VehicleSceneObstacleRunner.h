@@ -52,6 +52,9 @@ private:
 	FName TargetVehicleId = NAME_None;
 	FName TargetSceneId = NAME_None;
 	FName ForcedObstacleActorLabel = NAME_None;
+	FVector ForcedImpactPoint = FVector::ZeroVector;
+	FString TargetCategory;
+	bool bHasForcedImpactPoint = false;
 	FTransform SceneSpawnTransform = FTransform::Identity;
 	FTransform ImpactStartTransform = FTransform::Identity;
 	FVector ImpactPoint = FVector::ZeroVector;
@@ -81,4 +84,6 @@ private:
 	float ResetYawErrorDeg = 0.0f;
 	float ResetSpeedKmh = 0.0f;
 	FVector ResetLocationDelta = FVector::ZeroVector;
+	float ForcedTargetHitErrorCm = 0.0f;
+	float ForcedTargetHitHorizontalErrorCm = 0.0f;
 };

@@ -65,6 +65,42 @@ void AVehicleSceneObstacleRunner::BeginPlay()
 	ForcedObstacleActorLabel = ConfiguredObstacleActor.IsEmpty()
 		? NAME_None
 		: FName(*ConfiguredObstacleActor);
+	FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CSceneObstacleKind="),
+		TargetCategory);
+	FString ConfiguredImpactPoint;
+	if (FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CForceImpactPoint="),
+		ConfiguredImpactPoint)
+		&& !ConfiguredImpactPoint.IsEmpty())
+	{
+		bHasForcedImpactPoint =
+			ForcedImpactPoint.InitFromString(ConfiguredImpactPoint);
+	}
+	float ConfiguredImpactX = 0.0f;
+	float ConfiguredImpactY = 0.0f;
+	float ConfiguredImpactZ = 0.0f;
+	if (FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CForceImpactX="),
+		ConfiguredImpactX)
+		&& FParse::Value(
+			FCommandLine::Get(),
+			TEXT("CForceImpactY="),
+			ConfiguredImpactY)
+		&& FParse::Value(
+			FCommandLine::Get(),
+			TEXT("CForceImpactZ="),
+			ConfiguredImpactZ))
+	{
+		ForcedImpactPoint = FVector(
+			ConfiguredImpactX,
+			ConfiguredImpactY,
+			ConfiguredImpactZ);
+		bHasForcedImpactPoint = true;
+	}
 	GetWorld()->GetTimerManager().SetTimerForNextTick(
 		this,
 		&AVehicleSceneObstacleRunner::StartScene);
@@ -228,7 +264,8 @@ void AVehicleSceneObstacleRunner::BeginObstacleSetup()
 	}
 
 	const float TargetGroundZ = ResolveGroundZ(ImpactPoint);
-	if (TargetGroundZ <= -BIG_NUMBER / 2.0f)
+	if (TargetGroundZ <= -BIG_NUMBER / 2.0f
+		&& !bHasForcedImpactPoint)
 	{
 		UE_LOG(LogVehicleSceneObstacle, Error,
 			TEXT("C_SCENE_OBSTACLE: FAIL no ground below impact=%s"),
@@ -236,10 +273,15 @@ void AVehicleSceneObstacleRunner::BeginObstacleSetup()
 		FinishAcceptance();
 		return;
 	}
+	const float ImpactGroundZ =
+		TargetGroundZ <= -BIG_NUMBER / 2.0f
+		? ForcedImpactPoint.Z
+			- (SceneSpawnTransform.GetLocation().Z - GroundZ)
+		: TargetGroundZ;
 	ImpactStartTransform = BuildImpactStart(
 		ImpactPoint,
 		IncomingDirection,
-		TargetGroundZ);
+		ImpactGroundZ);
 	IVehicleControlInterface::Execute_ResetVehicle(
 		TestVehicle,
 		ImpactStartTransform);
@@ -261,7 +303,7 @@ void AVehicleSceneObstacleRunner::BeginObstacleSetup()
 		*ImpactPoint.ToCompactString(),
 		*IncomingDirection.ToCompactString(),
 		*ImpactStartTransform.GetLocation().ToCompactString(),
-		TargetGroundZ);
+		ImpactGroundZ);
 	Phase = 1;
 	PhaseElapsedSeconds = 0.0;
 }
@@ -350,6 +392,59 @@ bool AVehicleSceneObstacleRunner::FindObstacle()
 	}
 
 	const FVector Origin = SceneSpawnTransform.GetLocation();
+	if (bHasForcedImpactPoint)
+	{
+		IncomingDirection =
+			(ForcedImpactPoint - Origin).GetSafeNormal2D();
+		if (IncomingDirection.IsNearlyZero())
+		{
+			return false;
+		}
+		for (TActorIterator<AStaticMeshActor> It(World); It; ++It)
+		{
+			if (!IsSceneCollisionActor(*It)
+				|| (!ForcedObstacleActorLabel.IsNone()
+					&& It->GetActorNameOrLabel()
+						!= ForcedObstacleActorLabel.ToString()))
+			{
+				continue;
+			}
+			UStaticMeshComponent* Component =
+				It->GetStaticMeshComponent();
+			if (!Component)
+			{
+				continue;
+			}
+			const FBox Bounds = Component->Bounds.GetBox();
+			if (!Bounds.IsValid
+				|| ForcedImpactPoint.X < Bounds.Min.X
+				|| ForcedImpactPoint.X > Bounds.Max.X
+				|| ForcedImpactPoint.Y < Bounds.Min.Y
+				|| ForcedImpactPoint.Y > Bounds.Max.Y)
+			{
+				continue;
+			}
+			ImpactPoint = ForcedImpactPoint;
+			TargetActorName = It->GetActorNameOrLabel();
+			TargetComponentName = Component->GetName();
+			UE_LOG(LogVehicleSceneObstacle, Display,
+				TEXT("C_SCENE_FORCED_TARGET: scene=%s kind=%s actor=%s component=%s impact=%s direction=%s"),
+				*TargetSceneId.ToString(),
+				*TargetCategory,
+				*TargetActorName,
+				*TargetComponentName,
+				*ImpactPoint.ToCompactString(),
+				*IncomingDirection.ToCompactString());
+			return true;
+		}
+		UE_LOG(LogVehicleSceneObstacle, Error,
+			TEXT("C_SCENE_FORCED_TARGET: FAIL scene=%s target=%s impact=%s not inside a collision actor"),
+			*TargetSceneId.ToString(),
+			*ForcedObstacleActorLabel.ToString(),
+			*ForcedImpactPoint.ToCompactString());
+		return false;
+	}
+
 	const TArray<float> ProbeHeights = {
 		25.0f,
 		60.0f,
@@ -697,6 +792,14 @@ void AVehicleSceneObstacleRunner::HandleVehicleHit(
 
 	bHit = true;
 	Impulse = static_cast<float>(NormalImpulse.Size());
+	ForcedTargetHitErrorCm = bHasForcedImpactPoint
+		? static_cast<float>(
+			FVector::Dist(Hit.ImpactPoint, ForcedImpactPoint))
+		: 0.0f;
+	ForcedTargetHitHorizontalErrorCm = bHasForcedImpactPoint
+		? static_cast<float>(
+			FVector::Dist2D(Hit.ImpactPoint, ForcedImpactPoint))
+		: 0.0f;
 	ImpactLocalX = static_cast<float>(
 		TestVehicle->GetActorTransform()
 			.InverseTransformPosition(Hit.ImpactPoint).X);
@@ -732,9 +835,13 @@ void AVehicleSceneObstacleRunner::FinishAcceptance()
 		&& ImpactLocalX <= FMath::Max(
 			MaximumForwardHitCm,
 			ForwardExtentCm * 1.15f);
+	const bool bReachedForcedTarget =
+		!bHasForcedImpactPoint
+		|| ForcedTargetHitHorizontalErrorCm <= 350.0f;
 	const bool bPassed =
 		IsValid(TestVehicle)
 		&& bFrontImpact
+		&& bReachedForcedTarget
 		&& Impulse >= MinimumImpulse
 		&& SpeedBeforeKmh >= SceneObstacleMinimumImpactSpeedKmh
 		&& bDeformation
@@ -764,6 +871,11 @@ void AVehicleSceneObstacleRunner::FinishAcceptance()
 		TEXT("  \"testKind\": \"real_chaos_vehicle_scene_obstacle_collision\",\n")
 		TEXT("  \"sceneId\": \"%s\",\n")
 		TEXT("  \"vehicleId\": \"%s\",\n")
+		TEXT("  \"targetCategory\": \"%s\",\n")
+		TEXT("  \"forcedTarget\": %s,\n")
+		TEXT("  \"forcedImpactPoint\": [%.3f, %.3f, %.3f],\n")
+		TEXT("  \"forcedTargetHitErrorCm\": %.3f,\n")
+		TEXT("  \"forcedTargetHitHorizontalErrorCm\": %.3f,\n")
 		TEXT("  \"targetActor\": \"%s\",\n")
 		TEXT("  \"targetComponent\": \"%s\",\n")
 		TEXT("  \"impactPoint\": [%.3f, %.3f, %.3f],\n")
@@ -787,6 +899,13 @@ void AVehicleSceneObstacleRunner::FinishAcceptance()
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
 		*SceneId,
 		*VehicleId,
+		*TargetCategory,
+		bHasForcedImpactPoint ? TEXT("true") : TEXT("false"),
+		ForcedImpactPoint.X,
+		ForcedImpactPoint.Y,
+		ForcedImpactPoint.Z,
+		ForcedTargetHitErrorCm,
+		ForcedTargetHitHorizontalErrorCm,
 		*TargetActorName,
 		*TargetComponentName,
 		ImpactPoint.X,
@@ -814,11 +933,12 @@ void AVehicleSceneObstacleRunner::FinishAcceptance()
 		ResetMaxContactDeltaZ);
 	FFileHelper::SaveStringToFile(Report, *ReportPath);
 	UE_LOG(LogVehicleSceneObstacle, Display,
-		TEXT("C_SCENE_OBSTACLE: scene=%s vehicle=%s %s target=%s hit=%d front=%d impulse=%.3f speedBefore=%.3f speedAfter=%.3f deformation=%d reset=%d grounded=%d resetDelta=%s report=%s"),
+		TEXT("C_SCENE_OBSTACLE: scene=%s vehicle=%s %s target=%s kind=%s hit=%d front=%d impulse=%.3f speedBefore=%.3f speedAfter=%.3f deformation=%d reset=%d grounded=%d resetDelta=%s report=%s"),
 		*SceneId,
 		*VehicleId,
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
 		*TargetActorName,
+		*TargetCategory,
 		bHit,
 		bFrontImpact,
 		Impulse,

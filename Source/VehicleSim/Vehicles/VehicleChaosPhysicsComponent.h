@@ -41,6 +41,7 @@ public:
 
 	void ApplyVehicleProfile(const UVehiclePhysicsProfileDataAsset* Profile);
 	void ApplyDriveInput(float Throttle, float Brake, float Steering, bool bHandbrake);
+	void PrepareForAcceptanceDrive();
 	void ResetVehiclePhysics(const FVector& LinearVelocity = FVector::ZeroVector);
 	void GetPowertrainOutput(
 		float& OutEngineTorque,

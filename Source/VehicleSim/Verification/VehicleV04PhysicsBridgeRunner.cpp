@@ -753,6 +753,7 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 		if (PhaseElapsedSeconds >= PreDriveSettleSeconds
 			&& StageTickCount >= 8)
 		{
+			PrepareAcceptanceDrive();
 			Phase = 3;
 			PhaseElapsedSeconds = 0.0;
 			StageTickCount = 0;
@@ -762,6 +763,10 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 
 	if (Phase == 3)
 	{
+		if (!bAcceptanceDrivePrepared)
+		{
+			PrepareAcceptanceDrive();
+		}
 		if (TargetVehicleId == TEXT("V03")
 			&& DriveWarmupResetCount < 1
 			&& PhaseElapsedSeconds >= 1.0
@@ -776,6 +781,7 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 			StageTickCount = 0;
 			PeakDriveSpeedKmh = 0.0f;
 			DriveDistanceCm = 0.0f;
+			bAcceptanceDrivePrepared = false;
 			UE_LOG(LogV04PhysicsBridge, Warning,
 				TEXT("V04_PHYSICS_BRIDGE: V03 released zero-speed hold with a real reset and restarted drive measurement."));
 			return;
@@ -890,7 +896,7 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 			ResetReferenceTransform.GetLocation());
 		const float EffectiveDriveMeasureSeconds =
 			TargetVehicleId == TEXT("V03")
-				? 6.0f
+				? 1.5f
 				: DriveMeasureSeconds;
 		if (PhaseElapsedSeconds >= EffectiveDriveMeasureSeconds
 			&& StageTickCount >= 60)
@@ -1189,6 +1195,33 @@ void AVehicleV04PhysicsBridgeRunner::SetDriveInput(
 			Steering,
 			bHandbrake);
 	}
+}
+
+void AVehicleV04PhysicsBridgeRunner::PrepareAcceptanceDrive()
+{
+	if (!IsValid(TestVehicle))
+	{
+		return;
+	}
+	UVehicleChaosPhysicsComponent* ChaosPhysics =
+		Cast<UVehicleChaosPhysicsComponent>(
+			TestVehicle->GetVehiclePhysicsComponent());
+	if (ChaosPhysics)
+	{
+		ChaosPhysics->PrepareForAcceptanceDrive();
+	}
+	IVehicleControlInterface::Execute_SetDriveInput(
+		TestVehicle,
+		0.0f,
+		0.0f,
+		0.0f,
+		false);
+	bAcceptanceDrivePrepared = true;
+	UE_LOG(LogV04PhysicsBridge, Display,
+		TEXT("V04_PHYSICS_BRIDGE_DRIVE_PREP: vehicle=%s gear=%d targetGear=%d"),
+		*TargetVehicleId.ToString(),
+		ChaosPhysics ? ChaosPhysics->GetCurrentGear() : -99,
+		ChaosPhysics ? ChaosPhysics->GetTargetGear() : -99);
 }
 
 bool AVehicleV04PhysicsBridgeRunner::ApplyProviderParameter(

@@ -537,6 +537,22 @@ void UVehicleChaosPhysicsComponent::ApplyDriveInput(
 	}
 }
 
+void UVehicleChaosPhysicsComponent::PrepareForAcceptanceDrive()
+{
+	SetHandbrakeInput(false);
+	SetBrakeInput(0.0f);
+	SetThrottleInput(0.0f);
+	SetSteeringInput(0.0f);
+	EnsureDriveGearEngaged();
+	if (UPrimitiveComponent* Primitive = GetOwner()
+		? Cast<UPrimitiveComponent>(GetOwner()->GetRootComponent())
+		: nullptr)
+	{
+		Primitive->SetPhysicsAngularVelocityInDegrees(FVector::ZeroVector);
+		Primitive->WakeAllRigidBodies();
+	}
+}
+
 void UVehicleChaosPhysicsComponent::GetPowertrainOutput(
 	float& OutEngineTorque,
 	float& OutTransmissionTorque,

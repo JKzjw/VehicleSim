@@ -343,8 +343,30 @@ UVehicleSceneManagerSubsystem::SpawnSceneVehicles(
 			OutMessage);
 	}
 
+	FVector PreferredGroundLocation = FVector::ZeroVector;
+	bool bHasPreferredGroundLocation = false;
+	for (const FName SpawnTag : SpawnTags)
+	{
+		TArray<AActor*> GroundSpawnActors;
+		UGameplayStatics::GetAllActorsWithTag(
+			World,
+			SpawnTag,
+			GroundSpawnActors);
+		if (!GroundSpawnActors.IsEmpty() && IsValid(GroundSpawnActors[0]))
+		{
+			PreferredGroundLocation =
+				GroundSpawnActors[0]->GetActorLocation();
+			bHasPreferredGroundLocation = true;
+			break;
+		}
+	}
+
 	ClearSpawnedVehicles();
-	RefreshRuntimeStaticCollision(World);
+	RefreshRuntimeStaticCollision(
+		World,
+		bHasPreferredGroundLocation
+			? &PreferredGroundLocation
+			: nullptr);
 
 	for (int32 Index = 0; Index < EffectiveVehicleIds.Num(); ++Index)
 	{
@@ -454,7 +476,8 @@ UVehicleSceneManagerSubsystem::SpawnSceneVehicles(
 }
 
 void UVehicleSceneManagerSubsystem::RefreshRuntimeStaticCollision(
-	UWorld* World) const
+	UWorld* World,
+	const FVector* PreferredGroundLocation) const
 {
 	if (!World)
 	{
@@ -517,15 +540,55 @@ void UVehicleSceneManagerSubsystem::RefreshRuntimeStaticCollision(
 				&& !bGroundBoundsCaptured)
 			{
 				const FBox CombinedBounds = Component->Bounds.GetBox();
-				const float FloorTopZ = CombinedBounds.Min.Z + 10.0f;
-				const FVector FloorCenter(
+				float FloorTopZ = CombinedBounds.Min.Z + 10.0f;
+				if (PreferredGroundLocation)
+				{
+					FHitResult GroundHit;
+					FCollisionQueryParams GroundQuery(
+						SCENE_QUERY_STAT(CombinedCollisionGround),
+						false);
+					if (World->LineTraceSingleByChannel(
+						GroundHit,
+						FVector(
+							PreferredGroundLocation->X,
+							PreferredGroundLocation->Y,
+							CombinedBounds.Max.Z + 500.0f),
+						FVector(
+							PreferredGroundLocation->X,
+							PreferredGroundLocation->Y,
+							CombinedBounds.Min.Z - 500.0f),
+						ECC_GameTraceChannel1,
+						GroundQuery))
+					{
+						FloorTopZ = static_cast<float>(
+							GroundHit.ImpactPoint.Z);
+					}
+				}
+				FVector FloorCenter(
 					CombinedBounds.GetCenter().X,
 					CombinedBounds.GetCenter().Y,
 					FloorTopZ - 2.5f);
 				const FVector FloorExtent(
-					CombinedBounds.GetExtent().X,
-					CombinedBounds.GetExtent().Y,
+					PreferredGroundLocation
+						? FMath::Min(
+							static_cast<float>(
+								CombinedBounds.GetExtent().X),
+							5000.0f)
+						: CombinedBounds.GetExtent().X,
+					PreferredGroundLocation
+						? FMath::Min(
+							static_cast<float>(
+								CombinedBounds.GetExtent().Y),
+							5000.0f)
+						: CombinedBounds.GetExtent().Y,
 					2.5f);
+				if (PreferredGroundLocation)
+				{
+					FloorCenter = FVector(
+						PreferredGroundLocation->X,
+						PreferredGroundLocation->Y,
+						FloorTopZ - 2.5f);
+				}
 				RuntimeGroundBounds = FBox(
 					FloorCenter - FloorExtent,
 					FloorCenter + FloorExtent);
@@ -550,6 +613,13 @@ void UVehicleSceneManagerSubsystem::RefreshRuntimeStaticCollision(
 			Component->SetCollisionProfileName(TEXT("BlockAll"));
 			Component->SetCollisionEnabled(
 				ECollisionEnabled::QueryAndPhysics);
+			Component->SetCollisionObjectType(ECC_WorldStatic);
+			Component->SetCollisionResponseToChannel(
+				ECC_Vehicle,
+				ECR_Block);
+			Component->SetCollisionResponseToChannel(
+				ECC_GameTraceChannel1,
+				ECR_Block);
 			UBodySetup* BodySetup = Component->GetStaticMesh()
 				? Component->GetStaticMesh()->GetBodySetup()
 				: nullptr;
