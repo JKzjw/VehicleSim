@@ -17,7 +17,7 @@ class VEHICLESIM_API IVehicleControlInterface
 
 public:
 	UFUNCTION(BlueprintCallable, BlueprintNativeEvent, Category = "Vehicle|Control",
-		meta = (Throttle = "0..1", Brake = "0..1", Steering = "-1..1"))
+		meta = (Throttle = "-1..1", Brake = "0..1", Steering = "-1..1"))
 	void SetDriveInput(float Throttle, float Brake, float Steering, bool bHandbrake);
 
 	UFUNCTION(BlueprintCallable, BlueprintNativeEvent, Category = "Vehicle|Control",

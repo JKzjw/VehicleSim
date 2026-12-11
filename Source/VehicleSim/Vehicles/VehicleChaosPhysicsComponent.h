@@ -87,7 +87,7 @@ private:
 	void ConfigureWheelSetups();
 	void ApplyWheelDimensions();
 	void ConfigureEngineTorqueCurve();
-	void EnsureDriveGearEngaged();
+	void EnsureDriveGearEngaged(int32 TargetGearIndex = 1);
 	bool ApplyRuntimeWheelTuning();
 	void RetryRuntimeWheelTuning();
 	bool SetWheelParameterByAxle(FName ParameterId, float Value, bool bFront);

@@ -58,13 +58,23 @@ void AVehicleSceneObstacleRunner::BeginPlay()
 	TargetVehicleId = GetTargetVehicleId();
 	TargetSceneId = GetTargetSceneId();
 	FString ConfiguredObstacleActor;
-	FParse::Value(
+	if (!FParse::Value(
 		FCommandLine::Get(),
 		TEXT("CForceObstacleActor="),
-		ConfiguredObstacleActor);
+		ConfiguredObstacleActor))
+	{
+		FParse::Value(
+			FCommandLine::Get(),
+			TEXT("CTargetActorLabel="),
+			ConfiguredObstacleActor);
+	}
 	ForcedObstacleActorLabel = ConfiguredObstacleActor.IsEmpty()
 		? NAME_None
 		: FName(*ConfiguredObstacleActor);
+	bHasRequestedProbeYaw = FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CProbeYawDegrees="),
+		RequestedProbeYawDegrees);
 	GetWorld()->GetTimerManager().SetTimerForNextTick(
 		this,
 		&AVehicleSceneObstacleRunner::StartScene);
@@ -363,6 +373,13 @@ bool AVehicleSceneObstacleRunner::FindObstacle()
 	{
 		const float AngleDegrees =
 			static_cast<float>(DirectionIndex) * 22.5f;
+		if (bHasRequestedProbeYaw
+			&& FMath::Abs(FMath::FindDeltaAngleDegrees(
+				AngleDegrees,
+				RequestedProbeYawDegrees)) > 1.0f)
+		{
+			continue;
+		}
 		const FVector Direction =
 			FRotator(0.0f, AngleDegrees, 0.0f).Vector();
 		for (const float Height : ProbeHeights)
@@ -384,7 +401,10 @@ bool AVehicleSceneObstacleRunner::FindObstacle()
 				ECC_GameTraceChannel1,
 				Params)
 				|| !IsSceneCollisionActor(Hit.GetActor())
-				|| IsGroundCollisionActor(Hit.GetActor()))
+				|| IsGroundCollisionActor(Hit.GetActor())
+				|| (!RequestedTargetActorLabel.IsEmpty()
+					&& Hit.GetActor()->GetActorNameOrLabel()
+						!= RequestedTargetActorLabel))
 			{
 				continue;
 			}
@@ -418,12 +438,15 @@ bool AVehicleSceneObstacleRunner::FindObstacle()
 		}
 	}
 
-	if (BestDistance >= BIG_NUMBER)
+	if (BestDistance >= BIG_NUMBER && !bHasRequestedProbeYaw)
 	{
 		for (TActorIterator<AStaticMeshActor> It(World); It; ++It)
 		{
 			if (!IsSceneCollisionActor(*It)
-				|| IsGroundCollisionActor(*It))
+				|| IsGroundCollisionActor(*It)
+				|| (!RequestedTargetActorLabel.IsEmpty()
+					&& It->GetActorNameOrLabel()
+						!= RequestedTargetActorLabel))
 			{
 				continue;
 			}
@@ -764,6 +787,7 @@ void AVehicleSceneObstacleRunner::FinishAcceptance()
 		TEXT("  \"testKind\": \"real_chaos_vehicle_scene_obstacle_collision\",\n")
 		TEXT("  \"sceneId\": \"%s\",\n")
 		TEXT("  \"vehicleId\": \"%s\",\n")
+		TEXT("  \"requestedTargetActor\": \"%s\",\n")
 		TEXT("  \"targetActor\": \"%s\",\n")
 		TEXT("  \"targetComponent\": \"%s\",\n")
 		TEXT("  \"impactPoint\": [%.3f, %.3f, %.3f],\n")
@@ -787,6 +811,7 @@ void AVehicleSceneObstacleRunner::FinishAcceptance()
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
 		*SceneId,
 		*VehicleId,
+		*RequestedTargetActorLabel,
 		*TargetActorName,
 		*TargetComponentName,
 		ImpactPoint.X,

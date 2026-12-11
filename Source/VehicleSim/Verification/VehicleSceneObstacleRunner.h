@@ -58,6 +58,8 @@ private:
 	FVector IncomingDirection = FVector::ForwardVector;
 	FString TargetActorName;
 	FString TargetComponentName;
+	float RequestedProbeYawDegrees = 0.0f;
+	bool bHasRequestedProbeYaw = false;
 
 	int32 Phase = 0;
 	double PhaseElapsedSeconds = 0.0;

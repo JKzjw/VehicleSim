@@ -73,6 +73,14 @@ void AVehicleRuntimePerformanceRunner::BeginPlay()
 	TargetVehicleId = ConfiguredVehicleId.IsEmpty()
 		? FName(TEXT("V04"))
 		: FName(*ConfiguredVehicleId.ToUpper());
+	FString ConfiguredSceneId;
+	FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CSceneId="),
+		ConfiguredSceneId);
+	TargetSceneId = ConfiguredSceneId.IsEmpty()
+		? FName(TEXT("S03"))
+		: FName(*ConfiguredSceneId.ToUpper());
 
 	if (IConsoleVariable* MaxFps =
 		IConsoleManager::Get().FindConsoleVariable(TEXT("t.MaxFPS")))
@@ -108,7 +116,8 @@ void AVehicleRuntimePerformanceRunner::StartScene()
 	if (!Manager)
 	{
 		UE_LOG(LogVehicleRuntimePerformance, Error,
-			TEXT("VEHICLE_RUNTIME_PERFORMANCE: FAIL missing scene manager vehicle=%s"),
+			TEXT("VEHICLE_RUNTIME_PERFORMANCE: FAIL missing scene manager scene=%s vehicle=%s"),
+			*TargetSceneId.ToString(),
 			*TargetVehicleId.ToString());
 		FinishSampling();
 		return;
@@ -118,7 +127,7 @@ void AVehicleRuntimePerformanceRunner::StartScene()
 	const TArray<FName> VehicleIds = { TargetVehicleId };
 	const EVehicleSceneOperationResult Result =
 		Manager->ActivateSceneInCurrentWorld(
-			TEXT("S03"),
+			TargetSceneId,
 			VehicleIds,
 			Message);
 	const TArray<class AVehicleActor*> Vehicles =
@@ -130,7 +139,8 @@ void AVehicleRuntimePerformanceRunner::StartScene()
 	if (!bSceneReady)
 	{
 		UE_LOG(LogVehicleRuntimePerformance, Error,
-			TEXT("VEHICLE_RUNTIME_PERFORMANCE: FAIL scene spawn vehicle=%s message=%s"),
+			TEXT("VEHICLE_RUNTIME_PERFORMANCE: FAIL scene spawn scene=%s vehicle=%s message=%s"),
+			*TargetSceneId.ToString(),
 			*TargetVehicleId.ToString(),
 			*Message);
 		FinishSampling();
@@ -139,7 +149,8 @@ void AVehicleRuntimePerformanceRunner::StartScene()
 
 	WarmupStartTime = FPlatformTime::Seconds();
 	UE_LOG(LogVehicleRuntimePerformance, Display,
-		TEXT("VEHICLE_RUNTIME_PERFORMANCE: START vehicle=%s warmup=%.1f measure=%.1f requested=%dx%d"),
+		TEXT("VEHICLE_RUNTIME_PERFORMANCE: START scene=%s vehicle=%s warmup=%.1f measure=%.1f requested=%dx%d"),
+		*TargetSceneId.ToString(),
 		*TargetVehicleId.ToString(),
 		PerformanceWarmupSeconds,
 		PerformanceMeasurementSeconds,
@@ -164,7 +175,8 @@ void AVehicleRuntimePerformanceRunner::BeginSampling()
 	bSampling = true;
 	MeasurementStartTime = FPlatformTime::Seconds();
 	UE_LOG(LogVehicleRuntimePerformance, Display,
-		TEXT("VEHICLE_RUNTIME_PERFORMANCE: SAMPLING vehicle=%s viewport=%dx%d gpu=%s"),
+		TEXT("VEHICLE_RUNTIME_PERFORMANCE: SAMPLING scene=%s vehicle=%s viewport=%dx%d gpu=%s"),
+		*TargetSceneId.ToString(),
 		*TargetVehicleId.ToString(),
 		ViewportWidth,
 		ViewportHeight,
@@ -242,11 +254,13 @@ void AVehicleRuntimePerformanceRunner::FinishSampling()
 		&& AverageFps >= TargetAverageFps;
 
 	const FString VehicleId = TargetVehicleId.ToString();
+	const FString SceneId = TargetSceneId.ToString();
 	const FString ReportPath = FPaths::Combine(
 		FPaths::ProjectSavedDir(),
 		TEXT("Performance"),
 		FString::Printf(
-			TEXT("B_%s_RuntimePerformance.json"),
+			TEXT("C_%s_%s_RuntimePerformance.json"),
+			*SceneId,
 			*VehicleId));
 	IFileManager::Get().MakeDirectory(*FPaths::GetPath(ReportPath), true);
 
@@ -257,7 +271,8 @@ void AVehicleRuntimePerformanceRunner::FinishSampling()
 	const FString Report = FString::Printf(
 		TEXT("{\n")
 		TEXT("  \"status\": \"%s\",\n")
-		TEXT("  \"scope\": \"%s S03 packaged gameplay runtime performance at 1920x1080\",\n")
+		TEXT("  \"scope\": \"%s %s packaged gameplay runtime performance at 1920x1080\",\n")
+		TEXT("  \"sceneId\": \"%s\",\n")
 		TEXT("  \"vehicleId\": \"%s\",\n")
 		TEXT("  \"requestedWidth\": %d,\n")
 		TEXT("  \"requestedHeight\": %d,\n")
@@ -285,7 +300,9 @@ void AVehicleRuntimePerformanceRunner::FinishSampling()
 		TEXT("  \"engineVersion\": \"%s\"\n")
 		TEXT("}\n"),
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
+		*SceneId,
 		*VehicleId,
+		*SceneId,
 		*VehicleId,
 		RequiredViewportWidth,
 		RequiredViewportHeight,
@@ -319,7 +336,8 @@ void AVehicleRuntimePerformanceRunner::FinishSampling()
 		FFileHelper::EEncodingOptions::ForceUTF8WithoutBOM);
 
 	UE_LOG(LogVehicleRuntimePerformance, Display,
-		TEXT("B_%s_RUNTIME_PERF=%s avgFps=%.2f onePercentLow=%.2f p95ms=%.2f frames=%d viewport=%dx%d gpu=%s report=%s"),
+		TEXT("C_%s_%s_RUNTIME_PERF=%s avgFps=%.2f onePercentLow=%.2f p95ms=%.2f frames=%d viewport=%dx%d gpu=%s report=%s"),
+		*SceneId,
 		*VehicleId,
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
 		AverageFps,

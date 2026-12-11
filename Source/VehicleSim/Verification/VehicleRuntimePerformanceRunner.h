@@ -23,6 +23,7 @@ private:
 	void ProbeViewport();
 
 	FName TargetVehicleId;
+	FName TargetSceneId;
 	TArray<double> FrameTimes;
 	double WarmupStartTime = 0.0;
 	double MeasurementStartTime = 0.0;

@@ -177,6 +177,14 @@ void AVehicleV04HeadOnRunner::BeginPlay()
 	TargetVehicleIdB = SharedVehicleId.IsEmpty()
 		? GetTargetVehicleId(TEXT("CVehicleB="))
 		: FName(*SharedVehicleId.ToUpper());
+	FString ConfiguredSceneId;
+	FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CSceneId="),
+		ConfiguredSceneId);
+	TargetSceneId = ConfiguredSceneId.IsEmpty()
+		? FName(TEXT("S03"))
+		: FName(*ConfiguredSceneId.ToUpper());
 	bVisualizationMode = FParse::Param(
 		FCommandLine::Get(),
 		TEXT("VisualizeCHeadOnAcceptance"));
@@ -266,7 +274,10 @@ void AVehicleV04HeadOnRunner::StartScene()
 		TargetVehicleIdB
 	};
 	const EVehicleSceneOperationResult Result =
-		Manager->ActivateSceneInCurrentWorld(TargetSceneId, VehicleIds, Message);
+		Manager->ActivateSceneInCurrentWorld(
+			TargetSceneId,
+			VehicleIds,
+			Message);
 	const TArray<AVehicleActor*> Vehicles = Manager->GetSpawnedVehicles();
 	if (Result != EVehicleSceneOperationResult::Success
 		|| Vehicles.Num() != 2
@@ -289,6 +300,9 @@ void AVehicleV04HeadOnRunner::StartScene()
 	VehicleB->EnsurePhysicsReadyForAcceptance();
 
 	constexpr float InitialFaceGapCm = 200.0f;
+	const FVector SceneOrigin = VehicleA->GetActorLocation();
+	const float HeadOnZ =
+		TargetSceneId == TEXT("S03") ? 10.0f : SceneOrigin.Z;
 	VehicleA->SetActorRotation(FRotator::ZeroRotator);
 	VehicleA->SetActorLocation(FVector::ZeroVector);
 	const float ForwardExtentA = ComputeHeadOnForwardExtent(
@@ -304,10 +318,16 @@ void AVehicleV04HeadOnRunner::StartScene()
 
 	InitialA = FTransform(
 		FRotator::ZeroRotator,
-		FVector(-CenterOffset, HeadOnLaneY, 10.0f));
+		FVector(
+			SceneOrigin.X - CenterOffset,
+			SceneOrigin.Y + HeadOnLaneY,
+			HeadOnZ));
 	InitialB = FTransform(
 		FRotator(0.0f, 180.0f, 0.0f),
-		FVector(CenterOffset, HeadOnLaneY, 10.0f));
+		FVector(
+			SceneOrigin.X + CenterOffset,
+			SceneOrigin.Y + HeadOnLaneY,
+			HeadOnZ));
 	IVehicleControlInterface::Execute_ResetVehicle(VehicleA, InitialA);
 	IVehicleControlInterface::Execute_ResetVehicle(VehicleB, InitialB);
 
@@ -605,6 +625,7 @@ void AVehicleV04HeadOnRunner::FinishAcceptance()
 		TEXT("{\n")
 		TEXT("  \"status\": \"%s\",\n")
 		TEXT("  \"testKind\": \"real_chaos_vehicle_head_on\",\n")
+		TEXT("  \"sceneId\": \"%s\",\n")
 		TEXT("  \"vehicleIds\": [\"%s\", \"%s\"],\n")
 		TEXT("  \"vehicles\": [\"%s\", \"%s\"],\n")
 		TEXT("  \"collisionObserved\": %s,\n")
@@ -631,6 +652,7 @@ void AVehicleV04HeadOnRunner::FinishAcceptance()
 		TEXT("  \"resetSpeedBKmh\": %.3f\n")
 		TEXT("}\n"),
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
+		*TargetSceneId.ToString(),
 		*TargetVehicleIdA.ToString(),
 		*TargetVehicleIdB.ToString(),
 		bVehiclesValid ? *VehicleA->GetName() : TEXT("None"),
@@ -663,7 +685,8 @@ void AVehicleV04HeadOnRunner::FinishAcceptance()
 		SpeedAfterResetB);
 	FFileHelper::SaveStringToFile(Report, *ReportPath);
 	UE_LOG(LogCV04HeadOn, Display,
-		TEXT("C_V04_HEAD_ON: %s collision=%d headOn=%d impulseA=%.3f impulseB=%.3f localXA=%.3f localXB=%.3f reset=%d report=%s"),
+		TEXT("C_V04_HEAD_ON: scene=%s %s collision=%d headOn=%d impulseA=%.3f impulseB=%.3f localXA=%.3f localXB=%.3f reset=%d report=%s"),
+		*TargetSceneId.ToString(),
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
 		bCollisionObserved,
 		bHeadToHeadContact,

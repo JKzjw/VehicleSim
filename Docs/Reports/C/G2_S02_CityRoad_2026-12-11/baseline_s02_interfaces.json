@@ -1,0 +1,460 @@
+{
+  "status": "BASELINE",
+  "engineVersion": "5.8.4-58902052+++UE5+Release-5.8",
+  "levelPath": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/L_S02_CityRoad",
+  "actorCount": 14,
+  "actors": [
+    {
+      "label": "S02_Visual",
+      "class": "StaticMeshActor",
+      "tags": [],
+      "locationCm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "class": "StaticMeshComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        }
+      ]
+    },
+    {
+      "label": "SM_S02_Collision",
+      "class": "StaticMeshActor",
+      "tags": [],
+      "locationCm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "class": "StaticMeshComponent",
+          "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "profile": "BlockAll",
+          "visibilityResponse": "<CollisionResponseType.ECR_BLOCK: 2>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_BLOCK: 2>"
+        }
+      ]
+    },
+    {
+      "label": "S02_Light_Sun",
+      "class": "DirectionalLight",
+      "tags": [],
+      "locationCm": [
+        0.0,
+        0.0,
+        10000.0
+      ],
+      "components": [
+        {
+          "name": "ArrowComponent0",
+          "class": "ArrowComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        },
+        {
+          "name": "BillboardComponent_0",
+          "class": "BillboardComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        }
+      ]
+    },
+    {
+      "label": "S02_Light_Sky",
+      "class": "SkyLight",
+      "tags": [],
+      "locationCm": [
+        0.0,
+        0.0,
+        3000.0
+      ],
+      "components": [
+        {
+          "name": "Sprite",
+          "class": "BillboardComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        },
+        {
+          "name": "BillboardComponent_0",
+          "class": "BillboardComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        }
+      ]
+    },
+    {
+      "label": "S02_SkyAtmosphere",
+      "class": "SkyAtmosphere",
+      "tags": [],
+      "locationCm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "components": [
+        {
+          "name": "Sprite",
+          "class": "BillboardComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        },
+        {
+          "name": "ArrowComponent",
+          "class": "ArrowComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        }
+      ]
+    },
+    {
+      "label": "S02_HeightFog",
+      "class": "ExponentialHeightFog",
+      "tags": [],
+      "locationCm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "components": [
+        {
+          "name": "Sprite",
+          "class": "BillboardComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        }
+      ]
+    },
+    {
+      "label": "S02_PostProcess",
+      "class": "PostProcessVolume",
+      "tags": [],
+      "locationCm": [
+        0.0,
+        0.0,
+        500.0
+      ],
+      "components": [
+        {
+          "name": "BrushComponent0",
+          "class": "BrushComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        }
+      ]
+    },
+    {
+      "label": "S02_Spawn_Vehicle_A",
+      "class": "PlayerStart",
+      "tags": [
+        "S02_Spawn_Vehicle_A"
+      ],
+      "locationCm": [
+        0.0,
+        0.0,
+        640.9813022613525
+      ],
+      "components": [
+        {
+          "name": "CollisionCapsule",
+          "class": "CapsuleComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        },
+        {
+          "name": "Sprite",
+          "class": "BillboardComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        },
+        {
+          "name": "Sprite2",
+          "class": "BillboardComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        },
+        {
+          "name": "Arrow",
+          "class": "ArrowComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        }
+      ]
+    },
+    {
+      "label": "S02_Spawn_Vehicle_B",
+      "class": "PlayerStart",
+      "tags": [
+        "S02_Spawn_Vehicle_B"
+      ],
+      "locationCm": [
+        -4000.0,
+        -1000.0,
+        666.7439079284668
+      ],
+      "components": [
+        {
+          "name": "CollisionCapsule",
+          "class": "CapsuleComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        },
+        {
+          "name": "Sprite",
+          "class": "BillboardComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        },
+        {
+          "name": "Sprite2",
+          "class": "BillboardComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        },
+        {
+          "name": "Arrow",
+          "class": "ArrowComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        }
+      ]
+    },
+    {
+      "label": "S02_Camera_Overview",
+      "class": "CameraActor",
+      "tags": [],
+      "locationCm": [
+        -37500.0,
+        -36000.0,
+        26000.0
+      ],
+      "components": [
+        {
+          "name": "CameraProxyMeshComponent_0",
+          "class": "CameraProxyMeshComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        },
+        {
+          "name": "DrawFrustumComponent_0",
+          "class": "DrawFrustumComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        }
+      ]
+    },
+    {
+      "label": "S02_Camera_Front",
+      "class": "CameraActor",
+      "tags": [],
+      "locationCm": [
+        -35000.0,
+        -17500.0,
+        1800.0
+      ],
+      "components": [
+        {
+          "name": "CameraProxyMeshComponent_0",
+          "class": "CameraProxyMeshComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        },
+        {
+          "name": "DrawFrustumComponent_0",
+          "class": "DrawFrustumComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        }
+      ]
+    },
+    {
+      "label": "S02_Camera_Side",
+      "class": "CameraActor",
+      "tags": [],
+      "locationCm": [
+        25000.0,
+        -35000.0,
+        2200.0
+      ],
+      "components": [
+        {
+          "name": "CameraProxyMeshComponent_0",
+          "class": "CameraProxyMeshComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        },
+        {
+          "name": "DrawFrustumComponent_0",
+          "class": "DrawFrustumComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        }
+      ]
+    },
+    {
+      "label": "S02_Camera_Reverse",
+      "class": "CameraActor",
+      "tags": [],
+      "locationCm": [
+        36000.0,
+        27500.0,
+        19000.0
+      ],
+      "components": [
+        {
+          "name": "CameraProxyMeshComponent_0",
+          "class": "CameraProxyMeshComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        },
+        {
+          "name": "DrawFrustumComponent_0",
+          "class": "DrawFrustumComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        }
+      ]
+    },
+    {
+      "label": "S02_Camera_CollisionTest",
+      "class": "CameraActor",
+      "tags": [],
+      "locationCm": [
+        -21500.0,
+        -1500.0,
+        600.0
+      ],
+      "components": [
+        {
+          "name": "CameraProxyMeshComponent_0",
+          "class": "CameraProxyMeshComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        },
+        {
+          "name": "DrawFrustumComponent_0",
+          "class": "DrawFrustumComponent",
+          "collisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "NoCollision",
+          "visibilityResponse": "<CollisionResponseType.ECR_IGNORE: 0>",
+          "environmentStaticResponse": "<CollisionResponseType.ECR_IGNORE: 0>"
+        }
+      ]
+    }
+  ],
+  "spawns": [
+    {
+      "label": "S02_Spawn_Vehicle_A",
+      "locationCm": [
+        0.0,
+        0.0,
+        640.9813022613525
+      ],
+      "traces": {
+        "visibility": [
+          null,
+          null,
+          null
+        ],
+        "environmentStatic": [
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "label": "S02_Spawn_Vehicle_B",
+      "locationCm": [
+        -4000.0,
+        -1000.0,
+        666.7439079284668
+      ],
+      "traces": {
+        "visibility": [
+          null,
+          null,
+          null
+        ],
+        "environmentStatic": [
+          null,
+          null,
+          null
+        ]
+      }
+    }
+  ],
+  "collisionMesh": {
+    "path": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Collision/SM_S02_Collision.SM_S02_Collision",
+    "triangles": 14276,
+    "materialCount": 1,
+    "materials": [
+      "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Collision/MI_S02_CollisionPreview.MI_S02_CollisionPreview"
+    ],
+    "traceFlag": "<CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE: 3>"
+  },
+  "configuredChannels": {
+    "EnvironmentStatic": "ECC_GameTraceChannel1",
+    "Ground": "not present in Config/DefaultEngine.ini",
+    "EnvironmentDynamic": "not present in Config/DefaultEngine.ini"
+  }
+}

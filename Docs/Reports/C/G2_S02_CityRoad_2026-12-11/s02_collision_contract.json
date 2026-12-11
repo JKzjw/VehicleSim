@@ -1,0 +1,165 @@
+{
+  "status": "FAIL",
+  "testKind": "S02_collision_interface_contract",
+  "levelPath": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/L_S02_CityRoad",
+  "engineVersion": "5.8.4-58902052+++UE5+Release-5.8",
+  "requiredGroundProfile": "Ground",
+  "requiredEnvironmentProfile": "EnvironmentStatic",
+  "requiredProfiles": {
+    "Ground": {
+      "collisionEnabled": "QueryAndPhysics",
+      "objectType": "WorldStatic",
+      "responses": "block"
+    },
+    "EnvironmentStatic": {
+      "collisionEnabled": "QueryAndPhysics",
+      "objectType": "WorldStatic",
+      "responses": "block"
+    }
+  },
+  "requiredActors": {
+    "SM_S02_COL_Ground": {
+      "role": "Ground",
+      "category": "RoadTerrainDecks"
+    },
+    "SM_S02_COL_Buildings": {
+      "role": "EnvironmentStatic",
+      "category": "Buildings"
+    },
+    "SM_S02_COL_Walls": {
+      "role": "EnvironmentStatic",
+      "category": "Walls"
+    },
+    "SM_S02_COL_Bridge": {
+      "role": "EnvironmentStatic",
+      "category": "BridgeBody"
+    },
+    "SM_S02_COL_Rails": {
+      "role": "EnvironmentStatic",
+      "category": "Guardrails"
+    }
+  },
+  "legacyCollisionActorPresent": true,
+  "visualActor": "S02_Visual",
+  "collisionActors": [
+    {
+      "label": "SM_S02_COL_Ground",
+      "present": false,
+      "mesh": null,
+      "triangles": 0,
+      "profile": null,
+      "collisionEnabled": null,
+      "traceFlag": null,
+      "roleTagPresent": false,
+      "categoryTagPresent": false,
+      "expectedRole": "Ground",
+      "expectedCategory": "RoadTerrainDecks"
+    },
+    {
+      "label": "SM_S02_COL_Buildings",
+      "present": false,
+      "mesh": null,
+      "triangles": 0,
+      "profile": null,
+      "collisionEnabled": null,
+      "traceFlag": null,
+      "roleTagPresent": false,
+      "categoryTagPresent": false,
+      "expectedRole": "EnvironmentStatic",
+      "expectedCategory": "Buildings"
+    },
+    {
+      "label": "SM_S02_COL_Walls",
+      "present": false,
+      "mesh": null,
+      "triangles": 0,
+      "profile": null,
+      "collisionEnabled": null,
+      "traceFlag": null,
+      "roleTagPresent": false,
+      "categoryTagPresent": false,
+      "expectedRole": "EnvironmentStatic",
+      "expectedCategory": "Walls"
+    },
+    {
+      "label": "SM_S02_COL_Bridge",
+      "present": false,
+      "mesh": null,
+      "triangles": 0,
+      "profile": null,
+      "collisionEnabled": null,
+      "traceFlag": null,
+      "roleTagPresent": false,
+      "categoryTagPresent": false,
+      "expectedRole": "EnvironmentStatic",
+      "expectedCategory": "BridgeBody"
+    },
+    {
+      "label": "SM_S02_COL_Rails",
+      "present": false,
+      "mesh": null,
+      "triangles": 0,
+      "profile": null,
+      "collisionEnabled": null,
+      "traceFlag": null,
+      "roleTagPresent": false,
+      "categoryTagPresent": false,
+      "expectedRole": "EnvironmentStatic",
+      "expectedCategory": "Guardrails"
+    }
+  ],
+  "spawns": [
+    "S02_Spawn_Vehicle_A",
+    "S02_Spawn_Vehicle_B"
+  ],
+  "cameras": [
+    "S02_Camera_CollisionTest",
+    "S02_Camera_Front",
+    "S02_Camera_Overview",
+    "S02_Camera_Reverse",
+    "S02_Camera_Side"
+  ],
+  "checks": {
+    "visualActorPresent": true,
+    "visualNoCollision": true,
+    "legacyCombinedCollisionRemoved": false,
+    "SM_S02_COL_GroundPresent": false,
+    "SM_S02_COL_GroundTriangles": false,
+    "SM_S02_COL_GroundProfile": false,
+    "SM_S02_COL_GroundEnabled": false,
+    "SM_S02_COL_GroundComplexAsSimple": false,
+    "SM_S02_COL_GroundRoleTag": false,
+    "SM_S02_COL_GroundCategoryTag": false,
+    "SM_S02_COL_BuildingsPresent": false,
+    "SM_S02_COL_BuildingsTriangles": false,
+    "SM_S02_COL_BuildingsProfile": false,
+    "SM_S02_COL_BuildingsEnabled": false,
+    "SM_S02_COL_BuildingsComplexAsSimple": false,
+    "SM_S02_COL_BuildingsRoleTag": false,
+    "SM_S02_COL_BuildingsCategoryTag": false,
+    "SM_S02_COL_WallsPresent": false,
+    "SM_S02_COL_WallsTriangles": false,
+    "SM_S02_COL_WallsProfile": false,
+    "SM_S02_COL_WallsEnabled": false,
+    "SM_S02_COL_WallsComplexAsSimple": false,
+    "SM_S02_COL_WallsRoleTag": false,
+    "SM_S02_COL_WallsCategoryTag": false,
+    "SM_S02_COL_BridgePresent": false,
+    "SM_S02_COL_BridgeTriangles": false,
+    "SM_S02_COL_BridgeProfile": false,
+    "SM_S02_COL_BridgeEnabled": false,
+    "SM_S02_COL_BridgeComplexAsSimple": false,
+    "SM_S02_COL_BridgeRoleTag": false,
+    "SM_S02_COL_BridgeCategoryTag": false,
+    "SM_S02_COL_RailsPresent": false,
+    "SM_S02_COL_RailsTriangles": false,
+    "SM_S02_COL_RailsProfile": false,
+    "SM_S02_COL_RailsEnabled": false,
+    "SM_S02_COL_RailsComplexAsSimple": false,
+    "SM_S02_COL_RailsRoleTag": false,
+    "SM_S02_COL_RailsCategoryTag": false,
+    "spawnCount": true,
+    "cameraCount": true,
+    "onlyFiveCollisionActors": false
+  }
+}

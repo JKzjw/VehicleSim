@@ -335,13 +335,15 @@ void UVehicleChaosPhysicsComponent::ConfigureEngineTorqueCurve()
 	Curve->AddKey(MaxRpm, 0.68f);
 }
 
-void UVehicleChaosPhysicsComponent::EnsureDriveGearEngaged()
+void UVehicleChaosPhysicsComponent::EnsureDriveGearEngaged(
+	int32 TargetGearIndex)
 {
-	if (GetCurrentGear() == 1)
+	TargetGearIndex = TargetGearIndex < 0 ? -1 : 1;
+	if (GetCurrentGear() == TargetGearIndex)
 	{
-		if (GetTargetGear() != 1)
+		if (GetTargetGear() != TargetGearIndex)
 		{
-			SetTargetGear(1, true);
+			SetTargetGear(TargetGearIndex, true);
 		}
 		return;
 	}
@@ -350,7 +352,7 @@ void UVehicleChaosPhysicsComponent::EnsureDriveGearEngaged()
 	// gear. Passing through neutral guarantees the physical transmission is
 	// synchronized even when the component starts with TargetGear=1/CurrentGear=0.
 	SetTargetGear(0, true);
-	SetTargetGear(1, true);
+	SetTargetGear(TargetGearIndex, true);
 }
 
 bool UVehicleChaosPhysicsComponent::ApplyRuntimeWheelTuning()
@@ -508,25 +510,25 @@ void UVehicleChaosPhysicsComponent::ApplyDriveInput(
 	float Steering,
 	bool bHandbrake)
 {
-	SetThrottleInput(FMath::Clamp(Throttle, 0.0f, 1.0f));
+	Throttle = FMath::Clamp(Throttle, -1.0f, 1.0f);
+	SetThrottleInput(Throttle);
 	SetBrakeInput(FMath::Clamp(Brake, 0.0f, 1.0f));
 	SetSteeringInput(FMath::Clamp(Steering, -1.0f, 1.0f));
 	SetHandbrakeInput(bHandbrake);
 
 	const bool bHasActiveInput =
-		Throttle > KINDA_SMALL_NUMBER
+		FMath::Abs(Throttle) > KINDA_SMALL_NUMBER
 		|| Brake > KINDA_SMALL_NUMBER
 		|| FMath::Abs(Steering) > KINDA_SMALL_NUMBER
 		|| bHandbrake;
 	if (bHasActiveInput)
 	{
-		if (Throttle > KINDA_SMALL_NUMBER
-			&& GetCurrentGear() == 0
+		if (FMath::Abs(Throttle) > KINDA_SMALL_NUMBER
 			&& !FParse::Param(
 				FCommandLine::Get(),
 				TEXT("CPhysicsLegacyWheelTuning")))
 		{
-			EnsureDriveGearEngaged();
+			EnsureDriveGearEngaged(Throttle > 0.0f ? 1 : -1);
 		}
 		if (UPrimitiveComponent* Primitive = GetOwner()
 			? Cast<UPrimitiveComponent>(GetOwner()->GetRootComponent())

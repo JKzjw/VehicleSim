@@ -47,6 +47,7 @@ private:
 	int32 Phase = 0;
 	FName TargetVehicleId = NAME_None;
 	FName TargetSceneId = NAME_None;
+	FName RequestedSpawnTag = NAME_None;
 	double PhaseElapsedSeconds = 0.0;
 	double TotalElapsedSeconds = 0.0;
 	double NextDriveTraceSeconds = 0.0;
@@ -66,6 +67,7 @@ private:
 	bool bDrivePassed = false;
 	bool bBrakePassed = false;
 	bool bSteerPassed = false;
+	bool bReversePassed = false;
 	bool bResetPassed = false;
 	bool bGroundContactPassed = false;
 	bool bPoseStabilityPassed = false;
@@ -81,6 +83,8 @@ private:
 	float DriveSpeedKmh = 0.0f;
 	float SpeedBeforeBrakeKmh = 0.0f;
 	float SpeedAfterBrakeKmh = 0.0f;
+	float ReverseSpeedKmh = 0.0f;
+	float PeakReverseSpeedKmh = 0.0f;
 	float PeakDriveSpeedKmh = 0.0f;
 	float DriveDistanceCm = 0.0f;
 	float ResetGroundZ = 0.0f;

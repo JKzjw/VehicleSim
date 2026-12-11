@@ -8,7 +8,7 @@ class AVehicleActor;
 class UPrimitiveComponent;
 struct FHitResult;
 
-/** Runs a real dual-V04 head-on collision and reset check inside S03. */
+/** Runs a real dual-vehicle head-on collision and reset check. */
 UCLASS()
 class VEHICLESIM_API AVehicleV04HeadOnRunner : public AActor
 {

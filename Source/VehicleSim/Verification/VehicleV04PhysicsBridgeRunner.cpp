@@ -12,6 +12,7 @@
 #include "EngineUtils.h"
 #include "Engine/World.h"
 #include "GameFramework/Pawn.h"
+#include "GameFramework/PlayerStart.h"
 #include "HAL/FileManager.h"
 #include "HAL/PlatformMisc.h"
 #include "Misc/CommandLine.h"
@@ -33,6 +34,7 @@ namespace PhysicsBridgeValidation
 {
 	constexpr float TelemetryTolerance = 0.05f;
 	constexpr float MinimumDriveSpeedKmh = 2.0f;
+	constexpr float MinimumReverseSpeedKmh = 1.0f;
 	constexpr float MinimumBrakeSpeedDropKmh = 0.75f;
 	constexpr float MinimumSteerYawDegrees = 3.0f;
 	constexpr float DriveMeasureSeconds = 2.5f;
@@ -40,6 +42,7 @@ namespace PhysicsBridgeValidation
 	constexpr float PreDriveSettleSeconds = 2.0f;
 	constexpr float PostSteerSettleSeconds = 0.5f;
 	constexpr float BrakeSetupSeconds = 1.8f;
+	constexpr float ReverseMeasureSeconds = 2.0f;
 	constexpr int32 RequiredGroundedWheels = 4;
 	// V04 suspension settling varies by roughly 0.1 cm between identical runs.
 	// Keep a stable tolerance while the four-wheel contact and pose checks stay strict.
@@ -136,6 +139,14 @@ void AVehicleV04PhysicsBridgeRunner::BeginPlay()
 	Super::BeginPlay();
 	TargetVehicleId = GetTargetVehicleId();
 	TargetSceneId = GetTargetSceneId();
+	FString ConfiguredSpawnTag;
+	FParse::Value(
+		FCommandLine::Get(),
+		TEXT("CSpawnTag="),
+		ConfiguredSpawnTag);
+	RequestedSpawnTag = ConfiguredSpawnTag.IsEmpty()
+		? NAME_None
+		: FName(*ConfiguredSpawnTag);
 	GetWorld()->GetTimerManager().SetTimerForNextTick(
 		this,
 		&AVehicleV04PhysicsBridgeRunner::StartScene);
@@ -260,6 +271,40 @@ void AVehicleV04PhysicsBridgeRunner::StartScene()
 	}
 
 	TestVehicle = Vehicles[0];
+	if (!RequestedSpawnTag.IsNone())
+	{
+		bool bSpawnTagFound = false;
+		for (TActorIterator<APlayerStart> It(GetWorld()); It; ++It)
+		{
+			const bool bLabelMatches =
+				It->GetActorNameOrLabel() == RequestedSpawnTag.ToString();
+			const bool bTagMatches =
+				It->Tags.Contains(RequestedSpawnTag);
+			if (!bLabelMatches && !bTagMatches)
+			{
+				continue;
+			}
+			TestVehicle->SetActorTransform(
+				It->GetActorTransform(),
+				false,
+				nullptr,
+				ETeleportType::TeleportPhysics);
+			bSpawnTagFound = true;
+			UE_LOG(LogV04PhysicsBridge, Display,
+				TEXT("V04_PHYSICS_BRIDGE: selected spawn tag=%s location=%s"),
+				*RequestedSpawnTag.ToString(),
+				*It->GetActorLocation().ToCompactString());
+			break;
+		}
+		if (!bSpawnTagFound)
+		{
+			UE_LOG(LogV04PhysicsBridge, Error,
+				TEXT("V04_PHYSICS_BRIDGE: FAIL spawn tag=%s not found"),
+				*RequestedSpawnTag.ToString());
+			FinishAcceptance();
+			return;
+		}
+	}
 	for (TActorIterator<APawn> It(GetWorld()); It; ++It)
 	{
 		APawn* OtherPawn = *It;
@@ -1009,6 +1054,42 @@ void AVehicleV04PhysicsBridgeRunner::Tick(float DeltaSeconds)
 				TestVehicle->VehicleRoot->SetCollisionResponseToAllChannels(
 					ECR_Block);
 			}
+			Phase = 16;
+			PhaseElapsedSeconds = 0.0;
+		}
+		return;
+	}
+
+	if (Phase == 16)
+	{
+		SetDriveInput(0.0f, 0.0f, 0.0f, false);
+		if (PhaseElapsedSeconds >= 0.5)
+		{
+			PeakReverseSpeedKmh = 0.0f;
+			Phase = 17;
+			PhaseElapsedSeconds = 0.0;
+		}
+		return;
+	}
+
+	if (Phase == 17)
+	{
+		SetDriveInput(-0.8f, 0.0f, 0.0f, false);
+		ReverseSpeedKmh = GetForwardSpeedKmh();
+		PeakReverseSpeedKmh = FMath::Max(
+			PeakReverseSpeedKmh,
+			-ReverseSpeedKmh);
+		if (PhaseElapsedSeconds >= ReverseMeasureSeconds)
+		{
+			bReversePassed =
+				PeakReverseSpeedKmh >= MinimumReverseSpeedKmh;
+			UE_LOG(LogV04PhysicsBridge, Display,
+				TEXT("V04_PHYSICS_BRIDGE_TRACE: reverse location=%s velocity=%s forwardSpeed=%.3f peakReverse=%.3f"),
+				*TestVehicle->GetActorLocation().ToCompactString(),
+				*TestVehicle->GetVelocity().ToCompactString(),
+				ReverseSpeedKmh,
+				PeakReverseSpeedKmh);
+			SetDriveInput(0.0f, 1.0f, 0.0f, false);
 			Phase = 6;
 			PhaseElapsedSeconds = 0.0;
 		}
@@ -1624,6 +1705,7 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		&& bDrivePassed
 		&& bBrakePassed
 		&& bSteerPassed
+		&& bReversePassed
 		&& bResetPassed
 		&& bGroundContactPassed
 		&& bPoseStabilityPassed
@@ -1655,6 +1737,7 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		TEXT("  \"status\": \"%s\",\n")
 		TEXT("  \"vehicleId\": \"%s\",\n")
 		TEXT("  \"sceneId\": \"%s\",\n")
+		TEXT("  \"spawnTag\": \"%s\",\n")
 		TEXT("  \"vehicleProfile\": \"%s\",\n")
 		TEXT("  \"collisionMesh\": \"%s\",\n")
 		TEXT("  \"sceneSpawn\": %s,\n")
@@ -1668,6 +1751,7 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		TEXT("  \"driveBehavior\": %s,\n")
 		TEXT("  \"brakeBehavior\": %s,\n")
 		TEXT("  \"steerBehavior\": %s,\n")
+		TEXT("  \"reverseBehavior\": %s,\n")
 		TEXT("  \"resetBehavior\": %s,\n")
 		TEXT("  \"groundContact\": %s,\n")
 		TEXT("  \"poseStability\": %s,\n")
@@ -1684,6 +1768,8 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		TEXT("  \"resetMaxContactDeltaZ\": %.3f,\n")
 		TEXT("  \"speedBeforeBrakeKmh\": %.3f,\n")
 		TEXT("  \"speedAfterBrakeKmh\": %.3f,\n")
+		TEXT("  \"reverseSpeedKmh\": %.3f,\n")
+		TEXT("  \"peakReverseSpeedKmh\": %.3f,\n")
 		TEXT("  \"startYawDegrees\": %.3f,\n")
 		TEXT("  \"endYawDegrees\": %.3f,\n")
 		TEXT("  \"initialGroundedWheels\": %d,\n")
@@ -1697,6 +1783,7 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
 		*VehicleId,
 		*SceneId,
+		*RequestedSpawnTag.ToString(),
 		*VehicleProfilePath,
 		*CollisionMeshPath,
 		bSceneSpawned ? TEXT("true") : TEXT("false"),
@@ -1710,6 +1797,7 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		bDrivePassed ? TEXT("true") : TEXT("false"),
 		bBrakePassed ? TEXT("true") : TEXT("false"),
 		bSteerPassed ? TEXT("true") : TEXT("false"),
+		bReversePassed ? TEXT("true") : TEXT("false"),
 		bResetPassed ? TEXT("true") : TEXT("false"),
 		bGroundContactPassed ? TEXT("true") : TEXT("false"),
 		bPoseStabilityPassed ? TEXT("true") : TEXT("false"),
@@ -1726,6 +1814,8 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		ResetMaxContactDeltaZ,
 		SpeedBeforeBrakeKmh,
 		SpeedAfterBrakeKmh,
+		ReverseSpeedKmh,
+		PeakReverseSpeedKmh,
 		StartYawDegrees,
 		EndYawDegrees,
 		InitialGroundedWheels,
@@ -1738,7 +1828,7 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 	FFileHelper::SaveStringToFile(Report, *ReportPath);
 	SaveStageReports();
 	UE_LOG(LogV04PhysicsBridge, Display,
-		TEXT("VEHICLE_PHYSICS_BRIDGE: scene=%s vehicle=%s %s spawn=%d spawnInside=%d ready=%d mass=%d friction=%d torque=%d brake=%d suspension=%d drive=%d brakeBehavior=%d steer=%d reset=%d ground=%d pose=%d minWheels=%d maxPitch=%.3f maxRoll=%.3f maxDrift=%.3f controlCube=%d speedDrive=%.3f speedBrake=%.3f yawDelta=%.3f report=%s"),
+		TEXT("VEHICLE_PHYSICS_BRIDGE: scene=%s vehicle=%s %s spawn=%d spawnInside=%d ready=%d mass=%d friction=%d torque=%d brake=%d suspension=%d drive=%d brakeBehavior=%d steer=%d reverse=%d reset=%d ground=%d pose=%d minWheels=%d maxPitch=%.3f maxRoll=%.3f maxDrift=%.3f controlCube=%d speedDrive=%.3f speedBrake=%.3f peakReverse=%.3f yawDelta=%.3f report=%s"),
 		*SceneId,
 		*VehicleId,
 		bPassed ? TEXT("PASS") : TEXT("FAIL"),
@@ -1753,6 +1843,7 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		bDrivePassed,
 		bBrakePassed,
 		bSteerPassed,
+		bReversePassed,
 		bResetPassed,
 		bGroundContactPassed,
 		bPoseStabilityPassed,
@@ -1763,6 +1854,7 @@ void AVehicleV04PhysicsBridgeRunner::FinishAcceptance()
 		bControlCubeSpawned && bControlCubeLanded,
 		DriveSpeedKmh,
 		SpeedAfterBrakeKmh,
+		PeakReverseSpeedKmh,
 		FMath::Abs(FMath::FindDeltaAngleDegrees(
 			StartYawDegrees,
 			EndYawDegrees)),

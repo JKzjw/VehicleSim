@@ -975,7 +975,7 @@ void AVehicleActor::SetDriveInput_Implementation(
 	float Steering,
 	bool bHandbrake)
 {
-	ThrottleInput = FMath::Clamp(Throttle, 0.0f, 1.0f);
+	ThrottleInput = FMath::Clamp(Throttle, -1.0f, 1.0f);
 	BrakeInput = FMath::Clamp(Brake, 0.0f, 1.0f);
 	SteeringInput = FMath::Clamp(Steering, -1.0f, 1.0f);
 	bHandbrakeInput = bHandbrake;
@@ -1400,6 +1400,10 @@ void AVehicleActor::ResetVehicle_Implementation(
 			PrimitiveRoot->SetPhysicsLinearVelocity(FVector::ZeroVector);
 			PrimitiveRoot->SetPhysicsAngularVelocityInDegrees(FVector::ZeroVector);
 		}
+	}
+	if (ChaosVehicleMovement)
+	{
+		ChaosVehicleMovement->SetTargetGear(1, true);
 	}
 	VehiclePartController->ResetAllParts();
 	SetDriveInput_Implementation(0.0f, 0.0f, 0.0f, false);
