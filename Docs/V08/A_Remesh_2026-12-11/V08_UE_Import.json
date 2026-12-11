@@ -1,0 +1,1011 @@
+{
+  "engineVersion": "5.8.4-58902052+++UE5+Release-5.8",
+  "baseAssets": {
+    "Body": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Body.SM_V08_Body",
+      "triangles": 60421,
+      "vertices": 130423,
+      "boundsMin": [
+        -202.5443115234375,
+        -85.90034484863281,
+        2.3049040009937016e-06
+      ],
+      "boundsMax": [
+        202.54432678222656,
+        85.90039825439453,
+        156.07444763183594
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "MI_V08_Glass_1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Glass_1.MI_V08_Glass_1"
+        },
+        {
+          "slot": 1,
+          "name": "MI_V08_Paint1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Paint1.MI_V08_Paint1"
+        },
+        {
+          "slot": 2,
+          "name": "MI_V08_Color_M04",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_M04.MI_V08_Color_M04"
+        },
+        {
+          "slot": 3,
+          "name": "MI_V08_M_0023_FireBrick",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_M_0023_FireBrick.MI_V08_M_0023_FireBrick"
+        },
+        {
+          "slot": 4,
+          "name": "MI_V08_mirror",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_mirror.MI_V08_mirror"
+        },
+        {
+          "slot": 5,
+          "name": "MI_V08_chrome_2",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_chrome_2.MI_V08_chrome_2"
+        },
+        {
+          "slot": 6,
+          "name": "MI_V08_Color_M01",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_M01.MI_V08_Color_M01"
+        },
+        {
+          "slot": 7,
+          "name": "MI_V08_auto",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_auto.MI_V08_auto"
+        },
+        {
+          "slot": 8,
+          "name": "MI_V08_M_0131_Silver",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_M_0131_Silver.MI_V08_M_0131_Silver"
+        },
+        {
+          "slot": 9,
+          "name": "MI_V08_black_plastic_gloss",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_black_plastic_gloss.MI_V08_black_plastic_gloss"
+        },
+        {
+          "slot": 10,
+          "name": "MI_V08_M_2021_Honda_Jazz_AirconVent",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_M_2021_Honda_Jazz_AirconVent.MI_V08_M_2021_Honda_Jazz_AirconVent"
+        },
+        {
+          "slot": 11,
+          "name": "MI_V08_Main_Color",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Main_Color.MI_V08_Main_Color"
+        },
+        {
+          "slot": 12,
+          "name": "MI_V08_M_0045_Goldenrod",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_M_0045_Goldenrod.MI_V08_M_0045_Goldenrod"
+        },
+        {
+          "slot": 13,
+          "name": "MI_V08_a723c990_4c59_481e_96b9_a0bcd017cc84",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_a723c990_4c59_481e_96b9_a0bcd017cc84.MI_V08_a723c990_4c59_481e_96b9_a0bcd017cc84"
+        },
+        {
+          "slot": 14,
+          "name": "MI_V08_Glas_2",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Glas_2.MI_V08_Glas_2"
+        },
+        {
+          "slot": 15,
+          "name": "MI_V08_Grey_Plastic1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Grey_Plastic1.MI_V08_Grey_Plastic1"
+        },
+        {
+          "slot": 16,
+          "name": "MI_V08_vehicle_reflector_seamless_pattern_illustration_web_424_e93",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_vehicle_reflector_seamless_pattern_illustration_web_424_e93.MI_V08_vehicle_reflector_seamless_pattern_illustration_web_424_e93"
+        },
+        {
+          "slot": 17,
+          "name": "MI_V08_internal",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_internal.MI_V08_internal"
+        },
+        {
+          "slot": 18,
+          "name": "MI_V08_D_glass",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_D_glass.MI_V08_D_glass"
+        },
+        {
+          "slot": 19,
+          "name": "MI_V08_auto_2",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_auto_2.MI_V08_auto_2"
+        },
+        {
+          "slot": 20,
+          "name": "MI_V08_Light",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Light.MI_V08_Light"
+        },
+        {
+          "slot": 21,
+          "name": "MI_V08_Color_003",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_003.MI_V08_Color_003"
+        },
+        {
+          "slot": 22,
+          "name": "MI_V08_tire1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_tire1.MI_V08_tire1"
+        }
+      ]
+    },
+    "Door_FL": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_FL.SM_V08_Door_FL",
+      "triangles": 7529,
+      "vertices": 15477,
+      "boundsMin": [
+        -129.90179443359375,
+        -21.999479293823242,
+        -57.7942008972168
+      ],
+      "boundsMax": [
+        0.09820626676082611,
+        21.87990951538086,
+        57.93698501586914
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "MI_V08_Paint1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Paint1.MI_V08_Paint1"
+        },
+        {
+          "slot": 1,
+          "name": "MI_V08_Color_M04",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_M04.MI_V08_Color_M04"
+        },
+        {
+          "slot": 2,
+          "name": "MI_V08_mirror",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_mirror.MI_V08_mirror"
+        },
+        {
+          "slot": 3,
+          "name": "MI_V08_chrome_2",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_chrome_2.MI_V08_chrome_2"
+        },
+        {
+          "slot": 4,
+          "name": "MI_V08_auto",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_auto.MI_V08_auto"
+        },
+        {
+          "slot": 5,
+          "name": "MI_V08_M_0131_Silver",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_M_0131_Silver.MI_V08_M_0131_Silver"
+        },
+        {
+          "slot": 6,
+          "name": "MI_V08_black_plastic_gloss",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_black_plastic_gloss.MI_V08_black_plastic_gloss"
+        },
+        {
+          "slot": 7,
+          "name": "MI_V08_M_2021_Honda_Jazz_AirconVent",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_M_2021_Honda_Jazz_AirconVent.MI_V08_M_2021_Honda_Jazz_AirconVent"
+        },
+        {
+          "slot": 8,
+          "name": "MI_V08_Main_Color",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Main_Color.MI_V08_Main_Color"
+        },
+        {
+          "slot": 9,
+          "name": "MI_V08_Glas_2",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Glas_2.MI_V08_Glas_2"
+        },
+        {
+          "slot": 10,
+          "name": "MI_V08_Grey_Plastic1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Grey_Plastic1.MI_V08_Grey_Plastic1"
+        },
+        {
+          "slot": 11,
+          "name": "MI_V08_internal",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_internal.MI_V08_internal"
+        },
+        {
+          "slot": 12,
+          "name": "MI_V08_D_glass",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_D_glass.MI_V08_D_glass"
+        },
+        {
+          "slot": 13,
+          "name": "MI_V08_Color_M03",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_M03.MI_V08_Color_M03"
+        },
+        {
+          "slot": 14,
+          "name": "MI_V08_tire1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_tire1.MI_V08_tire1"
+        }
+      ]
+    },
+    "Door_FR": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_FR.SM_V08_Door_FR",
+      "triangles": 7999,
+      "vertices": 16825,
+      "boundsMin": [
+        -129.9973907470703,
+        -21.92589569091797,
+        -57.7942008972168
+      ],
+      "boundsMax": [
+        0.002611362375319004,
+        22.05735206604004,
+        57.9571647644043
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "MI_V08_Paint1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Paint1.MI_V08_Paint1"
+        },
+        {
+          "slot": 1,
+          "name": "MI_V08_Color_M04",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_M04.MI_V08_Color_M04"
+        },
+        {
+          "slot": 2,
+          "name": "MI_V08_mirror",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_mirror.MI_V08_mirror"
+        },
+        {
+          "slot": 3,
+          "name": "MI_V08_chrome_2",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_chrome_2.MI_V08_chrome_2"
+        },
+        {
+          "slot": 4,
+          "name": "MI_V08_auto",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_auto.MI_V08_auto"
+        },
+        {
+          "slot": 5,
+          "name": "MI_V08_M_0131_Silver",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_M_0131_Silver.MI_V08_M_0131_Silver"
+        },
+        {
+          "slot": 6,
+          "name": "MI_V08_black_plastic_gloss",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_black_plastic_gloss.MI_V08_black_plastic_gloss"
+        },
+        {
+          "slot": 7,
+          "name": "MI_V08_M_2021_Honda_Jazz_AirconVent",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_M_2021_Honda_Jazz_AirconVent.MI_V08_M_2021_Honda_Jazz_AirconVent"
+        },
+        {
+          "slot": 8,
+          "name": "MI_V08_Main_Color",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Main_Color.MI_V08_Main_Color"
+        },
+        {
+          "slot": 9,
+          "name": "MI_V08_Glas_2",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Glas_2.MI_V08_Glas_2"
+        },
+        {
+          "slot": 10,
+          "name": "MI_V08_Grey_Plastic1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Grey_Plastic1.MI_V08_Grey_Plastic1"
+        },
+        {
+          "slot": 11,
+          "name": "MI_V08_internal",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_internal.MI_V08_internal"
+        },
+        {
+          "slot": 12,
+          "name": "MI_V08_D_glass",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_D_glass.MI_V08_D_glass"
+        },
+        {
+          "slot": 13,
+          "name": "MI_V08_Color_M03",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_M03.MI_V08_Color_M03"
+        },
+        {
+          "slot": 14,
+          "name": "MI_V08_tire1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_tire1.MI_V08_tire1"
+        }
+      ]
+    },
+    "Door_RL": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_RL.SM_V08_Door_RL",
+      "triangles": 7795,
+      "vertices": 15954,
+      "boundsMin": [
+        -104.99360656738281,
+        -15.437644958496094,
+        -57.70240020751953
+      ],
+      "boundsMax": [
+        0.006414626259356737,
+        15.447606086730957,
+        58.25822448730469
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "MI_V08_Paint1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Paint1.MI_V08_Paint1"
+        },
+        {
+          "slot": 1,
+          "name": "MI_V08_Color_M04",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_M04.MI_V08_Color_M04"
+        },
+        {
+          "slot": 2,
+          "name": "MI_V08_chrome_2",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_chrome_2.MI_V08_chrome_2"
+        },
+        {
+          "slot": 3,
+          "name": "MI_V08_M_0131_Silver",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_M_0131_Silver.MI_V08_M_0131_Silver"
+        },
+        {
+          "slot": 4,
+          "name": "MI_V08_black_plastic_gloss",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_black_plastic_gloss.MI_V08_black_plastic_gloss"
+        },
+        {
+          "slot": 5,
+          "name": "MI_V08_Main_Color",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Main_Color.MI_V08_Main_Color"
+        },
+        {
+          "slot": 6,
+          "name": "MI_V08_Glas_2",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Glas_2.MI_V08_Glas_2"
+        },
+        {
+          "slot": 7,
+          "name": "MI_V08_Grey_Plastic1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Grey_Plastic1.MI_V08_Grey_Plastic1"
+        },
+        {
+          "slot": 8,
+          "name": "MI_V08_internal",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_internal.MI_V08_internal"
+        },
+        {
+          "slot": 9,
+          "name": "MI_V08_D_glass",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_D_glass.MI_V08_D_glass"
+        },
+        {
+          "slot": 10,
+          "name": "MI_V08_Color_003",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_003.MI_V08_Color_003"
+        },
+        {
+          "slot": 11,
+          "name": "MI_V08_tire1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_tire1.MI_V08_tire1"
+        }
+      ]
+    },
+    "Door_RR": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_RR.SM_V08_Door_RR",
+      "triangles": 7671,
+      "vertices": 15839,
+      "boundsMin": [
+        -104.99360656738281,
+        -15.521198272705078,
+        -57.70240020751953
+      ],
+      "boundsMax": [
+        0.0064146085642278194,
+        15.467852592468262,
+        58.28424835205078
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "MI_V08_Paint1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Paint1.MI_V08_Paint1"
+        },
+        {
+          "slot": 1,
+          "name": "MI_V08_Color_M04",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_M04.MI_V08_Color_M04"
+        },
+        {
+          "slot": 2,
+          "name": "MI_V08_chrome_2",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_chrome_2.MI_V08_chrome_2"
+        },
+        {
+          "slot": 3,
+          "name": "MI_V08_M_0131_Silver",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_M_0131_Silver.MI_V08_M_0131_Silver"
+        },
+        {
+          "slot": 4,
+          "name": "MI_V08_black_plastic_gloss",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_black_plastic_gloss.MI_V08_black_plastic_gloss"
+        },
+        {
+          "slot": 5,
+          "name": "MI_V08_Main_Color",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Main_Color.MI_V08_Main_Color"
+        },
+        {
+          "slot": 6,
+          "name": "MI_V08_Glas_2",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Glas_2.MI_V08_Glas_2"
+        },
+        {
+          "slot": 7,
+          "name": "MI_V08_Grey_Plastic1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Grey_Plastic1.MI_V08_Grey_Plastic1"
+        },
+        {
+          "slot": 8,
+          "name": "MI_V08_internal",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_internal.MI_V08_internal"
+        },
+        {
+          "slot": 9,
+          "name": "MI_V08_D_glass",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_D_glass.MI_V08_D_glass"
+        },
+        {
+          "slot": 10,
+          "name": "MI_V08_Color_003",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_003.MI_V08_Color_003"
+        },
+        {
+          "slot": 11,
+          "name": "MI_V08_tire1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_tire1.MI_V08_tire1"
+        }
+      ]
+    },
+    "Hood": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Hood.SM_V08_Hood",
+      "triangles": 10641,
+      "vertices": 15085,
+      "boundsMin": [
+        -0.007409360725432634,
+        -85.897705078125,
+        -54.211097717285156
+      ],
+      "boundsMax": [
+        105.99259185791016,
+        85.89776611328125,
+        3.176271915435791
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "MI_V08_Glass_1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Glass_1.MI_V08_Glass_1"
+        },
+        {
+          "slot": 1,
+          "name": "MI_V08_Paint1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Paint1.MI_V08_Paint1"
+        },
+        {
+          "slot": 2,
+          "name": "MI_V08_Color_M01",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_M01.MI_V08_Color_M01"
+        },
+        {
+          "slot": 3,
+          "name": "MI_V08_auto",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_auto.MI_V08_auto"
+        },
+        {
+          "slot": 4,
+          "name": "MI_V08_black_plastic_gloss",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_black_plastic_gloss.MI_V08_black_plastic_gloss"
+        },
+        {
+          "slot": 5,
+          "name": "MI_V08_Main_Color",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Main_Color.MI_V08_Main_Color"
+        },
+        {
+          "slot": 6,
+          "name": "MI_V08_Glas_2",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Glas_2.MI_V08_Glas_2"
+        },
+        {
+          "slot": 7,
+          "name": "MI_V08_Grey_Plastic1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Grey_Plastic1.MI_V08_Grey_Plastic1"
+        },
+        {
+          "slot": 8,
+          "name": "MI_V08_internal",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_internal.MI_V08_internal"
+        },
+        {
+          "slot": 9,
+          "name": "MI_V08_auto_2",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_auto_2.MI_V08_auto_2"
+        },
+        {
+          "slot": 10,
+          "name": "MI_V08_Light",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Light.MI_V08_Light"
+        },
+        {
+          "slot": 11,
+          "name": "MI_V08_glass_D_M",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_glass_D_M.MI_V08_glass_D_M"
+        },
+        {
+          "slot": 12,
+          "name": "MI_V08_auto_3",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_auto_3.MI_V08_auto_3"
+        }
+      ]
+    },
+    "Trunk": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Trunk.SM_V08_Trunk",
+      "triangles": 18814,
+      "vertices": 32981,
+      "boundsMin": [
+        -66.29655456542969,
+        -85.84407806396484,
+        -76.98899841308594
+      ],
+      "boundsMax": [
+        0.023919865489006042,
+        85.84408569335938,
+        0.01100301742553711
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "MI_V08_red_glass",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_red_glass.MI_V08_red_glass"
+        },
+        {
+          "slot": 1,
+          "name": "MI_V08_Glass_1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Glass_1.MI_V08_Glass_1"
+        },
+        {
+          "slot": 2,
+          "name": "MI_V08_Paint1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Paint1.MI_V08_Paint1"
+        },
+        {
+          "slot": 3,
+          "name": "MI_V08_Color_M04",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_M04.MI_V08_Color_M04"
+        },
+        {
+          "slot": 4,
+          "name": "MI_V08_auto",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_auto.MI_V08_auto"
+        },
+        {
+          "slot": 5,
+          "name": "MI_V08_M_0131_Silver",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_M_0131_Silver.MI_V08_M_0131_Silver"
+        },
+        {
+          "slot": 6,
+          "name": "MI_V08_black_plastic_gloss",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_black_plastic_gloss.MI_V08_black_plastic_gloss"
+        },
+        {
+          "slot": 7,
+          "name": "MI_V08_Main_Color",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Main_Color.MI_V08_Main_Color"
+        },
+        {
+          "slot": 8,
+          "name": "MI_V08_Color_I04",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_I04.MI_V08_Color_I04"
+        },
+        {
+          "slot": 9,
+          "name": "MI_V08_M_0045_Goldenrod",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_M_0045_Goldenrod.MI_V08_M_0045_Goldenrod"
+        },
+        {
+          "slot": 10,
+          "name": "MI_V08_a723c990_4c59_481e_96b9_a0bcd017cc84",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_a723c990_4c59_481e_96b9_a0bcd017cc84.MI_V08_a723c990_4c59_481e_96b9_a0bcd017cc84"
+        },
+        {
+          "slot": 11,
+          "name": "MI_V08_Glas_2",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Glas_2.MI_V08_Glas_2"
+        },
+        {
+          "slot": 12,
+          "name": "MI_V08_Grey_Plastic1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Grey_Plastic1.MI_V08_Grey_Plastic1"
+        },
+        {
+          "slot": 13,
+          "name": "MI_V08_internal",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_internal.MI_V08_internal"
+        },
+        {
+          "slot": 14,
+          "name": "MI_V08_auto_2",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_auto_2.MI_V08_auto_2"
+        },
+        {
+          "slot": 15,
+          "name": "MI_V08_auto_3",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_auto_3.MI_V08_auto_3"
+        },
+        {
+          "slot": 16,
+          "name": "MI_V08_chrome_1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_chrome_1.MI_V08_chrome_1"
+        },
+        {
+          "slot": 17,
+          "name": "MI_V08_M_0024_OrangeRed",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_M_0024_OrangeRed.MI_V08_M_0024_OrangeRed"
+        },
+        {
+          "slot": 18,
+          "name": "MI_V08_auto_5",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_auto_5.MI_V08_auto_5"
+        },
+        {
+          "slot": 19,
+          "name": "MI_V08_auto_9",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_auto_9.MI_V08_auto_9"
+        }
+      ]
+    },
+    "SteeringWheel": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_SteeringWheel.SM_V08_SteeringWheel",
+      "triangles": 1276,
+      "vertices": 2496,
+      "boundsMin": [
+        -2.5000011920928955,
+        -20.500001907348633,
+        -20.500001907348633
+      ],
+      "boundsMax": [
+        2.5000011920928955,
+        20.500001907348633,
+        20.500001907348633
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "MI_V08_Interior",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Interior.MI_V08_Interior"
+        }
+      ]
+    },
+    "Wheel_FL": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_FL.SM_V08_Wheel_FL",
+      "triangles": 3073,
+      "vertices": 5421,
+      "boundsMin": [
+        -18.870454788208008,
+        -7.038064479827881,
+        -18.71564292907715
+      ],
+      "boundsMax": [
+        18.870426177978516,
+        7.038136005401611,
+        18.71555519104004
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "MI_V08_Material22",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Material22.MI_V08_Material22"
+        },
+        {
+          "slot": 1,
+          "name": "MI_V08_Color_001_1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_001_1.MI_V08_Color_001_1"
+        },
+        {
+          "slot": 2,
+          "name": "MI_V08_Color_008",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_008.MI_V08_Color_008"
+        }
+      ]
+    },
+    "Wheel_FR": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_FR.SM_V08_Wheel_FR",
+      "triangles": 3073,
+      "vertices": 5421,
+      "boundsMin": [
+        -18.870479583740234,
+        -7.038043975830078,
+        -18.71564292907715
+      ],
+      "boundsMax": [
+        18.87040138244629,
+        7.038140296936035,
+        18.71555519104004
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "MI_V08_Color_001_1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_001_1.MI_V08_Color_001_1"
+        },
+        {
+          "slot": 1,
+          "name": "MI_V08_Color_008",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_008.MI_V08_Color_008"
+        },
+        {
+          "slot": 2,
+          "name": "MI_V08_Material22",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Material22.MI_V08_Material22"
+        }
+      ]
+    },
+    "Wheel_RL": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_RL.SM_V08_Wheel_RL",
+      "triangles": 3073,
+      "vertices": 5421,
+      "boundsMin": [
+        -18.87049674987793,
+        -7.03811502456665,
+        -18.715560913085938
+      ],
+      "boundsMax": [
+        18.87040138244629,
+        7.0380940437316895,
+        18.715635299682617
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "MI_V08_Color_001_1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_001_1.MI_V08_Color_001_1"
+        },
+        {
+          "slot": 1,
+          "name": "MI_V08_Material22",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Material22.MI_V08_Material22"
+        },
+        {
+          "slot": 2,
+          "name": "MI_V08_Color_008",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_008.MI_V08_Color_008"
+        }
+      ]
+    },
+    "Wheel_RR": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_RR.SM_V08_Wheel_RR",
+      "triangles": 3073,
+      "vertices": 5421,
+      "boundsMin": [
+        -18.870426177978516,
+        -7.038088798522949,
+        -18.715560913085938
+      ],
+      "boundsMax": [
+        18.870471954345703,
+        7.038086891174316,
+        18.715635299682617
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "MI_V08_Color_001_1",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_001_1.MI_V08_Color_001_1"
+        },
+        {
+          "slot": 1,
+          "name": "MI_V08_Material22",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Material22.MI_V08_Material22"
+        },
+        {
+          "slot": 2,
+          "name": "MI_V08_Color_008",
+          "path": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Materials/MI_V08_Color_008.MI_V08_Color_008"
+        }
+      ]
+    }
+  },
+  "lods": {
+    "Body": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Body_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Body_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Door_FL": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_FL_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_FL_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Door_FR": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_FR_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_FR_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Door_RL": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_RL_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_RL_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Door_RR": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_RR_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_RR_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Hood": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Hood_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Hood_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Trunk": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Trunk_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Trunk_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "SteeringWheel": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_SteeringWheel_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_SteeringWheel_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Wheel_FL": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_FL_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_FL_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Wheel_FR": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_FR_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_FR_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Wheel_RL": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_RL_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_RL_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Wheel_RR": {
+      "LOD1": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_RR_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_RR_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    }
+  },
+  "collisionAssets": [
+    {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Collision/SM_V08_Collision.SM_V08_Collision",
+      "triangles": 48,
+      "vertices": 96,
+      "boundsMin": [
+        -403.1925048828125,
+        -91.95419311523438,
+        14.999998092651367
+      ],
+      "boundsMax": [
+        -2.103870391845703,
+        92.0580825805664,
+        133.0
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": null,
+          "path": null
+        }
+      ]
+    }
+  ],
+  "blueprint": {
+    "path": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V08.BP_Vehicle_V08",
+    "bindings": {
+      "Body": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Body.SM_V08_Body",
+      "Door_FL": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_FL.SM_V08_Door_FL",
+      "Door_FR": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_FR.SM_V08_Door_FR",
+      "Door_RL": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_RL.SM_V08_Door_RL",
+      "Door_RR": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Door_RR.SM_V08_Door_RR",
+      "Hood": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Hood.SM_V08_Hood",
+      "Trunk": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Trunk.SM_V08_Trunk",
+      "SteeringWheel": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_SteeringWheel.SM_V08_SteeringWheel",
+      "Wheel_FL": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_FL.SM_V08_Wheel_FL",
+      "Wheel_FR": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_FR.SM_V08_Wheel_FR",
+      "Wheel_RL": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_RL.SM_V08_Wheel_RL",
+      "Wheel_RR": "/Game/VehicleSim/Art/Vehicles/V08_CompactCar/Meshes/SM_V08_Wheel_RR.SM_V08_Wheel_RR"
+    },
+    "vehicleProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V08.DA_VehicleProfile_V08"
+  },
+  "profile": {
+    "asset": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V08.DA_VehicleProfile_V08",
+    "physics": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V08.DA_VehiclePhysics_V08",
+    "assetId": "V08",
+    "displayName": "2020 Honda Fit Hybrid",
+    "vehicleClass": "CompactCar",
+    "owner": "C",
+    "physicsStatus": "PROVISIONAL_PENDING_C_TUNING"
+  },
+  "warnings": [],
+  "status": "PASS"
+}
