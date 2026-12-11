@@ -295,7 +295,7 @@ void UVehicleInteractiveHUD::BuildLayout()
 		true);
 	BottomContent->AddChildToVerticalBox(TelemetryText);
 	BottomContent->AddChildToVerticalBox(MakeText(
-		TEXT("Select a vehicle, then Switch To Selected Vehicle or Add To Scene."),
+		TEXT("Click a vehicle to switch immediately. The switch button retries the current selection."),
 		10,
 		SecondaryText));
 }
@@ -304,6 +304,11 @@ void UVehicleInteractiveHUD::SelectVehicle(FName VehicleId)
 {
 	SelectedVehicleId = VehicleId;
 	RefreshHUD();
+	if (DemoController && DemoController->IsVehicleAvailable(VehicleId))
+	{
+		DemoController->UseSingleVehicle(VehicleId);
+		RefreshHUD();
+	}
 }
 
 FString UVehicleInteractiveHUD::GetVehicleDisplayName(FName VehicleId) const
