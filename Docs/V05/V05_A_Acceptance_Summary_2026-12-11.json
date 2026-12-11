@@ -12,7 +12,7 @@
     "branch": "feat/a-v05-maserati-integration",
     "mergeCommit": "ea81a30cc7cd1b604e190e88e0ff7baebcb03d29",
     "profileRepairCommit": "d48b35c78ce6e0f50fc34ed72d3fb9daed46d4a3",
-    "branchHead": "d48b35c78ce6e0f50fc34ed72d3fb9daed46d4a3"
+    "remote": "https://github.com/JKzjw/VehicleSim/tree/feat/a-v05-maserati-integration"
   },
   "checks": {
     "parts12Of12": true,
