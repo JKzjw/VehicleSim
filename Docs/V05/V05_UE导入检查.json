@@ -1,0 +1,786 @@
+{
+  "engineVersion": "5.8.4-58902052+++UE5+Release-5.8",
+  "baseAssets": {
+    "Body": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Body.SM_V05_Body",
+      "triangles": 2513625,
+      "vertices": 1570130,
+      "boundsMin": [
+        -413.552490234375,
+        -93.47209930419922,
+        17.765600204467773
+      ],
+      "boundsMax": [
+        89.59432983398438,
+        93.42988586425781,
+        153.37989807128906
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V05_black",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_black.V05_black"
+        },
+        {
+          "slot": 1,
+          "name": "V05_carpaint",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_carpaint.V05_carpaint"
+        },
+        {
+          "slot": 2,
+          "name": "V05_chrome",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_chrome.V05_chrome"
+        },
+        {
+          "slot": 3,
+          "name": "V05_interior_third",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_interior_third.V05_interior_third"
+        },
+        {
+          "slot": 4,
+          "name": "V05_white",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_white.V05_white"
+        },
+        {
+          "slot": 5,
+          "name": "V05_interior_fourth",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_interior_fourth.V05_interior_fourth"
+        },
+        {
+          "slot": 6,
+          "name": "V05_red",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_red.V05_red"
+        },
+        {
+          "slot": 7,
+          "name": "V05_clearglass",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_clearglass.V05_clearglass"
+        },
+        {
+          "slot": 8,
+          "name": "V05_interior_second",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_interior_second.V05_interior_second"
+        },
+        {
+          "slot": 9,
+          "name": "V05_gray",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_gray.V05_gray"
+        },
+        {
+          "slot": 10,
+          "name": "V05_blue",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_blue.V05_blue"
+        },
+        {
+          "slot": 11,
+          "name": "V05_green",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_green.V05_green"
+        },
+        {
+          "slot": 12,
+          "name": "V05_mirror",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_mirror.V05_mirror"
+        },
+        {
+          "slot": 13,
+          "name": "V05_orangeglass",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_orangeglass.V05_orangeglass"
+        },
+        {
+          "slot": 14,
+          "name": "V05_redglass",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_redglass.V05_redglass"
+        },
+        {
+          "slot": 15,
+          "name": "V05_LicPlate_white",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_LicPlate_white.V05_LicPlate_white"
+        },
+        {
+          "slot": 16,
+          "name": "V05_LicPlate_black",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_LicPlate_black.V05_LicPlate_black"
+        },
+        {
+          "slot": 17,
+          "name": "V05_LicPlate_blue",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_LicPlate_blue.V05_LicPlate_blue"
+        },
+        {
+          "slot": 18,
+          "name": "V05_LicPlate_yellow",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_LicPlate_yellow.V05_LicPlate_yellow"
+        },
+        {
+          "slot": 19,
+          "name": "V05_windowglass",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_windowglass.V05_windowglass"
+        }
+      ]
+    },
+    "Door_FL": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Door_FL.SM_V05_Door_FL",
+      "triangles": 121792,
+      "vertices": 71447,
+      "boundsMin": [
+        -127.71540832519531,
+        -1.3424934877548367e-05,
+        -53.63454818725586
+      ],
+      "boundsMax": [
+        -1.9062605360886664e-06,
+        44.186466217041016,
+        53.63454818725586
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V05_carpaint",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_carpaint.V05_carpaint"
+        },
+        {
+          "slot": 1,
+          "name": "V05_chrome",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_chrome.V05_chrome"
+        },
+        {
+          "slot": 2,
+          "name": "V05_black",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_black.V05_black"
+        },
+        {
+          "slot": 3,
+          "name": "V05_white",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_white.V05_white"
+        },
+        {
+          "slot": 4,
+          "name": "V05_interior_fourth",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_interior_fourth.V05_interior_fourth"
+        },
+        {
+          "slot": 5,
+          "name": "V05_interior_second",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_interior_second.V05_interior_second"
+        },
+        {
+          "slot": 6,
+          "name": "V05_mirror",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_mirror.V05_mirror"
+        },
+        {
+          "slot": 7,
+          "name": "V05_windowglass",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_windowglass.V05_windowglass"
+        }
+      ]
+    },
+    "Door_FR": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Door_FR.SM_V05_Door_FR",
+      "triangles": 112688,
+      "vertices": 66144,
+      "boundsMin": [
+        -127.71538543701172,
+        -44.186527252197266,
+        -53.63454818725586
+      ],
+      "boundsMax": [
+        1.9062629235122586e-06,
+        -1.3424934877548367e-05,
+        53.63454818725586
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V05_carpaint",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_carpaint.V05_carpaint"
+        },
+        {
+          "slot": 1,
+          "name": "V05_chrome",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_chrome.V05_chrome"
+        },
+        {
+          "slot": 2,
+          "name": "V05_black",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_black.V05_black"
+        },
+        {
+          "slot": 3,
+          "name": "V05_white",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_white.V05_white"
+        },
+        {
+          "slot": 4,
+          "name": "V05_interior_fourth",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_interior_fourth.V05_interior_fourth"
+        },
+        {
+          "slot": 5,
+          "name": "V05_interior_second",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_interior_second.V05_interior_second"
+        },
+        {
+          "slot": 6,
+          "name": "V05_mirror",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_mirror.V05_mirror"
+        },
+        {
+          "slot": 7,
+          "name": "V05_windowglass",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_windowglass.V05_windowglass"
+        }
+      ]
+    },
+    "Door_RL": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Door_RL.SM_V05_Door_RL",
+      "triangles": 107608,
+      "vertices": 63465,
+      "boundsMin": [
+        -105.5740966796875,
+        -2.3260236048372462e-05,
+        -53.37730026245117
+      ],
+      "boundsMax": [
+        -1.7513931425128249e-06,
+        36.52009201049805,
+        53.37730026245117
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V05_carpaint",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_carpaint.V05_carpaint"
+        },
+        {
+          "slot": 1,
+          "name": "V05_chrome",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_chrome.V05_chrome"
+        },
+        {
+          "slot": 2,
+          "name": "V05_black",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_black.V05_black"
+        },
+        {
+          "slot": 3,
+          "name": "V05_white",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_white.V05_white"
+        },
+        {
+          "slot": 4,
+          "name": "V05_interior_fourth",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_interior_fourth.V05_interior_fourth"
+        },
+        {
+          "slot": 5,
+          "name": "V05_interior_second",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_interior_second.V05_interior_second"
+        },
+        {
+          "slot": 6,
+          "name": "V05_windowglass",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_windowglass.V05_windowglass"
+        }
+      ]
+    },
+    "Door_RR": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Door_RR.SM_V05_Door_RR",
+      "triangles": 106864,
+      "vertices": 63002,
+      "boundsMin": [
+        -105.5740966796875,
+        -36.520118713378906,
+        -53.37730026245117
+      ],
+      "boundsMax": [
+        -1.2288367088331142e-06,
+        -2.3260236048372462e-05,
+        53.37730026245117
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V05_chrome",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_chrome.V05_chrome"
+        },
+        {
+          "slot": 1,
+          "name": "V05_carpaint",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_carpaint.V05_carpaint"
+        },
+        {
+          "slot": 2,
+          "name": "V05_black",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_black.V05_black"
+        },
+        {
+          "slot": 3,
+          "name": "V05_white",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_white.V05_white"
+        },
+        {
+          "slot": 4,
+          "name": "V05_interior_fourth",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_interior_fourth.V05_interior_fourth"
+        },
+        {
+          "slot": 5,
+          "name": "V05_interior_second",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_interior_second.V05_interior_second"
+        },
+        {
+          "slot": 6,
+          "name": "V05_windowglass",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_windowglass.V05_windowglass"
+        }
+      ]
+    },
+    "Hood": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Hood.SM_V05_Hood",
+      "triangles": 6480,
+      "vertices": 3550,
+      "boundsMin": [
+        -1.4429602742893621e-05,
+        -74.12364196777344,
+        -26.71681022644043
+      ],
+      "boundsMax": [
+        147.65530395507812,
+        74.12364196777344,
+        0.0
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V05_carpaint",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_carpaint.V05_carpaint"
+        }
+      ]
+    },
+    "Trunk": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Trunk.SM_V05_Trunk",
+      "triangles": 27600,
+      "vertices": 16019,
+      "boundsMin": [
+        -67.77249908447266,
+        -63.61249542236328,
+        -42.36329650878906
+      ],
+      "boundsMax": [
+        4.42041425685602e-07,
+        63.61249542236328,
+        0.0
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V05_chrome",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_chrome.V05_chrome"
+        },
+        {
+          "slot": 1,
+          "name": "V05_carpaint",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_carpaint.V05_carpaint"
+        },
+        {
+          "slot": 2,
+          "name": "V05_black",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_black.V05_black"
+        }
+      ]
+    },
+    "SteeringWheel": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_SteeringWheel.SM_V05_SteeringWheel",
+      "triangles": 141479,
+      "vertices": 86584,
+      "boundsMin": [
+        -22.99765396118164,
+        -21.388601303100586,
+        -21.44234848022461
+      ],
+      "boundsMax": [
+        22.997648239135742,
+        21.38859748840332,
+        21.442354202270508
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V05_chrome",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_chrome.V05_chrome"
+        },
+        {
+          "slot": 1,
+          "name": "V05_black",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_black.V05_black"
+        },
+        {
+          "slot": 2,
+          "name": "V05_white",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_white.V05_white"
+        },
+        {
+          "slot": 3,
+          "name": "V05_interior_third",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_interior_third.V05_interior_third"
+        }
+      ]
+    },
+    "Wheel_FL": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Wheel_FL.SM_V05_Wheel_FL",
+      "triangles": 33936,
+      "vertices": 33711,
+      "boundsMin": [
+        -34.896202087402344,
+        -14.628911018371582,
+        -34.89619827270508
+      ],
+      "boundsMax": [
+        34.896202087402344,
+        14.62890338897705,
+        34.89619827270508
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V05_brakedisk",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_brakedisk.V05_brakedisk"
+        },
+        {
+          "slot": 1,
+          "name": "V05_black",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_black.V05_black"
+        },
+        {
+          "slot": 2,
+          "name": "V05_rim",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_rim.V05_rim"
+        },
+        {
+          "slot": 3,
+          "name": "V05_chrome",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_chrome.V05_chrome"
+        },
+        {
+          "slot": 4,
+          "name": "V05_tire",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_tire.V05_tire"
+        }
+      ]
+    },
+    "Wheel_FR": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Wheel_FR.SM_V05_Wheel_FR",
+      "triangles": 33936,
+      "vertices": 33641,
+      "boundsMin": [
+        -34.89619827270508,
+        -14.628911018371582,
+        -34.89619827270508
+      ],
+      "boundsMax": [
+        34.896202087402344,
+        14.628897666931152,
+        34.89619827270508
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V05_brakedisk",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_brakedisk.V05_brakedisk"
+        },
+        {
+          "slot": 1,
+          "name": "V05_black",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_black.V05_black"
+        },
+        {
+          "slot": 2,
+          "name": "V05_chrome",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_chrome.V05_chrome"
+        },
+        {
+          "slot": 3,
+          "name": "V05_rim",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_rim.V05_rim"
+        },
+        {
+          "slot": 4,
+          "name": "V05_tire",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_tire.V05_tire"
+        }
+      ]
+    },
+    "Wheel_RL": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Wheel_RL.SM_V05_Wheel_RL",
+      "triangles": 37176,
+      "vertices": 35407,
+      "boundsMin": [
+        -167.93234252929688,
+        -14.628936767578125,
+        -34.896148681640625
+      ],
+      "boundsMax": [
+        167.93235778808594,
+        14.628878593444824,
+        34.896148681640625
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V05_black",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_black.V05_black"
+        },
+        {
+          "slot": 1,
+          "name": "V05_brakedisk",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_brakedisk.V05_brakedisk"
+        },
+        {
+          "slot": 2,
+          "name": "V05_rim",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_rim.V05_rim"
+        },
+        {
+          "slot": 3,
+          "name": "V05_chrome",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_chrome.V05_chrome"
+        },
+        {
+          "slot": 4,
+          "name": "V05_tire",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_tire.V05_tire"
+        }
+      ]
+    },
+    "Wheel_RR": {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Wheel_RR.SM_V05_Wheel_RR",
+      "triangles": 37176,
+      "vertices": 35336,
+      "boundsMin": [
+        -167.93234252929688,
+        -14.628937721252441,
+        -34.89619827270508
+      ],
+      "boundsMax": [
+        167.93235778808594,
+        14.628870964050293,
+        34.89619827270508
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V05_black",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_black.V05_black"
+        },
+        {
+          "slot": 1,
+          "name": "V05_brakedisk",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_brakedisk.V05_brakedisk"
+        },
+        {
+          "slot": 2,
+          "name": "V05_rim",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_rim.V05_rim"
+        },
+        {
+          "slot": 3,
+          "name": "V05_chrome",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_chrome.V05_chrome"
+        },
+        {
+          "slot": 4,
+          "name": "V05_tire",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/V05_tire.V05_tire"
+        }
+      ]
+    }
+  },
+  "lods": {
+    "Body": {
+      "LOD1": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Body_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Body_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Door_FL": {
+      "LOD1": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Door_FL_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Door_FL_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Door_FR": {
+      "LOD1": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Door_FR_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Door_FR_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Door_RL": {
+      "LOD1": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Door_RL_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Door_RL_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Door_RR": {
+      "LOD1": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Door_RR_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Door_RR_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Hood": {
+      "LOD1": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Hood_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Hood_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Trunk": {
+      "LOD1": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Trunk_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Trunk_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "SteeringWheel": {
+      "LOD1": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_SteeringWheel_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_SteeringWheel_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Wheel_FL": {
+      "LOD1": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Wheel_FL_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Wheel_FL_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Wheel_FR": {
+      "LOD1": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Wheel_FR_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Wheel_FR_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Wheel_RL": {
+      "LOD1": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Wheel_RL_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Wheel_RL_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    },
+    "Wheel_RR": {
+      "LOD1": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Wheel_RR_LOD1.fbx",
+        "assignedIndex": 1
+      },
+      "LOD2": {
+        "file": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\04_导出\\UnrealParts\\SM_V05_Wheel_RR_LOD2.fbx",
+        "assignedIndex": 2
+      },
+      "lodCount": 3
+    }
+  },
+  "collisionAssets": [
+    {
+      "assetPath": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Collision/SM_V05_Collision.SM_V05_Collision",
+      "triangles": 48,
+      "vertices": 96,
+      "boundsMin": [
+        -413.552490234375,
+        -93.93586730957031,
+        16.999998092651367
+      ],
+      "boundsMax": [
+        89.5943374633789,
+        93.8936996459961,
+        128.0
+      ],
+      "materials": [
+        {
+          "slot": 0,
+          "name": "V05_CollisionPreview",
+          "path": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Collision/V05_CollisionPreview.V05_CollisionPreview"
+        }
+      ]
+    }
+  ],
+  "blueprint": {
+    "path": "/Game/VehicleSim/Blueprints/Vehicles/BP_Vehicle_V05.BP_Vehicle_V05",
+    "bindings": {
+      "Body": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Body.SM_V05_Body",
+      "Door_FL": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Door_FL.SM_V05_Door_FL",
+      "Door_FR": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Door_FR.SM_V05_Door_FR",
+      "Door_RL": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Door_RL.SM_V05_Door_RL",
+      "Door_RR": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Door_RR.SM_V05_Door_RR",
+      "Hood": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Hood.SM_V05_Hood",
+      "Trunk": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Trunk.SM_V05_Trunk",
+      "SteeringWheel": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_SteeringWheel.SM_V05_SteeringWheel",
+      "Wheel_FL": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Wheel_FL.SM_V05_Wheel_FL",
+      "Wheel_FR": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Wheel_FR.SM_V05_Wheel_FR",
+      "Wheel_RL": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Wheel_RL.SM_V05_Wheel_RL",
+      "Wheel_RR": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Meshes/SM_V05_Wheel_RR.SM_V05_Wheel_RR"
+    },
+    "vehicleProfile": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V05.DA_VehicleProfile_V05"
+  },
+  "profile": {
+    "asset": "/Game/VehicleSim/Data/Vehicles/DA_VehicleProfile_V05.DA_VehicleProfile_V05",
+    "physics": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V05.DA_VehiclePhysics_V05",
+    "assetId": "V05",
+    "displayName": "2004 Maserati Quattroporte (M139)",
+    "vehicleClass": "SportsCar",
+    "owner": "B",
+    "physicsStatus": "PROVISIONAL_PENDING_C_TUNING"
+  },
+  "warnings": [],
+  "status": "PASS"
+}

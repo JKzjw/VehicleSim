@@ -1,0 +1,698 @@
+{
+  "status": "PASS",
+  "materialCount": 23,
+  "materials": [
+    {
+      "sourceMaterial": "V05_LicPlate_black",
+      "sourceMaterialName": "LicPlate_black",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_LicPlate_black.MI_V05_LicPlate_black",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "baseColor": [
+        0.019600000232458115,
+        0.019600000232458115,
+        0.019600000232458115,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_LicPlate_blue",
+      "sourceMaterialName": "LicPlate_blue",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_LicPlate_blue.MI_V05_LicPlate_blue",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "baseColor": [
+        0.12549999356269836,
+        0.12549999356269836,
+        0.6078000068664551,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_LicPlate_white",
+      "sourceMaterialName": "LicPlate_white",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_LicPlate_white.MI_V05_LicPlate_white",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "baseColor": [
+        0.980400025844574,
+        0.980400025844574,
+        0.980400025844574,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_LicPlate_yellow",
+      "sourceMaterialName": "LicPlate_yellow",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_LicPlate_yellow.MI_V05_LicPlate_yellow",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "baseColor": [
+        0.8823999762535095,
+        0.7098000049591064,
+        0.023499999195337296,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_black",
+      "sourceMaterialName": "black",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_black.MI_V05_black",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "baseColor": [
+        0.07840000092983246,
+        0.07840000092983246,
+        0.07840000092983246,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_blue",
+      "sourceMaterialName": "blue",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_blue.MI_V05_blue",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "baseColor": [
+        0.1412000060081482,
+        0.1412000060081482,
+        0.5372999906539917,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_brakedisk",
+      "sourceMaterialName": "brakedisk",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_brakedisk.MI_V05_brakedisk",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "baseColor": [
+        0.49410000443458557,
+        0.49410000443458557,
+        0.49410000443458557,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_carpaint",
+      "sourceMaterialName": "carpaint",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_carpaint.MI_V05_carpaint",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "baseColor": [
+        0.011800000444054604,
+        0.015699999406933784,
+        0.06270000338554382,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_chrome",
+      "sourceMaterialName": "chrome",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_chrome.MI_V05_chrome",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "baseColor": [
+        0.5372999906539917,
+        0.5372999906539917,
+        0.5372999906539917,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_clearglass",
+      "sourceMaterialName": "clearglass",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_clearglass.MI_V05_clearglass",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "baseColor": [
+        0.5879999995231628,
+        0.5879999995231628,
+        0.5879999995231628,
+        0.20000000298023224
+      ]
+    },
+    {
+      "sourceMaterial": "V05_gray",
+      "sourceMaterialName": "gray",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_gray.MI_V05_gray",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "baseColor": [
+        0.5372999906539917,
+        0.5372999906539917,
+        0.5372999906539917,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_green",
+      "sourceMaterialName": "green",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_green.MI_V05_green",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "baseColor": [
+        0.1412000060081482,
+        0.5019999742507935,
+        0.28630000352859497,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_interior_fourth",
+      "sourceMaterialName": "interior_fourth",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_interior_fourth.MI_V05_interior_fourth",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "baseColor": [
+        0.5724999904632568,
+        0.3686000108718872,
+        0.2353000044822693,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_interior_second",
+      "sourceMaterialName": "interior_second",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_interior_second.MI_V05_interior_second",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "baseColor": [
+        0.22750000655651093,
+        0.04309999942779541,
+        0.019600000232458115,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_interior_third",
+      "sourceMaterialName": "interior_third",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_interior_third.MI_V05_interior_third",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleInterior.MM_VehicleInterior",
+      "baseColor": [
+        0.10589999705553055,
+        0.10589999705553055,
+        0.10589999705553055,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_mirror",
+      "sourceMaterialName": "mirror",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_mirror.MI_V05_mirror",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "baseColor": [
+        0.4666999876499176,
+        0.5372999906539917,
+        0.5254999995231628,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_orangeglass",
+      "sourceMaterialName": "orangeglass",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_orangeglass.MI_V05_orangeglass",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "baseColor": [
+        0.7372999787330627,
+        0.29409998655319214,
+        0.004999999888241291,
+        0.30000001192092896
+      ]
+    },
+    {
+      "sourceMaterial": "V05_red",
+      "sourceMaterialName": "red",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_red.MI_V05_red",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "baseColor": [
+        0.666700005531311,
+        0.004999999888241291,
+        0.004999999888241291,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_redglass",
+      "sourceMaterialName": "redglass",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_redglass.MI_V05_redglass",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "baseColor": [
+        0.43140000104904175,
+        0.0471000000834465,
+        0.0471000000834465,
+        0.30000001192092896
+      ]
+    },
+    {
+      "sourceMaterial": "V05_rim",
+      "sourceMaterialName": "rim",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_rim.MI_V05_rim",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleMetal.MM_VehicleMetal",
+      "baseColor": [
+        0.6783999800682068,
+        0.6783999800682068,
+        0.6783999800682068,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_tire",
+      "sourceMaterialName": "tire",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_tire.MI_V05_tire",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleRubber.MM_VehicleRubber",
+      "baseColor": [
+        0.10589999705553055,
+        0.10589999705553055,
+        0.10589999705553055,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_white",
+      "sourceMaterialName": "white",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_white.MI_V05_white",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehiclePaint.MM_VehiclePaint",
+      "baseColor": [
+        0.9412000179290771,
+        0.9412000179290771,
+        0.9412000179290771,
+        1.0
+      ]
+    },
+    {
+      "sourceMaterial": "V05_windowglass",
+      "sourceMaterialName": "windowglass",
+      "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_windowglass.MI_V05_windowglass",
+      "parent": "/Game/VehicleSim/Art/Materials/MM_VehicleGlass.MM_VehicleGlass",
+      "baseColor": [
+        0.0706000030040741,
+        0.13330000638961792,
+        0.1137000024318695,
+        0.30000001192092896
+      ]
+    }
+  ],
+  "bindings": {
+    "Body": [
+      {
+        "slot": 0,
+        "sourceMaterial": "V05_black",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_black.MI_V05_black"
+      },
+      {
+        "slot": 1,
+        "sourceMaterial": "V05_carpaint",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_carpaint.MI_V05_carpaint"
+      },
+      {
+        "slot": 2,
+        "sourceMaterial": "V05_chrome",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_chrome.MI_V05_chrome"
+      },
+      {
+        "slot": 3,
+        "sourceMaterial": "V05_interior_third",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_interior_third.MI_V05_interior_third"
+      },
+      {
+        "slot": 4,
+        "sourceMaterial": "V05_white",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_white.MI_V05_white"
+      },
+      {
+        "slot": 5,
+        "sourceMaterial": "V05_interior_fourth",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_interior_fourth.MI_V05_interior_fourth"
+      },
+      {
+        "slot": 6,
+        "sourceMaterial": "V05_red",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_red.MI_V05_red"
+      },
+      {
+        "slot": 7,
+        "sourceMaterial": "V05_clearglass",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_clearglass.MI_V05_clearglass"
+      },
+      {
+        "slot": 8,
+        "sourceMaterial": "V05_interior_second",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_interior_second.MI_V05_interior_second"
+      },
+      {
+        "slot": 9,
+        "sourceMaterial": "V05_gray",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_gray.MI_V05_gray"
+      },
+      {
+        "slot": 10,
+        "sourceMaterial": "V05_blue",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_blue.MI_V05_blue"
+      },
+      {
+        "slot": 11,
+        "sourceMaterial": "V05_green",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_green.MI_V05_green"
+      },
+      {
+        "slot": 12,
+        "sourceMaterial": "V05_mirror",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_mirror.MI_V05_mirror"
+      },
+      {
+        "slot": 13,
+        "sourceMaterial": "V05_orangeglass",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_orangeglass.MI_V05_orangeglass"
+      },
+      {
+        "slot": 14,
+        "sourceMaterial": "V05_redglass",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_redglass.MI_V05_redglass"
+      },
+      {
+        "slot": 15,
+        "sourceMaterial": "V05_LicPlate_white",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_LicPlate_white.MI_V05_LicPlate_white"
+      },
+      {
+        "slot": 16,
+        "sourceMaterial": "V05_LicPlate_black",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_LicPlate_black.MI_V05_LicPlate_black"
+      },
+      {
+        "slot": 17,
+        "sourceMaterial": "V05_LicPlate_blue",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_LicPlate_blue.MI_V05_LicPlate_blue"
+      },
+      {
+        "slot": 18,
+        "sourceMaterial": "V05_LicPlate_yellow",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_LicPlate_yellow.MI_V05_LicPlate_yellow"
+      },
+      {
+        "slot": 19,
+        "sourceMaterial": "V05_windowglass",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_windowglass.MI_V05_windowglass"
+      }
+    ],
+    "Door_FL": [
+      {
+        "slot": 0,
+        "sourceMaterial": "V05_carpaint",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_carpaint.MI_V05_carpaint"
+      },
+      {
+        "slot": 1,
+        "sourceMaterial": "V05_chrome",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_chrome.MI_V05_chrome"
+      },
+      {
+        "slot": 2,
+        "sourceMaterial": "V05_black",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_black.MI_V05_black"
+      },
+      {
+        "slot": 3,
+        "sourceMaterial": "V05_white",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_white.MI_V05_white"
+      },
+      {
+        "slot": 4,
+        "sourceMaterial": "V05_interior_fourth",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_interior_fourth.MI_V05_interior_fourth"
+      },
+      {
+        "slot": 5,
+        "sourceMaterial": "V05_interior_second",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_interior_second.MI_V05_interior_second"
+      },
+      {
+        "slot": 6,
+        "sourceMaterial": "V05_mirror",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_mirror.MI_V05_mirror"
+      },
+      {
+        "slot": 7,
+        "sourceMaterial": "V05_windowglass",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_windowglass.MI_V05_windowglass"
+      }
+    ],
+    "Door_FR": [
+      {
+        "slot": 0,
+        "sourceMaterial": "V05_carpaint",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_carpaint.MI_V05_carpaint"
+      },
+      {
+        "slot": 1,
+        "sourceMaterial": "V05_chrome",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_chrome.MI_V05_chrome"
+      },
+      {
+        "slot": 2,
+        "sourceMaterial": "V05_black",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_black.MI_V05_black"
+      },
+      {
+        "slot": 3,
+        "sourceMaterial": "V05_white",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_white.MI_V05_white"
+      },
+      {
+        "slot": 4,
+        "sourceMaterial": "V05_interior_fourth",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_interior_fourth.MI_V05_interior_fourth"
+      },
+      {
+        "slot": 5,
+        "sourceMaterial": "V05_interior_second",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_interior_second.MI_V05_interior_second"
+      },
+      {
+        "slot": 6,
+        "sourceMaterial": "V05_mirror",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_mirror.MI_V05_mirror"
+      },
+      {
+        "slot": 7,
+        "sourceMaterial": "V05_windowglass",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_windowglass.MI_V05_windowglass"
+      }
+    ],
+    "Door_RL": [
+      {
+        "slot": 0,
+        "sourceMaterial": "V05_carpaint",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_carpaint.MI_V05_carpaint"
+      },
+      {
+        "slot": 1,
+        "sourceMaterial": "V05_chrome",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_chrome.MI_V05_chrome"
+      },
+      {
+        "slot": 2,
+        "sourceMaterial": "V05_black",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_black.MI_V05_black"
+      },
+      {
+        "slot": 3,
+        "sourceMaterial": "V05_white",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_white.MI_V05_white"
+      },
+      {
+        "slot": 4,
+        "sourceMaterial": "V05_interior_fourth",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_interior_fourth.MI_V05_interior_fourth"
+      },
+      {
+        "slot": 5,
+        "sourceMaterial": "V05_interior_second",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_interior_second.MI_V05_interior_second"
+      },
+      {
+        "slot": 6,
+        "sourceMaterial": "V05_windowglass",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_windowglass.MI_V05_windowglass"
+      }
+    ],
+    "Door_RR": [
+      {
+        "slot": 0,
+        "sourceMaterial": "V05_chrome",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_chrome.MI_V05_chrome"
+      },
+      {
+        "slot": 1,
+        "sourceMaterial": "V05_carpaint",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_carpaint.MI_V05_carpaint"
+      },
+      {
+        "slot": 2,
+        "sourceMaterial": "V05_black",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_black.MI_V05_black"
+      },
+      {
+        "slot": 3,
+        "sourceMaterial": "V05_white",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_white.MI_V05_white"
+      },
+      {
+        "slot": 4,
+        "sourceMaterial": "V05_interior_fourth",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_interior_fourth.MI_V05_interior_fourth"
+      },
+      {
+        "slot": 5,
+        "sourceMaterial": "V05_interior_second",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_interior_second.MI_V05_interior_second"
+      },
+      {
+        "slot": 6,
+        "sourceMaterial": "V05_windowglass",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_windowglass.MI_V05_windowglass"
+      }
+    ],
+    "Hood": [
+      {
+        "slot": 0,
+        "sourceMaterial": "V05_carpaint",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_carpaint.MI_V05_carpaint"
+      }
+    ],
+    "Trunk": [
+      {
+        "slot": 0,
+        "sourceMaterial": "V05_chrome",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_chrome.MI_V05_chrome"
+      },
+      {
+        "slot": 1,
+        "sourceMaterial": "V05_carpaint",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_carpaint.MI_V05_carpaint"
+      },
+      {
+        "slot": 2,
+        "sourceMaterial": "V05_black",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_black.MI_V05_black"
+      }
+    ],
+    "SteeringWheel": [
+      {
+        "slot": 0,
+        "sourceMaterial": "V05_chrome",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_chrome.MI_V05_chrome"
+      },
+      {
+        "slot": 1,
+        "sourceMaterial": "V05_black",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_black.MI_V05_black"
+      },
+      {
+        "slot": 2,
+        "sourceMaterial": "V05_white",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_white.MI_V05_white"
+      },
+      {
+        "slot": 3,
+        "sourceMaterial": "V05_interior_third",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_interior_third.MI_V05_interior_third"
+      }
+    ],
+    "Wheel_FL": [
+      {
+        "slot": 0,
+        "sourceMaterial": "V05_brakedisk",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_brakedisk.MI_V05_brakedisk"
+      },
+      {
+        "slot": 1,
+        "sourceMaterial": "V05_black",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_black.MI_V05_black"
+      },
+      {
+        "slot": 2,
+        "sourceMaterial": "V05_rim",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_rim.MI_V05_rim"
+      },
+      {
+        "slot": 3,
+        "sourceMaterial": "V05_chrome",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_chrome.MI_V05_chrome"
+      },
+      {
+        "slot": 4,
+        "sourceMaterial": "V05_tire",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_tire.MI_V05_tire"
+      }
+    ],
+    "Wheel_FR": [
+      {
+        "slot": 0,
+        "sourceMaterial": "V05_brakedisk",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_brakedisk.MI_V05_brakedisk"
+      },
+      {
+        "slot": 1,
+        "sourceMaterial": "V05_black",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_black.MI_V05_black"
+      },
+      {
+        "slot": 2,
+        "sourceMaterial": "V05_chrome",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_chrome.MI_V05_chrome"
+      },
+      {
+        "slot": 3,
+        "sourceMaterial": "V05_rim",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_rim.MI_V05_rim"
+      },
+      {
+        "slot": 4,
+        "sourceMaterial": "V05_tire",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_tire.MI_V05_tire"
+      }
+    ],
+    "Wheel_RL": [
+      {
+        "slot": 0,
+        "sourceMaterial": "V05_black",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_black.MI_V05_black"
+      },
+      {
+        "slot": 1,
+        "sourceMaterial": "V05_brakedisk",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_brakedisk.MI_V05_brakedisk"
+      },
+      {
+        "slot": 2,
+        "sourceMaterial": "V05_rim",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_rim.MI_V05_rim"
+      },
+      {
+        "slot": 3,
+        "sourceMaterial": "V05_chrome",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_chrome.MI_V05_chrome"
+      },
+      {
+        "slot": 4,
+        "sourceMaterial": "V05_tire",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_tire.MI_V05_tire"
+      }
+    ],
+    "Wheel_RR": [
+      {
+        "slot": 0,
+        "sourceMaterial": "V05_black",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_black.MI_V05_black"
+      },
+      {
+        "slot": 1,
+        "sourceMaterial": "V05_brakedisk",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_brakedisk.MI_V05_brakedisk"
+      },
+      {
+        "slot": 2,
+        "sourceMaterial": "V05_rim",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_rim.MI_V05_rim"
+      },
+      {
+        "slot": 3,
+        "sourceMaterial": "V05_chrome",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_chrome.MI_V05_chrome"
+      },
+      {
+        "slot": 4,
+        "sourceMaterial": "V05_tire",
+        "instance": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_tire.MI_V05_tire"
+      }
+    ]
+  }
+}

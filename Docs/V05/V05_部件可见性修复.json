@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "visibility": {
+    "Trunk": true,
+    "SteeringWheel": true,
+    "Wheel_FL": true,
+    "Wheel_FR": true,
+    "Wheel_RL": true,
+    "Wheel_RR": true,
+    "Hood": true,
+    "Body": true,
+    "Door_FL": true,
+    "Door_RR": true,
+    "Door_RL": true,
+    "Door_FR": true
+  },
+  "collisionMaterial": "/Game/VehicleSim/Art/Vehicles/V05_SportsCar/Materials/MI_V05_CollisionPreview.MI_V05_CollisionPreview",
+  "collisionMaterialAssigned": true
+}

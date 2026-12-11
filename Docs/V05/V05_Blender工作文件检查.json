@@ -1,0 +1,238 @@
+{
+  "assetId": "V05",
+  "status": "BLENDER_WORKFILE_CREATED",
+  "model": "2004 Maserati Quattroporte (M139)",
+  "source": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\01_源模型\\V05_Maserati_Quattroporte_M139_2026-12-11\\V05_Maserati.obj",
+  "fallbackGlb": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\01_源模型\\V05_Maserati_Quattroporte_M139_2026-12-11\\V05_Maserati_fallback.glb",
+  "sourceScaleCorrection": 0.01,
+  "sourceFrontAxis": "-Y",
+  "root": {
+    "name": "V05_Root",
+    "location": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "origin": "ground_center_between_front_wheels"
+  },
+  "bounds": {
+    "minimum": [
+      -0.998882,
+      -0.895943,
+      0.0
+    ],
+    "maximum": [
+      0.999304,
+      4.135525,
+      1.533799
+    ],
+    "dimensions": [
+      1.998186,
+      5.031468,
+      1.533799
+    ]
+  },
+  "parts": {
+    "V05_Body": {
+      "control": "V05_Body",
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivotRole": "static",
+      "triangles": 2513715,
+      "materialSlots": 20
+    },
+    "V05_Door_FL": {
+      "control": "V05_Door_FL",
+      "pivot": [
+        0.999303,
+        0.729728,
+        0.859022
+      ],
+      "pivotRole": "hinge",
+      "triangles": 121792,
+      "materialSlots": 8
+    },
+    "V05_Door_FR": {
+      "control": "V05_Door_FR",
+      "pivot": [
+        -0.998883,
+        0.729728,
+        0.859022
+      ],
+      "pivotRole": "hinge",
+      "triangles": 112688,
+      "materialSlots": 8
+    },
+    "V05_Door_RL": {
+      "control": "V05_Door_RL",
+      "pivot": [
+        0.922258,
+        1.802168,
+        0.861687
+      ],
+      "pivotRole": "hinge",
+      "triangles": 107608,
+      "materialSlots": 7
+    },
+    "V05_Door_RR": {
+      "control": "V05_Door_RR",
+      "pivot": [
+        -0.921838,
+        1.802168,
+        0.861687
+      ],
+      "pivotRole": "hinge",
+      "triangles": 106864,
+      "materialSlots": 7
+    },
+    "V05_Hood": {
+      "control": "V05_Hood",
+      "pivot": [
+        0.00021,
+        0.712192,
+        1.008375
+      ],
+      "pivotRole": "hinge",
+      "triangles": 6480,
+      "materialSlots": 1
+    },
+    "V05_Trunk": {
+      "control": "V05_Trunk",
+      "pivot": [
+        0.000211,
+        3.410254,
+        1.117183
+      ],
+      "pivotRole": "hinge",
+      "triangles": 27600,
+      "materialSlots": 3
+    },
+    "V05_SteeringWheel": {
+      "control": "V05_SteeringWheel",
+      "pivot": [
+        0.395621,
+        1.09087,
+        0.905156
+      ],
+      "pivotRole": "rotate",
+      "triangles": 141479,
+      "materialSlots": 4
+    },
+    "V05_Wheel_FL": {
+      "control": "V05_Wheel_FL",
+      "pivot": [
+        0.757138,
+        -0.033089,
+        0.348962
+      ],
+      "pivotRole": "wheel_center",
+      "triangles": 33936,
+      "materialSlots": 5
+    },
+    "V05_Wheel_FR": {
+      "control": "V05_Wheel_FR",
+      "pivot": [
+        -0.756719,
+        -0.033089,
+        0.348962
+      ],
+      "pivotRole": "wheel_center",
+      "triangles": 33936,
+      "materialSlots": 5
+    },
+    "V05_Wheel_RL": {
+      "control": "V05_Wheel_RL",
+      "pivot": [
+        0.757138,
+        1.698049,
+        0.348962
+      ],
+      "pivotRole": "wheel_center",
+      "triangles": 37176,
+      "materialSlots": 5
+    },
+    "V05_Wheel_RR": {
+      "control": "V05_Wheel_RR",
+      "pivot": [
+        -0.756719,
+        1.698049,
+        0.348962
+      ],
+      "pivotRole": "wheel_center",
+      "triangles": 37176,
+      "materialSlots": 5
+    }
+  },
+  "lodTriangles": {
+    "LOD1": {
+      "SM_V05_Body_LOD1": 879768,
+      "SM_V05_Door_FL_LOD1": 42626,
+      "SM_V05_Door_FR_LOD1": 39439,
+      "SM_V05_Door_RL_LOD1": 37661,
+      "SM_V05_Door_RR_LOD1": 37402,
+      "SM_V05_Hood_LOD1": 2267,
+      "SM_V05_Trunk_LOD1": 9660,
+      "SM_V05_SteeringWheel_LOD1": 49516,
+      "SM_V05_Wheel_FL_LOD1": 11877,
+      "SM_V05_Wheel_FR_LOD1": 11876,
+      "SM_V05_Wheel_RL_LOD1": 13010,
+      "SM_V05_Wheel_RR_LOD1": 13011
+    },
+    "LOD2": {
+      "SM_V05_Body_LOD2": 201089,
+      "SM_V05_Door_FL_LOD2": 9743,
+      "SM_V05_Door_FR_LOD2": 9015,
+      "SM_V05_Door_RL_LOD2": 8608,
+      "SM_V05_Door_RR_LOD2": 8548,
+      "SM_V05_Hood_LOD2": 518,
+      "SM_V05_Trunk_LOD2": 2208,
+      "SM_V05_SteeringWheel_LOD2": 11318,
+      "SM_V05_Wheel_FL_LOD2": 2713,
+      "SM_V05_Wheel_FR_LOD2": 2713,
+      "SM_V05_Wheel_RL_LOD2": 2974,
+      "SM_V05_Wheel_RR_LOD2": 2974
+    }
+  },
+  "collisionObjects": [
+    "V05_COL_Chassis",
+    "V05_COL_Cabin",
+    "V05_COL_Front",
+    "V05_COL_Rear"
+  ],
+  "materials": [
+    "V05_LicPlate_black",
+    "V05_LicPlate_blue",
+    "V05_LicPlate_white",
+    "V05_LicPlate_yellow",
+    "V05_black",
+    "V05_blue",
+    "V05_brakedisk",
+    "V05_carpaint",
+    "V05_chrome",
+    "V05_clearglass",
+    "V05_gray",
+    "V05_green",
+    "V05_interior_fourth",
+    "V05_interior_second",
+    "V05_interior_third",
+    "V05_mirror",
+    "V05_orangeglass",
+    "V05_red",
+    "V05_redglass",
+    "V05_rim",
+    "V05_tire",
+    "V05_white",
+    "V05_windowglass"
+  ],
+  "renders": {
+    "Hero": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\05_渲染\\最终检查\\V05_Maserati_Hero.png",
+    "Front": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\05_渲染\\最终检查\\V05_Maserati_Front.png",
+    "Side": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\05_渲染\\最终检查\\V05_Maserati_Side.png",
+    "RearThreeQuarter": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\05_渲染\\最终检查\\V05_Maserati_RearThreeQuarter.png",
+    "AllOpen": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\05_渲染\\最终检查\\V05_Maserati_AllOpen.png"
+  },
+  "blend": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\02_车辆资产\\V05_跑车\\02_Blender工程\\V05_SportsCar_2026-12-11.blend"
+}

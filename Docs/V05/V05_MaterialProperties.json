@@ -1,0 +1,304 @@
+{
+  "materials": {
+    "V05_black": {
+      "sourceMaterialName": "black",
+      "baseColor": [
+        0.0784,
+        0.0784,
+        0.0784,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.959989,
+      "textures": {}
+    },
+    "V05_blue": {
+      "sourceMaterialName": "blue",
+      "baseColor": [
+        0.1412,
+        0.1412,
+        0.5373,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.959751,
+      "textures": {}
+    },
+    "V05_brakedisk": {
+      "sourceMaterialName": "brakedisk",
+      "baseColor": [
+        0.4941,
+        0.4941,
+        0.4941,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.876696,
+      "textures": {}
+    },
+    "V05_carpaint": {
+      "sourceMaterialName": "carpaint",
+      "baseColor": [
+        0.0118,
+        0.0157,
+        0.0627,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.749516,
+      "textures": {}
+    },
+    "V05_chrome": {
+      "sourceMaterialName": "chrome",
+      "baseColor": [
+        0.5373,
+        0.5373,
+        0.5373,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.78949,
+      "textures": {}
+    },
+    "V05_clearglass": {
+      "sourceMaterialName": "clearglass",
+      "baseColor": [
+        0.588,
+        0.588,
+        0.588,
+        0.2
+      ],
+      "metallic": 0.0,
+      "roughness": 0.754906,
+      "textures": {}
+    },
+    "V05_CollisionPreview": {
+      "sourceMaterialName": "V05_CollisionPreview",
+      "baseColor": [
+        0.12,
+        0.55,
+        0.18,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.55,
+      "textures": {}
+    },
+    "V05_gray": {
+      "sourceMaterialName": "gray",
+      "baseColor": [
+        0.5373,
+        0.5373,
+        0.5373,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.959751,
+      "textures": {}
+    },
+    "V05_green": {
+      "sourceMaterialName": "green",
+      "baseColor": [
+        0.1412,
+        0.502,
+        0.2863,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.959751,
+      "textures": {}
+    },
+    "V05_interior_fourth": {
+      "sourceMaterialName": "interior_fourth",
+      "baseColor": [
+        0.5725,
+        0.3686,
+        0.2353,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.935982,
+      "textures": {}
+    },
+    "V05_interior_second": {
+      "sourceMaterialName": "interior_second",
+      "baseColor": [
+        0.2275,
+        0.0431,
+        0.0196,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.935982,
+      "textures": {}
+    },
+    "V05_interior_third": {
+      "sourceMaterialName": "interior_third",
+      "baseColor": [
+        0.1059,
+        0.1059,
+        0.1059,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.935982,
+      "textures": {}
+    },
+    "V05_LicPlate_black": {
+      "sourceMaterialName": "LicPlate_black",
+      "baseColor": [
+        0.0196,
+        0.0196,
+        0.0196,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "textures": {}
+    },
+    "V05_LicPlate_blue": {
+      "sourceMaterialName": "LicPlate_blue",
+      "baseColor": [
+        0.1255,
+        0.1255,
+        0.6078,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "textures": {}
+    },
+    "V05_LicPlate_white": {
+      "sourceMaterialName": "LicPlate_white",
+      "baseColor": [
+        0.9804,
+        0.9804,
+        0.9804,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "textures": {}
+    },
+    "V05_LicPlate_yellow": {
+      "sourceMaterialName": "LicPlate_yellow",
+      "baseColor": [
+        0.8824,
+        0.7098,
+        0.0235,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "textures": {}
+    },
+    "V05_mirror": {
+      "sourceMaterialName": "mirror",
+      "baseColor": [
+        0.4667,
+        0.5373,
+        0.5255,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.971548,
+      "textures": {}
+    },
+    "V05_orangeglass": {
+      "sourceMaterialName": "orangeglass",
+      "baseColor": [
+        0.7373,
+        0.2941,
+        0.0,
+        0.3
+      ],
+      "metallic": 0.0,
+      "roughness": 0.722794,
+      "textures": {}
+    },
+    "V05_red": {
+      "sourceMaterialName": "red",
+      "baseColor": [
+        0.6667,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "textures": {}
+    },
+    "V05_redglass": {
+      "sourceMaterialName": "redglass",
+      "baseColor": [
+        0.4314,
+        0.0471,
+        0.0471,
+        0.3
+      ],
+      "metallic": 0.0,
+      "roughness": 0.722794,
+      "textures": {}
+    },
+    "V05_rim": {
+      "sourceMaterialName": "rim",
+      "baseColor": [
+        0.6784,
+        0.6784,
+        0.6784,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "textures": {}
+    },
+    "V05_StudioFloor": {
+      "sourceMaterialName": "V05_StudioFloor",
+      "baseColor": [
+        0.025,
+        0.03,
+        0.04,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.45,
+      "textures": {}
+    },
+    "V05_tire": {
+      "sourceMaterialName": "tire",
+      "baseColor": [
+        0.1059,
+        0.1059,
+        0.1059,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8974,
+      "textures": {}
+    },
+    "V05_white": {
+      "sourceMaterialName": "white",
+      "baseColor": [
+        0.9412,
+        0.9412,
+        0.9412,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.959751,
+      "textures": {}
+    },
+    "V05_windowglass": {
+      "sourceMaterialName": "windowglass",
+      "baseColor": [
+        0.0706,
+        0.1333,
+        0.1137,
+        0.3
+      ],
+      "metallic": 0.0,
+      "roughness": 0.722794,
+      "textures": {}
+    }
+  }
+}
