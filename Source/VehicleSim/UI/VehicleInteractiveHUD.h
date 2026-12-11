@@ -46,7 +46,9 @@ private:
 		bool bEnabled);
 	void SelectVehicle(FName VehicleId);
 	void RefreshHUD();
+	void RefreshSceneButtons();
 	void RefreshVehicleButtons();
+	FString GetSceneDisplayName(FName SceneId) const;
 	FString GetVehicleDisplayName(FName VehicleId) const;
 	FString GetPartState(EVehiclePartId PartId) const;
 
@@ -120,6 +122,9 @@ private:
 
 	UPROPERTY(Transient)
 	TMap<FName, TObjectPtr<UButton>> VehicleButtons;
+
+	UPROPERTY(Transient)
+	TMap<FName, TObjectPtr<UButton>> SceneButtons;
 
 	FName SelectedVehicleId = TEXT("V02");
 	float RefreshElapsedSeconds = 0.0f;

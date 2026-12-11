@@ -151,44 +151,29 @@ void UVehicleInteractiveHUD::BuildLayout()
 
 	LeftContent->AddChildToVerticalBox(
 		MakeText(TEXT("SCENE"), 11, SecondaryText, true));
-	UButton* SceneS01Button = AddButton(
-		LeftContent,
-		TEXT("S01 Basement Garage  [READY]"),
-		ButtonColor,
-		true);
-	SceneS01Button->OnClicked.AddDynamic(
+	SceneButtons.Add(TEXT("S01"), AddButton(
+		LeftContent, TEXT("S01 Basement Garage"), ButtonColor, false));
+	SceneButtons.Add(TEXT("S02"), AddButton(
+		LeftContent, TEXT("S02 London City Road"), ButtonColor, false));
+	SceneButtons.Add(TEXT("S03"), AddButton(
+		LeftContent, TEXT("S03 Indoor Showroom"), ButtonColor, false));
+	SceneButtons.Add(TEXT("S04"), AddButton(
+		LeftContent, TEXT("S04 Bridge"), ButtonColor, false));
+	SceneButtons.Add(TEXT("S05"), AddButton(
+		LeftContent, TEXT("S05 Test Track"), ButtonColor, false));
+	SceneButtons[TEXT("S01")]->OnClicked.AddDynamic(
 		this,
 		&UVehicleInteractiveHUD::HandleSceneS01Clicked);
-	UButton* SceneS02Button = AddButton(
-		LeftContent,
-		TEXT("S02 London City Road  [READY]"),
-		ButtonColor,
-		true);
-	SceneS02Button->OnClicked.AddDynamic(
+	SceneButtons[TEXT("S02")]->OnClicked.AddDynamic(
 		this,
 		&UVehicleInteractiveHUD::HandleSceneS02Clicked);
-	UButton* SceneButton = AddButton(
-		LeftContent,
-		TEXT("S03 Indoor Showroom  [READY]"),
-		ButtonColor,
-		true);
-	SceneButton->OnClicked.AddDynamic(
+	SceneButtons[TEXT("S03")]->OnClicked.AddDynamic(
 		this,
 		&UVehicleInteractiveHUD::HandleSceneS03Clicked);
-	UButton* SceneS04Button = AddButton(
-		LeftContent,
-		TEXT("S04 Bridge  [READY]"),
-		ButtonColor,
-		true);
-	SceneS04Button->OnClicked.AddDynamic(
+	SceneButtons[TEXT("S04")]->OnClicked.AddDynamic(
 		this,
 		&UVehicleInteractiveHUD::HandleSceneS04Clicked);
-	UButton* SceneS05Button = AddButton(
-		LeftContent,
-		TEXT("S05 Test Track  [READY]"),
-		ButtonColor,
-		true);
-	SceneS05Button->OnClicked.AddDynamic(
+	SceneButtons[TEXT("S05")]->OnClicked.AddDynamic(
 		this,
 		&UVehicleInteractiveHUD::HandleSceneS05Clicked);
 	LeftContent->AddChildToVerticalBox(
@@ -242,7 +227,7 @@ void UVehicleInteractiveHUD::BuildLayout()
 	LeftContent->AddChildToVerticalBox(ActiveRosterText);
 
 	UButton* SingleButton = AddButton(
-		LeftContent, TEXT("Use Selected"), ButtonColor, true);
+		LeftContent, TEXT("Switch To Selected Vehicle"), ButtonColor, true);
 	SingleButton->OnClicked.AddDynamic(
 		this, &UVehicleInteractiveHUD::HandleUseSingleClicked);
 	UButton* AddButtonWidget = AddButton(
@@ -310,7 +295,7 @@ void UVehicleInteractiveHUD::BuildLayout()
 		true);
 	BottomContent->AddChildToVerticalBox(TelemetryText);
 	BottomContent->AddChildToVerticalBox(MakeText(
-		TEXT("Click a vehicle, then Use Selected or Add To Scene. Multiple vehicles can share the scene."),
+		TEXT("Select a vehicle, then Switch To Selected Vehicle or Add To Scene."),
 		10,
 		SecondaryText));
 }
@@ -334,6 +319,16 @@ FString UVehicleInteractiveHUD::GetVehicleDisplayName(FName VehicleId) const
 	if (VehicleId == TEXT("V09")) return TEXT("V09 Offroad SUV");
 	if (VehicleId == TEXT("V10")) return TEXT("V10 Van");
 	return VehicleId.ToString();
+}
+
+FString UVehicleInteractiveHUD::GetSceneDisplayName(FName SceneId) const
+{
+	if (SceneId == TEXT("S01")) return TEXT("S01 Basement Garage");
+	if (SceneId == TEXT("S02")) return TEXT("S02 London City Road");
+	if (SceneId == TEXT("S03")) return TEXT("S03 Indoor Showroom");
+	if (SceneId == TEXT("S04")) return TEXT("S04 Bridge");
+	if (SceneId == TEXT("S05")) return TEXT("S05 Test Track");
+	return SceneId.ToString();
 }
 
 FString UVehicleInteractiveHUD::GetPartState(EVehiclePartId PartId) const
@@ -398,7 +393,34 @@ void UVehicleInteractiveHUD::RefreshHUD()
 			*GetPartState(EVehiclePartId::Hood),
 			*GetPartState(EVehiclePartId::Trunk))));
 	}
+	RefreshSceneButtons();
 	RefreshVehicleButtons();
+}
+
+void UVehicleInteractiveHUD::RefreshSceneButtons()
+{
+	for (const TPair<FName, TObjectPtr<UButton>>& Entry : SceneButtons)
+	{
+		UButton* Button = Entry.Value;
+		if (!Button)
+		{
+			continue;
+		}
+		const bool bAvailable = DemoController
+			&& DemoController->IsSceneAvailable(Entry.Key);
+		Button->SetIsEnabled(bAvailable);
+		Button->SetBackgroundColor(
+			bAvailable ? ButtonColor : ButtonDisabled);
+		if (UTextBlock* Label = Cast<UTextBlock>(Button->GetChildAt(0)))
+		{
+			Label->SetText(FText::FromString(FString::Printf(
+				TEXT("%s [%s]"),
+				*GetSceneDisplayName(Entry.Key),
+				bAvailable ? TEXT("READY") : TEXT("LOCKED"))));
+			Label->SetColorAndOpacity(FSlateColor(
+				bAvailable ? PrimaryText : DisabledText));
+		}
+	}
 }
 
 void UVehicleInteractiveHUD::RefreshVehicleButtons()
