@@ -510,25 +510,26 @@ void UVehicleChaosPhysicsComponent::ApplyDriveInput(
 	float Steering,
 	bool bHandbrake)
 {
-	Throttle = FMath::Clamp(Throttle, -1.0f, 1.0f);
-	SetThrottleInput(Throttle);
+	const float RequestedThrottle = FMath::Clamp(Throttle, -1.0f, 1.0f);
+	SetThrottleInput(FMath::Abs(RequestedThrottle));
 	SetBrakeInput(FMath::Clamp(Brake, 0.0f, 1.0f));
 	SetSteeringInput(FMath::Clamp(Steering, -1.0f, 1.0f));
 	SetHandbrakeInput(bHandbrake);
 
 	const bool bHasActiveInput =
-		FMath::Abs(Throttle) > KINDA_SMALL_NUMBER
+		FMath::Abs(RequestedThrottle) > KINDA_SMALL_NUMBER
 		|| Brake > KINDA_SMALL_NUMBER
 		|| FMath::Abs(Steering) > KINDA_SMALL_NUMBER
 		|| bHandbrake;
 	if (bHasActiveInput)
 	{
-		if (FMath::Abs(Throttle) > KINDA_SMALL_NUMBER
+		if (FMath::Abs(RequestedThrottle) > KINDA_SMALL_NUMBER
 			&& !FParse::Param(
 				FCommandLine::Get(),
 				TEXT("CPhysicsLegacyWheelTuning")))
 		{
-			EnsureDriveGearEngaged(Throttle > 0.0f ? 1 : -1);
+			EnsureDriveGearEngaged(
+				RequestedThrottle > 0.0f ? 1 : -1);
 		}
 		if (UPrimitiveComponent* Primitive = GetOwner()
 			? Cast<UPrimitiveComponent>(GetOwner()->GetRootComponent())

@@ -188,14 +188,6 @@ void AVehicleV04HeadOnRunner::BeginPlay()
 	bVisualizationMode = FParse::Param(
 		FCommandLine::Get(),
 		TEXT("VisualizeCHeadOnAcceptance"));
-	FString ConfiguredSceneId;
-	FParse::Value(
-		FCommandLine::Get(),
-		TEXT("CSceneId="),
-		ConfiguredSceneId);
-	TargetSceneId = ConfiguredSceneId.IsEmpty()
-		? FName(TEXT("S03"))
-		: FName(*ConfiguredSceneId.ToUpper());
 	GetWorld()->GetTimerManager().SetTimerForNextTick(
 		this,
 		&AVehicleV04HeadOnRunner::StartScene);
