@@ -3,7 +3,9 @@
 ## 基线与范围
 
 - 基线：`feat/a-v05-maserati-integration@175efd12`
-- 修复分支：`fix/b-c-feedback-20261211`
+- 修复分支：`fix/b-c-feedback-vehicle-pivots-20261211`
+- 修复提交：`66be7f9d67eee85b4f043d3beebf43b2807b536c`
+- GitHub 仓库：`https://github.com/JKzjw/VehicleSim`
 - 责任范围：B 资产、Blueprint 组件变换、车辆 Profile 部件参数、碰撞静态网格材质和可视性。
 - 未修改：C 的驾驶、悬挂、轮胎力和 UI 参数；A 的控制代码与 Registry。
 
