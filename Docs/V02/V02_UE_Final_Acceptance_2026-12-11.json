@@ -7,6 +7,8 @@
   "engine": "Unreal Engine 5.8.4",
   "baseBranch": "feat/a-s02-accucities-integration",
   "baseCommit": "24eb75f6a4d23aab4214b5790b62a7287952b025",
+  "integrationBranch": "feat/a-v02-impala-ue-20261211",
+  "integrationCommit": "87113bea9ef90b8464d172adfe99503232b4aecb",
   "content": {
     "basePath": "/Game/VehicleSim/Art/Vehicles/V02_Impala",
     "staticMeshes": 12,
