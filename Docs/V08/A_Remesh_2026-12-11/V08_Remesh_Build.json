@@ -1,0 +1,285 @@
+{
+  "assetId": "V08",
+  "status": "BLENDER_WORKFILE_CREATED",
+  "model": "2020 Honda Fit Hybrid",
+  "source": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\SourceAssets\\V08_HondaFit_Hybrid_2020\\02_Extracted\\InnerSource\\FinalModel\\FINAL_MODEL_1.fbx",
+  "sourceScaleCorrection": 40.0,
+  "sourceRotationZDegrees": 180.0,
+  "root": {
+    "name": "V08_Root",
+    "location": [
+      0.000519,
+      -2.026482,
+      0.0
+    ]
+  },
+  "bounds": {
+    "minimum": [
+      -0.988794,
+      -4.051925,
+      0.0
+    ],
+    "maximum": [
+      0.989832,
+      -0.001039,
+      1.560744
+    ],
+    "dimensions": [
+      1.978626,
+      4.050886,
+      1.560744
+    ]
+  },
+  "parts": {
+    "V08_Door_FL": {
+      "control": "V08_Door_FL",
+      "pivot": [
+        -0.768799,
+        -1.050982,
+        0.927942
+      ],
+      "triangles": 7450
+    },
+    "V08_Door_FR": {
+      "control": "V08_Door_FR",
+      "pivot": [
+        0.769259,
+        -1.050026,
+        0.927942
+      ],
+      "triangles": 7920
+    },
+    "V08_Door_RL": {
+      "control": "V08_Door_RL",
+      "pivot": [
+        -0.704476,
+        -2.350064,
+        0.927024
+      ],
+      "triangles": 7512
+    },
+    "V08_Door_RR": {
+      "control": "V08_Door_RR",
+      "pivot": [
+        0.705212,
+        -2.350064,
+        0.927024
+      ],
+      "triangles": 7386
+    },
+    "V08_Hood": {
+      "control": "V08_Hood",
+      "pivot": [
+        0.000519,
+        -1.279926,
+        1.222111
+      ],
+      "triangles": 10641
+    },
+    "V08_Trunk": {
+      "control": "V08_Trunk",
+      "pivot": [
+        0.000336,
+        -3.350239,
+        1.44989
+      ],
+      "triangles": 18819
+    },
+    "V08_Body": {
+      "control": "V08_Body",
+      "pivot": [
+        0.000519,
+        -2.026482,
+        0.0
+      ],
+      "triangles": 56910
+    },
+    "V08_Wheel_RR": {
+      "control": "V08_Wheel_RR",
+      "pivot": [
+        0.764841,
+        -3.382556,
+        0.307748
+      ],
+      "triangles": 3937
+    },
+    "V08_Wheel_RL": {
+      "control": "V08_Wheel_RL",
+      "pivot": [
+        -0.763803,
+        -3.382555,
+        0.307748
+      ],
+      "triangles": 3937
+    },
+    "V08_Wheel_FL": {
+      "control": "V08_Wheel_FL",
+      "pivot": [
+        -0.763586,
+        -0.81808,
+        0.307749
+      ],
+      "triangles": 3937
+    },
+    "V08_Wheel_FR": {
+      "control": "V08_Wheel_FR",
+      "pivot": [
+        0.764624,
+        -0.81808,
+        0.307749
+      ],
+      "triangles": 3937
+    },
+    "V08_SteeringWheel": {
+      "control": "V08_SteeringWheel",
+      "pivot": [
+        -0.34,
+        -1.44,
+        1.02
+      ],
+      "triangles": 1276
+    }
+  },
+  "regionFaceCounts": {
+    "V08_Door_FL": 6278,
+    "V08_Door_FR": 6712,
+    "V08_Door_RL": 6013,
+    "V08_Door_RR": 5918,
+    "V08_Hood": 9212,
+    "V08_Trunk": 15797
+  },
+  "wheelSources": [
+    {
+      "sourceRoot": "Toyota_Hubcap1",
+      "part": "V08_Wheel_RR",
+      "pivot": [
+        0.764841,
+        -3.382556,
+        0.307748
+      ]
+    },
+    {
+      "sourceRoot": "Toyota_Hubcap2",
+      "part": "V08_Wheel_RL",
+      "pivot": [
+        -0.763803,
+        -3.382555,
+        0.307748
+      ]
+    },
+    {
+      "sourceRoot": "Toyota_Hubcap3",
+      "part": "V08_Wheel_FL",
+      "pivot": [
+        -0.763586,
+        -0.81808,
+        0.307749
+      ]
+    },
+    {
+      "sourceRoot": "Toyota_Hubcap4",
+      "part": "V08_Wheel_FR",
+      "pivot": [
+        0.764624,
+        -0.81808,
+        0.307749
+      ]
+    }
+  ],
+  "steeringWheel": {
+    "control": "V08_SteeringWheel",
+    "placeholder": true,
+    "sourcePartMissing": true
+  },
+  "lodTriangles": {
+    "LOD1": {
+      "V08_Door_FL_LOD1": 2607,
+      "V08_Door_FR_LOD1": 2772,
+      "V08_Door_RL_LOD1": 2629,
+      "V08_Door_RR_LOD1": 2585,
+      "V08_Hood_LOD1": 3723,
+      "V08_Trunk_LOD1": 6586,
+      "V08_Body_LOD1": 19918,
+      "V08_Wheel_RR_LOD1": 1377,
+      "V08_Wheel_RL_LOD1": 1376,
+      "V08_Wheel_FL_LOD1": 1376,
+      "V08_Wheel_FR_LOD1": 1377,
+      "V08_SteeringWheel_LOD1": 446
+    },
+    "LOD2": {
+      "V08_Door_FL_LOD2": 595,
+      "V08_Door_FR_LOD2": 632,
+      "V08_Door_RL_LOD2": 600,
+      "V08_Door_RR_LOD2": 590,
+      "V08_Hood_LOD2": 851,
+      "V08_Trunk_LOD2": 1505,
+      "V08_Body_LOD2": 4552,
+      "V08_Wheel_RR_LOD2": 314,
+      "V08_Wheel_RL_LOD2": 314,
+      "V08_Wheel_FL_LOD2": 313,
+      "V08_Wheel_FR_LOD2": 314,
+      "V08_SteeringWheel_LOD2": 102
+    }
+  },
+  "collisionObjects": [
+    "V08_COL_Chassis",
+    "V08_COL_Cabin",
+    "V08_COL_Front",
+    "V08_COL_Rear"
+  ],
+  "materials": [
+    "V08_Chrome",
+    "V08_CollisionPreview",
+    "V08_Color_001_1",
+    "V08_Color_003",
+    "V08_Color_008",
+    "V08_Color_I04",
+    "V08_Color_M01",
+    "V08_Color_M03",
+    "V08_Color_M04",
+    "V08_D_glass",
+    "V08_Dots_Stroke",
+    "V08_Glas_2",
+    "V08_Glass_1",
+    "V08_Grey_Plastic1",
+    "V08_Interior",
+    "V08_Light",
+    "V08_M_0023_FireBrick",
+    "V08_M_0024_OrangeRed",
+    "V08_M_0045_Goldenrod",
+    "V08_M_0131_Silver",
+    "V08_M_2021_Honda_Jazz_AirconVent",
+    "V08_Main_Color",
+    "V08_Material22",
+    "V08_Paint1",
+    "V08_StudioFloor",
+    "V08_a723c990_4c59_481e_96b9_a0bcd017cc84",
+    "V08_auto",
+    "V08_auto_2",
+    "V08_auto_3",
+    "V08_auto_5",
+    "V08_auto_9",
+    "V08_black_plastic_gloss",
+    "V08_chrome_1",
+    "V08_chrome_2",
+    "V08_glass_D_M",
+    "V08_internal",
+    "V08_mirror",
+    "V08_red_glass",
+    "V08_tire1",
+    "V08_vehicle_reflector_seamless_pattern_illustration_web_424_e93"
+  ],
+  "images": [
+    "M_2021_Honda_Jazz_AirconVent_texture",
+    "Render Result",
+    "a723c990_4c59_481e_96b9_a0bcd017cc84_texture",
+    "vehicle_reflector_seamless_pattern_illustration_web_424_ee3c882"
+  ],
+  "renders": {
+    "Hero": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\Renders\\V08_CompactCar_Hero.png",
+    "Front": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\Renders\\V08_CompactCar_Front.png",
+    "Side": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\Renders\\V08_CompactCar_Side.png",
+    "RearThreeQuarter": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\Renders\\V08_CompactCar_RearThreeQuarter.png"
+  },
+  "blend": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\V08_CompactCar_A_Remesh.blend"
+}

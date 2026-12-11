@@ -32,6 +32,7 @@ public:
 	void RespawnCurrentScene();
 	void SwitchScene(FName SceneId);
 	bool IsSceneAvailable(FName SceneId) const;
+	bool IsVehicleAvailable(FName VehicleId) const;
 	void CycleControlledVehicle();
 	void ResetControlledVehicle();
 	void TogglePart(EVehiclePartId PartId);

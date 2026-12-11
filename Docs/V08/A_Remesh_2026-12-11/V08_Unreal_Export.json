@@ -1,0 +1,395 @@
+{
+  "parts": {
+    "V08_Body": {
+      "objectName": "SM_V08_Body",
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Body.fbx",
+      "blenderPivot": [
+        0.000519,
+        -2.026482,
+        0.0
+      ],
+      "unrealActorLocationCm": [
+        0.0,
+        0.052,
+        0.0
+      ],
+      "vertices": 33487,
+      "triangles": 56907,
+      "materials": 31
+    },
+    "V08_Door_FL": {
+      "objectName": "SM_V08_Door_FL",
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_FL.fbx",
+      "blenderPivot": [
+        -0.768799,
+        -1.050982,
+        0.927942
+      ],
+      "unrealActorLocationCm": [
+        97.55,
+        -76.88,
+        92.794
+      ],
+      "vertices": 4750,
+      "triangles": 7450,
+      "materials": 31
+    },
+    "V08_Door_FR": {
+      "objectName": "SM_V08_Door_FR",
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_FR.fbx",
+      "blenderPivot": [
+        0.769259,
+        -1.050026,
+        0.927942
+      ],
+      "unrealActorLocationCm": [
+        97.646,
+        76.926,
+        92.794
+      ],
+      "vertices": 5005,
+      "triangles": 7920,
+      "materials": 31
+    },
+    "V08_Door_RL": {
+      "objectName": "SM_V08_Door_RL",
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_RL.fbx",
+      "blenderPivot": [
+        -0.704476,
+        -2.350064,
+        0.927024
+      ],
+      "unrealActorLocationCm": [
+        -32.358,
+        -70.448,
+        92.702
+      ],
+      "vertices": 4686,
+      "triangles": 7509,
+      "materials": 31
+    },
+    "V08_Door_RR": {
+      "objectName": "SM_V08_Door_RR",
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_RR.fbx",
+      "blenderPivot": [
+        0.705212,
+        -2.350064,
+        0.927024
+      ],
+      "unrealActorLocationCm": [
+        -32.358,
+        70.521,
+        92.702
+      ],
+      "vertices": 4663,
+      "triangles": 7385,
+      "materials": 31
+    },
+    "V08_Hood": {
+      "objectName": "SM_V08_Hood",
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Hood.fbx",
+      "blenderPivot": [
+        0.000519,
+        -1.279926,
+        1.222111
+      ],
+      "unrealActorLocationCm": [
+        74.656,
+        0.052,
+        122.211
+      ],
+      "vertices": 6332,
+      "triangles": 10641,
+      "materials": 31
+    },
+    "V08_Trunk": {
+      "objectName": "SM_V08_Trunk",
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Trunk.fbx",
+      "blenderPivot": [
+        0.000336,
+        -3.350239,
+        1.44989
+      ],
+      "unrealActorLocationCm": [
+        -132.376,
+        0.034,
+        144.989
+      ],
+      "vertices": 11048,
+      "triangles": 18814,
+      "materials": 31
+    },
+    "V08_SteeringWheel": {
+      "objectName": "SM_V08_SteeringWheel",
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_SteeringWheel.fbx",
+      "blenderPivot": [
+        -0.34,
+        -1.44,
+        1.02
+      ],
+      "unrealActorLocationCm": [
+        58.648,
+        -34.0,
+        102.0
+      ],
+      "vertices": 640,
+      "triangles": 1276,
+      "materials": 2
+    },
+    "V08_Wheel_FL": {
+      "objectName": "SM_V08_Wheel_FL",
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_FL.fbx",
+      "blenderPivot": [
+        -0.763586,
+        -0.81808,
+        0.307749
+      ],
+      "unrealActorLocationCm": [
+        120.84,
+        -76.359,
+        30.775
+      ],
+      "vertices": 2326,
+      "triangles": 3937,
+      "materials": 4
+    },
+    "V08_Wheel_FR": {
+      "objectName": "SM_V08_Wheel_FR",
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_FR.fbx",
+      "blenderPivot": [
+        0.764624,
+        -0.81808,
+        0.307749
+      ],
+      "unrealActorLocationCm": [
+        120.84,
+        76.462,
+        30.775
+      ],
+      "vertices": 2326,
+      "triangles": 3937,
+      "materials": 4
+    },
+    "V08_Wheel_RL": {
+      "objectName": "SM_V08_Wheel_RL",
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_RL.fbx",
+      "blenderPivot": [
+        -0.763803,
+        -3.382555,
+        0.307748
+      ],
+      "unrealActorLocationCm": [
+        -135.607,
+        -76.38,
+        30.775
+      ],
+      "vertices": 2326,
+      "triangles": 3937,
+      "materials": 4
+    },
+    "V08_Wheel_RR": {
+      "objectName": "SM_V08_Wheel_RR",
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_RR.fbx",
+      "blenderPivot": [
+        0.764841,
+        -3.382556,
+        0.307748
+      ],
+      "unrealActorLocationCm": [
+        -135.607,
+        76.484,
+        30.775
+      ],
+      "vertices": 2326,
+      "triangles": 3937,
+      "materials": 4
+    }
+  },
+  "lods": {
+    "SM_V08_Door_FL_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_FL_LOD1.fbx",
+      "source": "V08_Door_FL_LOD1",
+      "level": "LOD1",
+      "vertices": 1927,
+      "triangles": 2607
+    },
+    "SM_V08_Door_FR_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_FR_LOD1.fbx",
+      "source": "V08_Door_FR_LOD1",
+      "level": "LOD1",
+      "vertices": 2030,
+      "triangles": 2772
+    },
+    "SM_V08_Door_RL_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_RL_LOD1.fbx",
+      "source": "V08_Door_RL_LOD1",
+      "level": "LOD1",
+      "vertices": 1844,
+      "triangles": 2629
+    },
+    "SM_V08_Door_RR_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_RR_LOD1.fbx",
+      "source": "V08_Door_RR_LOD1",
+      "level": "LOD1",
+      "vertices": 1833,
+      "triangles": 2585
+    },
+    "SM_V08_Hood_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Hood_LOD1.fbx",
+      "source": "V08_Hood_LOD1",
+      "level": "LOD1",
+      "vertices": 2500,
+      "triangles": 3723
+    },
+    "SM_V08_Trunk_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Trunk_LOD1.fbx",
+      "source": "V08_Trunk_LOD1",
+      "level": "LOD1",
+      "vertices": 4267,
+      "triangles": 6585
+    },
+    "SM_V08_Body_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Body_LOD1.fbx",
+      "source": "V08_Body_LOD1",
+      "level": "LOD1",
+      "vertices": 13275,
+      "triangles": 19918
+    },
+    "SM_V08_Wheel_RR_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_RR_LOD1.fbx",
+      "source": "V08_Wheel_RR_LOD1",
+      "level": "LOD1",
+      "vertices": 872,
+      "triangles": 1377
+    },
+    "SM_V08_Wheel_RL_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_RL_LOD1.fbx",
+      "source": "V08_Wheel_RL_LOD1",
+      "level": "LOD1",
+      "vertices": 871,
+      "triangles": 1376
+    },
+    "SM_V08_Wheel_FL_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_FL_LOD1.fbx",
+      "source": "V08_Wheel_FL_LOD1",
+      "level": "LOD1",
+      "vertices": 876,
+      "triangles": 1376
+    },
+    "SM_V08_Wheel_FR_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_FR_LOD1.fbx",
+      "source": "V08_Wheel_FR_LOD1",
+      "level": "LOD1",
+      "vertices": 874,
+      "triangles": 1377
+    },
+    "SM_V08_SteeringWheel_LOD1": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_SteeringWheel_LOD1.fbx",
+      "source": "V08_SteeringWheel_LOD1",
+      "level": "LOD1",
+      "vertices": 225,
+      "triangles": 446
+    },
+    "SM_V08_Door_FL_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_FL_LOD2.fbx",
+      "source": "V08_Door_FL_LOD2",
+      "level": "LOD2",
+      "vertices": 589,
+      "triangles": 595
+    },
+    "SM_V08_Door_FR_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_FR_LOD2.fbx",
+      "source": "V08_Door_FR_LOD2",
+      "level": "LOD2",
+      "vertices": 620,
+      "triangles": 632
+    },
+    "SM_V08_Door_RL_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_RL_LOD2.fbx",
+      "source": "V08_Door_RL_LOD2",
+      "level": "LOD2",
+      "vertices": 536,
+      "triangles": 600
+    },
+    "SM_V08_Door_RR_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Door_RR_LOD2.fbx",
+      "source": "V08_Door_RR_LOD2",
+      "level": "LOD2",
+      "vertices": 535,
+      "triangles": 590
+    },
+    "SM_V08_Hood_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Hood_LOD2.fbx",
+      "source": "V08_Hood_LOD2",
+      "level": "LOD2",
+      "vertices": 743,
+      "triangles": 851
+    },
+    "SM_V08_Trunk_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Trunk_LOD2.fbx",
+      "source": "V08_Trunk_LOD2",
+      "level": "LOD2",
+      "vertices": 1194,
+      "triangles": 1505
+    },
+    "SM_V08_Body_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Body_LOD2.fbx",
+      "source": "V08_Body_LOD2",
+      "level": "LOD2",
+      "vertices": 3740,
+      "triangles": 4547
+    },
+    "SM_V08_Wheel_RR_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_RR_LOD2.fbx",
+      "source": "V08_Wheel_RR_LOD2",
+      "level": "LOD2",
+      "vertices": 222,
+      "triangles": 314
+    },
+    "SM_V08_Wheel_RL_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_RL_LOD2.fbx",
+      "source": "V08_Wheel_RL_LOD2",
+      "level": "LOD2",
+      "vertices": 223,
+      "triangles": 314
+    },
+    "SM_V08_Wheel_FL_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_FL_LOD2.fbx",
+      "source": "V08_Wheel_FL_LOD2",
+      "level": "LOD2",
+      "vertices": 224,
+      "triangles": 313
+    },
+    "SM_V08_Wheel_FR_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Wheel_FR_LOD2.fbx",
+      "source": "V08_Wheel_FR_LOD2",
+      "level": "LOD2",
+      "vertices": 222,
+      "triangles": 314
+    },
+    "SM_V08_SteeringWheel_LOD2": {
+      "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_SteeringWheel_LOD2.fbx",
+      "source": "V08_SteeringWheel_LOD2",
+      "level": "LOD2",
+      "vertices": 53,
+      "triangles": 102
+    }
+  },
+  "collision": {
+    "objectName": "SM_V08_Collision",
+    "file": "C:\\Users\\zhujingwen\\.codex\\worktrees\\Parts_Entry_20261211\\VehicleSim\\Docs\\V08\\A_Remesh_2026-12-11\\UnrealParts\\SM_V08_Collision.fbx",
+    "blenderPivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unrealActorLocationCm": [
+      202.648,
+      0.0,
+      0.0
+    ],
+    "vertices": 32,
+    "triangles": 48
+  },
+  "status": "PASS"
+}

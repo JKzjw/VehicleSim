@@ -189,7 +189,7 @@ void AVehicleDemoPlayerController::StartInteractiveDemo()
 		TEXT("CVehicleId="),
 		ConfiguredVehicleId);
 	const FName InitialVehicleId = ConfiguredVehicleId.IsEmpty()
-		? FName(TEXT("V08"))
+		? FName(TEXT("V02"))
 		: FName(*ConfiguredVehicleId.ToUpper());
 	const TArray<FName> InitialVehicles = { InitialVehicleId };
 	if (!SetVehicleRoster(InitialVehicles))
@@ -214,6 +214,30 @@ bool AVehicleDemoPlayerController::IsSceneAvailable(FName SceneId) const
 	{
 		const USceneProfileDataAsset* Scene = SoftScene.LoadSynchronous();
 		if (Scene && Scene->SceneId == SceneId)
+		{
+			return true;
+		}
+	}
+	return false;
+}
+
+bool AVehicleDemoPlayerController::IsVehicleAvailable(FName VehicleId) const
+{
+	UVehicleSceneManagerSubsystem* Manager = GetSceneManager();
+	UVehicleSceneRegistryDataAsset* Registry =
+		Manager ? Manager->GetRegistry() : nullptr;
+	if (!Registry)
+	{
+		return false;
+	}
+	for (const TSoftObjectPtr<UVehicleProfileDataAsset>& SoftVehicle
+		: Registry->VehicleProfiles)
+	{
+		const UVehicleProfileDataAsset* Vehicle =
+			SoftVehicle.LoadSynchronous();
+		if (Vehicle
+			&& Vehicle->AssetId == VehicleId
+			&& Vehicle->bEnabled)
 		{
 			return true;
 		}
@@ -662,7 +686,10 @@ void AVehicleDemoPlayerController::UpdateChaseCamera()
 			SpawnParameters);
 		if (ChaseCamera)
 		{
-			ChaseCamera->GetCameraComponent()->SetFieldOfView(64.0f);
+			// A 50 degree horizontal field of view is close to a 36 mm
+			// full-frame lens and avoids the stretched edges of the old
+			// 64 degree showcase camera.
+			ChaseCamera->GetCameraComponent()->SetFieldOfView(50.0f);
 			FPostProcessSettings& PostProcess =
 				ChaseCamera->GetCameraComponent()->PostProcessSettings;
 			PostProcess.bOverride_AutoExposureBias = true;
@@ -702,9 +729,9 @@ void AVehicleDemoPlayerController::UpdateChaseCamera()
 	const FVector VehicleLocation = ControlledVehicle->GetActorLocation();
 	const FVector Forward = ControlledVehicle->GetActorForwardVector();
 	const FVector CameraLocation =
-		VehicleLocation + Forward * 820.0f + FVector(0.0f, 0.0f, 300.0f);
+		VehicleLocation + Forward * 950.0f + FVector(0.0f, 0.0f, 235.0f);
 	const FVector CameraTarget =
-		VehicleLocation + FVector(0.0f, 0.0f, 75.0f);
+		VehicleLocation + FVector(0.0f, 0.0f, 85.0f);
 	ChaseCamera->SetActorLocation(CameraLocation);
 	ChaseCamera->SetActorRotation(
 		(CameraTarget - CameraLocation).Rotation());
