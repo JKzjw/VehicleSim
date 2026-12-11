@@ -313,7 +313,7 @@ void UVehicleInteractiveHUD::SelectVehicle(FName VehicleId)
 
 FString UVehicleInteractiveHUD::GetVehicleDisplayName(FName VehicleId) const
 {
-	if (VehicleId == TEXT("V01")) return TEXT("V01 Sedan");
+	if (VehicleId == TEXT("V01")) return TEXT("V01 Taxicab");
 	if (VehicleId == TEXT("V02")) return TEXT("V02 Sedan");
 	if (VehicleId == TEXT("V03")) return TEXT("V03 Hatchback");
 	if (VehicleId == TEXT("V04")) return TEXT("V04 Pickup");
@@ -355,6 +355,15 @@ FString UVehicleInteractiveHUD::GetPartState(EVehiclePartId PartId) const
 
 void UVehicleInteractiveHUD::RefreshHUD()
 {
+	if (DemoController)
+	{
+		const TArray<FName>& ActiveIds =
+			DemoController->GetActiveVehicleIds();
+		if (ActiveIds.Num() == 1)
+		{
+			SelectedVehicleId = ActiveIds[0];
+		}
+	}
 	if (SelectedVehicleText)
 	{
 		SelectedVehicleText->SetText(FText::FromString(
