@@ -1,9 +1,9 @@
 {
   "asset": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V05.DA_VehiclePhysics_V05",
   "before": [
-    -83.248,
+    20.0,
     0.0,
-    35.0
+    25.0
   ],
   "after": [
     -83.248,

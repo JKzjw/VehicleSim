@@ -25,6 +25,11 @@ front = physics.get_editor_property("front_left_wheel_offset")
 rear = physics.get_editor_property("rear_left_wheel_offset")
 wheelbase_center_x = (float(front.x) + float(rear.x)) * 0.5
 before = physics.get_editor_property("center_of_mass")
+before_values = [
+    float(before.x),
+    float(before.y),
+    float(before.z),
+]
 
 physics.modify()
 physics.set_editor_property(
@@ -39,7 +44,7 @@ unreal.EditorAssetLibrary.save_loaded_asset(
 after = physics.get_editor_property("center_of_mass")
 report = {
     "asset": physics.get_path_name(),
-    "before": [float(before.x), float(before.y), float(before.z)],
+    "before": before_values,
     "after": [float(after.x), float(after.y), float(after.z)],
     "wheelbaseCenterXCm": wheelbase_center_x,
 }
