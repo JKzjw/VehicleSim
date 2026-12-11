@@ -1,0 +1,653 @@
+{
+  "status": "PASS",
+  "source": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\03_场景资产\\S02_城市道路\\01_源模型\\AccuCities_Textured_Sample_2026-12-11\\Extracted_TQ3280NE\\Textured_Sample_Model_FBXs\\FBXs\\SM_TQ3280NE",
+  "sourceFileCount": 77,
+  "importErrors": [],
+  "meshObjectCount": 77,
+  "buildingMeshCount": 54,
+  "triangles": 193047,
+  "dimensionsM": [
+    500.0,
+    500.0156,
+    106.6551
+  ],
+  "boundsMin": [
+    532500.0,
+    180500.0,
+    -5.008
+  ],
+  "boundsMax": [
+    533000.0,
+    181000.0156,
+    101.6471
+  ],
+  "materialCount": 78,
+  "imageCount": 77,
+  "missingImages": 0,
+  "collisionObjectCount": 54,
+  "collisionStrategy": "building bounding boxes plus road/terrain source meshes",
+  "renders": {
+    "Overview": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\03_场景资产\\S02_城市道路\\05_渲染\\S02_AccuCities_NE_Overview.png",
+    "Street": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\03_场景资产\\S02_城市道路\\05_渲染\\S02_AccuCities_NE_Street.png",
+    "Reverse": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\03_场景资产\\S02_城市道路\\05_渲染\\S02_AccuCities_NE_Reverse.png"
+  },
+  "objects": [
+    {
+      "name": "T_TQ3280NE_Building0001",
+      "triangles": 3044,
+      "vertices": 1524,
+      "materials": [
+        "M_TQ3280NE_Building0001"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0002",
+      "triangles": 296,
+      "vertices": 150,
+      "materials": [
+        "M_TQ3280NE_Building0002"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0003",
+      "triangles": 4622,
+      "vertices": 2307,
+      "materials": [
+        "M_TQ3280NE_Building0003"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0004",
+      "triangles": 158,
+      "vertices": 81,
+      "materials": [
+        "M_TQ3280NE_Building0004"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0005",
+      "triangles": 8,
+      "vertices": 6,
+      "materials": [
+        "M_TQ3280NE_Building0005"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0006",
+      "triangles": 7109,
+      "vertices": 3567,
+      "materials": [
+        "M_TQ3280NE_Building0006"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0007",
+      "triangles": 3186,
+      "vertices": 1596,
+      "materials": [
+        "M_TQ3280NE_Building0007"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0008",
+      "triangles": 3728,
+      "vertices": 1868,
+      "materials": [
+        "M_TQ3280NE_Building0008"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0009",
+      "triangles": 1414,
+      "vertices": 709,
+      "materials": [
+        "M_TQ3280NE_Building0009"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0010",
+      "triangles": 6186,
+      "vertices": 3093,
+      "materials": [
+        "M_TQ3280NE_Building0010"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0011",
+      "triangles": 1290,
+      "vertices": 645,
+      "materials": [
+        "M_TQ3280NE_Building0011"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0012",
+      "triangles": 1204,
+      "vertices": 594,
+      "materials": [
+        "M_TQ3280NE_Building0012"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0013",
+      "triangles": 4538,
+      "vertices": 2265,
+      "materials": [
+        "M_TQ3280NE_Building0013"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0014",
+      "triangles": 1696,
+      "vertices": 850,
+      "materials": [
+        "M_TQ3280NE_Building0014"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0015",
+      "triangles": 5258,
+      "vertices": 2631,
+      "materials": [
+        "M_TQ3280NE_Building0015"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0016",
+      "triangles": 1292,
+      "vertices": 648,
+      "materials": [
+        "M_TQ3280NE_Building0016"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0017",
+      "triangles": 1120,
+      "vertices": 562,
+      "materials": [
+        "M_TQ3280NE_Building0017"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0018",
+      "triangles": 784,
+      "vertices": 394,
+      "materials": [
+        "M_TQ3280NE_Building0018"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0019",
+      "triangles": 184,
+      "vertices": 94,
+      "materials": [
+        "M_TQ3280NE_Building0019"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0020",
+      "triangles": 8033,
+      "vertices": 4024,
+      "materials": [
+        "M_TQ3280NE_Building0020"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0021",
+      "triangles": 11349,
+      "vertices": 5676,
+      "materials": [
+        "M_TQ3280NE_Building0021"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0022",
+      "triangles": 2422,
+      "vertices": 1217,
+      "materials": [
+        "M_TQ3280NE_Building0022"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0023",
+      "triangles": 1268,
+      "vertices": 634,
+      "materials": [
+        "M_TQ3280NE_Building0023"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0024",
+      "triangles": 1744,
+      "vertices": 878,
+      "materials": [
+        "M_TQ3280NE_Building0024"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0025",
+      "triangles": 5440,
+      "vertices": 2721,
+      "materials": [
+        "M_TQ3280NE_Building0025"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0026",
+      "triangles": 92,
+      "vertices": 48,
+      "materials": [
+        "M_TQ3280NE_Building0026"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0027",
+      "triangles": 12,
+      "vertices": 8,
+      "materials": [
+        "M_TQ3280NE_Building0027"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0028",
+      "triangles": 7679,
+      "vertices": 3869,
+      "materials": [
+        "M_TQ3280NE_Building0028"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0029",
+      "triangles": 28,
+      "vertices": 16,
+      "materials": [
+        "M_TQ3280NE_Building0029"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0030",
+      "triangles": 3800,
+      "vertices": 1896,
+      "materials": [
+        "M_TQ3280NE_Building0030"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0031",
+      "triangles": 1458,
+      "vertices": 731,
+      "materials": [
+        "M_TQ3280NE_Building0031"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0032",
+      "triangles": 12,
+      "vertices": 8,
+      "materials": [
+        "M_TQ3280NE_Building0032"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0033",
+      "triangles": 1692,
+      "vertices": 849,
+      "materials": [
+        "M_TQ3280NE_Building0033"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0034",
+      "triangles": 5802,
+      "vertices": 2901,
+      "materials": [
+        "M_TQ3280NE_Building0034"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0035",
+      "triangles": 2652,
+      "vertices": 1326,
+      "materials": [
+        "M_TQ3280NE_Building0035"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0036",
+      "triangles": 12,
+      "vertices": 8,
+      "materials": [
+        "M_TQ3280NE_Building0036"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0037",
+      "triangles": 28,
+      "vertices": 16,
+      "materials": [
+        "M_TQ3280NE_Building0037"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0038",
+      "triangles": 2318,
+      "vertices": 1162,
+      "materials": [
+        "M_TQ3280NE_Building0038"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0039",
+      "triangles": 616,
+      "vertices": 310,
+      "materials": [
+        "M_TQ3280NE_Building0039"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0040",
+      "triangles": 1062,
+      "vertices": 535,
+      "materials": [
+        "M_TQ3280NE_Building0040"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0041",
+      "triangles": 968,
+      "vertices": 486,
+      "materials": [
+        "M_TQ3280NE_Building0041"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0042",
+      "triangles": 4046,
+      "vertices": 2025,
+      "materials": [
+        "M_TQ3280NE_Building0042"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0043",
+      "triangles": 634,
+      "vertices": 319,
+      "materials": [
+        "M_TQ3280NE_Building0043"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0044",
+      "triangles": 956,
+      "vertices": 480,
+      "materials": [
+        "M_TQ3280NE_Building0044"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0045",
+      "triangles": 12,
+      "vertices": 8,
+      "materials": [
+        "M_TQ3280NE_Building0045"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0046",
+      "triangles": 2502,
+      "vertices": 1253,
+      "materials": [
+        "M_TQ3280NE_Building0046"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0047",
+      "triangles": 668,
+      "vertices": 336,
+      "materials": [
+        "M_TQ3280NE_Building0047"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0048",
+      "triangles": 2410,
+      "vertices": 1207,
+      "materials": [
+        "M_TQ3280NE_Building0048"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0049",
+      "triangles": 2162,
+      "vertices": 1084,
+      "materials": [
+        "M_TQ3280NE_Building0049"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0050",
+      "triangles": 92,
+      "vertices": 48,
+      "materials": [
+        "M_TQ3280NE_Building0050"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0051",
+      "triangles": 238,
+      "vertices": 121,
+      "materials": [
+        "M_TQ3280NE_Building0051"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0052",
+      "triangles": 100,
+      "vertices": 52,
+      "materials": [
+        "M_TQ3280NE_Building0052"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0053",
+      "triangles": 2214,
+      "vertices": 1109,
+      "materials": [
+        "M_TQ3280NE_Building0053"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Building0054",
+      "triangles": 694,
+      "vertices": 349,
+      "materials": [
+        "M_TQ3280NE_Building0054"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_FOOT_BRIDGE",
+      "triangles": 358,
+      "vertices": 191,
+      "materials": [
+        "M_TQ3280NE_FOOT_BRIDGE"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_GREEN_SPACE",
+      "triangles": 1656,
+      "vertices": 858,
+      "materials": [
+        "M_TQ3280NE_GREEN_SPACE"
+      ]
+    },
+    {
+      "name": "SM_TQ3280NE_Lamps",
+      "triangles": 20728,
+      "vertices": 11230,
+      "materials": [
+        "01 - Default"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_MAN_MADE_SURFACE",
+      "triangles": 4404,
+      "vertices": 2266,
+      "materials": [
+        "M_TQ3280NE_MAN_MADE_SURFACE"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_PLATFORM_BRIDGE",
+      "triangles": 1440,
+      "vertices": 728,
+      "materials": [
+        "M_TQ3280NE_PLATFORM_BRIDGE"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_RAIL_BRIDGE",
+      "triangles": 1850,
+      "vertices": 925,
+      "materials": [
+        "M_TQ3280NE_RAIL_BRIDGE"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_ROAD",
+      "triangles": 13002,
+      "vertices": 6463,
+      "materials": [
+        "M_TQ3280NE_ROAD"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_ROAD_BRIDGE",
+      "triangles": 400,
+      "vertices": 208,
+      "materials": [
+        "M_TQ3280NE_ROAD_BRIDGE"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_TERRAIN",
+      "triangles": 22143,
+      "vertices": 11173,
+      "materials": [
+        "M_TQ3280NE_TERRAIN"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_TERRAIN_BRIDGE",
+      "triangles": 2216,
+      "vertices": 1144,
+      "materials": [
+        "M_TQ3280NE_TERRAIN_BRIDGE"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_UnderConstruction0001",
+      "triangles": 36,
+      "vertices": 20,
+      "materials": [
+        "M_TQ3280NE_UnderConstruction0001"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_UnderConstruction0002",
+      "triangles": 86,
+      "vertices": 45,
+      "materials": [
+        "M_TQ3280NE_UnderConstruction0002"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_UnderScaffold0001",
+      "triangles": 28,
+      "vertices": 16,
+      "materials": [
+        "M_TQ3280NE_UnderScaffold0001"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_UnderScaffold0002",
+      "triangles": 12,
+      "vertices": 8,
+      "materials": [
+        "M_TQ3280NE_UnderScaffold0002"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_UnderScaffold0003",
+      "triangles": 12,
+      "vertices": 8,
+      "materials": [
+        "M_TQ3280NE_UnderScaffold0003"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Wall0001",
+      "triangles": 322,
+      "vertices": 163,
+      "materials": [
+        "M_TQ3280NE_Wall0001"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Wall0002",
+      "triangles": 38,
+      "vertices": 21,
+      "materials": [
+        "M_TQ3280NE_Wall0002"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_Wall0003",
+      "triangles": 204,
+      "vertices": 104,
+      "materials": [
+        "M_TQ3280NE_Wall0003"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_WallBridge0001",
+      "triangles": 128,
+      "vertices": 66,
+      "materials": [
+        "M_TQ3280NE_WallBridge0001"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_WallBridge0002",
+      "triangles": 132,
+      "vertices": 68,
+      "materials": [
+        "M_TQ3280NE_WallBridge0002"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_WallBridge0003",
+      "triangles": 542,
+      "vertices": 273,
+      "materials": [
+        "M_TQ3280NE_WallBridge0003"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_WallBridge0004",
+      "triangles": 248,
+      "vertices": 126,
+      "materials": [
+        "M_TQ3280NE_WallBridge0004"
+      ]
+    },
+    {
+      "name": "T_TQ3280NE_WATER",
+      "triangles": 730,
+      "vertices": 367,
+      "materials": [
+        "M_TQ3280NE_WATER"
+      ]
+    }
+  ],
+  "blend": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\03_场景资产\\S02_城市道路\\02_Blender工程\\S02_CityRoad_AccuCities_NE.blend"
+}

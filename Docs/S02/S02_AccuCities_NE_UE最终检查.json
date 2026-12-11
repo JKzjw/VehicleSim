@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "levelPath": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/L_S02_CityRoad",
+  "actorCount": 14,
+  "spawnCount": 2,
+  "cameraCount": 5,
+  "spawns": [
+    {
+      "label": "S02_Spawn_Vehicle_A",
+      "locationCm": [
+        0.0,
+        0.0,
+        640.9813022613525
+      ],
+      "groundHit": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 605.9813022613525,
+        "actor": null
+      },
+      "grounded": true
+    },
+    {
+      "label": "S02_Spawn_Vehicle_B",
+      "locationCm": [
+        -4000.0,
+        -1000.0,
+        666.7439079284668
+      ],
+      "groundHit": {
+        "x": -4000.0,
+        "y": -1000.0,
+        "z": 631.7439079284668,
+        "actor": null
+      },
+      "grounded": true
+    }
+  ],
+  "visualMaterialSlots": {
+    "count": 77,
+    "missing": []
+  },
+  "collisionMaterialSlots": {
+    "count": 1,
+    "missing": []
+  },
+  "collisionEnabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+  "visualCollisionEnabled": "<CollisionEnabled.NO_COLLISION: 0>",
+  "labels": [
+    "S02_Camera_CollisionTest",
+    "S02_Camera_Front",
+    "S02_Camera_Overview",
+    "S02_Camera_Reverse",
+    "S02_Camera_Side",
+    "S02_HeightFog",
+    "S02_Light_Sky",
+    "S02_Light_Sun",
+    "S02_PostProcess",
+    "S02_SkyAtmosphere",
+    "S02_Spawn_Vehicle_A",
+    "S02_Spawn_Vehicle_B",
+    "S02_Visual",
+    "SM_S02_Collision"
+  ]
+}

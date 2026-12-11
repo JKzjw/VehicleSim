@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "S02",
+  "assetType": "scene",
+  "displayName": "London City Road - AccuCities TQ3280NE",
+  "owner": "B",
+  "sceneType": "OUTDOOR",
+  "engine": {
+    "name": "Unreal Engine",
+    "version": "5.8.4"
+  },
+  "source": {
+    "title": "AccuCities Textured Sample",
+    "author": "AccuCities",
+    "license": "Fab Standard License",
+    "licenseFile": "ATTRIBUTION.md",
+    "sourceUrl": "https://www.fab.com/listings/201c29d9-7bcb-4339-b921-200178d19601",
+    "acquiredDate": "2026-12-11",
+    "tile": "TQ3280NE"
+  },
+  "levelPath": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/L_S02_CityRoad",
+  "dimensionsM": {
+    "x": 500.0,
+    "y": 500.0156,
+    "z": 106.6551
+  },
+  "spawnPoints": [
+    {
+      "tag": "S02_Spawn_Vehicle_A",
+      "purpose": "single_vehicle",
+      "locationCm": [0.0, 0.0, 640.9813]
+    },
+    {
+      "tag": "S02_Spawn_Vehicle_B",
+      "purpose": "collision_test",
+      "locationCm": [-4000.0, -1000.0, 666.7439]
+    }
+  ],
+  "cameras": [
+    {"tag": "S02_Camera_Overview", "purpose": "overview"},
+    {"tag": "S02_Camera_Front", "purpose": "road_front"},
+    {"tag": "S02_Camera_Side", "purpose": "road_side"},
+    {"tag": "S02_Camera_Reverse", "purpose": "reverse"},
+    {"tag": "S02_Camera_CollisionTest", "purpose": "collision_test"}
+  ],
+  "collision": {
+    "staticObjectRoots": ["SM_S02_Collision"],
+    "visualCollision": "NoCollision",
+    "collisionMesh": "QUERY_AND_PHYSICS; BlockAll; ComplexAsSimple",
+    "buildingCollisionCount": 54,
+    "collisionTriangles": 14276,
+    "collisionChannelsRequired": [
+      "EnvironmentStatic",
+      "EnvironmentDynamic",
+      "Ground"
+    ]
+  },
+  "lighting": {
+    "profile": "Outdoor_City_Day",
+    "usesLumen": true,
+    "exposureProfile": "Fixed_1.0"
+  },
+  "performance": {
+    "triangleCount": 181057,
+    "textureBudgetMB": null,
+    "loadTimeSeconds": null,
+    "averageFps1080p": null,
+    "minimumFps1080p": null
+  },
+  "checks": {
+    "spawnPointsPassed": true,
+    "collisionGeometryPassed": true,
+    "collisionPiePassed": false,
+    "lightingPassed": true,
+    "performancePassed": false,
+    "licensePassed": true
+  },
+  "status": "STATIC_PASS_PENDING_C_PHYSICS"
+}

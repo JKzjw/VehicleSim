@@ -1,0 +1,470 @@
+{
+  "status": "PASS",
+  "textureCount": 76,
+  "materialInstanceCount": 78,
+  "materialRows": [
+    {
+      "slot": 0,
+      "sourceMaterial": "M_TQ3280NE_Building0001",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0001.MI_S02_M_TQ3280NE_Building0001",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0001.T_S02_T_TQ3280NE_Building0001"
+    },
+    {
+      "slot": 1,
+      "sourceMaterial": "M_TQ3280NE_Building0002",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0002.MI_S02_M_TQ3280NE_Building0002",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0002.T_S02_T_TQ3280NE_Building0002"
+    },
+    {
+      "slot": 2,
+      "sourceMaterial": "M_TQ3280NE_Building0003",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0003.MI_S02_M_TQ3280NE_Building0003",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0003.T_S02_T_TQ3280NE_Building0003"
+    },
+    {
+      "slot": 3,
+      "sourceMaterial": "M_TQ3280NE_Building0004",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0004.MI_S02_M_TQ3280NE_Building0004",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0004.T_S02_T_TQ3280NE_Building0004"
+    },
+    {
+      "slot": 4,
+      "sourceMaterial": "M_TQ3280NE_Building0005",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0005.MI_S02_M_TQ3280NE_Building0005",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0005.T_S02_T_TQ3280NE_Building0005"
+    },
+    {
+      "slot": 5,
+      "sourceMaterial": "M_TQ3280NE_Building0006",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0006.MI_S02_M_TQ3280NE_Building0006",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0006.T_S02_T_TQ3280NE_Building0006"
+    },
+    {
+      "slot": 6,
+      "sourceMaterial": "M_TQ3280NE_Building0007",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0007.MI_S02_M_TQ3280NE_Building0007",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0007.T_S02_T_TQ3280NE_Building0007"
+    },
+    {
+      "slot": 7,
+      "sourceMaterial": "M_TQ3280NE_Building0008",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0008.MI_S02_M_TQ3280NE_Building0008",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0008.T_S02_T_TQ3280NE_Building0008"
+    },
+    {
+      "slot": 8,
+      "sourceMaterial": "M_TQ3280NE_Building0009",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0009.MI_S02_M_TQ3280NE_Building0009",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0009.T_S02_T_TQ3280NE_Building0009"
+    },
+    {
+      "slot": 9,
+      "sourceMaterial": "M_TQ3280NE_Building0010",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0010.MI_S02_M_TQ3280NE_Building0010",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0010.T_S02_T_TQ3280NE_Building0010"
+    },
+    {
+      "slot": 10,
+      "sourceMaterial": "M_TQ3280NE_Building0011",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0011.MI_S02_M_TQ3280NE_Building0011",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0011.T_S02_T_TQ3280NE_Building0011"
+    },
+    {
+      "slot": 11,
+      "sourceMaterial": "M_TQ3280NE_Building0012",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0012.MI_S02_M_TQ3280NE_Building0012",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0012.T_S02_T_TQ3280NE_Building0012"
+    },
+    {
+      "slot": 12,
+      "sourceMaterial": "M_TQ3280NE_Building0013",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0013.MI_S02_M_TQ3280NE_Building0013",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0013.T_S02_T_TQ3280NE_Building0013"
+    },
+    {
+      "slot": 13,
+      "sourceMaterial": "M_TQ3280NE_Building0014",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0014.MI_S02_M_TQ3280NE_Building0014",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0014.T_S02_T_TQ3280NE_Building0014"
+    },
+    {
+      "slot": 14,
+      "sourceMaterial": "M_TQ3280NE_Building0015",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0015.MI_S02_M_TQ3280NE_Building0015",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0015.T_S02_T_TQ3280NE_Building0015"
+    },
+    {
+      "slot": 15,
+      "sourceMaterial": "M_TQ3280NE_Building0016",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0016.MI_S02_M_TQ3280NE_Building0016",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0016.T_S02_T_TQ3280NE_Building0016"
+    },
+    {
+      "slot": 16,
+      "sourceMaterial": "M_TQ3280NE_Building0017",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0017.MI_S02_M_TQ3280NE_Building0017",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0017.T_S02_T_TQ3280NE_Building0017"
+    },
+    {
+      "slot": 17,
+      "sourceMaterial": "M_TQ3280NE_Building0018",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0018.MI_S02_M_TQ3280NE_Building0018",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0018.T_S02_T_TQ3280NE_Building0018"
+    },
+    {
+      "slot": 18,
+      "sourceMaterial": "M_TQ3280NE_Building0019",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0019.MI_S02_M_TQ3280NE_Building0019",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0019.T_S02_T_TQ3280NE_Building0019"
+    },
+    {
+      "slot": 19,
+      "sourceMaterial": "M_TQ3280NE_Building0020",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0020.MI_S02_M_TQ3280NE_Building0020",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0020.T_S02_T_TQ3280NE_Building0020"
+    },
+    {
+      "slot": 20,
+      "sourceMaterial": "M_TQ3280NE_Building0021",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0021.MI_S02_M_TQ3280NE_Building0021",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0021.T_S02_T_TQ3280NE_Building0021"
+    },
+    {
+      "slot": 21,
+      "sourceMaterial": "M_TQ3280NE_Building0022",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0022.MI_S02_M_TQ3280NE_Building0022",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0022.T_S02_T_TQ3280NE_Building0022"
+    },
+    {
+      "slot": 22,
+      "sourceMaterial": "M_TQ3280NE_Building0023",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0023.MI_S02_M_TQ3280NE_Building0023",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0023.T_S02_T_TQ3280NE_Building0023"
+    },
+    {
+      "slot": 23,
+      "sourceMaterial": "M_TQ3280NE_Building0024",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0024.MI_S02_M_TQ3280NE_Building0024",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0024.T_S02_T_TQ3280NE_Building0024"
+    },
+    {
+      "slot": 24,
+      "sourceMaterial": "M_TQ3280NE_Building0025",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0025.MI_S02_M_TQ3280NE_Building0025",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0025.T_S02_T_TQ3280NE_Building0025"
+    },
+    {
+      "slot": 25,
+      "sourceMaterial": "M_TQ3280NE_Building0026",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0026.MI_S02_M_TQ3280NE_Building0026",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0026.T_S02_T_TQ3280NE_Building0026"
+    },
+    {
+      "slot": 26,
+      "sourceMaterial": "M_TQ3280NE_Building0027",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0027.MI_S02_M_TQ3280NE_Building0027",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0027.T_S02_T_TQ3280NE_Building0027"
+    },
+    {
+      "slot": 27,
+      "sourceMaterial": "M_TQ3280NE_Building0028",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0028.MI_S02_M_TQ3280NE_Building0028",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0028.T_S02_T_TQ3280NE_Building0028"
+    },
+    {
+      "slot": 28,
+      "sourceMaterial": "M_TQ3280NE_Building0029",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0029.MI_S02_M_TQ3280NE_Building0029",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0029.T_S02_T_TQ3280NE_Building0029"
+    },
+    {
+      "slot": 29,
+      "sourceMaterial": "M_TQ3280NE_Building0030",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0030.MI_S02_M_TQ3280NE_Building0030",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0030.T_S02_T_TQ3280NE_Building0030"
+    },
+    {
+      "slot": 30,
+      "sourceMaterial": "M_TQ3280NE_Building0031",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0031.MI_S02_M_TQ3280NE_Building0031",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0031.T_S02_T_TQ3280NE_Building0031"
+    },
+    {
+      "slot": 31,
+      "sourceMaterial": "M_TQ3280NE_Building0032",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0032.MI_S02_M_TQ3280NE_Building0032",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0032.T_S02_T_TQ3280NE_Building0032"
+    },
+    {
+      "slot": 32,
+      "sourceMaterial": "M_TQ3280NE_Building0033",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0033.MI_S02_M_TQ3280NE_Building0033",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0033.T_S02_T_TQ3280NE_Building0033"
+    },
+    {
+      "slot": 33,
+      "sourceMaterial": "M_TQ3280NE_Building0034",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0034.MI_S02_M_TQ3280NE_Building0034",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0034.T_S02_T_TQ3280NE_Building0034"
+    },
+    {
+      "slot": 34,
+      "sourceMaterial": "M_TQ3280NE_Building0035",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0035.MI_S02_M_TQ3280NE_Building0035",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0035.T_S02_T_TQ3280NE_Building0035"
+    },
+    {
+      "slot": 35,
+      "sourceMaterial": "M_TQ3280NE_Building0036",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0036.MI_S02_M_TQ3280NE_Building0036",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0036.T_S02_T_TQ3280NE_Building0036"
+    },
+    {
+      "slot": 36,
+      "sourceMaterial": "M_TQ3280NE_Building0037",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0037.MI_S02_M_TQ3280NE_Building0037",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0037.T_S02_T_TQ3280NE_Building0037"
+    },
+    {
+      "slot": 37,
+      "sourceMaterial": "M_TQ3280NE_Building0038",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0038.MI_S02_M_TQ3280NE_Building0038",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0038.T_S02_T_TQ3280NE_Building0038"
+    },
+    {
+      "slot": 38,
+      "sourceMaterial": "M_TQ3280NE_Building0039",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0039.MI_S02_M_TQ3280NE_Building0039",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0039.T_S02_T_TQ3280NE_Building0039"
+    },
+    {
+      "slot": 39,
+      "sourceMaterial": "M_TQ3280NE_Building0040",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0040.MI_S02_M_TQ3280NE_Building0040",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0040.T_S02_T_TQ3280NE_Building0040"
+    },
+    {
+      "slot": 40,
+      "sourceMaterial": "M_TQ3280NE_Building0041",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0041.MI_S02_M_TQ3280NE_Building0041",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0041.T_S02_T_TQ3280NE_Building0041"
+    },
+    {
+      "slot": 41,
+      "sourceMaterial": "M_TQ3280NE_Building0042",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0042.MI_S02_M_TQ3280NE_Building0042",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0042.T_S02_T_TQ3280NE_Building0042"
+    },
+    {
+      "slot": 42,
+      "sourceMaterial": "M_TQ3280NE_Building0043",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0043.MI_S02_M_TQ3280NE_Building0043",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0043.T_S02_T_TQ3280NE_Building0043"
+    },
+    {
+      "slot": 43,
+      "sourceMaterial": "M_TQ3280NE_Building0044",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0044.MI_S02_M_TQ3280NE_Building0044",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0044.T_S02_T_TQ3280NE_Building0044"
+    },
+    {
+      "slot": 44,
+      "sourceMaterial": "M_TQ3280NE_Building0045",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0045.MI_S02_M_TQ3280NE_Building0045",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0045.T_S02_T_TQ3280NE_Building0045"
+    },
+    {
+      "slot": 45,
+      "sourceMaterial": "M_TQ3280NE_Building0046",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0046.MI_S02_M_TQ3280NE_Building0046",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0046.T_S02_T_TQ3280NE_Building0046"
+    },
+    {
+      "slot": 46,
+      "sourceMaterial": "M_TQ3280NE_Building0047",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0047.MI_S02_M_TQ3280NE_Building0047",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0047.T_S02_T_TQ3280NE_Building0047"
+    },
+    {
+      "slot": 47,
+      "sourceMaterial": "M_TQ3280NE_Building0048",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0048.MI_S02_M_TQ3280NE_Building0048",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0048.T_S02_T_TQ3280NE_Building0048"
+    },
+    {
+      "slot": 48,
+      "sourceMaterial": "M_TQ3280NE_Building0049",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0049.MI_S02_M_TQ3280NE_Building0049",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0049.T_S02_T_TQ3280NE_Building0049"
+    },
+    {
+      "slot": 49,
+      "sourceMaterial": "M_TQ3280NE_Building0050",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0050.MI_S02_M_TQ3280NE_Building0050",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0050.T_S02_T_TQ3280NE_Building0050"
+    },
+    {
+      "slot": 50,
+      "sourceMaterial": "M_TQ3280NE_Building0051",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0051.MI_S02_M_TQ3280NE_Building0051",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0051.T_S02_T_TQ3280NE_Building0051"
+    },
+    {
+      "slot": 51,
+      "sourceMaterial": "M_TQ3280NE_Building0052",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0052.MI_S02_M_TQ3280NE_Building0052",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0052.T_S02_T_TQ3280NE_Building0052"
+    },
+    {
+      "slot": 52,
+      "sourceMaterial": "M_TQ3280NE_Building0053",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0053.MI_S02_M_TQ3280NE_Building0053",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0053.T_S02_T_TQ3280NE_Building0053"
+    },
+    {
+      "slot": 53,
+      "sourceMaterial": "M_TQ3280NE_Building0054",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Building0054.MI_S02_M_TQ3280NE_Building0054",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Building0054.T_S02_T_TQ3280NE_Building0054"
+    },
+    {
+      "slot": 54,
+      "sourceMaterial": "M_TQ3280NE_FOOT_BRIDGE",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_FOOT_BRIDGE.MI_S02_M_TQ3280NE_FOOT_BRIDGE",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_FOOT_BRIDGE.T_S02_T_TQ3280NE_FOOT_BRIDGE"
+    },
+    {
+      "slot": 55,
+      "sourceMaterial": "M_TQ3280NE_GREEN_SPACE",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_GREEN_SPACE.MI_S02_M_TQ3280NE_GREEN_SPACE",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_GREEN_SPACE.T_S02_T_TQ3280NE_GREEN_SPACE"
+    },
+    {
+      "slot": 56,
+      "sourceMaterial": "01 - Default",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_01_Default.MI_S02_01_Default",
+      "texture": null
+    },
+    {
+      "slot": 57,
+      "sourceMaterial": "M_TQ3280NE_MAN_MADE_SURFACE",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_MAN_MADE_SURFACE.MI_S02_M_TQ3280NE_MAN_MADE_SURFACE",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_MAN_MADE_SURFACE.T_S02_T_TQ3280NE_MAN_MADE_SURFACE"
+    },
+    {
+      "slot": 58,
+      "sourceMaterial": "M_TQ3280NE_PLATFORM_BRIDGE",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_PLATFORM_BRIDGE.MI_S02_M_TQ3280NE_PLATFORM_BRIDGE",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_PLATFORM_BRIDGE.T_S02_T_TQ3280NE_PLATFORM_BRIDGE"
+    },
+    {
+      "slot": 59,
+      "sourceMaterial": "M_TQ3280NE_RAIL_BRIDGE",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_RAIL_BRIDGE.MI_S02_M_TQ3280NE_RAIL_BRIDGE",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_RAIL_BRIDGE.T_S02_T_TQ3280NE_RAIL_BRIDGE"
+    },
+    {
+      "slot": 60,
+      "sourceMaterial": "M_TQ3280NE_ROAD",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_ROAD.MI_S02_M_TQ3280NE_ROAD",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_ROAD.T_S02_T_TQ3280NE_ROAD"
+    },
+    {
+      "slot": 61,
+      "sourceMaterial": "M_TQ3280NE_ROAD_BRIDGE",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_ROAD_BRIDGE.MI_S02_M_TQ3280NE_ROAD_BRIDGE",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_ROAD_BRIDGE.T_S02_T_TQ3280NE_ROAD_BRIDGE"
+    },
+    {
+      "slot": 62,
+      "sourceMaterial": "M_TQ3280NE_TERRAIN",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_TERRAIN.MI_S02_M_TQ3280NE_TERRAIN",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_TERRAIN.T_S02_T_TQ3280NE_TERRAIN"
+    },
+    {
+      "slot": 63,
+      "sourceMaterial": "M_TQ3280NE_TERRAIN_BRIDGE",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_TERRAIN_BRIDGE.MI_S02_M_TQ3280NE_TERRAIN_BRIDGE",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_TERRAIN_BRIDGE.T_S02_T_TQ3280NE_TERRAIN_BRIDGE"
+    },
+    {
+      "slot": 64,
+      "sourceMaterial": "M_TQ3280NE_UnderConstruction0001",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_UnderConstruction0001.MI_S02_M_TQ3280NE_UnderConstruction0001",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_UnderConstruction0001.T_S02_T_TQ3280NE_UnderConstruction0001"
+    },
+    {
+      "slot": 65,
+      "sourceMaterial": "M_TQ3280NE_UnderConstruction0002",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_UnderConstruction0002.MI_S02_M_TQ3280NE_UnderConstruction0002",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_UnderConstruction0002.T_S02_T_TQ3280NE_UnderConstruction0002"
+    },
+    {
+      "slot": 66,
+      "sourceMaterial": "M_TQ3280NE_UnderScaffold0001",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_UnderScaffold0001.MI_S02_M_TQ3280NE_UnderScaffold0001",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_UnderScaffold0001.T_S02_T_TQ3280NE_UnderScaffold0001"
+    },
+    {
+      "slot": 67,
+      "sourceMaterial": "M_TQ3280NE_UnderScaffold0002",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_UnderScaffold0002.MI_S02_M_TQ3280NE_UnderScaffold0002",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_UnderScaffold0002.T_S02_T_TQ3280NE_UnderScaffold0002"
+    },
+    {
+      "slot": 68,
+      "sourceMaterial": "M_TQ3280NE_UnderScaffold0003",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_UnderScaffold0003.MI_S02_M_TQ3280NE_UnderScaffold0003",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_UnderScaffold0003.T_S02_T_TQ3280NE_UnderScaffold0003"
+    },
+    {
+      "slot": 69,
+      "sourceMaterial": "M_TQ3280NE_Wall0001",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Wall0001.MI_S02_M_TQ3280NE_Wall0001",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Wall0001.T_S02_T_TQ3280NE_Wall0001"
+    },
+    {
+      "slot": 70,
+      "sourceMaterial": "M_TQ3280NE_Wall0002",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Wall0002.MI_S02_M_TQ3280NE_Wall0002",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Wall0002.T_S02_T_TQ3280NE_Wall0002"
+    },
+    {
+      "slot": 71,
+      "sourceMaterial": "M_TQ3280NE_Wall0003",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_Wall0003.MI_S02_M_TQ3280NE_Wall0003",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_Wall0003.T_S02_T_TQ3280NE_Wall0003"
+    },
+    {
+      "slot": 72,
+      "sourceMaterial": "M_TQ3280NE_WallBridge0001",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_WallBridge0001.MI_S02_M_TQ3280NE_WallBridge0001",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_WallBridge0001.T_S02_T_TQ3280NE_WallBridge0001"
+    },
+    {
+      "slot": 73,
+      "sourceMaterial": "M_TQ3280NE_WallBridge0002",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_WallBridge0002.MI_S02_M_TQ3280NE_WallBridge0002",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_WallBridge0002.T_S02_T_TQ3280NE_WallBridge0002"
+    },
+    {
+      "slot": 74,
+      "sourceMaterial": "M_TQ3280NE_WallBridge0003",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_WallBridge0003.MI_S02_M_TQ3280NE_WallBridge0003",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_WallBridge0003.T_S02_T_TQ3280NE_WallBridge0003"
+    },
+    {
+      "slot": 75,
+      "sourceMaterial": "M_TQ3280NE_WallBridge0004",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_WallBridge0004.MI_S02_M_TQ3280NE_WallBridge0004",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_WallBridge0004.T_S02_T_TQ3280NE_WallBridge0004"
+    },
+    {
+      "slot": 76,
+      "sourceMaterial": "M_TQ3280NE_WATER",
+      "instance": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Materials/MI_S02_M_TQ3280NE_WATER.MI_S02_M_TQ3280NE_WATER",
+      "texture": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Textures/T_S02_T_TQ3280NE_WATER.T_S02_T_TQ3280NE_WATER"
+    }
+  ],
+  "collisionMaterial": "/Game/VehicleSim/Art/Scenes/S02_CityRoad/Collision/MI_S02_CollisionPreview.MI_S02_CollisionPreview"
+}
