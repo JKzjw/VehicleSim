@@ -202,15 +202,16 @@ def main():
                     f"{vehicle_id} failed to open {part_id}"
                 )
         open_image = render(f"{vehicle_id}_Open.png")
+        component_visibility = {
+            name: bool(component.is_visible())
+            for name, component in visual_components.items()
+            if name != "VehicleRoot"
+        }
         actor_subsystem.destroy_actor(vehicle)
 
         result["vehicles"][vehicle_id] = {
             "componentCount": len(visual_components),
-            "allVisible": all(
-                component.is_visible()
-                for component in visual_components.values()
-                if component.get_name() != "VehicleRoot"
-            ),
+            "allVisible": all(component_visibility.values()),
             "closedImage": closed,
             "openImage": open_image,
         }

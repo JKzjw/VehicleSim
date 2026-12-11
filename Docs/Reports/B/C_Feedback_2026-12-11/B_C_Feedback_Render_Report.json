@@ -3,25 +3,25 @@
   "vehicles": {
     "V04": {
       "componentCount": 12,
-      "allVisible": false,
+      "allVisible": true,
       "closedImage": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\99_工具\\VehicleSim_B_CFeedbackFix_20261211\\Docs\\Images\\B\\C_Feedback_2026-12-11\\V04_Closed.png",
       "openImage": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\99_工具\\VehicleSim_B_CFeedbackFix_20261211\\Docs\\Images\\B\\C_Feedback_2026-12-11\\V04_Open.png"
     },
     "V05": {
       "componentCount": 12,
-      "allVisible": false,
+      "allVisible": true,
       "closedImage": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\99_工具\\VehicleSim_B_CFeedbackFix_20261211\\Docs\\Images\\B\\C_Feedback_2026-12-11\\V05_Closed.png",
       "openImage": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\99_工具\\VehicleSim_B_CFeedbackFix_20261211\\Docs\\Images\\B\\C_Feedback_2026-12-11\\V05_Open.png"
     },
     "V09": {
       "componentCount": 12,
-      "allVisible": false,
+      "allVisible": true,
       "closedImage": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\99_工具\\VehicleSim_B_CFeedbackFix_20261211\\Docs\\Images\\B\\C_Feedback_2026-12-11\\V09_Closed.png",
       "openImage": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\99_工具\\VehicleSim_B_CFeedbackFix_20261211\\Docs\\Images\\B\\C_Feedback_2026-12-11\\V09_Open.png"
     },
     "V10": {
       "componentCount": 12,
-      "allVisible": false,
+      "allVisible": true,
       "closedImage": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\99_工具\\VehicleSim_B_CFeedbackFix_20261211\\Docs\\Images\\B\\C_Feedback_2026-12-11\\V10_Closed.png",
       "openImage": "C:\\Users\\lhjnc\\Desktop\\游戏设计与开发实践任务B\\99_工具\\VehicleSim_B_CFeedbackFix_20261211\\Docs\\Images\\B\\C_Feedback_2026-12-11\\V10_Open.png"
     }
