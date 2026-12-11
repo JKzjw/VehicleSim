@@ -24,14 +24,14 @@
 
 namespace
 {
-	const FLinearColor PanelBackground(0.025f, 0.035f, 0.045f, 0.94f);
-	const FLinearColor PanelBorder(0.14f, 0.19f, 0.22f, 1.0f);
-	const FLinearColor Accent(0.16f, 0.72f, 0.82f, 1.0f);
-	const FLinearColor PrimaryText(0.92f, 0.95f, 0.96f, 1.0f);
-	const FLinearColor SecondaryText(0.60f, 0.68f, 0.72f, 1.0f);
-	const FLinearColor DisabledText(0.35f, 0.39f, 0.42f, 1.0f);
-	const FLinearColor ButtonColor(0.08f, 0.30f, 0.35f, 1.0f);
-	const FLinearColor ButtonDisabled(0.07f, 0.08f, 0.09f, 1.0f);
+	const FLinearColor PanelBackground(0.94f, 0.93f, 0.89f, 0.96f);
+	const FLinearColor PanelBorder(0.34f, 0.31f, 0.27f, 1.0f);
+	const FLinearColor Accent(0.88f, 0.34f, 0.06f, 1.0f);
+	const FLinearColor PrimaryText(0.08f, 0.09f, 0.10f, 1.0f);
+	const FLinearColor SecondaryText(0.32f, 0.34f, 0.35f, 1.0f);
+	const FLinearColor DisabledText(0.55f, 0.55f, 0.52f, 1.0f);
+	const FLinearColor ButtonColor(0.82f, 0.85f, 0.83f, 1.0f);
+	const FLinearColor ButtonDisabled(0.72f, 0.72f, 0.69f, 1.0f);
 }
 
 void UVehicleInteractiveHUD::SetDemoController(
@@ -68,8 +68,8 @@ UTextBlock* UVehicleInteractiveHUD::MakeText(
 		bBold ? TEXT("Bold") : TEXT("Regular"),
 		Size));
 	Block->SetColorAndOpacity(FSlateColor(Color));
-	Block->SetShadowOffset(FVector2D(1.0f, 1.0f));
-	Block->SetShadowColorAndOpacity(FLinearColor(0.0f, 0.0f, 0.0f, 0.6f));
+	Block->SetShadowOffset(FVector2D(0.0f, 1.0f));
+	Block->SetShadowColorAndOpacity(FLinearColor(0.0f, 0.0f, 0.0f, 0.16f));
 	return Block;
 }
 
@@ -139,18 +139,18 @@ void UVehicleInteractiveHUD::BuildLayout()
 
 	UHorizontalBox* Header = WidgetTree->ConstructWidget<UHorizontalBox>();
 	Header->AddChildToHorizontalBox(
-		MakeText(TEXT("VEHICLE SIM DEMO"), 19, PrimaryText, true));
+		MakeText(TEXT("VEHICLE FIELD LAB"), 19, PrimaryText, true));
 	USpacer* HeaderSpacer = WidgetTree->ConstructWidget<USpacer>();
 	HeaderSpacer->SetSize(FVector2D(1.0f, 1.0f));
 	UHorizontalBoxSlot* HeaderSpacerSlot =
 		Header->AddChildToHorizontalBox(HeaderSpacer);
 	HeaderSpacerSlot->SetSize(FSlateChildSize(ESlateSizeRule::Fill));
 	Header->AddChildToHorizontalBox(
-		MakeText(TEXT("PLAY"), 11, Accent, true));
+		MakeText(TEXT("LIVE"), 11, Accent, true));
 	LeftContent->AddChildToVerticalBox(Header);
 
 	LeftContent->AddChildToVerticalBox(
-		MakeText(TEXT("SCENE"), 11, SecondaryText, true));
+		MakeText(TEXT("01  SCENE SWITCH"), 11, Accent, true));
 	SceneButtons.Add(TEXT("S01"), AddButton(
 		LeftContent, TEXT("S01 Basement Garage"), ButtonColor, false));
 	SceneButtons.Add(TEXT("S02"), AddButton(
@@ -177,7 +177,7 @@ void UVehicleInteractiveHUD::BuildLayout()
 		this,
 		&UVehicleInteractiveHUD::HandleSceneS05Clicked);
 	LeftContent->AddChildToVerticalBox(
-		MakeText(TEXT("VEHICLES"), 11, SecondaryText, true));
+		MakeText(TEXT("02  VEHICLE SELECT"), 11, Accent, true));
 	UUniformGridPanel* Grid = WidgetTree->ConstructWidget<UUniformGridPanel>();
 	LeftContent->AddChildToVerticalBox(Grid);
 	VehicleButtons.Add(TEXT("V01"), AddGridButton(
@@ -235,7 +235,7 @@ void UVehicleInteractiveHUD::BuildLayout()
 	AddButtonWidget->OnClicked.AddDynamic(
 		this, &UVehicleInteractiveHUD::HandleAddVehicleClicked);
 	UButton* RemoveButton = AddButton(
-		LeftContent, TEXT("Remove Last"), FLinearColor(0.20f, 0.24f, 0.26f), true);
+		LeftContent, TEXT("Remove Last"), FLinearColor(0.78f, 0.79f, 0.76f), true);
 	RemoveButton->OnClicked.AddDynamic(
 		this, &UVehicleInteractiveHUD::HandleRemoveLastClicked);
 	UButton* CycleButton = AddButton(
@@ -244,7 +244,7 @@ void UVehicleInteractiveHUD::BuildLayout()
 		this, &UVehicleInteractiveHUD::HandleCycleVehicleClicked);
 
 	LeftContent->AddChildToVerticalBox(
-		MakeText(TEXT("PART CONTROLS"), 11, SecondaryText, true));
+		MakeText(TEXT("03  LIVE PARTS"), 11, Accent, true));
 	UUniformGridPanel* Parts = WidgetTree->ConstructWidget<UUniformGridPanel>();
 	LeftContent->AddChildToVerticalBox(Parts);
 	AddGridButton(Parts, TEXT("FL Door [G]"), 0, 0, true)->OnClicked.AddDynamic(
@@ -266,7 +266,7 @@ void UVehicleInteractiveHUD::BuildLayout()
 		true));
 
 	UButton* ResetButton = AddButton(
-		LeftContent, TEXT("Reset Active Vehicle  [R]"), FLinearColor(0.38f, 0.22f, 0.12f), true);
+		LeftContent, TEXT("Reset Active Vehicle  [R]"), FLinearColor(0.93f, 0.66f, 0.48f), true);
 	ResetButton->OnClicked.AddDynamic(
 		this, &UVehicleInteractiveHUD::HandleResetVehicleClicked);
 
