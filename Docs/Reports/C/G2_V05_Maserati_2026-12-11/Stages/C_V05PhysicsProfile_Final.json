@@ -1,0 +1,40 @@
+{
+  "asset": "/Game/VehicleSim/Data/Vehicles/DA_VehiclePhysics_V05.DA_VehiclePhysics_V05",
+  "massKg": 1900.0,
+  "centerOfMass": [
+    -83.248,
+    0.0,
+    35.0
+  ],
+  "chassisWidthCm": 199.81900024414062,
+  "chassisHeightCm": 153.3800048828125,
+  "chassisFloorClearanceCm": 14.0,
+  "wheelOffsets": {
+    "frontLeft": [
+      3.309,
+      75.714,
+      34.896
+    ],
+    "frontRight": [
+      3.309,
+      -75.672,
+      34.896
+    ],
+    "rearLeft": [
+      -169.805,
+      75.714,
+      34.896
+    ],
+    "rearRight": [
+      -169.805,
+      -75.672,
+      34.896
+    ]
+  },
+  "wheelRadiusCm": 34.895999908447266,
+  "wheelWidthCm": 25.0,
+  "frontSuspensionStiffness": 700.0,
+  "rearSuspensionStiffness": 760.0,
+  "frontSuspensionDamping": 0.7200000286102295,
+  "rearSuspensionDamping": 0.75
+}

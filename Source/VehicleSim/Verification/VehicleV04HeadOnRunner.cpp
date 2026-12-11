@@ -344,7 +344,7 @@ void AVehicleV04HeadOnRunner::StartScene()
 			FPostProcessSettings& PostProcess =
 				CameraComponent->PostProcessSettings;
 			PostProcess.bOverride_AutoExposureBias = true;
-			PostProcess.AutoExposureBias = 0.0f;
+			PostProcess.AutoExposureBias = 5.0f;
 			PostProcess.bOverride_MotionBlurAmount = true;
 			PostProcess.MotionBlurAmount = 0.0f;
 			if (APlayerController* PlayerController =
@@ -365,8 +365,8 @@ void AVehicleV04HeadOnRunner::StartScene()
 					VisualLight->GetLightComponent()))
 			{
 				LightComponent->SetMobility(EComponentMobility::Movable);
-				LightComponent->SetIntensity(50000.0f);
-				LightComponent->SetAttenuationRadius(3000.0f);
+				LightComponent->SetIntensity(150000.0f);
+				LightComponent->SetAttenuationRadius(6000.0f);
 				LightComponent->SetLightColor(FLinearColor::White);
 			}
 		}
