@@ -251,6 +251,11 @@ void UVehicleInteractiveHUD::BuildLayout()
 		this, &UVehicleInteractiveHUD::HandleHoodClicked);
 	AddGridButton(Parts, TEXT("Trunk [F]"), 2, 1, true)->OnClicked.AddDynamic(
 		this, &UVehicleInteractiveHUD::HandleTrunkClicked);
+	LeftContent->AddChildToVerticalBox(MakeText(
+		TEXT("Field keys: G/H/J/K doors  |  E Hood  |  F Trunk"),
+		9,
+		Accent,
+		true));
 
 	UButton* ResetButton = AddButton(
 		LeftContent, TEXT("Reset Active Vehicle  [R]"), FLinearColor(0.38f, 0.22f, 0.12f), true);
