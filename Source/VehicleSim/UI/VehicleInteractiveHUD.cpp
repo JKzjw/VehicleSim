@@ -276,7 +276,7 @@ void UVehicleInteractiveHUD::BuildLayout()
 	UVerticalBox* BottomContent = WidgetTree->ConstructWidget<UVerticalBox>();
 	BottomPanel->SetContent(BottomContent);
 	TelemetryText = MakeText(
-		TEXT("W/S throttle/brake/reverse   A/D steer   Space brake   Tab switch main vehicle"),
+		TEXT("W/S drive   A/D steer   Space brake   Q/C orbit   Z/X zoom   PgUp/PgDn height   V reset view"),
 		12,
 		PrimaryText,
 		true);
@@ -391,7 +391,7 @@ void UVehicleInteractiveHUD::NativeTick(
 		if (TelemetryText)
 		{
 			TelemetryText->SetText(FText::FromString(FString::Printf(
-				TEXT("Speed %.1f km/h   Gear %d   Mass %.0f kg   Friction %.2f   |   W/S drive   A/D steer   Space brake   Tab switch   R reset"),
+				TEXT("Speed %.1f km/h   Gear %d   Mass %.0f kg   Friction %.2f   |   W/S drive   A/D steer   Q/C orbit   Z/X zoom   V view reset"),
 				Telemetry.SpeedKmh,
 				Telemetry.Gear,
 				Telemetry.MassKg,

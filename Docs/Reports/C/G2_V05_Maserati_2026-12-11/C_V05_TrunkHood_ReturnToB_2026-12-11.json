@@ -1,0 +1,50 @@
+{
+  "status": "FAIL",
+  "decision": "RETURN_TO_B",
+  "vehicleId": "V05",
+  "date": "2026-12-11",
+  "trunk": {
+    "bodyMaterialSlots": 20,
+    "bodyPlateSlots": {
+      "15": "V05_LicPlate_white",
+      "16": "V05_LicPlate_black",
+      "17": "V05_LicPlate_blue",
+      "18": "V05_LicPlate_yellow"
+    },
+    "trunkMaterialSlots": [
+      "V05_chrome",
+      "V05_carpaint",
+      "V05_black"
+    ],
+    "rearPlateAttachedToMovingTrunk": true,
+    "cRuntimeWorkaround": {
+      "hiddenBodySlots": [15, 16, 17, 18],
+      "frontProceduralMesh": "V05_FrontPlateVisual",
+      "rearProceduralMesh": "V05_RearPlateVisual",
+      "rearParent": "Hinge_Trunk",
+      "rearSelectionXMaxCm": -380.0
+    }
+  },
+  "hood": {
+    "triangles": 6480,
+    "materialSlots": [
+      "V05_carpaint"
+    ],
+    "engineBayPartsPresent": false,
+    "innerWheelHousesPresent": false,
+    "sourceNormalsNeedFix": true,
+    "temporaryReverseCulling": true
+  },
+  "reproduction": [
+    "Launch Open_V05.cmd",
+    "Press F to open Trunk",
+    "Press E to open Hood"
+  ],
+  "requiredBFixes": [
+    "Deliver rear plate and badge geometry as source Trunk child objects",
+    "Add complete engine-bay geometry",
+    "Add inner wheel-house and fender-liner geometry",
+    "Fix Hood normals or build proper inner and outer surfaces",
+    "Verify animated lids carry all attached trim"
+  ]
+}

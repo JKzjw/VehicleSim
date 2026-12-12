@@ -21,7 +21,8 @@ public class VehicleSim : ModuleRules
 			"RHI",
 			"UMG",
 			"Slate",
-			"SlateCore"
+			"SlateCore",
+			"ProceduralMeshComponent"
 		});
 
 		PrivateDependencyModuleNames.AddRange(new string[] { });

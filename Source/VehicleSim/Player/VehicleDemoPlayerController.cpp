@@ -8,6 +8,7 @@
 #include "Data/VehicleSceneRegistryDataAsset.h"
 #include "Core/Interfaces/VehicleControlInterface.h"
 #include "Engine/GameInstance.h"
+#include "EngineUtils.h"
 #include "Engine/World.h"
 #include "Engine/PointLight.h"
 #include "InputCoreTypes.h"
@@ -111,6 +112,45 @@ void AVehicleDemoPlayerController::SetupInputComponent()
 	InputComponent->BindKey(
 		EKeys::F, IE_Pressed, this,
 		&AVehicleDemoPlayerController::HandleTrunkPressed);
+	InputComponent->BindKey(
+		EKeys::Q, IE_Pressed, this,
+		&AVehicleDemoPlayerController::HandleCameraOrbitLeftPressed);
+	InputComponent->BindKey(
+		EKeys::Q, IE_Released, this,
+		&AVehicleDemoPlayerController::HandleCameraOrbitLeftReleased);
+	InputComponent->BindKey(
+		EKeys::C, IE_Pressed, this,
+		&AVehicleDemoPlayerController::HandleCameraOrbitRightPressed);
+	InputComponent->BindKey(
+		EKeys::C, IE_Released, this,
+		&AVehicleDemoPlayerController::HandleCameraOrbitRightReleased);
+	InputComponent->BindKey(
+		EKeys::Z, IE_Pressed, this,
+		&AVehicleDemoPlayerController::HandleCameraZoomInPressed);
+	InputComponent->BindKey(
+		EKeys::Z, IE_Released, this,
+		&AVehicleDemoPlayerController::HandleCameraZoomInReleased);
+	InputComponent->BindKey(
+		EKeys::X, IE_Pressed, this,
+		&AVehicleDemoPlayerController::HandleCameraZoomOutPressed);
+	InputComponent->BindKey(
+		EKeys::X, IE_Released, this,
+		&AVehicleDemoPlayerController::HandleCameraZoomOutReleased);
+	InputComponent->BindKey(
+		EKeys::PageUp, IE_Pressed, this,
+		&AVehicleDemoPlayerController::HandleCameraHeightUpPressed);
+	InputComponent->BindKey(
+		EKeys::PageUp, IE_Released, this,
+		&AVehicleDemoPlayerController::HandleCameraHeightUpReleased);
+	InputComponent->BindKey(
+		EKeys::PageDown, IE_Pressed, this,
+		&AVehicleDemoPlayerController::HandleCameraHeightDownPressed);
+	InputComponent->BindKey(
+		EKeys::PageDown, IE_Released, this,
+		&AVehicleDemoPlayerController::HandleCameraHeightDownReleased);
+	InputComponent->BindKey(
+		EKeys::V, IE_Pressed, this,
+		&AVehicleDemoPlayerController::HandleCameraResetPressed);
 }
 
 bool AVehicleDemoPlayerController::IsAutomationMode() const
@@ -148,6 +188,32 @@ void AVehicleDemoPlayerController::StartInteractiveDemo()
 	bInteractiveStarted = true;
 
 	CreateInteractiveHUD();
+
+	if (GetWorld()->GetMapName().Contains(TEXT("L_V05_SportsCarPreview")))
+	{
+		for (TActorIterator<AVehicleActor> It(GetWorld()); It; ++It)
+		{
+			AVehicleActor* PreviewVehicle = *It;
+			if (!IsValid(PreviewVehicle))
+			{
+				continue;
+			}
+
+			ActiveVehicleIds.Reset();
+			VehicleRestTransforms.Reset();
+			if (PreviewVehicle->VehicleProfile)
+			{
+				ActiveVehicleIds.Add(PreviewVehicle->VehicleProfile->AssetId);
+			}
+			VehicleRestTransforms.Add(
+				PreviewVehicle,
+				PreviewVehicle->GetActorTransform());
+			SetControlledVehicle(PreviewVehicle);
+			ShowStatus(TEXT("Loaded V05 preview vehicle."));
+			return;
+		}
+	}
+
 	UVehicleSceneManagerSubsystem* Manager = GetSceneManager();
 	if (!Manager)
 	{
@@ -521,6 +587,31 @@ void AVehicleDemoPlayerController::PlayerTick(float DeltaTime)
 		return;
 	}
 
+	if (FParse::Param(FCommandLine::Get(), TEXT("CVehicleWheelCheck")))
+	{
+		WheelCheckElapsedSeconds += DeltaTime;
+		float Throttle = 0.0f;
+		float Brake = 0.0f;
+		float Steering = 0.0f;
+		if (WheelCheckElapsedSeconds < 4.0f)
+		{
+			Throttle = 0.45f;
+			Steering = FMath::Sin(WheelCheckElapsedSeconds * 1.5f) * 0.6f;
+		}
+		else if (WheelCheckElapsedSeconds < 6.0f)
+		{
+			Brake = 1.0f;
+		}
+		IVehicleControlInterface::Execute_SetDriveInput(
+			ControlledVehicle,
+			Throttle,
+			Brake,
+			Steering,
+			false);
+		UpdateChaseCamera();
+		return;
+	}
+
 	const float SignedForwardSpeed =
 		FVector::DotProduct(
 			ControlledVehicle->GetVelocity(),
@@ -540,7 +631,7 @@ void AVehicleDemoPlayerController::PlayerTick(float DeltaTime)
 		{
 			bReverseRequested = true;
 			EnsureDriveGear(-1);
-			Throttle = 0.72f;
+			Throttle = -0.72f;
 		}
 		else
 		{
@@ -562,6 +653,33 @@ void AVehicleDemoPlayerController::PlayerTick(float DeltaTime)
 	{
 		Steering += 1.0f;
 	}
+	if (bCameraOrbitLeftDown)
+	{
+		CameraOrbitYawDegrees -= 60.0f * DeltaTime;
+	}
+	if (bCameraOrbitRightDown)
+	{
+		CameraOrbitYawDegrees += 60.0f * DeltaTime;
+	}
+	CameraOrbitYawDegrees = FMath::UnwindDegrees(CameraOrbitYawDegrees);
+	if (bCameraZoomInDown)
+	{
+		CameraOrbitDistance -= 450.0f * DeltaTime;
+	}
+	if (bCameraZoomOutDown)
+	{
+		CameraOrbitDistance += 450.0f * DeltaTime;
+	}
+	if (bCameraHeightUpDown)
+	{
+		CameraOrbitHeight += 200.0f * DeltaTime;
+	}
+	if (bCameraHeightDownDown)
+	{
+		CameraOrbitHeight -= 200.0f * DeltaTime;
+	}
+	CameraOrbitDistance = FMath::Clamp(CameraOrbitDistance, 400.0f, 1800.0f);
+	CameraOrbitHeight = FMath::Clamp(CameraOrbitHeight, 80.0f, 900.0f);
 	IVehicleControlInterface::Execute_SetDriveInput(
 		ControlledVehicle,
 		Throttle,
@@ -643,6 +761,61 @@ void AVehicleDemoPlayerController::HandleTrunkPressed()
 {
 	TogglePart(EVehiclePartId::Trunk);
 }
+void AVehicleDemoPlayerController::HandleCameraOrbitLeftPressed()
+{
+	CameraOrbitYawDegrees = FMath::UnwindDegrees(CameraOrbitYawDegrees - 10.0f);
+	UpdateChaseCamera();
+}
+void AVehicleDemoPlayerController::HandleCameraOrbitLeftReleased()
+{
+}
+void AVehicleDemoPlayerController::HandleCameraOrbitRightPressed()
+{
+	CameraOrbitYawDegrees = FMath::UnwindDegrees(CameraOrbitYawDegrees + 10.0f);
+	UpdateChaseCamera();
+}
+void AVehicleDemoPlayerController::HandleCameraOrbitRightReleased()
+{
+}
+void AVehicleDemoPlayerController::HandleCameraZoomInPressed()
+{
+	CameraOrbitDistance = FMath::Clamp(CameraOrbitDistance - 80.0f, 400.0f, 1800.0f);
+	UpdateChaseCamera();
+}
+void AVehicleDemoPlayerController::HandleCameraZoomInReleased()
+{
+}
+void AVehicleDemoPlayerController::HandleCameraZoomOutPressed()
+{
+	CameraOrbitDistance = FMath::Clamp(CameraOrbitDistance + 80.0f, 400.0f, 1800.0f);
+	UpdateChaseCamera();
+}
+void AVehicleDemoPlayerController::HandleCameraZoomOutReleased()
+{
+}
+void AVehicleDemoPlayerController::HandleCameraHeightUpPressed()
+{
+	CameraOrbitHeight = FMath::Clamp(CameraOrbitHeight + 40.0f, 80.0f, 900.0f);
+	UpdateChaseCamera();
+}
+void AVehicleDemoPlayerController::HandleCameraHeightUpReleased()
+{
+}
+void AVehicleDemoPlayerController::HandleCameraHeightDownPressed()
+{
+	CameraOrbitHeight = FMath::Clamp(CameraOrbitHeight - 40.0f, 80.0f, 900.0f);
+	UpdateChaseCamera();
+}
+void AVehicleDemoPlayerController::HandleCameraHeightDownReleased()
+{
+}
+void AVehicleDemoPlayerController::HandleCameraResetPressed()
+{
+	CameraOrbitYawDegrees = 0.0f;
+	CameraOrbitDistance = 820.0f;
+	CameraOrbitHeight = 300.0f;
+	UpdateChaseCamera();
+}
 
 void AVehicleDemoPlayerController::UpdateChaseCamera()
 {
@@ -666,7 +839,9 @@ void AVehicleDemoPlayerController::UpdateChaseCamera()
 			FPostProcessSettings& PostProcess =
 				ChaseCamera->GetCameraComponent()->PostProcessSettings;
 			PostProcess.bOverride_AutoExposureBias = true;
-			PostProcess.AutoExposureBias = -1.0f;
+			PostProcess.AutoExposureBias = 3.0f;
+			PostProcess.bOverride_MotionBlurAmount = true;
+			PostProcess.MotionBlurAmount = 0.0f;
 			PostProcess.bOverride_BloomIntensity = true;
 			PostProcess.BloomIntensity = 0.1f;
 			SetViewTargetWithBlend(ChaseCamera, 0.25f);
@@ -688,8 +863,8 @@ void AVehicleDemoPlayerController::UpdateChaseCamera()
 				Cast<UPointLightComponent>(ChaseLight->GetLightComponent()))
 			{
 				LightComponent->SetMobility(EComponentMobility::Movable);
-				LightComponent->SetIntensity(500.0f);
-				LightComponent->SetAttenuationRadius(1500.0f);
+				LightComponent->SetIntensity(8000.0f);
+				LightComponent->SetAttenuationRadius(2500.0f);
 				LightComponent->SetLightColor(FLinearColor::White);
 			}
 		}
@@ -701,8 +876,12 @@ void AVehicleDemoPlayerController::UpdateChaseCamera()
 
 	const FVector VehicleLocation = ControlledVehicle->GetActorLocation();
 	const FVector Forward = ControlledVehicle->GetActorForwardVector();
+	const FVector OrbitForward =
+		Forward.RotateAngleAxis(CameraOrbitYawDegrees, FVector::UpVector);
 	const FVector CameraLocation =
-		VehicleLocation + Forward * 820.0f + FVector(0.0f, 0.0f, 300.0f);
+		VehicleLocation
+		+ OrbitForward * CameraOrbitDistance
+		+ FVector(0.0f, 0.0f, CameraOrbitHeight);
 	const FVector CameraTarget =
 		VehicleLocation + FVector(0.0f, 0.0f, 75.0f);
 	ChaseCamera->SetActorLocation(CameraLocation);

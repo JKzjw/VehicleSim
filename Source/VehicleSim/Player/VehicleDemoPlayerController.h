@@ -69,6 +69,19 @@ private:
 	void HandleDoorRrPressed();
 	void HandleHoodPressed();
 	void HandleTrunkPressed();
+	void HandleCameraOrbitLeftPressed();
+	void HandleCameraOrbitLeftReleased();
+	void HandleCameraOrbitRightPressed();
+	void HandleCameraOrbitRightReleased();
+	void HandleCameraZoomInPressed();
+	void HandleCameraZoomInReleased();
+	void HandleCameraZoomOutPressed();
+	void HandleCameraZoomOutReleased();
+	void HandleCameraHeightUpPressed();
+	void HandleCameraHeightUpReleased();
+	void HandleCameraHeightDownPressed();
+	void HandleCameraHeightDownReleased();
+	void HandleCameraResetPressed();
 
 	UPROPERTY(Transient)
 	TObjectPtr<AVehicleActor> ControlledVehicle;
@@ -93,6 +106,16 @@ private:
 	bool bLeftDown = false;
 	bool bRightDown = false;
 	bool bHandbrakeDown = false;
+	bool bCameraOrbitLeftDown = false;
+	bool bCameraOrbitRightDown = false;
+	bool bCameraZoomInDown = false;
+	bool bCameraZoomOutDown = false;
+	bool bCameraHeightUpDown = false;
+	bool bCameraHeightDownDown = false;
+	float CameraOrbitYawDegrees = 0.0f;
+	float CameraOrbitDistance = 820.0f;
+	float CameraOrbitHeight = 300.0f;
+	float WheelCheckElapsedSeconds = 0.0f;
 	int32 PendingSceneAdoptAttempts = 0;
 	FTimerHandle PendingSceneAdoptTimer;
 };

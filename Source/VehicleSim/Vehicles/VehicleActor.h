@@ -8,6 +8,7 @@
 class UActorComponent;
 class UStaticMeshComponent;
 class USceneComponent;
+class UProceduralMeshComponent;
 class UVehiclePartController;
 class UVehicleProfileDataAsset;
 class UVehicleChaosPhysicsComponent;
@@ -139,6 +140,12 @@ public:
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Vehicle|Parts")
 	TObjectPtr<UStaticMeshComponent> Body;
 
+	UPROPERTY(Transient)
+	TObjectPtr<UProceduralMeshComponent> FrontPlateVisual;
+
+	UPROPERTY(Transient)
+	TObjectPtr<UProceduralMeshComponent> RearPlateVisual;
+
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Vehicle|Parts")
 	TObjectPtr<USceneComponent> Hinge_Door_FL;
 
@@ -260,6 +267,7 @@ private:
 	void ConfigureChaosPhysics();
 	void EnsureRootPhysicsState();
 	void CacheDriveRestTransforms();
+	void CreateV05PlateVisuals();
 	void ApplyDriveVisuals(float DeltaSeconds);
 	void ResetDriveVisuals();
 	void ApplyRotationFromRest(
@@ -278,6 +286,7 @@ private:
 	float SmoothedSteeringInput = 0.0f;
 	float AccumulatedWheelSpinDegrees = 0.0f;
 	float CurrentFrontWheelAngleDegrees = 0.0f;
+	float WheelVisualLogElapsed = 0.0f;
 	float PreparedChassisFloorClearanceCm = 30.0f;
 	float PreparedChassisCollisionCenterXCm = 0.0f;
 	bool bCenterPreparedChassisCollisionX = false;
@@ -289,6 +298,10 @@ private:
 	FTransform WheelFRSpinRestTransform = FTransform::Identity;
 	FTransform WheelRLSpinRestTransform = FTransform::Identity;
 	FTransform WheelRRSpinRestTransform = FTransform::Identity;
+	FTransform WheelFLVisualRestTransform = FTransform::Identity;
+	FTransform WheelFRVisualRestTransform = FTransform::Identity;
+	FTransform WheelRLVisualRestTransform = FTransform::Identity;
+	FTransform WheelRRVisualRestTransform = FTransform::Identity;
 	FTransform SteeringWheelRestTransform = FTransform::Identity;
 	FTransform BodyImpactRestTransform = FTransform::Identity;
 	FTransform HoodHingeImpactRestTransform = FTransform::Identity;

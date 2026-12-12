@@ -1,0 +1,34 @@
+{
+  "status": "FAIL",
+  "decision": "RETURN_TO_B",
+  "vehicleId": "V05",
+  "displayName": "2004 Maserati Quattroporte (M139)",
+  "date": "2026-12-11",
+  "reproductionCommand": "Open_V05.cmd",
+  "observed": {
+    "rearWheelLocalXBoundsCm": [
+      -167.9323,
+      167.9323
+    ],
+    "expectedWheelRadiusCm": 34.896,
+    "manifestWheelbaseCm": 173.114,
+    "referenceWheelbaseCm": 306.6,
+    "diagnosticRearAxleXCm": -303.291,
+    "doorsHaveInconsistentOuterSurface": true
+  },
+  "requiredBFixes": [
+    "Recenter rear wheel source pivots at wheel centers",
+    "Remove stray rear wheel geometry",
+    "Fix four-door normals and left/right handedness",
+    "Re-export with physical hinge pivots and no negative-scale mirroring",
+    "Validate wheel spin and steering preserve wheel-center position",
+    "Validate rear wheels fit the rear wheel arches"
+  ],
+  "cStatus": {
+    "staticPartPresence": "PASS",
+    "runtimeVisualAssembly": "FAIL",
+    "wheelPivotAndGeometry": "FAIL",
+    "doorOrientation": "FAIL",
+    "finalPass": "NOT_YET"
+  }
+}

@@ -153,8 +153,7 @@ void UVehiclePartController::ResetAllParts()
 	for (FVehiclePartRuntimeState& State : RuntimeStates)
 	{
 		State.bLocked = false;
-		State.CurrentValue =
-			FMath::Clamp(State.Definition.DefaultTarget, 0.0f, 1.0f);
+		State.CurrentValue = 0.0f;
 		State.TargetValue = State.CurrentValue;
 
 		if (USceneComponent* Pivot = State.PivotComponent.Get())

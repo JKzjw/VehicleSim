@@ -15,6 +15,8 @@
 #include "PhysicsEngine/BoxElem.h"
 #include "PhysicsEngine/ConvexElem.h"
 #include "HAL/IConsoleManager.h"
+#include "KismetProceduralMeshLibrary.h"
+#include "ProceduralMeshComponent.h"
 #include "Vehicles/VehicleChaosPhysicsComponent.h"
 #include "Vehicles/VehiclePartController.h"
 
@@ -236,6 +238,7 @@ void AVehicleActor::PostInitializeComponents()
 	CacheDriveRestTransforms();
 	ResetDriveVisuals();
 	RefreshPartBindings();
+	CreateV05PlateVisuals();
 
 	TArray<FString> HierarchyErrors;
 	if (!ValidateFixedHierarchy(HierarchyErrors))
@@ -1142,9 +1145,173 @@ void AVehicleActor::CacheDriveRestTransforms()
 	CaptureRestTransform(WheelFR_Spin, WheelFRSpinRestTransform);
 	CaptureRestTransform(WheelRL_Spin, WheelRLSpinRestTransform);
 	CaptureRestTransform(WheelRR_Spin, WheelRRSpinRestTransform);
+	CaptureRestTransform(Wheel_FL, WheelFLVisualRestTransform);
+	CaptureRestTransform(Wheel_FR, WheelFRVisualRestTransform);
+	CaptureRestTransform(Wheel_RL, WheelRLVisualRestTransform);
+	CaptureRestTransform(Wheel_RR, WheelRRVisualRestTransform);
 	CaptureRestTransform(SteeringWheelPivot, SteeringWheelRestTransform);
 	CaptureRestTransform(Body, BodyImpactRestTransform);
 	CaptureRestTransform(Hinge_Hood, HoodHingeImpactRestTransform);
+}
+
+void AVehicleActor::CreateV05PlateVisuals()
+{
+	if (!Body || !Body->GetStaticMesh() || !VisualRoot || !Hinge_Trunk)
+	{
+		return;
+	}
+
+	UStaticMesh* BodyMesh = Body->GetStaticMesh();
+	if (!BodyMesh->GetPathName().Contains(TEXT("V05_SportsCar")))
+	{
+		return;
+	}
+	if (BodyMesh->GetNumSections(0) <= 18)
+	{
+		UE_LOG(LogVehicleActor, Warning,
+			TEXT("V05 plate visuals skipped: expected at least 19 Body sections."));
+		return;
+	}
+
+	auto CreatePlateComponent =
+		[this](const TCHAR* Name, USceneComponent* Parent)
+		{
+			UProceduralMeshComponent* Component =
+				NewObject<UProceduralMeshComponent>(this, Name);
+			if (!Component)
+			{
+				return static_cast<UProceduralMeshComponent*>(nullptr);
+			}
+			AddInstanceComponent(Component);
+			Component->SetupAttachment(Parent);
+			Component->SetMobility(EComponentMobility::Movable);
+			Component->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+			Component->SetGenerateOverlapEvents(false);
+			Component->SetCastShadow(true);
+			Component->RegisterComponent();
+			return Component;
+		};
+
+	FrontPlateVisual = CreatePlateComponent(
+		TEXT("V05_FrontPlateVisual"),
+		VisualRoot);
+	RearPlateVisual = CreatePlateComponent(
+		TEXT("V05_RearPlateVisual"),
+		Hinge_Trunk);
+	if (!FrontPlateVisual || !RearPlateVisual)
+	{
+		return;
+	}
+
+	RearPlateVisual->SetRelativeLocation(
+		-Hinge_Trunk->GetRelativeLocation());
+	RearPlateVisual->SetRelativeRotation(FRotator::ZeroRotator);
+
+	auto AddFilteredSections =
+		[](UProceduralMeshComponent* Target, UStaticMesh* SourceMesh,
+			float MinimumX, float MaximumX)
+		{
+			int32 TargetSection = 0;
+			for (int32 SectionIndex = 15; SectionIndex <= 18; ++SectionIndex)
+			{
+				TArray<FVector> SourceVertices;
+				TArray<int32> SourceTriangles;
+				TArray<FVector> SourceNormals;
+				TArray<FVector2D> SourceUVs;
+				TArray<FProcMeshTangent> SourceTangents;
+				UKismetProceduralMeshLibrary::GetSectionFromStaticMesh(
+					SourceMesh,
+					0,
+					SectionIndex,
+					SourceVertices,
+					SourceTriangles,
+					SourceNormals,
+					SourceUVs,
+					SourceTangents);
+
+				TMap<int32, int32> VertexRemap;
+				TArray<FVector> Vertices;
+				TArray<FVector> Normals;
+				TArray<FVector2D> UVs;
+				TArray<FProcMeshTangent> Tangents;
+				TArray<int32> Triangles;
+				for (int32 TriangleIndex = 0;
+					TriangleIndex + 2 < SourceTriangles.Num();
+					TriangleIndex += 3)
+				{
+					const int32 Index0 = SourceTriangles[TriangleIndex];
+					const int32 Index1 = SourceTriangles[TriangleIndex + 1];
+					const int32 Index2 = SourceTriangles[TriangleIndex + 2];
+					const FVector& Position0 = SourceVertices[Index0];
+					const FVector& Position1 = SourceVertices[Index1];
+					const FVector& Position2 = SourceVertices[Index2];
+					if (Position0.X < MinimumX || Position0.X > MaximumX
+						|| Position1.X < MinimumX || Position1.X > MaximumX
+						|| Position2.X < MinimumX || Position2.X > MaximumX)
+					{
+						continue;
+					}
+
+					const int32 Indices[3] = { Index0, Index1, Index2 };
+					for (int32 VertexIndex : Indices)
+					{
+						int32* Existing = VertexRemap.Find(VertexIndex);
+						if (!Existing)
+						{
+							const int32 NewIndex = Vertices.Num();
+							VertexRemap.Add(VertexIndex, NewIndex);
+							Vertices.Add(SourceVertices[VertexIndex]);
+							if (SourceNormals.IsValidIndex(VertexIndex))
+							{
+								Normals.Add(SourceNormals[VertexIndex]);
+							}
+							if (SourceUVs.IsValidIndex(VertexIndex))
+							{
+								UVs.Add(SourceUVs[VertexIndex]);
+							}
+							if (SourceTangents.IsValidIndex(VertexIndex))
+							{
+								Tangents.Add(SourceTangents[VertexIndex]);
+							}
+							Triangles.Add(NewIndex);
+						}
+						else
+						{
+							Triangles.Add(*Existing);
+						}
+					}
+				}
+
+				if (Triangles.IsEmpty())
+				{
+					continue;
+				}
+				Target->CreateMeshSection_LinearColor(
+					TargetSection,
+					Vertices,
+					Triangles,
+					Normals,
+					UVs,
+					TArray<FLinearColor>(),
+					Tangents,
+					false);
+				Target->SetMaterial(
+					TargetSection,
+					SourceMesh->GetMaterial(SectionIndex));
+				++TargetSection;
+			}
+		};
+
+	AddFilteredSections(
+		FrontPlateVisual,
+		BodyMesh,
+		80.0f,
+		TNumericLimits<float>::Max());
+	AddFilteredSections(
+		RearPlateVisual,
+		BodyMesh,
+		-TNumericLimits<float>::Max(),
+		-380.0f);
 }
 
 void AVehicleActor::ApplyImpactDeformation(
@@ -1231,48 +1398,95 @@ void AVehicleActor::ApplyDriveVisuals(float DeltaSeconds)
 	CurrentFrontWheelAngleDegrees =
 		SmoothedSteeringInput * MaxFrontWheelSteerAngleDegrees;
 
-	ApplyRotationFromRest(
-		WheelFL_Steer,
-		WheelFLSteerRestTransform,
-		FVector::UpVector,
-		CurrentFrontWheelAngleDegrees);
-	ApplyRotationFromRest(
-		WheelFR_Steer,
-		WheelFRSteerRestTransform,
-		FVector::UpVector,
-		CurrentFrontWheelAngleDegrees);
-
 	const float ForwardSpeedMetersPerSecond =
 		FVector::DotProduct(GetVelocity(), GetActorForwardVector());
 	const float SafeWheelRadius = FMath::Max(WheelRadiusMeters, 0.05f);
 	const float TravelDistanceMeters =
 		ForwardSpeedMetersPerSecond * VisualDeltaSeconds;
-	const float SpinDeltaDegrees =
+	const float UnclampedSpinDeltaDegrees =
 		FMath::RadiansToDegrees(TravelDistanceMeters / SafeWheelRadius) *
 		FMath::Clamp(WheelSpinDirection, -1.0f, 1.0f);
+	const float SpinDeltaDegrees = FMath::Clamp(
+		UnclampedSpinDeltaDegrees,
+		-720.0f * VisualDeltaSeconds,
+		720.0f * VisualDeltaSeconds);
 	AccumulatedWheelSpinDegrees = FMath::UnwindDegrees(
 		AccumulatedWheelSpinDegrees + SpinDeltaDegrees);
 
-	ApplyRotationFromRest(
-		WheelFL_Spin,
-		WheelFLSpinRestTransform,
-		FVector::RightVector,
+	WheelFL_Steer->SetRelativeTransform(WheelFLSteerRestTransform);
+	WheelFR_Steer->SetRelativeTransform(WheelFRSteerRestTransform);
+	WheelFL_Spin->SetRelativeTransform(WheelFLSpinRestTransform);
+	WheelFR_Spin->SetRelativeTransform(WheelFRSpinRestTransform);
+	WheelRL_Spin->SetRelativeTransform(WheelRLSpinRestTransform);
+	WheelRR_Spin->SetRelativeTransform(WheelRRSpinRestTransform);
+
+	auto ApplyWheelVisual =
+		[](
+			USceneComponent* Wheel,
+			const FTransform& RestTransform,
+			float SteerDegrees,
+			float SpinDegrees)
+		{
+			if (!Wheel)
+			{
+				return;
+			}
+			const FQuat SteerRotation(
+				FVector::UpVector,
+				FMath::DegreesToRadians(SteerDegrees));
+			const FQuat SpinRotation(
+				FVector::RightVector,
+				FMath::DegreesToRadians(SpinDegrees));
+			FTransform Result = RestTransform;
+			Result.SetRotation(
+				(SteerRotation * SpinRotation * RestTransform.GetRotation())
+					.GetNormalized());
+			Wheel->SetRelativeTransform(Result);
+		};
+
+	ApplyWheelVisual(
+		Wheel_FL,
+		WheelFLVisualRestTransform,
+		CurrentFrontWheelAngleDegrees,
 		AccumulatedWheelSpinDegrees);
-	ApplyRotationFromRest(
-		WheelFR_Spin,
-		WheelFRSpinRestTransform,
-		FVector::RightVector,
+	ApplyWheelVisual(
+		Wheel_FR,
+		WheelFRVisualRestTransform,
+		CurrentFrontWheelAngleDegrees,
 		AccumulatedWheelSpinDegrees);
-	ApplyRotationFromRest(
-		WheelRL_Spin,
-		WheelRLSpinRestTransform,
-		FVector::RightVector,
+	ApplyWheelVisual(
+		Wheel_RL,
+		WheelRLVisualRestTransform,
+		0.0f,
 		AccumulatedWheelSpinDegrees);
-	ApplyRotationFromRest(
-		WheelRR_Spin,
-		WheelRRSpinRestTransform,
-		FVector::RightVector,
+	ApplyWheelVisual(
+		Wheel_RR,
+		WheelRRVisualRestTransform,
+		0.0f,
 		AccumulatedWheelSpinDegrees);
+
+	if (FParse::Param(FCommandLine::Get(), TEXT("CVehicleWheelCheck")))
+	{
+		WheelVisualLogElapsed += VisualDeltaSeconds;
+		if (WheelVisualLogElapsed >= 0.5f)
+		{
+			WheelVisualLogElapsed = 0.0f;
+			const FTransform ActorTransform = GetActorTransform();
+			auto ActorLocalLocation =
+				[&ActorTransform](const USceneComponent* Wheel)
+				{
+					return ActorTransform.InverseTransformPosition(
+						Wheel->GetComponentLocation()).ToCompactString();
+				};
+			UE_LOG(LogVehicleActor, Display,
+				TEXT("CWHEEL_VISUAL_LOCATION: speed=%.3f FL=%s FR=%s RL=%s RR=%s"),
+				GetVelocity().Size() * 0.036f,
+				*ActorLocalLocation(Wheel_FL),
+				*ActorLocalLocation(Wheel_FR),
+				*ActorLocalLocation(Wheel_RL),
+				*ActorLocalLocation(Wheel_RR));
+		}
+	}
 
 	ApplyRotationFromRest(
 		SteeringWheelPivot,
@@ -1293,6 +1507,10 @@ void AVehicleActor::ResetDriveVisuals()
 	WheelFR_Spin->SetRelativeTransform(WheelFRSpinRestTransform);
 	WheelRL_Spin->SetRelativeTransform(WheelRLSpinRestTransform);
 	WheelRR_Spin->SetRelativeTransform(WheelRRSpinRestTransform);
+	Wheel_FL->SetRelativeTransform(WheelFLVisualRestTransform);
+	Wheel_FR->SetRelativeTransform(WheelFRVisualRestTransform);
+	Wheel_RL->SetRelativeTransform(WheelRLVisualRestTransform);
+	Wheel_RR->SetRelativeTransform(WheelRRVisualRestTransform);
 	SteeringWheelPivot->SetRelativeTransform(SteeringWheelRestTransform);
 }
 
@@ -1338,16 +1556,11 @@ void AVehicleActor::ResetVehicle_Implementation(
 	if (ChaosVehicleMovement)
 	{
 		ChaosVehicleMovement->ResetVehiclePhysics();
-		// Preserve the physical landing height produced by Chaos while forcing
-		// the requested horizontal position and orientation. The actor-local
-		// Z changes with center-of-mass and suspension state, so using the
-		// pre-impact Z as a reset target prevents the wheels from settling on
-		// the actual ground plane.
 		FTransform ResetTransform = WorldTransform;
-		ResetTransform.SetLocation(FVector(
-			WorldTransform.GetLocation().X,
-			WorldTransform.GetLocation().Y,
-			GetActorLocation().Z));
+		FRotator LevelRotation = WorldTransform.Rotator();
+		LevelRotation.Pitch = 0.0f;
+		LevelRotation.Roll = 0.0f;
+		ResetTransform.SetRotation(LevelRotation.Quaternion());
 		if (FBodyInstance* BodyInstance = VehicleRoot
 			? VehicleRoot->GetBodyInstance()
 			: nullptr)
@@ -1361,7 +1574,7 @@ void AVehicleActor::ResetVehicle_Implementation(
 			false,
 			nullptr,
 			ETeleportType::TeleportPhysics);
-		PendingResetTransform = WorldTransform;
+		PendingResetTransform = ResetTransform;
 		bResetCorrectionPending = true;
 		if (!FParse::Param(
 			FCommandLine::Get(),
@@ -1426,10 +1639,6 @@ void AVehicleActor::FinalizeVehicleResetCorrection()
 	bResetCorrectionPending = false;
 
 	FTransform CorrectedTransform = PendingResetTransform;
-	CorrectedTransform.SetLocation(FVector(
-		PendingResetTransform.GetLocation().X,
-		PendingResetTransform.GetLocation().Y,
-		GetActorLocation().Z));
 	const FVector BeforeCorrection = GetActorLocation();
 	if (FBodyInstance* BodyInstance = VehicleRoot
 		? VehicleRoot->GetBodyInstance()
@@ -1444,12 +1653,67 @@ void AVehicleActor::FinalizeVehicleResetCorrection()
 		false,
 		nullptr,
 		ETeleportType::TeleportPhysics);
+
+	float RequiredGroundLift = 0.0f;
+	const TArray<USceneComponent*> WheelComponents = {
+		Wheel_FL,
+		Wheel_FR,
+		Wheel_RL,
+		Wheel_RR
+	};
+	const float WheelRadiusCm = FMath::Max(WheelRadiusMeters * 100.0f, 1.0f);
+	for (const USceneComponent* Wheel : WheelComponents)
+	{
+		if (!Wheel)
+		{
+			continue;
+		}
+		const FVector WheelLocation = Wheel->GetComponentLocation();
+		FHitResult GroundHit;
+		FCollisionQueryParams QueryParams(
+			SCENE_QUERY_STAT(VehicleResetGroundSnap),
+			false,
+			this);
+		QueryParams.AddIgnoredActor(this);
+		if (GetWorld()->LineTraceSingleByChannel(
+			GroundHit,
+			WheelLocation,
+			WheelLocation - FVector(0.0f, 0.0f, 250.0f),
+			ECC_WorldStatic,
+			QueryParams))
+		{
+			const float TargetCenterZ =
+				GroundHit.ImpactPoint.Z + WheelRadiusCm + 0.5f;
+			RequiredGroundLift = FMath::Max(
+				RequiredGroundLift,
+				TargetCenterZ - WheelLocation.Z);
+		}
+	}
+	if (RequiredGroundLift > 0.1f)
+	{
+		CorrectedTransform.AddToTranslation(
+			FVector(0.0f, 0.0f, RequiredGroundLift));
+		if (FBodyInstance* BodyInstance = VehicleRoot
+			? VehicleRoot->GetBodyInstance()
+			: nullptr)
+		{
+			BodyInstance->SetBodyTransform(
+				CorrectedTransform,
+				ETeleportType::TeleportPhysics);
+		}
+		SetActorTransform(
+			CorrectedTransform,
+			false,
+			nullptr,
+			ETeleportType::TeleportPhysics);
+	}
 	UE_LOG(LogVehicleActor, Display,
-		TEXT("Vehicle reset correction: actor=%s before=%s target=%s after=%s"),
+		TEXT("Vehicle reset correction: actor=%s before=%s target=%s after=%s groundLift=%.3f"),
 		*GetNameSafe(this),
 		*BeforeCorrection.ToCompactString(),
 		*CorrectedTransform.GetLocation().ToCompactString(),
-		*GetActorLocation().ToCompactString());
+		*GetActorLocation().ToCompactString(),
+		RequiredGroundLift);
 	if (UPrimitiveComponent* PrimitiveRoot =
 		Cast<UPrimitiveComponent>(GetRootComponent()))
 	{
